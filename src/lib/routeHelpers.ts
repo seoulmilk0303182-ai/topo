@@ -63,6 +63,8 @@ export interface AutoLayout {
   sway?: number
   /** 꼭대기에서 x가 기울어지는 정도 (부채꼴) */
   fan?: number
+  /** 길이 정보가 없을 때 선 길이로 쓸 값 (예: 볼트 수 × 2) */
+  lengthOf?: (r: Route) => number
 }
 
 /**
@@ -72,7 +74,7 @@ export interface AutoLayout {
  */
 export function autoLines(routes: Route[], o: AutoLayout): TopoLine[] {
   const n = routes.length
-  const lens = routes.map((r) => r.pitches?.reduce((a, p) => a + (p.lengthM ?? 0), 0) || r.lengthM || 15)
+  const lens = routes.map((r) => r.pitches?.reduce((a, p) => a + (p.lengthM ?? 0), 0) || r.lengthM || o.lengthOf?.(r) || 15)
   const maxLen = o.maxLen ?? Math.max(...lens)
   const scale = (o.bottom - o.top) / maxLen
   const sway = o.sway ?? 0.012

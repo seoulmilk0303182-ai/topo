@@ -2,6 +2,7 @@ import type { Crag } from '../types'
 import { ganhyeon } from './ganhyeon'
 import { jobisan } from './jobisan'
 import { insubong } from './insubong'
+import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 
 /**
  * 암장 데이터.
@@ -114,21 +115,9 @@ export const crags: Crag[] = [
     ],
     sectors: [],
   },
-  {
-    id: 'seonunsan',
-    name: '선운산',
-    region: '전라',
-    address: '전북 고창군 아산면, 선운산도립공원',
-    location: { lat: 35.4986, lng: 126.6, approximate: true },
-    styles: ['sport'],
-    description: '호남권의 대표 스포츠 클라이밍 등반지. 속살바위 등 여러 암장이 있다.',
-    cautions: ['도립공원 내 등반 가능 구역과 규정을 확인'],
-    updatedAt: '2026-12-02',
-    sources: [
-      { title: '에스콰이어 코리아 — 자연 암벽 기사', url: 'https://www.esquirekorea.co.kr/article/71724', permission: 'reference', accessedAt: '2026-12-02' },
-    ],
-    sectors: [],
-  },
+  sokbawi,
+  tugubawi,
+  halmaebawi,
 ]
 
 export function getCrag(id: string) {
