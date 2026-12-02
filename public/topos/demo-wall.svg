@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3f3"/><stop offset="1" stop-color="#eef5fb"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9b3a7"/><stop offset=".5" stop-color="#a39c8f"/><stop offset="1" stop-color="#8c8579"/>
+    </linearGradient>
+    <linearGradient id="rock2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9a9386"/><stop offset="1" stop-color="#b3ada1"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <path d="M60 820 L110 300 Q140 150 300 110 L520 70 Q640 40 760 80 L960 130 Q1090 170 1120 330 L1150 820 Z" fill="url(#rock)"/>
+  <path d="M60 820 L110 300 Q140 150 300 110 L520 70 Q640 40 760 80 L960 130 Q1090 170 1120 330 L1150 820 Z" fill="#000" filter="url(#grain)"/>
+  <!-- 오버행 그림자 -->
+  <path d="M640 330 Q760 300 880 340 L870 372 Q760 345 650 365 Z" fill="#5f594f" opacity=".75"/>
+  <!-- 크랙 -->
+  <path d="M430 820 Q440 640 420 520 Q405 400 450 260 Q470 180 455 95" fill="none" stroke="#4d4840" stroke-width="5" stroke-linecap="round"/>
+  <path d="M980 820 Q975 700 1000 560 Q1020 430 990 300" fill="none" stroke="#4d4840" stroke-width="4" stroke-linecap="round"/>
+  <!-- 레지/선반 -->
+  <path d="M150 560 Q260 540 380 556" fill="none" stroke="#6e685d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M540 480 Q600 470 660 478" fill="none" stroke="#6e685d" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 610 Q820 596 920 612" fill="none" stroke="#6e685d" stroke-width="6" stroke-linecap="round"/>
+  <!-- 꼭대기 나무 -->
+  <g fill="#3f6b3a"><circle cx="300" cy="105" r="28"/><circle cx="330" cy="92" r="24"/><circle cx="740" cy="68" r="26"/><circle cx="770" cy="78" r="20"/></g>
+  <!-- 바닥 -->
+  <path d="M0 810 Q300 790 600 805 T1200 800 L1200 900 L0 900 Z" fill="#6f8f4e"/>
+  <path d="M0 850 Q400 835 800 850 T1200 845 L1200 900 L0 900 Z" fill="#5d7b40"/>
+</svg>
