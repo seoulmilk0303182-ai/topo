@@ -1,4 +1,6 @@
-import { autoLines, confirmed, conflict, single, sp } from '../lib/routeHelpers'
+import { confirmed, conflict, single, sp } from '../lib/routeHelpers'
+import { photoTopo } from '../lib/vecTopo'
+import { BEOM } from './photoRoutes'
 import type { Crag, Route } from '../types'
 
 /**
@@ -42,7 +44,10 @@ const variations: Route[] = [
   R(23, 'KTX 업버전', '5.12c', 0, 8, F2, '변화길 — 수어장대 왼쪽에서 시작해 짬뽕 확보점에서 끝. 볼트 8개'),
 ]
 
-const lay = (rs: Route[], maxLen = 25) => autoLines(rs, { x0: 0.08, x1: 0.92, bottom: 0.93, top: 0.1, maxLen, sway: 0.008 })
+const all = (): Route[] => [...left, ...right]
+const bt = (rs: Route[]) =>
+  photoTopo('topos/beom.webp', 1.735, [0, 6, 100, 83], rs.map((r) => ({ route: r, pts: BEOM[r.number] })),
+    all().filter((r) => !rs.includes(r)).map((r) => BEOM[r.number]))
 
 export const beomgulam: Crag = {
   id: 'beomgulam',
@@ -82,8 +87,8 @@ export const beomgulam: Crag = {
     { id: 'dc2024', kind: 'community', title: '조비산과 범굴암의 난이도 비교 (디시인사이드 스포츠클라이밍 갤러리)', url: 'https://gall.dcinside.com/mgallery/board/view/?id=sports_climbing&no=2491', date: '2024-04-15', permission: 'reference', accessedAt: '2026-12-02', note: '침괘정·성공·하부님을 11대 루트로 언급' },
   ],
   sectors: [
-    { id: 'left', name: '왼쪽 페이스 (1~8)', description: '5.8~5.11a 페이스. 입문·워밍업 루트', topo: { aspect: 1.25, lines: lay(left) }, routes: left },
-    { id: 'right', name: '오른쪽 오버행 (9~18)', description: '5.10d~5.13c 오버행', topo: { aspect: 1.35, lines: lay(right, 16) }, routes: right },
+    { id: 'left', name: '왼쪽 페이스 (1~8)', description: '5.8~5.11a 페이스. 입문·워밍업 루트', topo: bt(left), routes: left },
+    { id: 'right', name: '오른쪽 오버행 (9~18)', description: '5.10d~5.13c 오버행', topo: bt(right), routes: right },
     { id: 'var', name: '변화길 (19~23)', description: '기존 루트를 곧장 오르거나 이어 오르는 변형 — 안내판 기재', routes: variations },
   ],
 }

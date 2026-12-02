@@ -13,7 +13,7 @@ import numpy as np
 
 src, dst = sys.argv[1], sys.argv[2]
 args = [a for a in sys.argv[3:] if not a.startswith('--')]
-keep_dark = '--keep-dark' in sys.argv
+keep_dark = '--keep-dark' in sys.argv or '--line' in sys.argv
 rock_mode = '--rock' in sys.argv  # 안내판 그림: 밝은 회색 바위 면만 뽑아 깔끔한 실루엣으로
 img = cv2.imread(src, cv2.IMREAD_COLOR)
 h, w = img.shape[:2]
@@ -30,7 +30,8 @@ h, w = img.shape[:2]
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 sat = hsv[:, :, 1]
 val = hsv[:, :, 2]
-mask = ((sat > 90) & (val > 70)).astype(np.uint8) * 255
+sat_th = 90 if ('--rock' in sys.argv or '--line' in sys.argv) else 165
+mask = ((sat > sat_th) & (val > 80)).astype(np.uint8) * 255
 if not keep_dark:
     # 아주 진한 가는 선(검정 펜 선)도 지움 — 넓은 그림자는 남김
     dark = (val < 60).astype(np.uint8) * 255
@@ -38,6 +39,24 @@ if not keep_dark:
     mask |= cv2.subtract(dark, opened)
 mask = cv2.dilate(mask, np.ones((5, 5), np.uint8), iterations=1)
 clean = cv2.inpaint(img, mask, 5, cv2.INPAINT_TELEA)
+
+if '--line' in sys.argv:
+    # 선화(손그림) 개념도: 빨간 루트(인페인트로 제거)·작은 글자를 지우고 나머지 선을 옅게
+    g = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
+    ink_m = (g < 175).astype(np.uint8) * 255
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(ink_m, connectivity=8)
+    small = np.zeros_like(ink_m)
+    for i in range(1, n):
+        x, y, bw, bh, area = stats[i]
+        if max(bw, bh) < 0.035 * max(w, h):
+            small[lab == i] = 255
+    g2 = g.copy(); g2[cv2.dilate(small, np.ones((3, 3), np.uint8)) > 0] = 255
+    t = g2.astype(np.float32) / 255.0
+    light = np.array([246, 248, 249], np.float32); ink = np.array([140, 152, 160], np.float32)
+    out = (ink[None, None, :] + (light - ink)[None, None, :] * t[:, :, None]).astype(np.uint8)
+    cv2.imwrite(dst, out, [cv2.IMWRITE_WEBP_QUALITY, 80])
+    print(dst, w, h, round(w / h, 4))
+    sys.exit(0)
 
 if rock_mode:
     g = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
@@ -72,7 +91,9 @@ if rock_mode:
 
 # 2) 사진: 그려진 선을 지운 실제 사진을 흑백으로 옅게 (위에 그릴 루트 선이 잘 보이도록 명암 폭을 크게 줄임)
 gray = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
-gray = cv2.bilateralFilter(gray, 7, 30, 7)
+mk = max(5, int(max(w, h) / 55) | 1)
+gray = cv2.medianBlur(gray, mk)          # 그려진 선·점선·인페인트 자국을 지우고 큰 바위 덩어리만 남김
+gray = cv2.bilateralFilter(gray, 9, 40, 9)
 clahe = cv2.createCLAHE(clipLimit=1.6, tileGridSize=(6, 6))
 gray = clahe.apply(gray).astype(np.float32) / 255.0
 lum = 0.66 + 0.30 * gray          # 0.66 ~ 0.96 사이로만

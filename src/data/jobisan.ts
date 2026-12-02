@@ -1,5 +1,7 @@
 import { confirmed, conflict, mp, single, sp } from '../lib/routeHelpers'
-import type { Crag, Route, TopoLine, Variant } from '../types'
+import { photoTopo } from '../lib/vecTopo'
+import { JB_FRONT, JB_LEFT, JB_RIGHT } from './photoRoutes'
+import type { Crag, Route, Variant } from '../types'
 
 /**
  * 용인 조비산 암장
@@ -183,7 +185,9 @@ const others: Route[] = [
   mp(49, '엄지길', [['?', 20], ['?']], '정제이', { prefix: 't', grade: '5.10a', sources: [TBL], notes: '2피치 (1P 20m). 40m 로프로 하강 가능', check: single() }),
 ]
 
-const L = (routeId: string, points: [number, number][]): TopoLine => ({ routeId, points })
+type C4 = [number, number, number, number]
+const ph = (routes: Route[], pts: Record<number, [number, number][]>, img: string, aspect: number, crop: C4, ctx: [number, number][][] = []) =>
+  photoTopo(img, aspect, crop, routes.filter((r) => pts[r.number]).map((r) => ({ route: r, pts: pts[r.number] })), ctx)
 
 export const jobisan: Crag = {
   id: 'jobisan',
@@ -297,36 +301,14 @@ export const jobisan: Crag = {
       id: 'right',
       name: '우벽 (안내표 1~7번)',
       description: '5.9~5.12d. 청룡·백호·시크릿가든은 입문자에게 인기',
-      topo: {
-        aspect: 0.72,
-        lines: [
-          L('g1', [[0.52, 0.9], [0.42, 0.62], [0.3, 0.32], [0.26, 0.13]]),
-          L('g2', [[0.6, 0.895], [0.5, 0.553], [0.42, 0.053]]),
-          L('g3', [[0.716, 0.892], [0.616, 0.592], [0.324, 0.316], [0.315, 0.047]]),
-          L('g4', [[0.794, 0.889], [0.67, 0.526], [0.488, 0.263], [0.461, 0.042]]),
-          L('g5', [[0.85, 0.889], [0.752, 0.526], [0.661, 0.358]]),
-          L('g6', [[0.905, 0.882], [0.852, 0.553], [0.75, 0.345]]),
-          L('g7', [[0.965, 0.88], [0.95, 0.6], [0.92, 0.36]]),
-        ],
-      },
+      topo: ph(rightWall, JB_RIGHT, 'topos/jb-right.webp', 0.8073, [45, 0, 100, 62]),
       routes: rightWall,
     },
     {
       id: 'front',
       name: '정면벽 (동굴 오른쪽)',
-      description: '동굴 오른쪽 끝에서 시작하는 5.10~5.11 루트',
-      topo: {
-        aspect: 0.716,
-        lines: [
-          L('f1', [[0.169, 0.879], [0.221, 0.579], [0.327, 0.337]]),
-          L('f2', [[0.29, 0.884], [0.34, 0.605], [0.313, 0.434], [0.349, 0.337]]),
-          L('f3', [[0.37, 0.884], [0.408, 0.684], [0.395, 0.461], [0.414, 0.316]]),
-          L('f4', [[0.44, 0.884], [0.474, 0.632], [0.482, 0.329], [0.471, 0.161]]),
-          L('f5', [[0.53, 0.889], [0.551, 0.737], [0.574, 0.395], [0.539, 0.138]]),
-          L('f6', [[0.702, 0.889], [0.684, 0.566], [0.634, 0.263], [0.592, 0.132]]),
-          L('f7', [[0.842, 0.879], [0.818, 0.539], [0.717, 0.316], [0.643, 0.136]]),
-        ],
-      },
+      description: '동굴 오른쪽 끝에서 시작하는 5.10~5.11 루트. 사진에는 산초~청산은 나를 보고만 보임 (홍길동·붉은여우는 동굴 쪽)',
+      topo: ph(front, JB_FRONT, 'topos/jb-front.webp', 0.4545, [0, 10, 45, 100]),
       routes: front,
     },
     {
@@ -340,16 +322,7 @@ export const jobisan: Crag = {
       id: 'left',
       name: '좌벽',
       description: '쌍룡 1·2 등 5.10대 루트. 안쪽이라 추락 시 벽에 부딪히지 않도록 주의',
-      topo: {
-        aspect: 1.02,
-        lines: [
-          L('l1', [[0.252, 0.86], [0.264, 0.4], [0.135, 0.21]]),
-          L('l2', [[0.301, 0.89], [0.329, 0.375], [0.267, 0.056]]),
-          L('l3', [[0.405, 0.94], [0.491, 0.238], [0.452, 0.103]]),
-          L('l4', [[0.663, 0.95], [0.638, 0.675], [0.567, 0.108]]),
-          L('l5', [[0.758, 0.94], [0.82, 0.6], [0.712, 0.121]]),
-        ],
-      },
+      topo: ph(leftWall, JB_LEFT, 'topos/jb-left.webp', 1.0185, [0, 0, 100, 100]),
       routes: leftWall,
     },
     {

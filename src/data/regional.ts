@@ -1,4 +1,6 @@
 import { autoLines, confirmed, conflict, mp, single, sp } from '../lib/routeHelpers'
+import { photoTopo } from '../lib/vecTopo'
+import { HANAGAE } from './photoRoutes'
 import type { Crag, Route, Source } from '../types'
 
 /** 저승봉·대둔산 용문골·원주 상바위 — 춘천클라이머스 카페 개념도(그림·표) + 등반기 */
@@ -224,7 +226,7 @@ export const hanagaeHaebyeok: Crag = {
     src('ru2009', 'blog', '인천 무의도 하나개암장', 'https://m.blog.naver.com/run21ckj/50048245942', 'run21ckj', '2000년대', '개척 배경(애스트로맨 윤길수), 밀물 주의'),
   ],
   sectors: [
-    { id: 'a', name: '제1구역 애스트로맨월 ① 1~13', description: '사진 개념도의 왼쪽→오른쪽 순서', topo: lay(hanagae.slice(0, 13), 10, 1.15), routes: hanagae.slice(0, 13) },
+    { id: 'a', name: '제1구역 애스트로맨월 ① 1~13', description: '사진 개념도의 왼쪽→오른쪽 순서', topo: photoTopo('topos/hanagae.webp', 1.1423, [2, 2, 97, 98], hanagae.slice(0, 13).map((r) => ({ route: r, pts: HANAGAE[r.number] }))), routes: hanagae.slice(0, 13) },
     { id: 'b', name: '제1구역 ② 14~23', description: '17~23번은 톱로프', routes: hanagae.slice(13) },
   ],
 }
