@@ -83,7 +83,12 @@ async function resolveNames(ids: string[]) {
 async function start() {
   if (started) return
   started = true
-  const claude = (window as Any).claude
+  // claude.ai 아티팩트 런타임이 늦게 붙을 수 있어 잠깐 기다림
+  let claude = (window as Any).claude
+  for (let i = 0; i < 15 && !claude?.use; i++) {
+    await new Promise((r) => setTimeout(r, 100))
+    claude = (window as Any).claude
+  }
   if (!claude?.use) return loadLocal()
   try {
     db = await claude.use('db')
