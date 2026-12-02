@@ -1,7 +1,9 @@
 import type { Crag } from '../types'
 import { ganhyeon } from './ganhyeon'
 import { jobisan } from './jobisan'
+import { beomgulam } from './beomgulam'
 import { insubong } from './insubong'
+import { seoninbong } from './seoninbong'
 import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 
 /**
@@ -82,22 +84,9 @@ export const crags: Crag[] = [
     ],
   },
   insubong,
-  {
-    id: 'seoninbong',
-    name: '선인봉',
-    region: '서울·경기',
-    address: '서울 도봉구 도봉동, 북한산국립공원 도봉산 지구',
-    location: { lat: 37.6935, lng: 127.017, approximate: true },
-    rockType: '화강암',
-    styles: ['multipitch', 'trad'],
-    description: '도봉산의 대표 암봉. 인수봉과 함께 서울권 멀티피치 등반의 중심지.',
-    approach: '도봉산역 방면 도봉탐방지원센터에서 접근',
-    cautions: ['국립공원 탐방 규정(등반 신고·통제 구간)을 반드시 확인'],
-    updatedAt: '2026-12-02',
-    sources: [],
-    sectors: [],
-  },
+  seoninbong,
   jobisan,
+  beomgulam,
   ganhyeon,
   {
     id: 'ulsanbawi',
