@@ -68,6 +68,15 @@ const mireuk: Route[] = [
   }),
 ]
 
+mireuk.push(
+  mp(2, '비바스카이', [['5.9', 45, 7], ['5.10a', 25, 3], ['5.10a', 30, 6], ['5.9', 25, 5], ['5.10b/A0', 32, 13], ['5.10c', 35, 12], ['5.9', 30, 3], ['5.10a/A0', 30, 6]], undefined, {
+    prefix: 'm',
+    sources: ['cc65', 'll2024'],
+    notes: '코락길 왼쪽 루트. ⚠️ 하강 5회 — 하강 중 낙석 주의(줄을 던지지 말 것). 6피치 하강은 펜듈럼이 생겨 하강자가 고정 확보 필요. 하강 길이: 1P 30m, 3P 40m, 6P 50m(전용), 7·8P 30m',
+    check: single('피치 표는 2013년 등반 정보 1곳 (2024년 등반기로 루트 존재 확인)'),
+  }),
+)
+
 const tall = (rs: Route[], maxLen: number, x0 = 0.15, x1 = 0.85) => ({
   aspect: rs.length > 1 ? 0.95 : 0.6,
   lines: autoLines(rs, { x0, x1, bottom: 0.95, top: 0.05, maxLen, sway: 0.012, lengthOf: (r) => (r.pitches?.length ?? 1) * 20 }),
@@ -123,14 +132,16 @@ export const mireukjanggun: Crag = {
   location: { lat: 38.165, lng: 128.47, approximate: true },
   rockType: '화강암',
   styles: ['multipitch', 'trad'],
-  description: '설악산 장군봉 옆의 멀티피치 대상지. 청원길·코락길·미륵2009 등 8피치 안팎의 루트가 있다.',
+  description: '설악산 장군봉 옆의 멀티피치 대상지. 청원길·비바스카이·코락길·미륵2009 등 8피치 안팎의 루트가 있다.',
   cautions: ['국립공원 등반 허가·통제 구간·기간 확인', '하강 횟수가 많음 — 로프 길이 확인 (코락길: 30m 2회 + 60m 3회 기록)'],
   updatedAt: '2026-12-02',
   sources: [
     blog('r96m', '설악산 등산, 미륵장군봉 청원길', 'https://m.blog.naver.com/r9600495/224291809034', 'r9600495', '2026-05-20', '청원길 피치별 길이·난이도'),
+    { id: 'cc65', kind: 'cafe', title: '미륵장군봉 비바스카이 (루트 개념도·등반 정보 2013.06.15)', url: 'https://cafe.daum.net/chuncle/Fh5a/65', author: '춘천클라이머스 카페', date: '2013', permission: 'reference', accessedAt: '2026-12-02', note: '사진 개념도 + 피치별 거리·볼트·난이도·하강 표' },
+    blog('ll2024', '20240727 미륵장군봉 비바스카이, 코락', 'https://m.blog.naver.com/lll2215/223529326462', 'lll2215', '2024-07-29', '등반기'),
     blog('ll2026', '20260717 미륵장군 청원길', 'https://m.blog.naver.com/lll2215/224352894634', 'lll2215', '2026-07-21', '8피치 구성'),
   ],
-  sectors: [{ id: 'main', name: '청원길', topo: tall(mireuk, 200, 0.5, 0.5), routes: mireuk }],
+  sectors: [{ id: 'main', name: '청원길 · 비바스카이', topo: tall(mireuk, 260, 0.35, 0.65), routes: mireuk }],
 }
 
 

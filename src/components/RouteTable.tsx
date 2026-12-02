@@ -72,7 +72,7 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
             </button>
             {active && (
               <div className="route-detail">
-                {np > 1 && (
+                {np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM) && (
                   <table className="pitch-table">
                     <thead>
                       <tr>

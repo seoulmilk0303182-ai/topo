@@ -8,6 +8,7 @@ import { bukhanBaegunNojeok } from './bukhanOther'
 import { seoninbong } from './seoninbong'
 import { dobongJaun } from './dobong'
 import { gangchonYuseondae } from './gangchon'
+import { daedunYongmun, hanagaeHaebyeok, jakseongsan, jeoseungbong, jinneolHaebyeok, wonjuSangbawi, yesolam } from './regional'
 import { janggunJeokbyeok, mireukjanggun, seorakRidges, ulsanbawi } from './seorak'
 import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 import { yeongyeong } from './yeongyeong'
@@ -98,6 +99,13 @@ export const crags: Crag[] = [
   ganhyeon,
   yonghwasan,
   gangchonYuseondae,
+  wonjuSangbawi,
+  yesolam,
+  jeoseungbong,
+  daedunYongmun,
+  hanagaeHaebyeok,
+  jakseongsan,
+  jinneolHaebyeok,
   ulsanbawi,
   mireukjanggun,
   janggunJeokbyeok,
