@@ -1,5 +1,6 @@
 import type { Crag } from '../types'
 import { ganhyeon } from './ganhyeon'
+import { yonghwasan } from './yonghwasan'
 import { jobisan } from './jobisan'
 import { beomgulam } from './beomgulam'
 import { insubong } from './insubong'
@@ -89,6 +90,7 @@ export const crags: Crag[] = [
   jobisan,
   beomgulam,
   ganhyeon,
+  yonghwasan,
   ulsanbawi,
   mireukjanggun,
   sokbawi,

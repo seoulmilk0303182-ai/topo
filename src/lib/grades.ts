@@ -9,7 +9,7 @@ export function gradeValue(grade: string): number | null {
   const g = grade.trim().toLowerCase()
   const v = /^v(\d+)/.exec(g)
   if (v) return 100 + Number(v[1]) // 볼더는 별도 영역
-  const m = /^5\.(\d+)([abcd])?(?:\/([abcd]))?([+-])?/.exec(g)
+  const m = /^5\.(\d+)([abcd])?(?:\/([abcd])(?![0-9]))?([+-])?/.exec(g)
   if (!m) return null
   const base = Number(m[1])
   let val = base
