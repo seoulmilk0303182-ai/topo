@@ -198,7 +198,7 @@ export default function CragPage() {
             <CheckLegend />
           </details>
           {crag.sectors.map((s) => (
-            <SectorBlock key={s.id} sector={s} sources={crag.sources} matches={matches} />
+            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} />
           ))}
         </>
       )}
@@ -234,7 +234,7 @@ export default function CragPage() {
   )
 }
 
-function SectorBlock({ sector, sources, matches }: { sector: Sector; sources: Source[]; matches: (r: Route) => boolean }) {
+function SectorBlock({ crag, sector, sources, matches }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean }) {
   const [selected, setSelected] = useState<string | null>(null)
   const [folded, setFolded] = useState(false)
   const topoRef = useRef<HTMLDivElement>(null)
@@ -243,18 +243,27 @@ function SectorBlock({ sector, sources, matches }: { sector: Sector; sources: So
   const dimmed = new Set(routes.filter((r) => !matches(r)).map((r) => r.id))
   const hasTopo = !!sector.topo && sector.topo.lines.length > 0
 
-  // 선택이 바뀌면 목록에서 그 루트가 보이게 (고정된 개념도에 가리지 않도록)
+  // 선택한 루트가 화면에 보이게. 모바일(개념도가 목록 위에 고정)과 데스크톱(옆에 고정)을 나눠 처리
   const fromTopo = useRef(false)
   useEffect(() => {
     if (!selected) return
+    const viaTopo = fromTopo.current
     fromTopo.current = false
     const el = document.getElementById(`route-${selected}`)
     if (!el) return
-    const topoBottom = topoRef.current && getComputedStyle(topoRef.current).position === 'sticky' ? topoRef.current.getBoundingClientRect().bottom : 110
-    const r = el.getBoundingClientRect()
-    if (r.top < topoBottom + 4 || r.top > window.innerHeight - 80) {
-      window.scrollBy({ top: r.top - topoBottom - 8, behavior: 'smooth' })
-    }
+    const stacked = window.matchMedia('(max-width: 859px)').matches
+    requestAnimationFrame(() => {
+      const r = el.getBoundingClientRect()
+      const header = (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
+      if (stacked) {
+        // 개념도가 위에 고정 → 그 아래로 행을 맞춤 (가려진 경우에만)
+        const topoBottom = topoRef.current ? topoRef.current.getBoundingClientRect().bottom : header
+        if (r.top < topoBottom + 4 || (viaTopo && r.top > window.innerHeight - 80)) window.scrollBy({ top: r.top - topoBottom - 8, behavior: 'smooth' })
+      } else if (r.top < header + 4 || r.top > window.innerHeight - 60) {
+        // 데스크톱: 행이 화면 밖일 때만 최소한으로 스크롤 (누른 행은 그대로)
+        window.scrollBy({ top: r.top < header + 4 ? r.top - header - 8 : r.top - window.innerHeight * 0.4, behavior: 'smooth' })
+      }
+    })
   }, [selected])
 
   if (shown.length === 0) return null
@@ -283,7 +292,7 @@ function SectorBlock({ sector, sources, matches }: { sector: Sector; sources: So
           </div>
         )}
         <div className="sector-routes">
-          <RouteTable routes={shown} selectedId={selected} onSelect={setSelected} sources={sources} />
+          <RouteTable crag={crag} routes={shown} selectedId={selected} onSelect={setSelected} sources={sources} />
         </div>
       </div>
     </section>

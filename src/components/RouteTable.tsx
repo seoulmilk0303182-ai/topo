@@ -1,8 +1,11 @@
 import { numLabel } from '../lib/routeHelpers'
+import { useCommentCounts } from '../lib/comments'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
+import RouteComments from './RouteComments'
 import type { CheckStatus, Route, Source } from '../types'
 
 interface Props {
+  crag: string
   routes: Route[]
   selectedId?: string | null
   onSelect?: (id: string | null) => void
@@ -16,14 +19,30 @@ const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> =
   single: { icon: '1', label: '출처 1곳', cls: 'single' },
 }
 
-export default function RouteTable({ routes, selectedId, onSelect, sources = [] }: Props) {
+export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [] }: Props) {
+  const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
   const ref = (id: string) => {
     const n = srcIndex.get(id)
     const src = sources[(n ?? 0) - 1]
     return (
-      <a key={id} className="src-ref" href={`#src-${n}`} title={src?.title} onClick={(e) => e.stopPropagation()}>
+      <a
+        key={id}
+        className="src-ref"
+        href={src?.url && /^https:\/\//.test(src.url) ? src.url : undefined}
+        title={src?.title}
+        onClick={(e) => {
+          e.preventDefault()
+          e.stopPropagation()
+          const el = document.getElementById(`src-${n}`)
+          if (!el) return
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+          el.classList.remove('flash')
+          void el.offsetWidth
+          el.classList.add('flash')
+        }}
+      >
         [{n ?? id}]
       </a>
     )
@@ -54,6 +73,7 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
                       {chk.icon}
                     </span>
                   )}
+                  {counts[r.id] ? <span className="cmt-count" title="댓글">💬 {counts[r.id]}</span> : null}
                 </strong>
                 <small>{meta.join(' · ')}</small>
                 {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (
@@ -120,6 +140,7 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
                   </div>
                 )}
                 {r.sources && r.sources.length > 0 && <p className="muted small">출처 {r.sources.map(ref)}</p>}
+                <RouteComments crag={crag} route={r.id} />
               </div>
             )}
           </li>

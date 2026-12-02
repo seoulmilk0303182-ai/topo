@@ -219,7 +219,29 @@ input[type='checkbox'] { padding: 0; }
 .src-num { font-variant-numeric: tabular-nums; color: var(--muted); }
 .kind { font-size: 0.72rem; padding: 2px 6px; border-radius: 6px; background: #ede9fe; color: #6d28d9; font-weight: 700; }
 .src-note { margin: 2px 0 0 28px; }
-.sources li:target { background: #fef9c3; }
+.sources li { scroll-margin-top: 120px; border-radius: 6px; }
+.sources li.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { 0%, 30% { background: #fde68a; } 100% { background: transparent; } }
+@media (prefers-reduced-motion: reduce) { .sources li.flash { animation: none; background: #fef3c7; } }
+
+/* 댓글 */
+.cmt-count { margin-left: 6px; font-size: 0.72rem; font-weight: 600; color: var(--muted); vertical-align: 1px; }
+.comments { margin-top: 12px; padding-top: 10px; border-top: 1px dashed #e7d7c7; }
+.comments h4 { margin: 0 0 6px; font-size: 0.92rem; }
+.comments ul { list-style: none; margin: 0; padding: 0; }
+.comment { background: #fff; border-radius: 10px; padding: 8px 10px; margin: 6px 0; }
+.comment-head { display: flex; gap: 8px; align-items: baseline; font-size: 0.82rem; }
+.comment-head .link-btn { margin-left: auto; }
+.comment-text { margin: 4px 0 6px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.92rem; }
+.votes { display: flex; gap: 6px; }
+.vote { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font: inherit; font-size: 0.82rem; cursor: pointer; }
+.vote span { font-variant-numeric: tabular-nums; font-weight: 700; }
+.vote.on.up { background: #dcfce7; border-color: #16a34a; color: #15803d; }
+.vote.on.down { background: #fee2e2; border-color: #dc2626; color: #b91c1c; }
+.vote:disabled { opacity: 0.55; cursor: default; }
+.link-btn { border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.78rem; cursor: pointer; text-decoration: underline; }
+.comment-form { display: flex; gap: 6px; align-items: flex-end; margin-top: 8px; }
+.comment-form textarea { flex: 1; resize: vertical; font-size: 16px; }
 
 .fold-btn { position: absolute; right: 4px; top: 8px; z-index: 2; border: 1px solid var(--line); background: rgba(255,255,255,0.92); border-radius: 999px; padding: 4px 10px; font: inherit; font-size: 0.78rem; font-weight: 600; color: #44403c; cursor: pointer; }
 .sector-topo.folded { padding: 0; min-height: 40px; }
