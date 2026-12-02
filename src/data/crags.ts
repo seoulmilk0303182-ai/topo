@@ -4,6 +4,7 @@ import { yonghwasan } from './yonghwasan'
 import { jobisan } from './jobisan'
 import { beomgulam } from './beomgulam'
 import { insubong } from './insubong'
+import { bukhanBaegunNojeok } from './bukhanOther'
 import { seoninbong } from './seoninbong'
 import { dobongJaun } from './dobong'
 import { gangchonYuseondae } from './gangchon'
@@ -88,6 +89,7 @@ export const crags: Crag[] = [
     ],
   },
   insubong,
+  bukhanBaegunNojeok,
   seoninbong,
   dobongJaun,
   jobisan,
