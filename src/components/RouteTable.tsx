@@ -55,7 +55,7 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
                   )}
                 </strong>
                 <small>{meta.join(' · ')}</small>
-                {np > 1 && !active && (
+                {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (
                   <span className="pitch-strip" aria-label="피치별 난이도">
                     {r.pitches!.map((p, i) => (
                       <b key={i} style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade) }}>
@@ -85,7 +85,7 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
                       {r.pitches!.map((p, i) => (
                         <tr key={i}>
                           <td>{i + 1}P</td>
-                          <td style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade), fontWeight: 700 }}>{p.grade}</td>
+                          <td style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade), fontWeight: 700 }}>{p.grade === '?' ? '-' : p.grade}</td>
                           <td>{p.lengthM ? `${p.lengthM}m` : '-'}</td>
                           <td>{[p.bolts ? `${p.bolts}개` : null, p.gear].filter(Boolean).join(' + ') || '-'}</td>
                         </tr>

@@ -206,7 +206,7 @@ function PitchLabels({ pts, belays, route, u }: { pts: [number, number][]; belay
   const items: { x: number; y: number; label: string; color: string }[] = []
   for (let k = 0; k < bounds.length - 1; k++) {
     const pitch = route.pitches![k]
-    if (!pitch) continue
+    if (!pitch || pitch.grade === '?') continue
     const a = pts[bounds[k]]
     const b = pts[bounds[k + 1]]
     items.push({
