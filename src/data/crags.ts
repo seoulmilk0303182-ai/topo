@@ -1,5 +1,6 @@
 import type { Crag } from '../types'
 import { withBook } from './book/bookHelpers'
+import { applyBook } from './book/assemble'
 import { P002_JEOKBYEOK, P004_JANGGUN } from './book/v1_seorak'
 import { ganhyeon } from './ganhyeon'
 import { yonghwasan } from './yonghwasan'
@@ -25,7 +26,7 @@ import { yeongyeong } from './yeongyeong'
  *  - 배경 사진은 직접 촬영했거나 촬영자에게 허락받은 것만 사용한다.
  *  - 좌표에 approximate: true가 붙은 곳은 현장 확인 전의 대략 위치다.
  */
-export const crags: Crag[] = [
+const base: Crag[] = [
   {
     id: 'demo',
     name: '데모 암장 (예시)',
@@ -117,6 +118,8 @@ export const crags: Crag[] = [
   tugubawi,
   halmaebawi,
 ]
+
+export const crags: Crag[] = applyBook(base)
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)
