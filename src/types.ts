@@ -72,6 +72,8 @@ export interface Topo {
   /** 이미지 원본 비율 (width / height) */
   aspect: number
   lines: TopoLine[]
+  /** 같은 벽의 다른 루트 — 위치 감을 주는 옅은 회색 선 (번호 없음) */
+  context?: Point[][]
 }
 
 export interface Sector {

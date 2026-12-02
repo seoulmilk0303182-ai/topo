@@ -80,6 +80,7 @@ h1, h2 { line-height: 1.25; }
 .legend span { display: inline-flex; align-items: center; gap: 5px; }
 .legend i { display: inline-block; width: 18px; height: 5px; border-radius: 3px; }
 .legend i.dash { background: repeating-linear-gradient(90deg, var(--ink) 0 5px, transparent 5px 8px); }
+.legend i.ctx { height: 2px; background: #b3aa9e; }
 .legend i.anchor { width: 11px; height: 11px; border-radius: 50%; border: 3px solid var(--ink); }
 
 .sector { margin: 28px 0 40px; scroll-margin-top: calc(var(--topbar) + var(--secnav) + 8px); }
@@ -88,7 +89,7 @@ h1, h2 { line-height: 1.25; }
 .sector-desc { margin: 0 0 12px; color: #57534e; font-size: 0.92rem; line-height: 1.55; }
 .sector-body { display: grid; gap: 12px; }
 .sector-topo { position: sticky; top: calc(var(--topbar) + var(--secnav)); z-index: 5; background: var(--bg); padding: 4px 0 6px; }
-.sector-topo .topo { max-width: calc(42vh * var(--a, 1)) !important; }
+.sector-topo .topo { max-width: calc(var(--mh, 42vh) * var(--a, 1)) !important; }
 @media (min-width: 860px) {
   .sector-body { grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr); align-items: start; gap: 20px; }
   .sector-body.no-topo { grid-template-columns: minmax(0, 720px); }

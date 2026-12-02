@@ -136,9 +136,12 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
   }
 
   return (
-    <div className="topo" ref={ref} style={{ aspectRatio: String(topo.aspect), maxWidth: `calc(70vh * ${topo.aspect})`, ['--a' as string]: topo.aspect }}>
+    <div className="topo" ref={ref} style={{ aspectRatio: String(topo.aspect), maxWidth: `calc(70vh * ${topo.aspect})`, ['--a' as string]: topo.aspect, ['--mh' as string]: topo.aspect < 0.7 ? '58vh' : '42vh' }}>
       {imgSrc ? <img src={imgSrc} alt="" draggable={false} /> : <SchematicBg />}
       <svg viewBox={`0 0 ${W} ${H}`} onClick={handleClick} className={onCanvasClick ? 'editing' : undefined} role="img" aria-label="루트 개념도">
+        {(topo.context ?? []).map((pts, k) => (
+          <path key={`ctx${k}`} d={smoothPath(pts.map(toPx))} stroke="#b3aa9e" strokeWidth={1.4 * u} fill="none" opacity={0.8} strokeLinecap="round" />
+        ))}
         {order.map((i) => {
           const { line, route, pts } = lines[i]
           const color = gradeColor(route.grade)

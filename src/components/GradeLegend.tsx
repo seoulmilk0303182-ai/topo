@@ -15,6 +15,9 @@ export default function GradeLegend() {
       <span>
         <i className="anchor" /> 확보점
       </span>
+      <span>
+        <i className="ctx" /> 같은 벽의 다른 루트
+      </span>
     </div>
   )
 }
