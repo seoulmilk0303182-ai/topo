@@ -1,5 +1,7 @@
-import { autoLines, confirmed, conflict, mp, single, sp } from '../lib/routeHelpers'
-import type { Crag, Route, TopoLine } from '../types'
+import { confirmed, conflict, mp, single, sp } from '../lib/routeHelpers'
+import { photoTopo } from '../lib/vecTopo'
+import { HIDDEN, LEFT, MAIN, RIGHT, SKY, YEOSIM } from './ganhyeonPhoto'
+import type { Crag, Route } from '../types'
 
 /**
  * 원주 간현암 (간현암벽공원)
@@ -101,12 +103,6 @@ const mainRight: Route[] = [
   }),
 ]
 
-const ridgeLine: TopoLine = {
-  routeId: 'r37',
-  points: [[0.88, 0.93], [0.89, 0.83], [0.895, 0.74], [0.89, 0.62], [0.86, 0.52], [0.8, 0.4], [0.7, 0.27], [0.55, 0.16], [0.38, 0.08]],
-  belays: [2, 4],
-}
-
 // ── 숨은벽 ──────────────────────────────────────────────────
 const hidden: Route[] = [
   sp(1, '백호', '5.11a', 8, 4, '이건섭', { prefix: 'h', sources: B7, check: confirmed() }),
@@ -198,7 +194,14 @@ const yeosim: Route[] = [
   sp(8, '등반여신', '5.10c', 25, 11, '이상미', { prefix: 'y', sources: B, check: single() }),
 ]
 
-const L = (routeId: string, points: [number, number][], belays?: number[]): TopoLine => ({ routeId, points, belays })
+type C4 = [number, number, number, number]
+const mainAll = [...mainLeft, ...mainRight]
+const mainSector = (nums: number[], img: string, aspect: number, crop: C4) =>
+  photoTopo(img, aspect, crop, nums.map((n) => ({ route: mainAll.find((r) => r.number === n)!, pts: MAIN[n] })),
+    Object.keys(MAIN).map(Number).filter((n) => !nums.includes(n)).map((n) => MAIN[n]))
+const wall = (routes: Route[], pts: Record<number, [number, number][]>, img: string, aspect: number, crop: C4) =>
+  photoTopo(img, aspect, crop, routes.map((r, i) => ({ route: r, pts: pts[i + 1] })))
+const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i)
 
 export const ganhyeon: Crag = {
   id: 'ganhyeon',
@@ -301,117 +304,68 @@ export const ganhyeon: Crag = {
       id: 'main-1',
       name: '주벽 ① 1~10',
       description: '주벽 맨 왼쪽. 2~4피치 멀티피치가 모여 있다 (1·3번은 싱글피치)',
-      topo: { aspect: 0.9, lines: autoLines(mainLeft.slice(0, 10), { x0: 0.08, x1: 0.92, bottom: 0.94, top: 0.06, maxLen: 60, fan: -0.04, sway: 0.01 }) },
+      topo: mainSector(range(1, 10), 'topos/gh-main1.webp', 0.7345, [21, 30, 53, 88]),
       routes: mainLeft.slice(0, 10),
     },
     {
       id: 'main-2',
       name: '주벽 ② 11~17',
       description: '2피치 루트 위주 (1피치 5.8~5.10 + 2피치 5.10d~5.12a)',
-      topo: { aspect: 1.15, lines: autoLines(mainLeft.slice(10), { x0: 0.1, x1: 0.9, bottom: 0.93, top: 0.1, maxLen: 37, sway: 0.01 }) },
+      topo: mainSector(range(11, 17), 'topos/gh-main2.webp', 0.5555, [45, 40, 65, 88]),
       routes: mainLeft.slice(10),
     },
     {
       id: 'main-3',
       name: '주벽 ③ 18~27',
       description: '15~20m 싱글피치 하드프리. 엘리다·형수 II·신토불이·1004 등',
-      topo: { aspect: 1.35, lines: autoLines(mainRight.slice(0, 10), { x0: 0.07, x1: 0.93, bottom: 0.93, top: 0.12, maxLen: 20, sway: 0.008 }) },
+      topo: mainSector(range(18, 27), 'topos/gh-main3.webp', 0.6645, [56, 50, 75, 88]),
       routes: mainRight.slice(0, 10),
     },
     {
       id: 'main-4',
-      name: '주벽 ④ 28~37 · 간현암 리지',
-      description:
-        "허니문·깍쟁이 등 싱글피치와 능선을 따라 오르는 간현암 리지(37번). 2007년 자료에 있던 '딥세븐'(5.12a)·'딥식스'(5.12d)는 현재 안내판에 없음 — 현장 확인 필요",
-      topo: {
-        aspect: 1.35,
-        lines: [...autoLines(mainRight.slice(10, 19), { x0: 0.06, x1: 0.72, bottom: 0.93, top: 0.45, maxLen: 20, sway: 0.008 }), ridgeLine],
-      },
-      routes: mainRight.slice(10),
+      name: '주벽 ④ 28~36',
+      description: "허니문·깍쟁이 등 싱글피치. 2007년 자료에 있던 '딥세븐'(5.12a)·'딥식스'(5.12d)는 현재 안내판에 없음 — 현장 확인 필요",
+      topo: mainSector(range(28, 36), 'topos/gh-main4.webp', 0.9164, [66, 55, 88, 87]),
+      routes: mainRight.slice(10, 19),
+    },
+    {
+      id: 'ridge',
+      name: '간현암 리지 (37) · 주벽 전체',
+      description: '주벽 오른쪽 끝에서 능선을 따라 정상까지. 옅은 선은 주벽의 1~36번 루트',
+      topo: mainSector([37], 'topos/gh-ridge.webp', 1.2291, [20, 12, 90, 88]),
+      routes: mainRight.slice(19),
     },
     {
       id: 'hidden',
       name: '숨은벽',
       description: '주벽 위쪽. 8~9m 짧은 루트 5개와 30m 루트 2개',
-      topo: {
-        aspect: 1.29,
-        lines: [
-          L('h1', [[0.376, 0.92], [0.372, 0.65], [0.372, 0.385]]),
-          L('h2', [[0.452, 0.92], [0.458, 0.6], [0.468, 0.306]]),
-          L('h3', [[0.511, 0.93], [0.522, 0.6], [0.54, 0.27]]),
-          L('h4', [[0.565, 0.93], [0.56, 0.68], [0.572, 0.45], [0.583, 0.235]]),
-          L('h5', [[0.647, 0.945], [0.672, 0.58], [0.65, 0.275]]),
-          L('h6', [[0.718, 0.945], [0.726, 0.6], [0.735, 0.28]]),
-          L('h7', [[0.8, 0.93], [0.81, 0.62], [0.797, 0.33]]),
-        ],
-      },
+      topo: wall(hidden, HIDDEN, 'topos/gh-hidden.webp', 1.179, [20, 23, 86, 65]),
       routes: hidden,
     },
     {
       id: 'left',
       name: '좌벽',
-      topo: {
-        aspect: 1.24,
-        lines: [
-          L('l1', [[0.199, 0.705], [0.21, 0.55], [0.227, 0.368]]),
-          L('l2', [[0.259, 0.758], [0.282, 0.52], [0.309, 0.293]]),
-          L('l3', [[0.306, 0.775], [0.336, 0.53], [0.362, 0.293]]),
-          L('l4', [[0.352, 0.798], [0.382, 0.55], [0.404, 0.3]]),
-          L('l5', [[0.404, 0.826], [0.43, 0.57], [0.461, 0.32]]),
-          L('l6', [[0.487, 0.874], [0.56, 0.807], [0.645, 0.667]]),
-          L('l7', [[0.593, 0.896], [0.617, 0.763], [0.738, 0.518]]),
-        ],
-      },
+      topo: wall(left, LEFT, 'topos/gh-left.webp', 1.2881, [12, 21, 91, 67]),
       routes: left,
     },
     {
       id: 'sky',
       name: '하늘벽',
       description: '좌벽과 우벽 사이. 1·2번은 4피치, 3~6번은 2~3피치',
-      topo: {
-        aspect: 1.46,
-        lines: [
-          L('s1', [[0.193, 0.974], [0.24, 0.763], [0.297, 0.518], [0.419, 0.509], [0.443, 0.36], [0.491, 0.184]], [1, 2, 4]),
-          L('s2', [[0.243, 0.974], [0.29, 0.768], [0.35, 0.53], [0.46, 0.53], [0.485, 0.37], [0.53, 0.19]], [1, 2, 4]),
-          L('s3', [[0.74, 0.47], [0.7, 0.4], [0.69, 0.31], [0.75, 0.26], [0.79, 0.2], [0.8, 0.12]], [2, 4]),
-          L('s4', [[0.8, 0.46], [0.805, 0.33], [0.83, 0.2], [0.835, 0.12]], [1]),
-          L('s5', [[0.85, 0.45], [0.85, 0.32], [0.87, 0.21], [0.87, 0.13]], [1]),
-          L('s6', [[0.9, 0.44], [0.895, 0.31], [0.905, 0.2], [0.905, 0.14]], [1]),
-          L('s7', [[0.95, 0.33], [0.945, 0.24], [0.94, 0.15]]),
-        ],
-      },
+      topo: wall(sky, SKY, 'topos/gh-sky.webp', 1.5342, [5, 16, 97, 61]),
       routes: sky,
     },
     {
       id: 'right',
       name: '우벽',
-      topo: {
-        aspect: 1.01,
-        lines: [
-          L('w1', [[0.475, 0.928], [0.383, 0.77], [0.369, 0.511], [0.383, 0.223], [0.411, 0.04]]),
-          L('w2', [[0.53, 0.921], [0.447, 0.77], [0.433, 0.511], [0.454, 0.252], [0.461, 0.079]]),
-          L('w3', [[0.6, 0.873], [0.505, 0.741], [0.495, 0.511], [0.518, 0.252], [0.514, 0.094]]),
-        ],
-      },
+      topo: wall(right, RIGHT, 'topos/gh-right.webp', 1.0397, [9, 21, 88, 78]),
       routes: right,
     },
     {
       id: 'yeosim',
       name: '여심바위',
       description: '간현암에서 원재터널 방향으로 떨어진 별도 바위. 5.10a~c 위주로 입문·중급자에게 좋음',
-      topo: {
-        aspect: 1.215,
-        lines: [
-          L('y1', [[0.068, 0.869], [0.128, 0.647], [0.196, 0.397]]),
-          L('y2', [[0.115, 0.871], [0.206, 0.578], [0.237, 0.4]]),
-          L('y3', [[0.191, 0.879], [0.241, 0.681], [0.281, 0.397]]),
-          L('y4', [[0.655, 0.909], [0.657, 0.647], [0.633, 0.5]]),
-          L('y5', [[0.732, 0.898], [0.723, 0.647], [0.667, 0.429]]),
-          L('y6', [[0.795, 0.874], [0.752, 0.612], [0.695, 0.357]]),
-          L('y7', [[0.855, 0.869], [0.785, 0.612], [0.738, 0.353]]),
-          L('y8', [[0.915, 0.86], [0.837, 0.647], [0.78, 0.388]]),
-        ],
-      },
+      topo: wall(yeosim, YEOSIM, 'topos/gh-yeosim.webp', 1.3906, [14, 25, 90, 66]),
       routes: yeosim,
     },
   ],

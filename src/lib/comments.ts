@@ -154,7 +154,7 @@ export function useComments(crag: string, route: string) {
         own: author === s.uid,
       })
     }
-  list.sort((a, b) => b.up - b.down - (a.up - a.down) || b.at - a.at)
+  list.sort((a, b) => b.at - a.at)
   return { list, backend: s.backend, canWrite: s.canWrite, uid: s.uid, names: s.names, error: s.error }
 }
 

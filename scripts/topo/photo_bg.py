@@ -1,0 +1,104 @@
+"""
+사진·그림 개념도 → 가독성 높은 옅은 바위 선화 배경.
+
+  python3 photo_bg.py <입력> <출력.webp> [x0 y0 x1 y1 (0~1 crop)] [--keep-dark]
+
+1) 원본에 그려진 루트 선·번호(채도 높은 빨강/노랑/초록/파랑 등)를 지우고 주변으로 메움(inpaint)
+2) 연필 스케치(닷지) 방식으로 바위 윤곽·크랙만 남김
+3) 옅은 베이지 팔레트로 낮춰, 위에 그리는 루트 선이 잘 보이게 함
+"""
+import sys
+import cv2
+import numpy as np
+
+src, dst = sys.argv[1], sys.argv[2]
+args = [a for a in sys.argv[3:] if not a.startswith('--')]
+keep_dark = '--keep-dark' in sys.argv
+rock_mode = '--rock' in sys.argv  # 안내판 그림: 밝은 회색 바위 면만 뽑아 깔끔한 실루엣으로
+img = cv2.imread(src, cv2.IMREAD_COLOR)
+h, w = img.shape[:2]
+if len(args) == 4:
+    x0, y0, x1, y1 = map(float, args)
+    img = img[int(y0 * h):int(y1 * h), int(x0 * w):int(x1 * w)]
+h, w = img.shape[:2]
+scale = 1100 / max(w, h)
+if scale > 1:
+    img = cv2.resize(img, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_CUBIC)
+h, w = img.shape[:2]
+
+# 1) 그려진 선·글자 제거
+hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
+sat = hsv[:, :, 1]
+val = hsv[:, :, 2]
+mask = ((sat > 90) & (val > 70)).astype(np.uint8) * 255
+if not keep_dark:
+    # 아주 진한 가는 선(검정 펜 선)도 지움 — 넓은 그림자는 남김
+    dark = (val < 60).astype(np.uint8) * 255
+    opened = cv2.morphologyEx(dark, cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
+    mask |= cv2.subtract(dark, opened)
+mask = cv2.dilate(mask, np.ones((5, 5), np.uint8), iterations=1)
+clean = cv2.inpaint(img, mask, 5, cv2.INPAINT_TELEA)
+
+if rock_mode:
+    g = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
+    s2 = cv2.cvtColor(clean, cv2.COLOR_BGR2HSV)[:, :, 1]
+    k = max(5, int(min(w, h) / 120) | 1)
+    m = ((g > 150) & (g < 226) & (s2 < 45)).astype(np.uint8) * 255
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k * 2 + 1, k * 2 + 1)))
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k * 3, k * 3)))
+    # 바위 면(밝은 회색) + 바위 그림자 면(중간 회색)을 합쳐 실루엣
+    mid = ((g > 85) & (g <= 150) & (s2 < 50)).astype(np.uint8) * 255
+    cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    cs = [c for c in cs if cv2.contourArea(c) > 0.03 * w * h]
+    out = np.full((h, w, 3), (248, 250, 251), np.uint8)
+    rock = np.zeros((h, w), np.uint8)
+    for c in cs:
+        c = cv2.approxPolyDP(c, 2.5, True)
+        cv2.drawContours(rock, [c], -1, 255, -1)
+    # 바위 안쪽 어두운 면(그림자 면)
+    shade = cv2.bitwise_and(cv2.morphologyEx(mid, cv2.MORPH_OPEN, np.ones((k, k), np.uint8)), cv2.erode(rock, np.ones((3, 3), np.uint8)))
+    out[rock > 0] = (225, 231, 235)
+    out[shade > 0] = (208, 216, 221)
+    for c in cs:
+        c = cv2.approxPolyDP(c, 2.5, True)
+        cv2.polylines(out, [c], True, (150, 162, 170), 2, cv2.LINE_AA)
+    sc, _ = cv2.findContours(shade, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    for c in sc:
+        if cv2.contourArea(c) > 0.001 * w * h:
+            cv2.polylines(out, [cv2.approxPolyDP(c, 2.5, True)], True, (185, 194, 200), 1, cv2.LINE_AA)
+    cv2.imwrite(dst, out, [cv2.IMWRITE_WEBP_QUALITY, 80])
+    print(dst, w, h, round(w / h, 4))
+    sys.exit(0)
+
+# 2) 사진: 그려진 선을 지운 실제 사진을 흑백으로 옅게 (위에 그릴 루트 선이 잘 보이도록 명암 폭을 크게 줄임)
+gray = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
+gray = cv2.bilateralFilter(gray, 7, 30, 7)
+clahe = cv2.createCLAHE(clipLimit=1.6, tileGridSize=(6, 6))
+gray = clahe.apply(gray).astype(np.float32) / 255.0
+lum = 0.66 + 0.30 * gray          # 0.66 ~ 0.96 사이로만
+light = np.array([243, 246, 248], np.float32); ink = np.array([150, 160, 168], np.float32)
+t = (lum - 0.66) / 0.30
+out = (ink[None, None, :] + (light - ink)[None, None, :] * t[:, :, None]).astype(np.uint8)
+cv2.imwrite(dst, out, [cv2.IMWRITE_WEBP_QUALITY, 74])
+print(dst, w, h, round(w / h, 4))
+sys.exit(0)
+# 2) 스케치
+gray = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
+gray = cv2.bilateralFilter(gray, 9, 40, 9)
+inv = 255 - gray
+blur = cv2.GaussianBlur(inv, (0, 0), sigmaX=max(w, h) / 90)
+sketch = cv2.divide(gray, 255 - blur, scale=256)
+sketch = np.clip(sketch, 0, 255).astype(np.float32) / 255.0
+# 대비를 줄이고 선만 남김
+sketch = np.clip((sketch - 0.55) / 0.45, 0, 1) ** 1.4
+# 음영도 아주 옅게 섞음 (바위 덩어리감)
+tone = cv2.GaussianBlur(gray, (0, 0), sigmaX=max(w, h) / 60).astype(np.float32) / 255.0
+lum = 0.82 * sketch + 0.18 * tone
+
+# 3) 팔레트: 밝은 곳 #f7f5f1, 선 #9b9286
+light = np.array([241, 245, 247], np.float32)  # BGR
+ink = np.array([134, 146, 155], np.float32)
+out = ink[None, None, :] + (light - ink)[None, None, :] * lum[:, :, None]
+out = cv2.GaussianBlur(out.astype(np.uint8), (0, 0), 0.6)
+cv2.imwrite(dst, out, [cv2.IMWRITE_WEBP_QUALITY, 72])
+print(dst, out.shape[1], out.shape[0], round(out.shape[1] / out.shape[0], 4))

@@ -49,3 +49,17 @@ export function vecTopo(
     context: context.map(norm),
   }
 }
+
+/**
+ * 사진·안내판 개념도 위에서 읽은 좌표(원본 이미지 기준 %)로 개념도를 만든다.
+ * crop도 원본 이미지 기준 % ([x0, y0, x1, y1]).
+ */
+export function photoTopo(
+  image: string,
+  aspect: number,
+  crop: [number, number, number, number],
+  routes: { route: Route; pts: Poly }[],
+  context: Poly[] = [],
+): Topo {
+  return vecTopo(image, aspect, crop, routes.map(({ route, pts }) => ({ route, poly: pts })), context)
+}
