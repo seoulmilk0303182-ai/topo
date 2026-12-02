@@ -1,4 +1,6 @@
 import type { Crag } from '../types'
+import { withBook } from './book/bookHelpers'
+import { P002_JEOKBYEOK, P004_JANGGUN } from './book/v1_seorak'
 import { ganhyeon } from './ganhyeon'
 import { yonghwasan } from './yonghwasan'
 import { jobisan } from './jobisan'
@@ -108,7 +110,7 @@ export const crags: Crag[] = [
   jinneolHaebyeok,
   ulsanbawi,
   mireukjanggun,
-  janggunJeokbyeok,
+  withBook(janggunJeokbyeok, [P004_JANGGUN, P002_JEOKBYEOK]),
   seorakRidges,
   yeongyeong,
   sokbawi,
