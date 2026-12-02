@@ -99,3 +99,6 @@ export function autoLines(routes: Route[], o: AutoLayout): TopoLine[] {
     return { routeId: r.id, points: pts, belays: belays.length ? belays : undefined }
   })
 }
+
+/** 3.5 → '3-1' (안내판의 끼움 번호) */
+export const numLabel = (n: number) => (Number.isInteger(n) ? String(n) : `${Math.floor(n)}-1`)

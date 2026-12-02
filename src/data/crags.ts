@@ -10,6 +10,7 @@ import { dobongJaun } from './dobong'
 import { gangchonYuseondae } from './gangchon'
 import { mireukjanggun, ulsanbawi } from './seorak'
 import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
+import { yeongyeong } from './yeongyeong'
 
 /**
  * 암장 데이터.
@@ -99,6 +100,7 @@ export const crags: Crag[] = [
   gangchonYuseondae,
   ulsanbawi,
   mireukjanggun,
+  yeongyeong,
   sokbawi,
   tugubawi,
   halmaebawi,

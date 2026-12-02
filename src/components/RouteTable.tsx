@@ -1,3 +1,4 @@
+import { numLabel } from '../lib/routeHelpers'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
 import type { CheckStatus, Route, Source } from '../types'
 
@@ -43,7 +44,7 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
           <li key={r.id} id={`route-${r.id}`}>
             <button className={'route-row' + (active ? ' active' : '')} onClick={() => onSelect?.(active ? null : r.id)} aria-pressed={active} aria-expanded={active}>
               <span className="num" style={{ background: gradeColor(r.grade) }}>
-                {r.number}
+                {numLabel(r.number)}
               </span>
               <span className="body">
                 <strong>

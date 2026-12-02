@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent } from 'react'
+import { numLabel } from '../lib/routeHelpers'
 import { gradeColor, isAid } from '../lib/grades'
 import type { Point, Route, Topo } from '../types'
 
@@ -188,7 +189,7 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
               <circle cx={sx} cy={sy} r={2.6 * u} fill={color} stroke="#fff" strokeWidth={1.2 * u} />
               <circle cx={lx} cy={ly} r={R + (active ? 2 * u : 0)} fill={color} stroke="#fff" strokeWidth={2.2 * u} />
               <text x={lx} y={ly} dy="0.36em" textAnchor="middle" fontSize={(route.number >= 100 ? 10 : 12.5) * u} fontWeight={800} fill="#fff">
-                {route.number}
+                {numLabel(route.number)}
               </text>
               {active && route.pitches && route.pitches.length > 1 && <PitchLabels pts={pts} belays={line.belays ?? []} route={route} u={u} />}
               {showPoints && pts.map(([x, y], k) => <circle key={k} cx={x} cy={y} r={4.5 * u} fill="#fff" stroke="#111" strokeWidth={1.5 * u} />)}

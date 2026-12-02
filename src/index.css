@@ -225,3 +225,5 @@ input[type='checkbox'] { padding: 0; }
 .sector-topo.folded { padding: 0; min-height: 40px; }
 .sector-topo.folded .fold-btn { position: static; margin: 4px 0; }
 @media (min-width: 860px) { .fold-btn { display: none; } }
+
+.crag-page.no-secnav { --secnav: 0px; }

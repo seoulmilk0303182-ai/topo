@@ -64,7 +64,7 @@ export default function CragPage() {
   const osmUrl = `https://www.openstreetmap.org/?mlat=${crag.location.lat}&mlon=${crag.location.lng}#map=15/${crag.location.lat}/${crag.location.lng}`
 
   return (
-    <div className="page crag-page">
+    <div className={'page crag-page' + (crag.sectors.length > 1 ? '' : ' no-secnav')}>
       <Link to="/" className="back">
         ← 암장 목록
       </Link>
@@ -246,7 +246,7 @@ function SectorBlock({ sector, sources, matches }: { sector: Sector; sources: So
   // 선택이 바뀌면 목록에서 그 루트가 보이게 (고정된 개념도에 가리지 않도록)
   const fromTopo = useRef(false)
   useEffect(() => {
-    if (!selected || !fromTopo.current) return
+    if (!selected) return
     fromTopo.current = false
     const el = document.getElementById(`route-${selected}`)
     if (!el) return
