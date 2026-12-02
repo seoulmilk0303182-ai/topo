@@ -40,7 +40,9 @@ h1, h2 { line-height: 1.25; }
 
 /* 홈 */
 .hero h1 { margin: 12px 0 4px; font-size: 1.7rem; }
-.hero p { margin: 0 0 16px; color: var(--muted); }
+.hero p { margin: 0 0 6px; color: var(--muted); }
+.hero .stats { margin: 0 0 16px; font-size: 0.9rem; color: #57534e; }
+.hero .stats b { color: var(--accent); }
 .search { width: 100%; padding: 12px 14px; font-size: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
 .filters { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
 .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }

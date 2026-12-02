@@ -27,7 +27,8 @@ export default function HomePage() {
 
   const regions = useMemo(() => ['전체', ...new Set(crags.filter((c) => !c.demo).map((c) => c.region))], [crags])
 
-  const filtered = crags.filter((c) => {
+  const totalRoutes = crags.filter((c) => !c.demo).reduce((n, c) => n + routeCount(c), 0)
+  const filtered = [...crags].sort((a, b) => Number(!!a.demo) - Number(!!b.demo)).filter((c) => {
     if (region !== '전체' && c.region !== region) return false
     if (style !== '전체' && !c.styles.includes(style)) return false
     if (q) {
@@ -44,6 +45,9 @@ export default function HomePage() {
       <section className="hero">
         <h1>한국 야외 암장 개념도</h1>
         <p>흩어진 개념도를 한 가지 보기 쉬운 형식으로. 루트를 누르면 바로 위치가 보입니다.</p>
+        <p className="stats">
+          암장 <b>{crags.filter((c) => !c.demo).length}</b>곳 · 루트 <b>{totalRoutes}</b>개 · 여러 자료 교차 확인
+        </p>
         <input
           className="search"
           type="search"
@@ -106,12 +110,15 @@ export default function HomePage() {
                     {n > 0 ? (
                       <>
                         <span>루트 {n}개</span>
-                        {range && (
-                          <span>
-                            <b style={{ color: gradeColor(range[0]) }}>{range[0]}</b> ~{' '}
-                            <b style={{ color: gradeColor(range[1]) }}>{range[1]}</b>
-                          </span>
-                        )}
+                        {range &&
+                          (range[0] === range[1] ? (
+                            <b style={{ color: gradeColor(range[0]) }}>{range[0]}</b>
+                          ) : (
+                            <span>
+                              <b style={{ color: gradeColor(range[0]) }}>{range[0]}</b> ~{' '}
+                              <b style={{ color: gradeColor(range[1]) }}>{range[1]}</b>
+                            </span>
+                          ))}
                       </>
                     ) : (
                       <span className="muted">개념도 준비 중</span>

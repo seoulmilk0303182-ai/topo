@@ -4,6 +4,7 @@ import { jobisan } from './jobisan'
 import { beomgulam } from './beomgulam'
 import { insubong } from './insubong'
 import { seoninbong } from './seoninbong'
+import { mireukjanggun, ulsanbawi } from './seorak'
 import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 
 /**
@@ -88,22 +89,8 @@ export const crags: Crag[] = [
   jobisan,
   beomgulam,
   ganhyeon,
-  {
-    id: 'ulsanbawi',
-    name: '울산바위',
-    region: '강원',
-    address: '강원 고성군 토성면·속초시, 설악산국립공원',
-    location: { lat: 38.1873, lng: 128.487, approximate: true },
-    rockType: '화강암',
-    styles: ['multipitch', 'trad'],
-    description: '설악산의 거대한 화강암 암릉. 긴 트래드·멀티피치 루트가 모여 있다.',
-    cautions: ['국립공원 등반 허가·통제 구간을 반드시 확인'],
-    updatedAt: '2026-12-02',
-    sources: [
-      { title: 'theCrag — South Korea', url: 'https://www.thecrag.com/ko/climbing/south-korea', permission: 'reference', accessedAt: '2026-12-02' },
-    ],
-    sectors: [],
-  },
+  ulsanbawi,
+  mireukjanggun,
   sokbawi,
   tugubawi,
   halmaebawi,
