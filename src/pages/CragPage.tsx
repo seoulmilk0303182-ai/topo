@@ -4,12 +4,32 @@ import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
 import { deleteUserCrag, useAllCrags, useUserCrags } from '../lib/store'
-import type { Sector, SourcePermission } from '../types'
+import type { Sector, Source, SourceKind, SourcePermission } from '../types'
 
 const PERMISSION_LABEL: Record<SourcePermission, string> = {
   granted: '사용 허락',
   reference: '정보 참고',
   original: '직접 확인',
+}
+
+const KIND_LABEL: Record<SourceKind, string> = {
+  board: '현장 안내판',
+  blog: '블로그',
+  cafe: '카페',
+  community: '커뮤니티',
+  wiki: '위키',
+  guidebook: '가이드북',
+  web: '웹',
+  field: '현장 답사',
+}
+
+function CheckLegend() {
+  return (
+    <p className="check-legend">
+      <span className="chk chk-ok">✓</span> 여러 출처 일치 <span className="chk chk-warn">!</span> 출처마다 다름 (루트를 눌러 확인){' '}
+      <span className="chk chk-single">1</span> 출처 1곳
+    </p>
+  )
 }
 
 export default function CragPage() {
@@ -113,8 +133,9 @@ export default function CragPage() {
       ) : (
         <>
           <GradeLegend />
+          <CheckLegend />
           {crag.sectors.map((s) => (
-            <SectorBlock key={s.id} sector={s} />
+            <SectorBlock key={s.id} sector={s} sources={crag.sources} />
           ))}
         </>
       )}
@@ -126,8 +147,9 @@ export default function CragPage() {
         ) : (
           <ul>
             {crag.sources.map((s, i) => (
-              <li key={i}>
-                <span className={`perm perm-${s.permission}`}>{PERMISSION_LABEL[s.permission]}</span>{' '}
+              <li key={i} id={`src-${i + 1}`}>
+                <span className="src-num">[{i + 1}]</span> <span className={`perm perm-${s.permission}`}>{PERMISSION_LABEL[s.permission]}</span>{' '}
+                {s.kind && <span className="kind">{KIND_LABEL[s.kind]}</span>}{' '}
                 {s.url ? (
                   <a href={s.url} target="_blank" rel="noreferrer">
                     {s.title}
@@ -136,7 +158,9 @@ export default function CragPage() {
                   s.title
                 )}
                 {s.author && <span className="muted"> · {s.author}</span>}
+                {s.date && <span className="muted"> · {s.date} 작성</span>}
                 {s.accessedAt && <span className="muted"> · {s.accessedAt} 확인</span>}
+                {s.note && <div className="muted small src-note">{s.note}</div>}
               </li>
             ))}
           </ul>
@@ -147,7 +171,7 @@ export default function CragPage() {
   )
 }
 
-function SectorBlock({ sector }: { sector: Sector }) {
+function SectorBlock({ sector, sources }: { sector: Sector; sources: Source[] }) {
   const [selected, setSelected] = useState<string | null>(null)
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   return (
@@ -155,13 +179,13 @@ function SectorBlock({ sector }: { sector: Sector }) {
       <h2>{sector.name}</h2>
       {sector.description && <p className="muted">{sector.description}</p>}
       <div className="sector-body">
-        {sector.topo && (
+        {sector.topo && sector.topo.lines.length > 0 && (
           <div className="sector-topo">
             <TopoView topo={sector.topo} routes={routes} selectedId={selected} onSelect={setSelected} />
           </div>
         )}
         <div className="sector-routes">
-          <RouteTable routes={routes} selectedId={selected} onSelect={setSelected} />
+          <RouteTable routes={routes} selectedId={selected} onSelect={setSelected} sources={sources} />
         </div>
       </div>
     </section>

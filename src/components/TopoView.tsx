@@ -1,5 +1,5 @@
 import type { MouseEvent } from 'react'
-import { gradeColor } from '../lib/grades'
+import { gradeColor, isAid } from '../lib/grades'
 import type { Point, Route, Topo } from '../types'
 
 const W = 1000
@@ -105,6 +105,36 @@ export default function TopoView({ topo, routes, selectedId, onSelect, onCanvasC
                 strokeLinejoin="round"
                 strokeDasharray={route.type === 'trad' ? `${14 * s} ${10 * s}` : undefined}
               />
+              {(line.belays ?? []).map((bi) => {
+                const p = pts[bi]
+                if (!p) return null
+                return (
+                  <g key={`b${bi}`}>
+                    <circle cx={p[0]} cy={p[1]} r={8 * s} fill="#fff" />
+                    <circle cx={p[0]} cy={p[1]} r={4.5 * s} fill={color} />
+                  </g>
+                )
+              })}
+              {active &&
+                route.pitches &&
+                route.pitches.length > 1 &&
+                pitchLabelPositions(pts, line.belays ?? []).map(([x, y], k) => {
+                  const pitch = route.pitches![k]
+                  if (!pitch) return null
+                  const label = `${k + 1}P ${pitch.grade}`
+                  const w = (label.length * 12 + 18) * s
+                  const left = x > W * 0.75
+                  const bx = left ? x - w - 14 * s : x + 14 * s
+                  const pc = isAid(pitch.grade) ? '#57534e' : gradeColor(pitch.grade)
+                  return (
+                    <g key={`p${k}`} className="pitch-label">
+                      <rect x={bx} y={y - 16 * s} width={w} height={32 * s} rx={16 * s} fill="#fff" stroke={pc} strokeWidth={2.5 * s} />
+                      <text x={bx + w / 2} y={y} dy="0.35em" textAnchor="middle" fontSize={19 * s} fontWeight={700} fill={pc}>
+                        {label}
+                      </text>
+                    </g>
+                  )
+                })}
               {showAnchor && (
                 <g>
                   <circle cx={ex} cy={ey} r={10 * s} fill="#fff" />
@@ -124,6 +154,18 @@ export default function TopoView({ topo, routes, selectedId, onSelect, onCanvasC
       </svg>
     </div>
   )
+}
+
+/** 각 피치 구간(출발점·중간 확보점·꼭대기 사이)의 가운데 위치 */
+function pitchLabelPositions(pts: [number, number][], belays: number[]): [number, number][] {
+  const bounds = [0, ...belays, pts.length - 1]
+  const out: [number, number][] = []
+  for (let i = 0; i < bounds.length - 1; i++) {
+    const a = pts[bounds[i]]
+    const b = pts[bounds[i + 1]]
+    out.push([(a[0] + b[0]) / 2, (a[1] + b[1]) / 2])
+  }
+  return out
 }
 
 /** 사진이 없을 때 쓰는 단순한 바위 도식 배경 */

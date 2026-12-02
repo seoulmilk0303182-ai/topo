@@ -60,3 +60,19 @@ export const ROUTE_TYPE_LABEL: Record<string, string> = {
   boulder: '볼더',
   mixed: '혼합',
 }
+
+/** 인공등반 피치 표기인지 */
+export function isAid(grade: string) {
+  return /인공|^a\d/i.test(grade.trim())
+}
+
+/** 피치 목록에서 가장 어려운 자유등반 난이도 */
+export function hardestPitch(grades: string[]): string {
+  let best: string | null = null
+  for (const g of grades) {
+    const v = gradeValue(g)
+    if (v === null) continue
+    if (best === null || v > gradeValue(best)!) best = g
+  }
+  return best ?? grades[0] ?? '?'
+}

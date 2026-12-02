@@ -1,4 +1,7 @@
 import type { Crag } from '../types'
+import { ganhyeon } from './ganhyeon'
+import { jobisan } from './jobisan'
+import { insubong } from './insubong'
 
 /**
  * 암장 데이터.
@@ -77,27 +80,7 @@ export const crags: Crag[] = [
       },
     ],
   },
-  {
-    id: 'insubong',
-    name: '인수봉',
-    region: '서울·경기',
-    address: '서울 강북구 우이동, 북한산국립공원',
-    location: { lat: 37.6611, lng: 126.9868, approximate: true },
-    rockType: '화강암',
-    styles: ['multipitch', 'trad'],
-    description:
-      '북한산 백운대 옆의 거대한 화강암 봉우리. 크랙과 슬랩 위주의 멀티피치 루트가 많은 한국 암벽등반의 대표 등반지.',
-    approach: '우이동 또는 도선사 방면에서 하루재를 넘어 접근',
-    cautions: [
-      '국립공원 탐방 규정(등반 신고·통제 구간)을 반드시 확인',
-      '주말에는 루트가 매우 붐빔 — 낙석과 하강 줄 간섭 주의',
-    ],
-    updatedAt: '2026-12-02',
-    sources: [
-      { title: 'theCrag — Insubong', url: 'https://www.thecrag.com/en/climbing/south-korea/insubong', permission: 'reference', accessedAt: '2026-12-02' },
-    ],
-    sectors: [],
-  },
+  insubong,
   {
     id: 'seoninbong',
     name: '선인봉',
@@ -113,32 +96,8 @@ export const crags: Crag[] = [
     sources: [],
     sectors: [],
   },
-  {
-    id: 'jobisan',
-    name: '조비산',
-    region: '서울·경기',
-    address: '경기 용인시 처인구 백암면',
-    location: { lat: 37.12, lng: 127.35, approximate: true },
-    rockType: '석회암',
-    styles: ['sport'],
-    description: '수도권에서 가까운 석회암 스포츠 클라이밍 암장.',
-    cautions: ['사유지·마을 인접 — 소음, 주차, 쓰레기 관리에 특히 주의'],
-    updatedAt: '2026-12-02',
-    sources: [],
-    sectors: [],
-  },
-  {
-    id: 'ganhyeon',
-    name: '간현암',
-    region: '강원',
-    address: '강원 원주시 지정면 간현리',
-    location: { lat: 37.361, lng: 127.82, approximate: true },
-    styles: ['sport'],
-    description: '섬강변의 암장. 접근이 쉬워 입문자 교육 등반지로 많이 찾는다.',
-    updatedAt: '2026-12-02',
-    sources: [],
-    sectors: [],
-  },
+  jobisan,
+  ganhyeon,
   {
     id: 'ulsanbawi',
     name: '울산바위',

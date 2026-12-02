@@ -2,15 +2,30 @@ import { useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import TopoView from '../components/TopoView'
-import { gradeColor, gradeValue, ROUTE_TYPE_LABEL } from '../lib/grades'
+import { gradeColor, gradeValue, hardestPitch, ROUTE_TYPE_LABEL } from '../lib/grades'
 import { resizeImage } from '../lib/image'
 import { saveUserCrag, useUserCrags } from '../lib/store'
-import type { Crag, Point, Route, RouteType, Sector, Source, SourcePermission, TopoLine } from '../types'
+import type { Crag, Pitch, Point, Route, RouteType, Sector, Source, SourcePermission, TopoLine } from '../types'
 
 const REGIONS = ['서울·경기', '강원', '충청', '전라', '경상', '제주']
 const TYPES: RouteType[] = ['sport', 'trad', 'multipitch', 'boulder', 'mixed']
 const uid = () => Math.random().toString(36).slice(2, 9)
 const today = () => new Date().toISOString().slice(0, 10)
+
+/** '5.6/15/2, 5.10b/18' → 피치 목록 (난이도/길이/볼트) */
+function parsePitches(text: string): Pitch[] {
+  return text
+    .split(',')
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((t) => {
+      const [grade, len, bolts] = t.split('/').map((x) => x.trim())
+      return { grade, lengthM: len ? Number(len) || undefined : undefined, bolts: bolts ? Number(bolts) || undefined : undefined }
+    })
+}
+function pitchesToText(p?: Pitch[]) {
+  return (p ?? []).map((x) => [x.grade, x.lengthM, x.bolts].filter((v) => v !== undefined && v !== '').join('/')).join(', ')
+}
 
 function newSector(n: number): Sector {
   return { id: uid(), name: `섹터 ${n}`, routes: [], topo: { aspect: 4 / 3, lines: [] } }
@@ -80,9 +95,29 @@ export default function EditorPage() {
     })
   }
 
-  const undoPoint = () => drawing && setLines((ls) => ls.map((l) => (l.routeId === drawing ? { ...l, points: l.points.slice(0, -1) } : l)))
+  const undoPoint = () =>
+    drawing &&
+    setLines((ls) =>
+      ls.map((l) => {
+        if (l.routeId !== drawing) return l
+        const points = l.points.slice(0, -1)
+        const belays = l.belays?.filter((b) => b < points.length - 1)
+        return { ...l, points, belays: belays?.length ? belays : undefined }
+      }),
+    )
   const clearLine = () => drawing && setLines((ls) => ls.filter((l) => l.routeId !== drawing))
   const currentLine = topo.lines.find((l) => l.routeId === drawing)
+  const toggleBelay = () =>
+    drawing &&
+    setLines((ls) =>
+      ls.map((l) => {
+        if (l.routeId !== drawing || l.points.length < 2) return l
+        const idx = l.points.length - 1
+        const has = l.belays?.includes(idx)
+        const belays = has ? l.belays!.filter((b) => b !== idx) : [...(l.belays ?? []), idx]
+        return { ...l, belays: belays.length ? belays : undefined }
+      }),
+    )
 
   const onImage = async (file?: File) => {
     if (!file) return
@@ -319,6 +354,9 @@ export default function EditorPage() {
                   <button className="btn ghost" onClick={clearLine} disabled={!currentLine}>
                     선 지우기
                   </button>
+                  <button className="btn ghost" onClick={toggleBelay} disabled={!currentLine || currentLine.points.length < 2} title="멀티피치: 피치가 끝나는 점을 찍은 뒤 누르세요">
+                    ◉ 마지막 점 = 중간 확보점
+                  </button>
                   <label className="inline">
                     <input
                       type="checkbox"
@@ -349,6 +387,7 @@ export default function EditorPage() {
                   <th>형태</th>
                   <th>길이(m)</th>
                   <th>볼트</th>
+                  <th title="멀티피치: 난이도/길이/볼트, 쉼표로 구분">피치 (예: 5.6/15, 5.10b/18)</th>
                   <th />
                 </tr>
               </thead>
@@ -394,6 +433,24 @@ export default function EditorPage() {
                           className="num-in"
                           value={r.bolts ?? ''}
                           onChange={(e) => patchRoute(r.id, { bolts: e.target.value ? Number(e.target.value) : undefined })}
+                        />
+                      </td>
+                      <td>
+                        <input
+                          className="pitch-in"
+                          defaultValue={pitchesToText(r.pitches)}
+                          placeholder="싱글피치는 비움"
+                          onBlur={(e) => {
+                            const pitches = parsePitches(e.target.value)
+                            if (pitches.length === 0) return patchRoute(r.id, { pitches: undefined })
+                            const total = pitches.reduce((n, p) => n + (p.lengthM ?? 0), 0)
+                            patchRoute(r.id, {
+                              pitches,
+                              grade: hardestPitch(pitches.map((p) => p.grade)),
+                              lengthM: total || r.lengthM,
+                              type: r.type === 'sport' ? 'multipitch' : r.type,
+                            })
+                          }}
                         />
                       </td>
                       <td className="nowrap">

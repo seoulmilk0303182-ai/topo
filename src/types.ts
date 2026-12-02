@@ -3,19 +3,55 @@ export type Point = [number, number]
 
 export type RouteType = 'sport' | 'trad' | 'multipitch' | 'boulder' | 'mixed'
 
+export interface Pitch {
+  /** YDS 또는 '인공'(A0 등 인공등반) */
+  grade: string
+  lengthM?: number
+  bolts?: number
+  /** 볼트 외 필요 장비 (예: '캠 4개') */
+  gear?: string
+  notes?: string
+}
+
+/** 출처끼리 값이 다를 때 각 값과 그 값을 적은 출처 */
+export interface Variant {
+  /** 예: '2피치 난이도', '길이', '개척자' */
+  label: string
+  values: { value: string; sources: string[] }[]
+}
+
+export type CheckStatus =
+  /** 2개 이상 독립 출처가 일치 */
+  | 'confirmed'
+  /** 출처끼리 다른 값이 있음 → variants 참고 */
+  | 'conflict'
+  /** 출처 1개뿐 */
+  | 'single'
+
+export interface RouteCheck {
+  status: CheckStatus
+  variants?: Variant[]
+  note?: string
+}
+
 export interface Route {
   id: string
   /** 개념도에 표시되는 번호 */
   number: number
   name: string
-  /** YDS 표기 (예: "5.10a", "5.11c/d"). 볼더는 V 표기 */
+  /** YDS 표기 (예: "5.10a", "5.11c/d"). 볼더는 V 표기. 멀티피치는 가장 어려운 피치 */
   grade: string
   type: RouteType
   lengthM?: number
   bolts?: number
-  pitches?: number
   firstAscent?: string
   notes?: string
+  /** 멀티피치: 피치별 정보 (피치마다 난이도가 다름) */
+  pitches?: Pitch[]
+  /** 이 루트 정보의 근거가 된 출처 id (Crag.sources[].id) */
+  sources?: string[]
+  /** 교차 확인 결과 */
+  check?: RouteCheck
 }
 
 export interface TopoLine {
@@ -23,6 +59,8 @@ export interface TopoLine {
   points: Point[]
   /** 마지막 점에 확보점(앵커) 표시 여부. 기본 true */
   anchor?: boolean
+  /** 멀티피치 중간 확보점이 있는 점의 인덱스 */
+  belays?: number[]
 }
 
 export interface Topo {
@@ -52,12 +90,21 @@ export type SourcePermission =
   /** 직접 답사·등반으로 확인 */
   | 'original'
 
+export type SourceKind = 'board' | 'blog' | 'cafe' | 'community' | 'wiki' | 'guidebook' | 'web' | 'field'
+
 export interface Source {
+  /** 루트에서 참조하는 짧은 id (예: 'board', 'blog2007') */
+  id?: string
+  kind?: SourceKind
   title: string
   url?: string
   author?: string
   permission: SourcePermission
   accessedAt?: string
+  /** 글 작성일/촬영일 (자료가 얼마나 최신인지 판단용) */
+  date?: string
+  /** 이 출처에서 무엇을 참고했는지 */
+  note?: string
 }
 
 export interface Crag {

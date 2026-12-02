@@ -153,7 +153,8 @@ input[type='checkbox'] { padding: 0; }
 .route-editor th { text-align: left; color: var(--muted); font-weight: 600; padding: 4px; font-size: 0.78rem; }
 .route-editor td { padding: 3px; }
 .route-editor tr.drawing td { background: var(--accent-soft); }
-.route-editor table { min-width: 560px; }
+.route-editor table { min-width: 760px; }
+.pitch-in { min-width: 170px; }
 .route-editor input, .route-editor select { width: 100%; padding: 5px 6px; font-size: 0.88rem; }
 .route-editor select { min-width: 84px; }
 .route-editor input[placeholder] { min-width: 110px; }
@@ -167,3 +168,30 @@ input[type='checkbox'] { padding: 0; }
 /* 문서 */
 .prose { max-width: 760px; line-height: 1.7; }
 .prose h2 { margin-top: 28px; font-size: 1.2rem; }
+
+/* 교차 확인 / 피치 */
+.chk { display: inline-grid; place-items: center; width: 17px; height: 17px; margin-left: 6px; border-radius: 50%; font-size: 0.68rem; font-weight: 800; vertical-align: 1px; }
+.chk-ok { background: #dcfce7; color: #15803d; }
+.chk-warn { background: #fef3c7; color: #b45309; }
+.chk-single { background: #f5f5f4; color: #78716c; }
+.check-legend { font-size: 0.8rem; color: var(--muted); margin: 0 0 8px; }
+.check-legend .chk { margin: 0 2px 0 10px; }
+.check-legend .chk:first-child { margin-left: 0; }
+.pitch-strip { display: inline-flex; gap: 6px; margin-left: 8px; }
+.pitch-strip b { font-weight: 700; }
+.route-detail { padding: 4px 14px 14px 54px; background: var(--accent-soft); font-size: 0.88rem; }
+.route-detail p { margin: 6px 0; }
+.pitch-table { border-collapse: collapse; width: 100%; max-width: 380px; margin: 4px 0 8px; font-size: 0.85rem; }
+.pitch-table th { text-align: left; color: var(--muted); font-weight: 600; font-size: 0.75rem; padding: 3px 6px; border-bottom: 1px solid var(--line); }
+.pitch-table td { padding: 4px 6px; border-bottom: 1px solid #f5f5f4; }
+.check-box { padding: 8px 10px; border-radius: 8px; margin: 6px 0; background: #fff; border-left: 3px solid; }
+.check-box.chk-ok { border-color: #16a34a; }
+.check-box.chk-warn { border-color: #d97706; }
+.check-box.chk-single { border-color: #a8a29e; }
+.variant { display: grid; grid-template-columns: 92px 1fr; gap: 8px; margin-top: 4px; }
+.variant-vals { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.src-ref { font-size: 0.75rem; text-decoration: none; margin-left: 2px; }
+.src-num { font-variant-numeric: tabular-nums; color: var(--muted); }
+.kind { font-size: 0.72rem; padding: 2px 6px; border-radius: 6px; background: #ede9fe; color: #6d28d9; font-weight: 700; }
+.src-note { margin: 2px 0 0 28px; }
+.sources li:target { background: #fef9c3; }
