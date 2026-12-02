@@ -54,18 +54,16 @@ export default function RouteTable({ routes, selectedId, onSelect, sources = [] 
                     </span>
                   )}
                 </strong>
-                <small>
-                  {meta.join(' · ')}
-                  {np > 1 && !active && (
-                    <span className="pitch-strip">
-                      {r.pitches!.map((p, i) => (
-                        <b key={i} style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade) }}>
-                          {p.grade}
-                        </b>
-                      ))}
-                    </span>
-                  )}
-                </small>
+                <small>{meta.join(' · ')}</small>
+                {np > 1 && !active && (
+                  <span className="pitch-strip" aria-label="피치별 난이도">
+                    {r.pitches!.map((p, i) => (
+                      <b key={i} style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade) }}>
+                        {p.grade}
+                      </b>
+                    ))}
+                  </span>
+                )}
               </span>
               <span className="grade" style={{ color: gradeColor(r.grade) }}>
                 {r.grade}

@@ -104,7 +104,7 @@ const west: Route[] = [
 ]
 
 const tall = (routes: Route[], maxLen: number, x0 = 0.2, x1 = 0.8) => ({
-  aspect: 0.62,
+  aspect: routes.length > 1 ? 0.8 : 0.6,
   lines: autoLines(routes, { x0, x1, bottom: 0.95, top: 0.05, maxLen, sway: 0.02 }),
 })
 

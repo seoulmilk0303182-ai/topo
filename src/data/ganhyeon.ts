@@ -103,7 +103,7 @@ const mainRight: Route[] = [
 
 const ridgeLine: TopoLine = {
   routeId: 'r37',
-  points: [[0.955, 0.93], [0.95, 0.82], [0.945, 0.72], [0.93, 0.6], [0.9, 0.5], [0.84, 0.38], [0.74, 0.25], [0.6, 0.15], [0.46, 0.09]],
+  points: [[0.88, 0.93], [0.89, 0.83], [0.895, 0.74], [0.89, 0.62], [0.86, 0.52], [0.8, 0.4], [0.7, 0.27], [0.55, 0.16], [0.38, 0.08]],
   belays: [2, 4],
 }
 
@@ -298,22 +298,36 @@ export const ganhyeon: Crag = {
   ],
   sectors: [
     {
-      id: 'main-left',
-      name: '주벽 왼쪽 (1~17)',
-      description: '2~4피치 멀티피치가 모여 있는 왼쪽 부분. 1~10번은 길고, 11~17번은 2피치 위주',
-      topo: { aspect: 4 / 3, lines: autoLines(mainLeft, { x0: 0.07, x1: 0.94, bottom: 0.93, top: 0.07, maxLen: 60, fan: -0.05 }) },
-      routes: mainLeft,
+      id: 'main-1',
+      name: '주벽 ① 1~10',
+      description: '주벽 맨 왼쪽. 2~4피치 멀티피치가 모여 있다 (1·3번은 싱글피치)',
+      topo: { aspect: 0.9, lines: autoLines(mainLeft.slice(0, 10), { x0: 0.08, x1: 0.92, bottom: 0.94, top: 0.06, maxLen: 60, fan: -0.04, sway: 0.01 }) },
+      routes: mainLeft.slice(0, 10),
     },
     {
-      id: 'main-right',
-      name: '주벽 오른쪽 (18~37)',
+      id: 'main-2',
+      name: '주벽 ② 11~17',
+      description: '2피치 루트 위주 (1피치 5.8~5.10 + 2피치 5.10d~5.12a)',
+      topo: { aspect: 1.15, lines: autoLines(mainLeft.slice(10), { x0: 0.1, x1: 0.9, bottom: 0.93, top: 0.1, maxLen: 37, sway: 0.01 }) },
+      routes: mainLeft.slice(10),
+    },
+    {
+      id: 'main-3',
+      name: '주벽 ③ 18~27',
+      description: '15~20m 싱글피치 하드프리. 엘리다·형수 II·신토불이·1004 등',
+      topo: { aspect: 1.35, lines: autoLines(mainRight.slice(0, 10), { x0: 0.07, x1: 0.93, bottom: 0.93, top: 0.12, maxLen: 20, sway: 0.008 }) },
+      routes: mainRight.slice(0, 10),
+    },
+    {
+      id: 'main-4',
+      name: '주벽 ④ 28~37 · 간현암 리지',
       description:
-        "15~20m 싱글피치 하드프리 구간과 간현암 리지. 2007년 자료에 있던 '딥세븐'(5.12a)·'딥식스'(5.12d)는 현재 안내판에 없음 — 현장 확인 필요",
+        "허니문·깍쟁이 등 싱글피치와 능선을 따라 오르는 간현암 리지(37번). 2007년 자료에 있던 '딥세븐'(5.12a)·'딥식스'(5.12d)는 현재 안내판에 없음 — 현장 확인 필요",
       topo: {
-        aspect: 16 / 9,
-        lines: [...autoLines(mainRight.slice(0, 19), { x0: 0.04, x1: 0.88, bottom: 0.93, top: 0.3, maxLen: 20, sway: 0.006 }), ridgeLine],
+        aspect: 1.35,
+        lines: [...autoLines(mainRight.slice(10, 19), { x0: 0.06, x1: 0.72, bottom: 0.93, top: 0.45, maxLen: 20, sway: 0.008 }), ridgeLine],
       },
-      routes: mainRight,
+      routes: mainRight.slice(10),
     },
     {
       id: 'hidden',

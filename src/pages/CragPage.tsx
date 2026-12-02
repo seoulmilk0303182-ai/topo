@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
+import { GRADE_BANDS, gradeBand } from '../lib/grades'
 import { deleteUserCrag, useAllCrags, useUserCrags } from '../lib/store'
-import type { Sector, Source, SourceKind, SourcePermission } from '../types'
+import type { Route, Sector, Source, SourceKind, SourcePermission } from '../types'
 
 const PERMISSION_LABEL: Record<SourcePermission, string> = {
   granted: '사용 허락',
@@ -37,6 +38,18 @@ export default function CragPage() {
   const crag = useAllCrags().find((c) => c.id === id)
   const isMine = useUserCrags().some((c) => c.id === id)
   const navigate = useNavigate()
+  const [bands, setBands] = useState<Set<string>>(new Set())
+  const [kind, setKind] = useState<'all' | 'single' | 'multi'>('all')
+  const matches = useMemo(
+    () => (r: Route) => {
+      if (bands.size && !bands.has(gradeBand(r.grade).key)) return false
+      const multi = (r.pitches?.length ?? 0) > 1 || r.type === 'multipitch'
+      if (kind === 'single' && multi) return false
+      if (kind === 'multi' && !multi) return false
+      return true
+    },
+    [bands, kind],
+  )
 
   if (!crag) {
     return (
@@ -132,10 +145,60 @@ export default function CragPage() {
         </section>
       ) : (
         <>
-          <GradeLegend />
-          <CheckLegend />
+          {crag.sectors.length > 1 && (
+            <nav className="sector-nav" aria-label="섹터 바로가기">
+              {crag.sectors.map((s) => (
+                <a key={s.id} href={`#sector-${s.id}`} onClick={(e) => {
+                  e.preventDefault()
+                  document.getElementById(`sector-${s.id}`)?.scrollIntoView({ behavior: 'smooth' })
+                }}>
+                  {s.name}
+                  <small>{s.routes.length}</small>
+                </a>
+              ))}
+            </nav>
+          )}
+          <div className="filter-bar">
+            <div className="chips" role="group" aria-label="난이도 필터">
+              {GRADE_BANDS.map((b) => {
+                const on = bands.has(b.key)
+                return (
+                  <button
+                    key={b.key}
+                    className={'chip grade-chip' + (on ? ' on' : '')}
+                    style={on ? { background: b.color, borderColor: b.color } : { borderColor: b.color, color: b.color }}
+                    onClick={() => {
+                      const next = new Set(bands)
+                      if (on) next.delete(b.key)
+                      else next.add(b.key)
+                      setBands(next)
+                    }}
+                  >
+                    {b.label}
+                  </button>
+                )
+              })}
+            </div>
+            <div className="chips" role="group" aria-label="형태 필터">
+              {([['all', '전체'], ['single', '싱글피치'], ['multi', '멀티피치']] as const).map(([k, label]) => (
+                <button key={k} className={'chip' + (kind === k ? ' on' : '')} onClick={() => setKind(k)}>
+                  {label}
+                </button>
+              ))}
+              {(bands.size > 0 || kind !== 'all') && (
+                <button className="chip ghost-chip" onClick={() => { setBands(new Set()); setKind('all') }}>
+                  필터 해제
+                </button>
+              )}
+            </div>
+          </div>
+          <details className="legend-box">
+            <summary>기호 설명</summary>
+            <GradeLegend />
+            <CheckLegend />
+          </details>
           {crag.sectors.map((s) => (
-            <SectorBlock key={s.id} sector={s} sources={crag.sources} />
+            <SectorBlock key={s.id} sector={s} sources={crag.sources} matches={matches} />
           ))}
         </>
       )}
@@ -171,21 +234,56 @@ export default function CragPage() {
   )
 }
 
-function SectorBlock({ sector, sources }: { sector: Sector; sources: Source[] }) {
+function SectorBlock({ sector, sources, matches }: { sector: Sector; sources: Source[]; matches: (r: Route) => boolean }) {
   const [selected, setSelected] = useState<string | null>(null)
+  const [folded, setFolded] = useState(false)
+  const topoRef = useRef<HTMLDivElement>(null)
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
+  const shown = routes.filter(matches)
+  const dimmed = new Set(routes.filter((r) => !matches(r)).map((r) => r.id))
+  const hasTopo = !!sector.topo && sector.topo.lines.length > 0
+
+  // 선택이 바뀌면 목록에서 그 루트가 보이게 (고정된 개념도에 가리지 않도록)
+  const fromTopo = useRef(false)
+  useEffect(() => {
+    if (!selected || !fromTopo.current) return
+    fromTopo.current = false
+    const el = document.getElementById(`route-${selected}`)
+    if (!el) return
+    const topoBottom = topoRef.current && getComputedStyle(topoRef.current).position === 'sticky' ? topoRef.current.getBoundingClientRect().bottom : 110
+    const r = el.getBoundingClientRect()
+    if (r.top < topoBottom + 4 || r.top > window.innerHeight - 80) {
+      window.scrollBy({ top: r.top - topoBottom - 8, behavior: 'smooth' })
+    }
+  }, [selected])
+
+  if (shown.length === 0) return null
   return (
-    <section className="sector">
-      <h2>{sector.name}</h2>
-      {sector.description && <p className="muted">{sector.description}</p>}
-      <div className="sector-body">
-        {sector.topo && sector.topo.lines.length > 0 && (
-          <div className="sector-topo">
-            <TopoView topo={sector.topo} routes={routes} selectedId={selected} onSelect={setSelected} />
+    <section className="sector" id={`sector-${sector.id}`}>
+      <h2>
+        {sector.name} <small className="muted">{shown.length < routes.length ? `${shown.length}/${routes.length}` : routes.length}개</small>
+      </h2>
+      {sector.description && <p className="sector-desc">{sector.description}</p>}
+      <div className={'sector-body' + (hasTopo ? '' : ' no-topo')}>
+        {hasTopo && (
+          <div className={'sector-topo' + (folded ? ' folded' : '')} ref={topoRef}>
+            <button className="fold-btn" onClick={() => setFolded(!folded)} aria-expanded={!folded}>
+              {folded ? '▼ 개념도 펼치기' : '▲ 접기'}
+            </button>
+            {!folded && <TopoView
+              topo={sector.topo!}
+              routes={routes}
+              selectedId={selected}
+              dimmedIds={dimmed}
+              onSelect={(id) => {
+                fromTopo.current = true
+                setSelected(id)
+              }}
+            />}
           </div>
         )}
         <div className="sector-routes">
-          <RouteTable routes={routes} selectedId={selected} onSelect={setSelected} sources={sources} />
+          <RouteTable routes={shown} selectedId={selected} onSelect={setSelected} sources={sources} />
         </div>
       </div>
     </section>
