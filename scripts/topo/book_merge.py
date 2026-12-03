@@ -15,6 +15,11 @@ for f in sorted(glob.glob(f'{BOOK}/out/v*_p*.json')):
         print('BAD JSON', f, e); continue
     if not d.get('routes'):
         continue
+    rs = d['routes']
+    no_pts = sum(1 for r in rs if len(r.get('pts') or []) < 2)
+    no_grade = sum(1 for r in rs if all(str((x[0] if isinstance(x, list) else x) or '?').strip() in ('?', '') for x in (r.get('p') or ['?'])))
+    if len(rs) >= 8 and no_pts / len(rs) > 0.7 and no_grade / len(rs) > 0.5:
+        print('skip overview', f.split('/')[-1], len(rs)); continue
     pages.append(d)
 
 def num(x):
