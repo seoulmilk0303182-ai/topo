@@ -1,7 +1,7 @@
 import type { Crag } from '../types'
 
 /** 첫 화면에 보여 줄 지역 순서 */
-export const REGION_ORDER = ['서울·경기', '강원', '충청', '전라', '경상', '제주']
+export const REGION_ORDER = ['서울', '경기', '인천', '강원', '충청', '전라', '경상', '제주']
 
 /** 이름이 '…산'으로 끝나지만 산이 아닌 도시·지명 */
 const NOT_MOUNTAIN = new Set([
@@ -88,3 +88,29 @@ export function shortName(name: string, group: string) {
 
 export const regionPath = (region: string) => `/r/${encodeURIComponent(region)}`
 export const groupPath = (region: string, group: string) => `/r/${encodeURIComponent(region)}/${encodeURIComponent(group)}`
+
+/** 주소가 경기에 걸쳐 있어도 보통 '서울의 산'으로 찾는 곳 */
+const SEOUL_GROUPS = new Set(['북한산', '도봉산', '수락산', '불암산', '관악산', '인왕산', '안산'])
+
+/**
+ * '서울·경기'로 적힌 암장을 서울 / 경기 / 인천으로 나눈다.
+ * 같은 산(묶음)이 둘로 갈리지 않도록 묶음 안 주소의 다수결로 정한다 (예: 마니산 → 인천).
+ */
+export function splitCapital(crags: Crag[]): Crag[] {
+  const capOf = (c: Crag) => (/^\s*서울/.test(c.address) ? '서울' : /^\s*인천/.test(c.address) ? '인천' : '경기')
+  const votes = new Map<string, Map<string, number>>()
+  for (const c of crags) {
+    if (c.region !== '서울·경기') continue
+    const g = cragGroup(c)
+    const m = votes.get(g) ?? new Map<string, number>()
+    m.set(capOf(c), (m.get(capOf(c)) ?? 0) + 1)
+    votes.set(g, m)
+  }
+  return crags.map((c) => {
+    if (c.region !== '서울·경기') return c
+    if (SEOUL_GROUPS.has(cragGroup(c))) return { ...c, region: '서울' }
+    const m = votes.get(cragGroup(c))!
+    const region = [...m.entries()].sort((a, b) => b[1] - a[1] || (a[0] === '경기' ? -1 : 1))[0][0]
+    return { ...c, region }
+  })
+}

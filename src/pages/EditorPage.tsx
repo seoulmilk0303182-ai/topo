@@ -7,7 +7,7 @@ import { resizeImage } from '../lib/image'
 import { saveUserCrag, useUserCrags } from '../lib/store'
 import type { Crag, Pitch, Point, Route, RouteType, Sector, Source, SourcePermission, TopoLine } from '../types'
 
-const REGIONS = ['서울·경기', '강원', '충청', '전라', '경상', '제주']
+const REGIONS = ['서울', '경기', '인천', '강원', '충청', '전라', '경상', '제주']
 const TYPES: RouteType[] = ['sport', 'trad', 'multipitch', 'boulder', 'mixed']
 const uid = () => Math.random().toString(36).slice(2, 9)
 const today = () => new Date().toISOString().slice(0, 10)

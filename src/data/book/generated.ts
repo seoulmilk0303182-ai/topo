@@ -39,8 +39,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.9
 ]
 ],
-"type": "multipitch",
-"notes": "꼭대기 2번 위로 화살표가 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -78,8 +77,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.9
 ]
 ],
-"type": "multipitch",
-"notes": "3번 위로 화살표가 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -127,8 +125,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 10.2
 ]
 ],
-"type": "multipitch",
-"notes": "3~4피치 사이 A0 표기. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -172,8 +169,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.3
 ]
 ],
-"type": "multipitch",
-"notes": "2~3, 3~4피치 점선 구간에 A0 표기. 4번 위로 화살표가 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -223,8 +219,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.7
 ]
 ],
-"type": "multipitch",
-"notes": "5번 확보점 위로 보라색 선이 왼쪽 위 능선(약 x15,y12)까지 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -292,8 +287,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.1
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -334,7 +328,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1~2, 2~3피치에 A0 표기. 4번 위로 화살표가 이어짐(약 x31,y15). 개척 ?"
+"notes": "1~2, 2~3피치 A0"
 },
 {
 "n": 8,
@@ -382,8 +376,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.7
 ]
 ],
-"type": "multipitch",
-"notes": "3·4번 확보점이 매우 가까움. 3~4피치 부근과 6번 위에 A0 표기. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -423,8 +416,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.7
 ]
 ],
-"type": "multipitch",
-"notes": "3피치 점선. 4번 위로 화살표가 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -464,8 +456,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.7
 ]
 ],
-"type": "multipitch",
-"notes": "4번 위로 선이 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -509,8 +500,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.4
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 12,
@@ -542,8 +532,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.4
 ]
 ],
-"type": "multipitch",
-"notes": "점선(주황). 2번 위로 화살표가 이어짐. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -575,8 +564,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.6
 ]
 ],
-"type": "multipitch",
-"notes": "2번 위로 화살표가 이어짐(약 y33). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -618,8 +606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 13.6
 ]
 ],
-"type": "multipitch",
-"notes": "1~2피치 부근 5.8 표기(초록). 꼭대기 근처 '후면으로 하강' 표기. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -647,8 +634,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch",
-"notes": "점선(보라). 2번 위로 점선이 약 x51,y35 까지 이어지는 듯함. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -676,8 +662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.4
 ]
 ],
-"type": "multipitch",
-"notes": "점선(주황). 2번 위로 A0 표기와 함께 점선이 위(약 x56,y26)로 이어짐 — 판독 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -724,7 +709,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3·4·5피치 구간에 A0 표기. 출발점 부근 '동판' 표시. 개척 ?"
+"notes": "3·4·5피치 A0"
 },
 {
 "n": 18,
@@ -772,8 +757,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.8
 ]
 ],
-"type": "multipitch",
-"notes": "3번 확보점 바로 위에 5.10c, 그 위(4피치 중간)에 5.10b 표기 — 어느 피치 값인지 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 19,
@@ -821,8 +805,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.9
 ]
 ],
-"type": "multipitch",
-"notes": "4~6피치는 인클주니어와 공유하는 것으로 보임. 4피치 5.11c 표기는 두 선이 교차하는 곳에 있어 소속 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 20,
@@ -870,8 +853,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.9
 ]
 ],
-"type": "multipitch",
-"notes": "3번 이후 인클과 합류하는 것으로 보임(4~6피치 공유). 4피치 5.11c 소속 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 21,
@@ -919,8 +901,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.5
 ]
 ],
-"type": "multipitch",
-"notes": "점선(빨강). 확보점 부근 P(피톤?) 표시 다수. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 22,
@@ -968,8 +949,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.4
 ]
 ],
-"type": "multipitch",
-"notes": "1번에 P 표시. 4~5피치 A0 표기. 6번 위로 화살표. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 23,
@@ -1029,8 +1009,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.4
 ]
 ],
-"type": "multipitch",
-"notes": "3번에 P 표시. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 24,
@@ -1092,8 +1071,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.8
 ]
 ],
-"type": "multipitch",
-"notes": "3번에 P 표시. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 25,
@@ -1135,8 +1113,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.7
 ]
 ],
-"type": "multipitch",
-"notes": "피치 번호 없음. 라벨 판독 불확실('돈자 있는 곳'). 중간 '미상?' 표기 부근을 지나 위로 화살표. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 26,
@@ -1166,8 +1143,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.5
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 27,
@@ -1197,8 +1173,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.6
 ]
 ],
-"type": "multipitch",
-"notes": "피치 번호 없음. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 28,
@@ -1228,8 +1203,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.1
 ]
 ],
-"type": "multipitch",
-"notes": "피치 번호 없음. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-001.webp",
@@ -1247,7 +1221,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 속초 설악산",
 "lat": 38.22,
 "lng": 128.48,
-"notes": "울산바위 전경 사진 개념도. 동그라미 숫자는 피치 끝 확보점 번호(꼭대기 숫자=피치 수). 피치별 난이도·길이는 대부분 표기 없음('?'). 정상부 '후면으로 하강'(문리대·88볼트 위쪽) 표기, 왼쪽 위·오른쪽에 '울산암 리지' 방향 화살표, 가운데 아래 '철계단' 표시. 오른쪽 아래 '확보물이 없거나 낡음' 구간 표시(화살표 범위: 오른쪽 끝 루트들). 하단 흑백 사진에 고절봉·주름바위·누운바위·오아시스·전망대·곰바위·촛대바위·철계단 위치 표시. 이 페이지는 0° 회전이 바름. 화살표로 계속 이어지는 루트는 숫자 동그라미까지만 pts 기록."
+"notes": ""
 },
 {
 "page": {
@@ -1349,8 +1323,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.5
 ]
 ],
-"type": "multipitch",
-"notes": "루트 이름은 출발점 'A2O' 표기를 그대로 씀. 3피치 이후 글씨가 흐림: 3P 5.4 28m(25m?), 4P 5.6(침니, 20m 또는 28m), 5P 5.8?(25m?), 6P 5.8 28m(오른쪽 변형 5.9), 7P 5.6 또는 5.8 20m. 7번 위로 장군봉 릿지(5.1~5.7)와 연결. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -1443,8 +1416,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.5
 ]
 ],
-"type": "multipitch",
-"notes": "5번 위 정상에 쌍볼트·하강링. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -1544,7 +1516,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "4P 5.10b(5.10c일 수도), 7P 5.10c 판독 다소 불확실. 출발점 '설악 02-01' 표지판. 개척 ?"
+"notes": "출발점 '설악 02-01' 표지판"
 },
 {
 "n": 4,
@@ -1656,8 +1628,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 14.1
 ]
 ],
-"type": "multipitch",
-"notes": "8번 위에서 하강. 4P 5.11a 판독 다소 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -1756,8 +1727,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.9
 ]
 ],
-"type": "multipitch",
-"notes": "7P 난이도 판독 불가(20m). 7번 위에서 하강. 4P 길이 18m 다소 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -1807,8 +1777,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.4
 ]
 ],
-"type": "multipitch",
-"notes": "2번 확보점에서 금강굴 쪽 길(노란 점선 '석이가 ..')과 만남. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-005.webp",
@@ -1826,7 +1795,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 속초 설악산",
 "lat": 38.17,
 "lng": 128.48,
-"notes": "사진 개념도. 범례: 실선=크랙상의 등반로, 점선=슬랩 또는 페이스, 침니, 볼트, 하켄, 봉봉, 쌍볼트와 하강링. 왼쪽 능선 '장군봉 릿지 5.1~5.7 볼트, 슬링, 하강용 쌍볼트'. 오른쪽 끝 흰 점선 '기존길'(선만 표시, 정보 없음). 흰 점선 등산로: 왼쪽 마등령 방향, 아래 '마등령 금강굴' 표지판, 오른쪽 아래 비선대 방향. 정상부 두 곳 '하강'. 금강굴 옆 노란 점선 횡단로. 원본 해상도가 낮아 일부 숫자 판독 불확실(각 루트 notes 참조)."
+"notes": "정상부 두 곳 '하강'"
 },
 {
 "page": {
@@ -1862,8 +1831,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -1889,8 +1857,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -1920,8 +1887,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -1957,8 +1923,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.5
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -1990,8 +1955,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.7
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -2023,8 +1987,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.2
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -2095,7 +2058,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P에서 낙화유수와 합류, 3~5피치 공유. 3피치 난이도 표기 없음. 5.10b-c 는 4P 옆, 5.6 은 5P 아래에 표기. 개척 ?"
+"notes": "2P에서 낙화유수와 합류, 3~5피치 공유"
 },
 {
 "n": 8,
@@ -2162,7 +2125,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P에서 물과 합류, 3~5피치 공유. 3피치 난이도 표기 없음. 개척 ?"
+"notes": "2P에서 물과 합류, 3~5피치 공유"
 },
 {
 "n": 9,
@@ -2233,7 +2196,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "5P 에서 하강('↓하강' 표시). 4피치 표기 '5.11+ A0'. 개척 ?"
+"notes": "5P 에서 하강"
 },
 {
 "n": 10,
@@ -2313,8 +2276,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.2
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -2336,8 +2298,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.4
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음('?'). 짧은 1피치(확보점 xx). 개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -2411,8 +2372,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.1
 ]
 ],
-"type": "multipitch",
-"notes": "4피치(3P~4P) 구간에 5.10c 와 5.11b 두 표기가 있어 '?'로 둠. 2~3피치 크랙(트래드) 구간 표시. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -2471,7 +2431,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "인공등반 루트. 1피치 '캠 사용'. 3피치는 2P 바로 위 5.8 표기 후 A4. 개척 ?"
+"notes": "인공등반 루트. 1피치 '캠 사용'"
 }
 ],
 "img": "topos/bk1-006.webp",
@@ -2489,7 +2449,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 속초 설악산 소토왕골",
 "lat": 38.17,
 "lng": 128.51,
-"notes": "선화 개념도(90° 회전이 바름; 제목 박스는 세로). xx=확보점, nP=피치 끝. ※암장 밑으로 계곡. ※로프 2동이 필요하고 하강할 수 있음. 위쪽 '한 편의 시를 위한 길(암릉길)' 방향 표시, 왼쪽 '한편의 시를 위한길' 출발/내려가는길. 오른쪽 아래 노적봉↗, 소토왕폭포↘ 방향. 길이(m)는 표기 없음."
+"notes": "※암장 밑으로 계곡. ※로프 2동이 필요하고 하강할 수 있음"
 },
 {
 "page": {
@@ -2582,7 +2542,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "9P 위로 '10,11,12 피치' 화살표(그림 밖, 정보 없음). 9피치 난이도 표기 없음. 2피치 5.7 표기는 타이탄 1P 근처에 있어 소속 다소 불확실. 출발점에 루트표지판. 개척 ?"
+"notes": "출발점에 루트표지판"
 },
 {
 "n": 2,
@@ -2646,8 +2606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.7
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -2703,8 +2662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.9
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 4P 위 '정상에서 전면으로 하강' 화살표. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -2767,7 +2725,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "난이도 표기 없음, 4피치(3P~4P)에 A0 표기. 출발점 옆 루트표지판. 개척 ?"
+"notes": "출발점 옆 루트표지판"
 },
 {
 "n": 5,
@@ -2829,8 +2787,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.9
 ]
 ],
-"type": "multipitch",
-"notes": "4피치 표기 없음. 5피치 '5.10a)' 로 괄호와 함께 표기. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-007.webp",
@@ -2848,7 +2805,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 인제 내설악",
 "lat": 38.15,
 "lng": 128.4,
-"notes": "선화 개념도(90° 회전이 바름). xx=확보점, nP=피치 끝. 길이(m) 표기 없음. 아래 왼쪽 계곡(오승폭포 방향↑), '내려가는 길' 표시. 벽 높이 약 80m 표시(카르마 아래). 아래쪽 '완경사 암벽과 숲지대'. 정상에서 전면으로 하강."
+"notes": "정상에서 전면으로 하강"
 },
 {
 "page": {
@@ -2995,7 +2952,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 볼트 3개, 완만함·이끼 많음. 2P 부분 크랙. 3P 부분적으로 수직벽(침니). 4P 부분적으로 수직벽, 크랙 위주. 5P 크랙·완경사, 아래 트래버스 구간. 6P 하켄 1개. 7P 탈출 가능(왼쪽 탈출로, 오른쪽 우회로). 8P 수직벽·오버행, 최고 난이도. 그림은 1~4P(오른쪽 열)와 5~8P(가운데 열)로 나뉘어 그려져 pts 가 4P 다음 가운데 열 아래로 건너뜀.. 개척 청원산악회(2006) / 윤무진 외"
+"notes": "1P 볼트 3개, 완만함·이끼 많음. 2P 부분 크랙. 3P 부분적으로 수직벽(침니). 4P 부분적으로 수직벽, 크랙 위주. 5P 크랙·완경사, 아래 트래버스 구간. 6P 하켄 1개. 7P 탈출 가능(왼쪽 탈출로, 오른쪽 우회로). 8P 수직벽·오버행, 최고 난이도. 개척 청원산악회(2006) / 윤무진 외"
 }
 ],
 "img": "topos/bk1-008.webp",
@@ -3013,7 +2970,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 인제 내설악",
 "lat": 38.15,
 "lng": 128.4,
-"notes": "범례: ×하켄, ●볼트, ●●쌍볼트, 점선 걸어가는길, 침니, 우향/좌향 크랙. 하강: 등반을 마치고 왼쪽 확보지점으로 4회 하강 가능 — 하강 1P 30M, 하강 2P 60M, 하강 3P 30M, 이후 숲지대 걸어서 코락길 소나무에서 마지막 하강. 총 8피치. 개념도 제작: 청원산악회 박전필."
+"notes": "하강: 등반을 마치고 왼쪽 확보지점으로 4회 하강 가능. 하강 1P 30M, 하강 2P 60M, 하강 3P 30M, 이후 숲지대 걸어서 코락길 소나무에서 마지막 하강. 총 8피치. 개념도 제작: 청원산악회 박전필"
 },
 {
 "page": {
@@ -3083,8 +3040,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.7
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -3146,8 +3102,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.6
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -3199,8 +3154,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.6
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -3272,8 +3226,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 1.6
 ]
 ],
-"type": "multipitch",
-"notes": "2번 위에서 왼쪽 갈래 보라색 선(3번 약 x57.6,y37.4 → 4번 약 x56.2,y15.4)이 따로 있어 6번 근처에서 합류 — 변형 루트로 보임. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -3337,8 +3290,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.1
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -3394,8 +3346,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.0
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-009.webp",
@@ -3413,7 +3364,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 설악산 일대(추정)",
 "lat": null,
 "lng": null,
-"notes": "사진 개념도. 동그라미 숫자는 피치 끝 확보점 번호(꼭대기 숫자=피치 수로 해석). 난이도·길이 표기 없음. 위치는 페이지에 없음 — 앞뒤가 설악산 지역 페이지라 강원으로 추정."
+"notes": ""
 },
 {
 "page": {
@@ -3449,8 +3400,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -3480,8 +3430,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -3511,8 +3460,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.3
 ]
 ],
-"type": "sport",
-"notes": "초롱과 같은 확보점(xx)에서 끝나는 것으로 보임. 개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -3546,8 +3494,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.3
 ]
 ],
-"type": "sport",
-"notes": "금강과 확보점이 붙어 있음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -3581,8 +3528,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -3616,8 +3562,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -3655,8 +3600,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.8
 ]
 ],
-"type": "sport",
-"notes": "오른쪽 위(약 x55.1,y36.3)에 별도 확보점 xx 가 하나 더 있음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -3690,8 +3634,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -3725,8 +3668,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -3760,8 +3702,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -3799,8 +3740,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-010.webp",
@@ -3818,7 +3758,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 인제 북면 한계리(옥녀탕 휴게소)",
 "lat": 38.1,
 "lng": 128.3,
-"notes": "선화 개념도(90° 회전이 바름). 모든 루트에 '5.11d' 로 표기되어 있음(책 그대로 기록했으나 일괄 동일 표기라 실제 난이도와 다를 수 있음 — 확인 필요). 길이 표기 없음. 바위 아래 도로(왼쪽 원통, 오른쪽 장수대·한계령 방향), 주차장, 관리사무소 표시."
+"notes": ""
 },
 {
 "page": {
@@ -3858,8 +3798,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -3897,8 +3836,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -3936,8 +3874,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 64.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -3976,7 +3913,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "5.11d 표기는 이 선 옆에 하나만 있음(다른 루트는 난이도 표기 없음). 본문 설명(이 루트로 보임): 볼트 3개까지는 쉬움, 세 번째 볼트 위 언더크랙·좌측 이동, 미끄러운 큰 모서리, 큰 오버행 통과 후 수직으로 쉬워짐. 끝에 쌍볼트, 로프 1동으로 바로 하강. 매바위에서 대표적이고 가장 재미있는 루트. 개척 ?"
+"notes": "본문 설명: 볼트 3개까지는 쉬움, 세 번째 볼트 위 언더크랙·좌측 이동, 미끄러운 큰 모서리, 큰 오버행 통과 후 수직으로 쉬워짐. 끝에 쌍볼트, 로프 1동으로 바로 하강. 매바위에서 대표적이고 가장 재미있는 루트"
 }
 ],
 "img": "topos/bk1-011.webp",
@@ -3994,7 +3931,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 인제 북면 용대리",
 "lat": 38.2,
 "lng": 128.35,
-"notes": "페이지 위쪽은 앞쪽에서 이어지는 루트 설명 본문, 아래쪽이 선화 개념도. 바위 오른쪽에 '매바위 인공빙폭'. 아래 도로: 왼쪽 용대리·원통, 오른쪽 간성/미시령 갈림길. 4개 루트 모두 1피치, 끝에 쌍볼트(xx)."
+"notes": "바위 오른쪽에 '매바위 인공빙폭'. 아래 도로: 왼쪽 용대리·원통, 오른쪽 간성/미시령 갈림길. 4개 루트 모두 1피치, 끝에 쌍볼트(xx)"
 },
 {
 "page": {
@@ -4022,8 +3959,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.2
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -4045,8 +3981,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.1
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -4068,8 +4003,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.3
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -4091,8 +4025,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.9
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -4114,8 +4047,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.1
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -4137,8 +4069,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.2
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -4160,8 +4091,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.0
 ]
 ],
-"type": "sport",
-"notes": "[숨은벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -4183,8 +4113,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.1
 ]
 ],
-"type": "sport",
-"notes": "[좌벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -4206,8 +4135,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.4
 ]
 ],
-"type": "sport",
-"notes": "[좌벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -4229,8 +4157,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.8
 ]
 ],
-"type": "sport",
-"notes": "[좌벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -4252,8 +4179,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.4
 ]
 ],
-"type": "sport",
-"notes": "[좌벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -4275,8 +4201,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.1
 ]
 ],
-"type": "sport",
-"notes": "[좌벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -4302,8 +4227,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.9
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -4311,8 +4235,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.8"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -4320,8 +4243,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.8"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 16,
@@ -4329,8 +4251,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10b~c"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -4338,8 +4259,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도 대응 불확실. 부근에 5.6·5.5·5.10a·5.10b·5.9 표기와 1P·2P·3P(정상 약 x28.5,y29.9, 3P 위 5.10a) 표시가 있는 다피치 선이 있으나 어느 루트인지 판독 불가. 개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -4347,8 +4267,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.11a"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -4356,8 +4275,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.7"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -4365,8 +4283,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.11b"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -4374,8 +4291,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.7"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -4383,8 +4299,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10a"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 23,
@@ -4392,8 +4307,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.9"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실). 위쪽에 5.10d·5.10d·5.11d·5.11c·5.12a 및 1P·2P 표시가 있는 선들이 있음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 24,
@@ -4401,8 +4315,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.8"
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 25,
@@ -4424,8 +4337,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.0
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 26,
@@ -4447,8 +4359,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.4
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 난이도는 출발 화살표 바로 위의 표기를 대응시킨 것(선이 촘촘해 소속 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 27,
@@ -4478,8 +4389,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.9
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 독주와 선이 교차해 난이도(5.10b/5.10a) 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 28,
@@ -4509,8 +4419,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.9
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 엘리다와 난이도 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 29,
@@ -4532,8 +4441,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.9
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 30,
@@ -4555,8 +4463,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.3
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 31,
@@ -4578,8 +4485,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.4
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 32,
@@ -4601,8 +4507,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.8
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 5.13b~c 표기가 1004와 물결 사이에 있어 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 33,
@@ -4624,8 +4529,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.4
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 34,
@@ -4647,8 +4551,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.2
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 5.12b/5.12d 중 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 35,
@@ -4666,8 +4569,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 63.5
 ]
 ],
-"type": "sport",
-"notes": "[간현암] 짧은 선으로 보임. 5.12d 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 36,
@@ -4689,8 +4591,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.0
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 37,
@@ -4712,8 +4613,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.9
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 38,
@@ -4735,8 +4635,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.1
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 39,
@@ -4758,8 +4657,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.9
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 40,
@@ -4781,8 +4679,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.7
 ]
 ],
-"type": "sport",
-"notes": "[간현암] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 41,
@@ -4812,8 +4709,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.8
 ]
 ],
-"type": "sport",
-"notes": "[하늘벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 42,
@@ -4835,8 +4731,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.3
 ]
 ],
-"type": "sport",
-"notes": "[하늘벽] 선 위에 5.8(아래)과 5.10c(위) 두 표기. 종료점 부근에서 '5.11a' 표기와 함께 오른쪽 위 테라스(약 x68.5,y28.4)로 이어지는 선이 있음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 43,
@@ -4862,8 +4757,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.4
 ]
 ],
-"type": "sport",
-"notes": "[하늘벽] 테라스까지(위쪽 루트와 연결). 개척 ?"
+"type": "sport"
 },
 {
 "n": 44,
@@ -4886,7 +4780,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스까지. 개척 ?"
+"notes": "[하늘벽] 테라스까지"
 },
 {
 "n": 45,
@@ -4909,7 +4803,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스까지. 개척 ?"
+"notes": "[하늘벽] 테라스까지"
 },
 {
 "n": 46,
@@ -4932,7 +4826,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스에서 출발. 개척 ?"
+"notes": "[하늘벽] 테라스에서 출발"
 },
 {
 "n": 47,
@@ -4955,7 +4849,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스에서 출발. 개척 ?"
+"notes": "[하늘벽] 테라스에서 출발"
 },
 {
 "n": 48,
@@ -4978,7 +4872,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스에서 출발. 개척 ?"
+"notes": "[하늘벽] 테라스에서 출발"
 },
 {
 "n": 49,
@@ -5001,7 +4895,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스에서 출발. 5.10a/5.10c 대응 다소 불확실. 개척 ?"
+"notes": "[하늘벽] 테라스에서 출발"
 },
 {
 "n": 50,
@@ -5024,7 +4918,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[하늘벽] 테라스에서 출발. 개척 ?"
+"notes": "[하늘벽] 테라스에서 출발"
 },
 {
 "n": 51,
@@ -5046,8 +4940,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.5
 ]
 ],
-"type": "sport",
-"notes": "[우벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 52,
@@ -5069,8 +4962,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.0
 ]
 ],
-"type": "sport",
-"notes": "[우벽] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 53,
@@ -5092,8 +4984,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.8
 ]
 ],
-"type": "sport",
-"notes": "[우벽] . 개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-012.webp",
@@ -5111,7 +5002,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 원주 지정면 간현리(간현유원지)",
 "lat": 37.36,
 "lng": 127.82,
-"notes": "선화 개념도(90° 회전이 바름). 섬강 옆 간현암 본벽과 숨은벽·좌벽·하늘벽·우벽을 한 페이지에 그림(각 루트 notes 앞 [벽 이름]). 섬강 건너편 야영장, 나무다리, 매표소, 도로 표시. 오른쪽 위 위치도(구룡산·간현암, 문막·원주·영동고속도로). 길이 표기 없음, 대부분 1피치. 본벽 왼쪽(비몽사몽~혹) 구역은 선과 표기가 매우 촘촘하고 원본 해상도가 낮아 난이도-루트 대응이 불확실하며 pts 는 선이 분명한 것만 기록. 본벽 왼쪽 위에 1P·2P·3P 표시가 있는 다피치 선들(정상 3P, 5.10a/5.10d/5.11d/5.11c/5.12a 등)이 있음."
+"notes": ""
 },
 {
 "page": {
@@ -5143,8 +5034,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -5204,8 +5094,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.0
 ]
 ],
-"type": "multipitch",
-"notes": "확보점 ①②③④ 동그라미 표시. 2피치 구간에 5.5 와 5.9 두 표기(5.5를 기록). 4피치는 ③ 위 'Ao' 표기. 상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -5235,8 +5124,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -5290,8 +5178,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.4
 ]
 ],
-"type": "multipitch",
-"notes": "상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -5337,8 +5224,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.9
 ]
 ],
-"type": "multipitch",
-"notes": "1P 'P' 표시. 상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -5384,8 +5270,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.9
 ]
 ],
-"type": "multipitch",
-"notes": "상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -5431,8 +5316,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.0
 ]
 ],
-"type": "multipitch",
-"notes": "상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -5468,8 +5352,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.7
 ]
 ],
-"type": "multipitch",
-"notes": "상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -5515,8 +5398,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.5
 ]
 ],
-"type": "multipitch",
-"notes": "상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -5562,8 +5444,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.8
 ]
 ],
-"type": "multipitch",
-"notes": "1P 'P' 표시, 3피치 'Ao' 표기 후 ③ 확보점. 상부 피치(2P/3P)의 선·난이도 대응은 촘촘한 선을 추적한 추정임.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -5589,8 +5470,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.6
 ]
 ],
-"type": "sport",
-"notes": "P 확보점 위로 선이 이어짐(부근 5.10d 표기) — 상부 판독 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -5616,8 +5496,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -5653,8 +5532,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.4
 ]
 ],
-"type": "multipitch",
-"notes": "확보점 ①② 표시. 2피치 난이도 대응 불확실(주변 5.10d·5.11b). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -5680,8 +5558,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.5
 ]
 ],
-"type": "sport",
-"notes": "① 확보점까지. 위쪽 5.11b 표기가 있어 2피치가 있을 수 있음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -5721,8 +5598,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.9
 ]
 ],
-"type": "multipitch",
-"notes": "확보점 ①②. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -5762,8 +5638,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.8
 ]
 ],
-"type": "multipitch",
-"notes": "확보점 ①②. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -5793,8 +5668,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -5824,8 +5698,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -5833,8 +5706,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10b"
 ],
-"type": "sport",
-"notes": "선이 독주와 겹쳐 pts 생략. 난이도 대응 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -5860,8 +5732,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.8
 ]
 ],
-"type": "sport",
-"notes": "종료점 대응 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -5887,8 +5758,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.1
 ]
 ],
-"type": "sport",
-"notes": "종료점·난이도 대응 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -5914,8 +5784,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 23,
@@ -5937,8 +5806,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 24,
@@ -5960,8 +5828,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 25,
@@ -5983,8 +5850,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 대응 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 26,
@@ -6006,8 +5872,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 27,
@@ -6029,8 +5894,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.1
 ]
 ],
-"type": "sport",
-"notes": "12쪽 개념도에는 5.13b~c 로 보임 — 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 28,
@@ -6052,8 +5916,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 29,
@@ -6075,8 +5938,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.8
 ]
 ],
-"type": "sport",
-"notes": "난이도 대응 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 30,
@@ -6098,8 +5960,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 31,
@@ -6121,8 +5982,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.0
 ]
 ],
-"type": "sport",
-"notes": "부근에 5.10d 표기도 있음(소속 불확실). 개척 ?"
+"type": "sport"
 },
 {
 "n": 32,
@@ -6144,8 +6004,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 33,
@@ -6167,8 +6026,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.7
 ]
 ],
-"type": "sport",
-"notes": "난이도 대응 불확실(부근 5.10a). 개척 ?"
+"type": "sport"
 },
 {
 "n": 34,
@@ -6176,8 +6034,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10c"
 ],
-"type": "sport",
-"notes": "선이 겹쳐 pts 생략. 개척 ?"
+"type": "sport"
 },
 {
 "n": 35,
@@ -6185,8 +6042,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "난이도 대응 불확실(부근 5.10a; 12쪽에는 5.10c). pts 생략. 개척 ?"
+"type": "sport"
 },
 {
 "n": 36,
@@ -6194,8 +6050,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.9"
 ],
-"type": "sport",
-"notes": "pts 생략(오른쪽 끝 짧은 선). 개척 ?"
+"type": "sport"
 },
 {
 "n": 37,
@@ -6245,8 +6100,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.8
 ]
 ],
-"type": "sport",
-"notes": "바위 윗선을 따라 오른쪽 아래에서 왼쪽 위로 이어지는 리지 등반로(점선). 피치·난이도 표기 없음. 개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-013.webp",
@@ -6264,7 +6118,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 원주 지정면 간현리(간현유원지)",
 "lat": 37.36,
 "lng": 127.82,
-"notes": "간현암 본벽 상세 선화 개념도(90° 회전이 바름). 아래쪽 계곡물. 길이 표기 없음. xx=확보점, 1P/2P/3P 및 ①②③④ 피치 표시. 왼쪽 위 '간현리지' 끝점. 원본 해상도가 낮고 선이 촘촘해 상부 피치와 일부 오른쪽 루트의 난이도-루트 대응은 추정(각 notes 참조). 12쪽 개념도와 일부 이름·난이도가 다름(12쪽 '딥식스'는 이 쪽에 없고 '원골'·'챌린지'·'두리'·'12월5일'·'호랑이'·'볼드락'·'치약'·'남'·'이안'·'특'·'별이 진다네' 등이 있음)."
+"notes": ""
 },
 {
 "page": {
@@ -6304,8 +6158,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -6339,8 +6192,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -6370,8 +6222,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.6
 ]
 ],
-"type": "sport",
-"notes": "라벨 '올챙이 콩'이 화살표 두 개에 걸쳐 있어 '올챙이'와 '콩' 두 루트로 해석. 개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -6401,8 +6252,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -6432,8 +6282,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.2
 ]
 ],
-"type": "sport",
-"notes": "5.10b 표기 소속 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -6463,8 +6312,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.6
 ]
 ],
-"type": "sport",
-"notes": "5.10c 표기 소속 다소 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -6494,8 +6342,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.6
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기를 대응시키지 못함. 개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -6525,8 +6372,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.4
 ]
 ],
-"type": "sport",
-"notes": "근처 5.11a/5.10b 두 표기 중 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -6556,8 +6402,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.5
 ]
 ],
-"type": "sport",
-"notes": "근처 5.11a/5.10b 두 표기 중 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -6565,8 +6410,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "선이 사선으로 교차·밀집해 선 추적과 난이도 대응을 확정할 수 없어 pts 생략. 이 구역 표기: 5.12a(2개), 5.10c, 5.11b, 5.11c, P(피톤) 1개.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -6574,8 +6418,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "선이 사선으로 교차·밀집해 선 추적과 난이도 대응을 확정할 수 없어 pts 생략. 이 구역 표기: 5.12a(2개), 5.10c, 5.11b, 5.11c, P(피톤) 1개.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -6583,8 +6426,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "선이 사선으로 교차·밀집해 선 추적과 난이도 대응을 확정할 수 없어 pts 생략. 이 구역 표기: 5.12a(2개), 5.10c, 5.11b, 5.11c, P(피톤) 1개.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -6592,8 +6434,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "선이 사선으로 교차·밀집해 선 추적과 난이도 대응을 확정할 수 없어 pts 생략. 이 구역 표기: 5.12a(2개), 5.10c, 5.11b, 5.11c, P(피톤) 1개.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -6627,8 +6468,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 대응 불확실. 개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -6654,8 +6494,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.4
 ]
 ],
-"type": "sport",
-"notes": "위쪽 선 연결 불확실(부근 5.10b 표기 2개). 개척 ?"
+"type": "sport"
 },
 {
 "n": 16,
@@ -6685,8 +6524,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -6720,8 +6558,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -6755,8 +6592,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -6790,8 +6626,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -6825,8 +6660,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -6864,8 +6698,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -6899,8 +6732,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 23,
@@ -6930,8 +6762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 24,
@@ -6965,8 +6796,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 25,
@@ -7004,8 +6834,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 26,
@@ -7036,7 +6865,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙 루트(이름으로 보아 트래드일 수 있음). 개척 ?"
+"notes": "크랙 루트(이름으로 보아 트래드일 수 있음)"
 },
 {
 "n": 27,
@@ -7066,8 +6895,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 28,
@@ -7093,8 +6921,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-014.webp",
@@ -7112,7 +6939,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 원주",
 "lat": null,
 "lng": null,
-"notes": "선화 개념도(90° 회전이 바름). 모두 1피치 스포츠 루트(끝 xx 확보점), 길이 표기 없음. 오른쪽 위 위치도: 원주 시내 서쪽, 구룡산·간현암·월송암·칠봉암·뚝바위·욕바위·우리암·입석대·백운산·상바위 표시(위치도의 '대답바위' 점은 판독 범위 밖). 가운데 영역(10월 27일생~난이)은 난이도 표기가 거의 없음. 왼쪽 가운데(랑데뷰2~시샘달)는 사선 루트가 촘촘히 교차해 pts 생략."
+"notes": ""
 },
 {
 "page": {
@@ -7523,7 +7350,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "그림에서 이 선 옆 난이도 표기는 5.11c, 표는 5.11a. 개척 한우리산악회 서강호, 조명숙, 조인순, 추미자 씨 외 (1994년 9월)"
+"notes": "개척 한우리산악회 서강호, 조명숙, 조인순, 추미자 씨 외 (1994년 9월)"
 },
 {
 "n": 12,
@@ -7724,7 +7551,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 원주 소초면 수암리",
 "lat": 37.4,
 "lng": 127.98,
-"notes": "표: 모든 루트 길이 10~15m, 볼트 5~7개, 개척 한우리산악회(1994년 9월). 접근: 원주에서 41번 구룡사행 시내버스, 수암리 경인주유소에서 하차해 50m쯤 떨어진 철제상회 중간쯤 공터, 공터 뒤쪽 등산로 없는 숲 지대를 통과해 곧바로 5분쯤 오르면 나온다. 그림 오른쪽 아래에 '내려가는 길' 표시. 14·15번은 같은 확보점(××)을, 11·12번도 같은 확보점을, 8·9번도 같은 확보점을 공유하는 것으로 보임. 11번(YS와 물결) 난이도: 그림 5.11c, 표 5.11a."
+"notes": "모든 루트 길이 10~15m, 볼트 5~7개, 개척 한우리산악회(1994년 9월). 접근: 원주에서 41번 구룡사행 시내버스, 수암리 경인주유소에서 하차해 50m쯤 떨어진 철제상회 중간쯤 공터, 공터 뒤쪽 등산로 없는 숲 지대를 통과해 곧바로 5분쯤 오르면 나온다. 책의 표와 그림 난이도가 다름 (그림 5.11c, 표 5.11a)"
 },
 {
 "page": {
@@ -7866,8 +7693,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.6
 ]
 ],
-"type": "multipitch",
-"notes": "3피치는 영주 3피치(5.9) 선과 위에서 합쳐져 3P 확보점으로 감"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -7959,8 +7785,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.2
 ]
 ],
-"type": "trad",
-"notes": "붉은 루트 선·난이도 표기 없음. 출발 화살표 위로 빗금 친 휘어진 선(크랙/턱으로 보임)이 있어 그 선을 pts로 기록, type 불확실"
+"type": "trad"
 },
 {
 "n": 5,
@@ -8002,8 +7827,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.8
 ]
 ],
-"type": "multipitch",
-"notes": "그림에서 아래쪽(출발~1P 부근) 선이 그려져 있지 않음. 5.10d 선이 파랭이 1P 왼쪽 위에서 시작해 2P로 감 → 파랭이2로 판단했으나 불확실. 1피치 정보 없음"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -8059,8 +7883,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.8
 ]
 ],
-"type": "multipitch",
-"notes": "1P 이후 2P까지 오른쪽 선의 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -8090,8 +7913,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.4
 ]
 ],
-"type": "sport",
-"notes": "꼭대기 확보점에 '1P' 표기"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-016.webp",
@@ -8109,7 +7931,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 원주 흥업면 매지리 백운산",
 "lat": 37.27,
 "lng": 127.93,
-"notes": "루트 표·길이·개척자 정보 없음. 접근: 원주시 흥업면 매지리 회촌마을에서 들어감. 승용차는 원주에서 충주 방향 19번 국도 → 연세대 매지캠퍼스 지나 매지리 버스정류장 거쳐 회촌마을. 대중교통은 원주 시내버스로 매지리 하차. 회촌마을에서 다리 건너 100여m 가면 넓은 공터, 공터 뒤쪽 계곡을 향해 10여분 오르면 상바위. 입대·영주 3피치 선은 위에서 합쳐져 3P(××)로 감. 파랭이2·상석은 판독 불확실(각 루트 notes 참조)."
+"notes": "접근: 원주시 흥업면 매지리 회촌마을에서 들어감. 승용차는 원주에서 충주 방향 19번 국도 → 연세대 매지캠퍼스 지나 매지리 버스정류장 거쳐 회촌마을. 대중교통은 원주 시내버스로 매지리 하차. 회촌마을에서 다리 건너 100여m 가면 넓은 공터, 공터 뒤쪽 계곡을 향해 10여분 오르면 상바위"
 },
 {
 "page": {
@@ -8189,8 +8011,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.6
 ]
 ],
-"type": "multipitch",
-"notes": "1피치는 Ao(볼트 사다리) 표기. 2·3피치 난이도 표기 없음. 끝(3P) 위치 판독 다소 불확실"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -8228,8 +8049,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음. 플레이크 오른쪽을 올라 빗금 친 윗면을 따라 왼쪽 ××로 가는 선으로 판독(불확실)"
+"type": "sport"
 },
 {
 "n": 3,
@@ -8281,8 +8101,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.0
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 난이도 표기 없음, 2피치 Ao(볼트 사다리) 후 2P. 2P 위로 × 하나가 더 있음"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -8328,8 +8147,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.0
 ]
 ],
-"type": "multipitch",
-"notes": "아래쪽 5.10c 구간만 기록. 선이 위로 빗금(Ao) 구간을 지나 3P/4P 쪽까지 이어지는 것으로 보이나 피치 구분·확보점 판독 불가"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -8376,7 +8194,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙(< 표시)을 따라감. 2P 표기가 46.3, 41.0 두 곳에 있어 확보점 해석 불확실. 41.0 위로 더 이어지는지 불명"
+"notes": "크랙을 따라감. 41.0 위로 더 이어지는지 불명"
 },
 {
 "n": 6,
@@ -8438,8 +8256,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.8
 ]
 ],
-"type": "multipitch",
-"notes": "1피치는 빗금 친 직선(볼트 사다리/크랙으로 보임) 끝 1P. 난이도 표기 없음. 위쪽 끝(3P) 판독 불확실"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -8491,8 +8308,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.1
 ]
 ],
-"type": "multipitch",
-"notes": "5.8 표기가 마담 사다리와 사이 선 사이에 있어 사이 1피치로 판단(불확실). 41.1 ×× 위로 선이 3P 쪽으로 더 이어지는 것으로 보임"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -8544,8 +8360,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.2
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 2P(43.0,38.2)까지만 기록, 위로 빗금 크랙을 따라 3P·4P 쪽으로 이어지는 것으로 보이나 불확실"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -8625,8 +8440,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.3
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 5.12b-c, 이후 피치 난이도 표기 없음. 2피치 앞부분은 빗금 친 크랙. 끝(4P) 위치는 4P 표기 기준 추정"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -8714,8 +8528,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.2
 ]
 ],
-"type": "multipitch",
-"notes": "1피치: 빗금 크랙 5.8 후 1P 직전 Ao(볼트 사다리). 2피치 빗금 크랙, 3피치 5.10a(그림에 '용화산의 전설' 표기가 이 구간을 가리킴), 4피치 끝 4P. 1P→2피치 연결부 불확실"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -8753,8 +8566,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.5
 ]
 ],
-"type": "multipitch",
-"notes": "거인 3P에서 왼쪽 천장(5.11b)을 건너 5.8 표기 구간으로 올라 끝 확보점('1P' 표기)까지. 출발·피치 구성 해석 불확실(거인 3피치 5.10a가 이 루트 일부일 수 있음)"
+"type": "multipitch"
 },
 {
 "n": 12,
@@ -8789,7 +8601,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장수바위. 끝 확보점에 '1P' 표기"
+"notes": "장수바위"
 },
 {
 "n": 13,
@@ -8838,7 +8650,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "장수바위. 1P 표기만 있고 ×× 그림은 뚜렷하지 않음. 2P에서 오른쪽 장수 2P로 이어지는 선 있음"
+"notes": "장수바위"
 },
 {
 "n": 14,
@@ -8887,7 +8699,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "장수바위. 아래 5.9 표기는 장수·찬란한고독 출발 사이에 있어 장수 1피치로 판단"
+"notes": "장수바위"
 },
 {
 "n": 15,
@@ -8950,7 +8762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "장수바위. 1피치 난이도 표기 없음(아래 5.9 표기가 이 루트 것일 수도 있음). 끝은 맘모스크랙과 만나는 꼭대기"
+"notes": "장수바위. 끝은 맘모스크랙과 만나는 꼭대기"
 },
 {
 "n": 16,
@@ -9005,7 +8817,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "장수바위. 5.9 표기가 1P 바로 위에 있어 2피치 난이도로 판단, 1·3피치 표기 없음. 2P 위에서 찬란한고독 선과 X자로 교차"
+"notes": "장수바위. 2P 위에서 찬란한고독 선과 X자로 교차"
 }
 ],
 "img": "topos/bk1-017.webp",
@@ -9023,7 +8835,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 춘천 용화산",
 "lat": 38.03,
 "lng": 127.72,
-"notes": "왼쪽 큰 바위가 새남바위(1~11번), 오른쪽 작은 바위가 장수바위(12~16번). 루트 표 없음(개척자·길이 정보 없음). 새남바위 왼쪽에 '걸어서 내려오는 길'과 '내려가는 길'(파선), 위쪽 '큰고개길'·'능선길 정상 방향' 표시. 바위 아래 가운데에 공터. 약도: 춘천댐·의암댐 사이 도로에서 양통리·용화산 표지판 또는 삼화리 방향 표지판으로 진입, 큰고개 주차 가능, 새남바위는 용화산(878m) 아래. 새남바위 쪽은 선이 많이 겹치고 피치 표기(2P·3P·4P)가 여러 곳에 있어 상단부 판독 신뢰도 낮음 — 각 루트 notes 참조."
+"notes": "왼쪽 큰 바위가 새남바위(1~11번), 오른쪽 작은 바위가 장수바위(12~16번). 접근: 춘천댐·의암댐 사이 도로에서 양통리·용화산 표지판 또는 삼화리 방향 표지판으로 진입, 큰고개 주차 가능, 새남바위는 용화산(878m) 아래"
 },
 {
 "page": {
@@ -9221,7 +9033,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 출발 화살표가 따로 없어 전망대 출발점 부근에서 시작하는 것으로 기록. 개척 황명근. 볼트 6개"
+"notes": "슬랩. 개척 황명근. 볼트 6개"
 },
 {
 "n": 5,
@@ -9271,7 +9083,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 확보물 프렌드 2, 3호. 그림에서 붉은 선 없이 검은 사선 크랙에 '잡초' 표기 — 크랙을 따라 pts 기록(불확실). 크랙 아래쪽 옆 표기는 5.7(표는 5.8)이나 어느 선 것인지 불확실해 표 값 사용. 개척 황명근"
+"notes": "크랙. 확보물 프렌드 2, 3호. 개척 황명근"
 },
 {
 "n": 6,
@@ -9313,7 +9125,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스. 표 난이도 'A0,5.10b', 확보물 레더(그림에 ×가 촘촘한 사다리 구간). 개척 여운광"
+"notes": "슬랩, 페이스. 표 난이도 'A0,5.10b', 확보물 레더. 개척 여운광"
 },
 {
 "n": 7,
@@ -9363,7 +9175,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 선 옆에 5.8 표기가 있으나 표는 5.10b(어느 선 표기인지 불확실해 표 값 사용). 개척 지창식. 볼트 12개"
+"notes": "슬랩, 크랙. 개척 지창식. 볼트 12개"
 },
 {
 "n": 8,
@@ -9401,7 +9213,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙. 그림: 출발 후 왼쪽으로 비스듬히 올라 걸어서 하늘까지 a 선과 만나는 구간에 5.10a 표기. 표는 5.9, 18m. 개척 황명근. 볼트 4개"
+"notes": "크랙. 표는 5.9, 18m. 개척 황명근. 볼트 4개"
 },
 {
 "n": 9,
@@ -9474,7 +9286,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "슬랩, 크랙. 전체 66m (1P, 2P 표기). 개척 지창식, 황명근. 볼트 17개"
+"notes": "슬랩, 크랙. 전체 66m. 개척 지창식, 황명근. 볼트 17개"
 },
 {
 "n": 10,
@@ -9486,7 +9298,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 그림에 이름 표기가 없어 선을 특정할 수 없음. 개척 신봉화. 볼트 5개"
+"notes": "슬랩, 크랙. 개척 신봉화. 볼트 5개"
 },
 {
 "n": 11,
@@ -9532,7 +9344,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "슬랩, 크랙. 확보물 프렌드 2, 3호. 그림 선은 중간 높이 ××에서 끝나 표 길이(64m)와 맞지 않음 — 이 선이 새출발(5개, 36m)일 가능성도 있음. 바로 왼쪽 검은 크랙에 캠 표시(<)가 있음. 개척 이병만, 지인구"
+"notes": "슬랩, 크랙. 확보물 프렌드 2, 3호. 개척 이병만, 지인구"
 },
 {
 "n": 12,
@@ -9590,7 +9402,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 그림 표기 5.10b, 표 5.10a. 개척 지인경. 볼트 8개"
+"notes": "슬랩. 책의 표와 그림 난이도가 다름 (그림 5.10b, 표 5.10a). 개척 지인경. 볼트 8개"
 },
 {
 "n": 13,
@@ -9666,7 +9478,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 한살과 같은 확보점. 개척 지창식. 볼트 3개"
+"notes": "슬랩. 개척 지창식. 볼트 3개"
 },
 {
 "n": 15,
@@ -9798,7 +9610,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 춘천 용화산",
 "lat": 38.03,
 "lng": 127.72,
-"notes": "표 '용화산 한빛벽 루트 개요'(번호·난이도·등반길이·확보물·바위 형태·개척자)와 그림 결합. 왼쪽 날개 바위에 한살~다섯살(13~17). 그림 왼쪽 아래 '내려가는 길' 표시. 약도: 춘천댐 북쪽 양통리·용화산 표지판, 삼화리 방향 표지판, 큰고개 주차 가능, 한빛벽은 용화산(878m) 서쪽. 그림 가운데(정통~잡초) 선들이 겹쳐 이름-선 대응 일부 불확실, 새출발은 선을 특정하지 못함."
+"notes": "왼쪽 날개 바위에 한살~다섯살(13~17). 접근: 춘천댐 북쪽 양통리·용화산 표지판, 삼화리 방향 표지판, 큰고개 주차 가능, 한빛벽은 용화산(878m) 서쪽"
 },
 {
 "page": {
@@ -9854,8 +9666,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.2
 ]
 ],
-"type": "sport",
-"notes": "중간(턱 위)에 ×× 표시가 있으나 1P 표기 없음"
+"type": "sport"
 },
 {
 "n": 2,
@@ -9910,7 +9721,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "출발 후 턱(약 y54) 부근에서 오른쪽으로 갈라지는 선(5.9 표기, ×(24.7,52.2)→××(26.7,38.9))이 하나 더 있음 — 이 루트의 변형인지 다른 루트인지 불명"
+"notes": "이 루트의 변형인지 다른 루트인지 불명"
 },
 {
 "n": 3,
@@ -9970,8 +9781,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.4
 ]
 ],
-"type": "multipitch",
-"notes": "2피치 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -10031,8 +9841,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.0
 ]
 ],
-"type": "multipitch",
-"notes": "2피치 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -10090,8 +9899,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.5
 ]
 ],
-"type": "sport",
-"notes": "5.9 표기가 선 위쪽 옆에 있음. 아래쪽 '5.10b~c' 표기가 이 선과 라노비아 선 사이에 있어 난이도 대응 불확실"
+"type": "sport"
 },
 {
 "n": 6,
@@ -10141,8 +9949,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.8
 ]
 ],
-"type": "sport",
-"notes": "끝 ××에서 오른쪽 위 무명 ××로 이어지는 짧은 사선이 있음"
+"type": "sport"
 },
 {
 "n": 7,
@@ -10192,8 +9999,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.6
 ]
 ],
-"type": "sport",
-"notes": "이 ××에서 위로 ××(34.5,31.9)까지 이어지는 긴 파선이 있으나 어느 루트의 연장인지 표기 없음"
+"type": "sport"
 },
 {
 "n": 8,
@@ -10289,8 +10095,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.7
 ]
 ],
-"type": "sport",
-"notes": "끝부분은 ×가 촘촘함(볼트 사다리로 보임)"
+"type": "sport"
 },
 {
 "n": 10,
@@ -10350,8 +10155,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.3
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음(5.11b 표기는 아름다운세상 쪽으로 판단). 끝은 '테라스' 표기 ××"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -10397,8 +10201,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.6
 ]
 ],
-"type": "sport",
-"notes": "끝 ×× 바로 위에서 ××(44.0,26.2)까지 이어지는 파선이 있음(이 루트 2피치일 가능성, 1P 표기 없음)"
+"type": "sport"
 },
 {
 "n": 12,
@@ -10470,8 +10273,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.8
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -10589,8 +10391,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.5
 ]
 ],
-"type": "multipitch",
-"notes": "끝 ×× 위에 '정상' 방향 화살표. 1피치 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -10652,8 +10453,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.0
 ]
 ],
-"type": "multipitch",
-"notes": "2P 이후 '정상' 방향 화살표로 이어짐(끝 확보점 표시 없음). 2·3피치 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -10717,8 +10517,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.8
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -10774,8 +10573,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.3
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 난이도 표기 없음"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-019.webp",
@@ -10793,7 +10591,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 동해 무릉계곡(두타산·청옥산)",
 "lat": 37.46,
 "lng": 129.02,
-"notes": "페이지 안에서 그림이 옆으로 놓여 있어 rot=90(바위 아랫면이 아래로 오게)로 판독. 루트 표·개척자 정보 없음. 바위 아래 '등산로(50m)' 표시, 아름다운세상 왼쪽 아래 '동굴'. 위쪽 확보점 일부에 '정상' 방향 화살표. 비가오나 눈이오나의 오른쪽 갈래, 무명·비몽사몽 위로 이어지는 파선 등 소유가 불분명한 선이 있음(각 notes)."
+"notes": ""
 },
 {
 "page": {
@@ -10875,8 +10673,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.8
 ]
 ],
-"type": "sport",
-"notes": "태백2와 같은 ××에서 끝나는 것으로 보임"
+"type": "sport"
 },
 {
 "n": 3,
@@ -10910,8 +10707,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.8
 ]
 ],
-"type": "sport",
-"notes": "5.12b 표기가 두 곳(태백1·태백2 옆)에 있음. 끝 ××는 태백1과 공유로 판단(불확실)"
+"type": "sport"
 },
 {
 "n": 4,
@@ -11378,7 +11174,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 철원 근남면 복계산",
 "lat": 38.15,
 "lng": 127.43,
-"notes": "루트 표·개척자 정보 없음. 왼쪽 아래 회색 오버행 구역에 무식이~테라스(싱글피치), 오른쪽 슬랩에 아! 살떨려~순이(2피치, 2p 확보점). 후회·테라스 출발점 아래 '테라스 공터', '하단부 숲지대', '매월산장 방향 하산로' 표시. 아! 살떨려 왼쪽 아래 '동굴'. 위치(철원 복계산)는 상식 기준 추정."
+"notes": ""
 },
 {
 "page": {
@@ -11502,7 +11298,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 볼트 5개 + 프렌드 3,4,5호. 개척 배병춘 (2003년 3월). 볼트 5개"
+"notes": "오버행. 볼트 5개 + 프렌드 3,4,5호. 개척 배병춘 (2003년 3월)"
 },
 {
 "n": 3,
@@ -11596,7 +11392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 위쪽은 꺽정이와 같은 선으로 합쳐짐. 개척 강입현 (2003년 3월). 볼트 4개"
+"notes": "오버행. 개척 강입현 (2003년 3월). 볼트 4개"
 },
 {
 "n": 5,
@@ -11643,7 +11439,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. ×(51.9,33.9) 부근에서 꿀단지 선과 합쳐져 같은 확보점으로 가는 것으로 판독. 개척 양정도 (2003년 3월). 볼트 4개"
+"notes": "오버행. 개척 양정도 (2003년 3월). 볼트 4개"
 },
 {
 "n": 6,
@@ -11826,7 +11622,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 볼트 4개 + 프렌드 3,4호. 개척 권금숙 (2003년 3월). 볼트 4개"
+"notes": "페이스, 크랙. 볼트 4개 + 프렌드 3,4호. 개척 권금숙 (2003년 3월)"
 },
 {
 "n": 11,
@@ -11869,7 +11665,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 바위 형태 '우측 사선으로', 볼트 '4, 페이스'. 그림에서 푸른색 파선으로 오른쪽 위로 비스듬히 오름. 개척 유정현 (2003년 3월). 볼트 4개"
+"notes": "바위 형태 '우측 사선으로', 볼트 '4, 페이스'. 개척 유정현 (2003년 3월). 볼트 4개"
 },
 {
 "n": 12,
@@ -11912,7 +11708,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 볼트 5개 + 프렌드 1,2,3호. 굳세어라 금순아와 같은 ××에서 끝나는 것으로 판독. 개척 이주용 (2003년 3월). 볼트 5개"
+"notes": "페이스, 크랙. 볼트 5개 + 프렌드 1,2,3호. 개척 이주용 (2003년 3월)"
 },
 {
 "n": 13,
@@ -11947,7 +11743,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 볼트 4개 + 프렌드 2,3호. 개척 권기진 (2003년 3월). 볼트 4개"
+"notes": "페이스. 볼트 4개 + 프렌드 2,3호. 개척 권기진 (2003년 3월)"
 },
 {
 "n": 14,
@@ -12000,7 +11796,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 철원 근남면 (매월대 부근)",
 "lat": 38.15,
 "lng": 127.43,
-"notes": "표 '덕구바위 루트 개요': 모두 제1피치 루트, 루트 길이 8~10m, 2003년 3월 개척(개별 길이는 표에 없음). 그림 왼쪽 아래 '매월대암장 가는길', 오른쪽 아래 '하산 길(매월산장)'. 태백과의 만남 오른쪽에 큰 동굴. 위치는 매월대 암장(철원 복계산) 부근으로 추정."
+"notes": "태백과의 만남 오른쪽에 큰 동굴"
 },
 {
 "page": {
@@ -12045,7 +11841,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. "
+"notes": "제2암장"
 },
 {
 "n": 2,
@@ -12084,7 +11880,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. 선 위쪽 끝(턱 위 ××)까지 이어지는지 다소 불확실"
+"notes": "제2암장"
 },
 {
 "n": 3,
@@ -12123,7 +11919,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. "
+"notes": "제2암장"
 },
 {
 "n": 4,
@@ -12162,7 +11958,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. "
+"notes": "제2암장"
 },
 {
 "n": 5,
@@ -12239,7 +12035,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제2암장. 확보점이 ①·② 번호 동그라미로 표시됨. 2피치 위쪽(24.7 위)은 파선 없이 ×만 있음"
+"notes": "제2암장"
 },
 {
 "n": 6,
@@ -12312,7 +12108,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제2암장. 확보점 ①·② 표시"
+"notes": "제2암장"
 },
 {
 "n": 7,
@@ -12355,7 +12151,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 8,
@@ -12394,7 +12190,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 9,
@@ -12437,7 +12233,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 10,
@@ -12480,7 +12276,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 11,
@@ -12523,7 +12319,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 12,
@@ -12566,7 +12362,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 13,
@@ -12613,7 +12409,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 14,
@@ -12652,7 +12448,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 15,
@@ -12687,7 +12483,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 16,
@@ -12760,7 +12556,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제1암장. ①에서 위 왼쪽 기둥(5.10d)으로 이어지는 것으로 판독"
+"notes": "제1암장"
 },
 {
 "n": 17,
@@ -12841,7 +12637,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제1암장. ①에서 ②까지 위쪽 선이 두 갈래(왼쪽 x≈55, 오른쪽 x≈57)로 그려져 있음 — 5.10b 표기가 있는 오른쪽 선을 기록"
+"notes": "제1암장"
 },
 {
 "n": 18,
@@ -12880,7 +12676,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. 회색 띠(크랙/턱)를 따라 왼쪽 위로 비스듬히 오름"
+"notes": "제1암장"
 },
 {
 "n": 19,
@@ -12923,7 +12719,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 20,
@@ -12966,7 +12762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 21,
@@ -13005,7 +12801,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 22,
@@ -13060,7 +12856,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 23,
@@ -13107,7 +12903,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 24,
@@ -13154,7 +12950,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 25,
@@ -13201,7 +12997,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 26,
@@ -13244,7 +13040,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 },
 {
 "n": 27,
@@ -13279,7 +13075,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장. "
+"notes": "제1암장"
 }
 ],
 "img": "topos/bk1-022.webp",
@@ -13297,7 +13093,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "강원 춘천 의암댐",
 "lat": 37.84,
 "lng": 127.67,
-"notes": "페이지 안에서 그림이 옆으로 놓여 있어 rot=90으로 판독. 왼쪽 작은 바위가 제2암장(1~6), 오른쪽 큰 바위가 제1암장(7~27). 루트 표·개척자 정보 없음. 2피치 루트 확보점은 ①·② 번호 동그라미. 약도: 화천-춘천 도로변 의암댐식당 옆 주차(P), 의암암은 도로 바로 위(50m), 춘클리지 시작점 표시, 의암댐다리로 서울 방향 도로와 연결. 위치 좌표는 의암댐 기준 추정."
+"notes": "왼쪽 작은 바위가 제2암장(1~6), 오른쪽 큰 바위가 제1암장(7~27)"
 },
 {
 "page": {
@@ -13386,7 +13182,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "사진 위 붉은 파선, 1P(붉은 원)~5P(××) 표시. 피치별 난이도 없음 — 다음 쪽(224쪽) 표: 대명 5.10a, 루트 길이 200m, 5피치, 장비 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행. 3P 오른쪽에 '하산길' 화살표. 개척 서울시산악조난구조대/금강산 구급봉사대 (2005년 9월)"
+"notes": "다음 쪽 표: 대명 5.10a, 루트 길이 200m, 5피치, 장비 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행. 개척 서울시산악조난구조대/금강산 구급봉사대 (2005년 9월)"
 }
 ],
 "img": "topos/bk1-023.webp",
@@ -13404,7 +13200,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한 강원 고성 금강산 구룡폭포",
 "lat": 38.64,
 "lng": 128.1,
-"notes": "사진 개념도(구룡폭포와 오른쪽 암벽). 루트 1개(대명). 난이도·길이 등은 224쪽 '금강산 구룡대, 세존봉 루트 개요' 표 기준. 3P 부근 오른쪽 위로 '하산길' 표시. 접근은 225쪽 설명 참조(금강산 호텔 앞 버스 → 온정각-김정숙휴양소-검문소-동석동 입구(신계사) 주차장 하차, 구룡폭포까지 관광 등산로). 북한 지역이라 좌표는 대략."
+"notes": "루트 1개(대명)"
 },
 {
 "page": {
@@ -13493,7 +13289,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "사진 왼쪽 선, 끝 확보점 '5P′' 표기. 사진에 루트 이름 표기가 없어 평화의 길(5.11b)·통일의 길(5.11a) 중 어느 것인지 판별 불가. 표: 두 루트 모두 250m, 5피치, 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·페이스·오버행, 전국산악조난구조대/금강산 구급봉사대 (2007년 6월). 피치별 난이도 표기 없음.. 개척 전국산악조난구조대/금강산 구급봉사대 (2007년 6월)"
+"notes": "두 루트 모두 250m, 5피치, 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·페이스·오버행, 전국산악조난구조대/금강산 구급봉사대 (2007년 6월). 개척 전국산악조난구조대/금강산 구급봉사대 (2007년 6월)"
 },
 {
 "n": 2,
@@ -13576,7 +13372,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "사진 오른쪽 선, 끝 확보점 '5P' 표기. 사진에 루트 이름 표기가 없어 평화의 길(5.11b)·통일의 길(5.11a) 중 어느 것인지 판별 불가. 표: 두 루트 모두 250m, 5피치, 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·페이스·오버행, 전국산악조난구조대/금강산 구급봉사대 (2007년 6월). 피치별 난이도 표기 없음.. 개척 전국산악조난구조대/금강산 구급봉사대 (2007년 6월)"
+"notes": "두 루트 모두 250m, 5피치, 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·페이스·오버행, 전국산악조난구조대/금강산 구급봉사대 (2007년 6월). 개척 전국산악조난구조대/금강산 구급봉사대 (2007년 6월)"
 }
 ],
 "img": "topos/bk1-024.webp",
@@ -13594,7 +13390,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한 강원 고성 금강산",
 "lat": 38.65,
 "lng": 128.12,
-"notes": "사진 개념도, 루트 2개(1P·2P는 붉은 원, 3P~5P는 ××). 같은 쪽 표 '금강산 구룡대, 세존봉 루트 개요'의 구룡대 루트(이 사진에 없음): 아산 5.10b 180m 4피치; 독립문 5.10a 150m 5피치; 대명 5.10a 200m 5피치(23쪽 개념도) — 세 루트 모두 장비 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행, 서울시산악조난구조대/금강산 구급봉사대 2005년 9월 개척; 네파 5.10c 180m 5피치(25쪽 개념도), 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행, 2007년 11월. 세존봉 접근: 금강산 호텔 앞 버스 → 온정각-김정숙휴양소-검문소-동석동 입구(신계사) 주차장 하차 후 10분. 북한 지역이라 좌표는 대략."
+"notes": "독립문 5.10a 150m 5피치. 대명 5.10a 200m 5피치. 세 루트 모두 장비 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행, 서울시산악조난구조대/금강산 구급봉사대 2005년 9월 개척. 네파 5.10c 180m 5피치, 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행, 2007년 11월. 세존봉 접근: 금강산 호텔 앞 버스 → 온정각-김정숙휴양소-검문소-동석동 입구(신계사) 주차장 하차 후 10분"
 },
 {
 "page": {
@@ -13679,7 +13475,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "사진 위 붉은 파선, 1p~5p(××) 표시. 피치별 난이도 표기 없음 — 224쪽 표: 네파 5.10c, 루트 길이 180m, 5피치, 장비 퀵드로우 10개/캠 1조/로프 2동, 슬랩·크랙·오버행, 개척 2007년 11월(개척자 미기재). 개척 (2007년 11월)"
+"notes": "개척 (2007년 11월)"
 }
 ],
 "img": "topos/bk1-025.webp",
@@ -13697,7 +13493,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한 강원 고성 금강산 구룡폭포",
 "lat": 38.64,
 "lng": 128.1,
-"notes": "사진 개념도(왼쪽에 구룡폭포). 접근(본문 '금강산 구룡폭포 우벽 구룡대와 세존봉 찾아가는 길'): 금강산 호텔 앞에서 버스를 타고 온정각-김정숙휴양소-검문소-동석동 입구(신계사)-주차장에서 하차(호텔에서 20여분), 구룡폭포까지는 관광객용 정해진 코스라 등산로가 넓고 표지판이 잘 설치됨. 구룡폭포를 바라볼 때 우측 암벽이 구룡대 암장이며 4개 루트가 개척됨. 세존봉은 같은 주차장에서 10분. 북한 지역이라 좌표는 대략."
+"notes": "접근(본문 '금강산 구룡폭포 우벽 구룡대와 세존봉 찾아가는 길'): 금강산 호텔 앞에서 버스를 타고 온정각-김정숙휴양소-검문소-동석동 입구(신계사)-주차장에서 하차(호텔에서 20여분), 구룡폭포까지는 관광객용 정해진 코스라 등산로가 넓고 표지판이 잘 설치됨. 구룡폭포를 바라볼 때 우측 암벽이 구룡대 암장이며 4개 루트가 개척됨. 세존봉은 같은 주차장에서 10분"
 },
 {
 "page": {
@@ -13889,8 +13685,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.8
 ]
 ],
-"type": "sport",
-"notes": "P-1/리틀시지프스/각개전투 세 선이 엇갈려 있어 난이도(5.9/5.10b/5.10d) 대응은 라벨 위치로 추정"
+"type": "sport"
 },
 {
 "n": 6,
@@ -13928,8 +13723,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.8
 ]
 ],
-"type": "sport",
-"notes": "난이도 대응 추정(P-1 참고)"
+"type": "sport"
 },
 {
 "n": 7,
@@ -13967,8 +13761,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.2
 ]
 ],
-"type": "sport",
-"notes": "난이도 대응 추정(P-1 참고)"
+"type": "sport"
 },
 {
 "n": 8,
@@ -14914,8 +14707,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "아래쪽 화살표만 보이고 붉은 루트선은 확인 안 됨 — 석양을 등지고·소발바닥이 출발하는 바위턱으로 오르는 길로 보임. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 30,
@@ -14953,8 +14745,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.7
 ]
 ],
-"type": "sport",
-"notes": "바위턱 위 화살표에서 출발, 이름은 위쪽 지시선으로 연결"
+"type": "sport"
 },
 {
 "n": 31,
@@ -14992,8 +14783,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.9
 ]
 ],
-"type": "sport",
-"notes": "바위턱 위 화살표에서 출발, 이름은 위쪽 지시선으로 연결"
+"type": "sport"
 },
 {
 "n": 32,
@@ -15441,8 +15231,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.6
 ]
 ],
-"type": "sport",
-"notes": "상단 3개 루트(5.11b, 5.10a, 5.7)와 이름(무릉도원상단·이삼동기상단·호야상단) 대응은 불확실 — 위치로 추정"
+"type": "sport"
 },
 {
 "n": 44,
@@ -15472,8 +15261,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.0
 ]
 ],
-"type": "sport",
-"notes": "이름 대응 불확실(무릉도원상단 참고)"
+"type": "sport"
 },
 {
 "n": 45,
@@ -15499,8 +15287,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.0
 ]
 ],
-"type": "sport",
-"notes": "이름 대응 불확실(무릉도원상단 참고)"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-026.webp",
@@ -15518,7 +15305,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 포항 북구 죽장면",
 "lat": 36.13,
 "lng": 129.08,
-"notes": "그림이 페이지에 옆으로(90°) 인쇄됨 — rot 90 기준 좌표. 책 번호 없음, 왼쪽→오른쪽 번호(상단 3개 루트는 끝에 배치). 모두 볼트 싱글피치(종료점 ××). 루트 이름은 아래 화살표 지시선으로 연결. 길이·볼트 수·개척자 표기 없음. 쪽 표기 33쪽, 꼬리말 '경상 / 포항 죽장'."
+"notes": "모두 볼트 싱글피치(종료점 ××)"
 },
 {
 "page": {
@@ -15746,8 +15533,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.9
 ]
 ],
-"type": "multipitch",
-"notes": "A 변형: 1P 이후 'A' 표시 사선을 따라 2P, 3P(정상)까지. 2·3피치 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -15803,8 +15589,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.4
 ]
 ],
-"type": "multipitch",
-"notes": "1P 이후 'B' 표시 쪽으로 올라 왼쪽 상단 확보점(××)까지. 5.11c 표기가 이 선 옆에 있음(배정 다소 불확실)"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -15928,7 +15713,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "하봉 선과 X자로 교차. 1피치 끝 표시 없이 선이 2P 지점으로 이어지고 3P(정상)까지 연결됨 — 피치 구분 불확실"
+"notes": "하봉 선과 X자로 교차"
 },
 {
 "n": 8,
@@ -16001,7 +15786,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "턱 위 확보점(××, 39.6/48.9) 바로 위에 1P 표시. 촛대봉 선과 X자 교차. 5.11d 표기 배정 다소 불확실"
+"notes": "촛대봉 선과 X자 교차"
 },
 {
 "n": 9,
@@ -16304,7 +16089,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "이 선 옆에 5.11b 표기가 두 번(그중 하나는 '×5.11b') 있음 — 하나는 써래봉일 가능성"
+"notes": "하나는 써래봉일 가능성"
 },
 {
 "n": 14,
@@ -16485,8 +16270,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.3
 ]
 ],
-"type": "sport",
-"notes": "끝 확보점 표시 없음. 5.10d 표기는 삼신봉 아래 크랙 옆에 있어 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 17,
@@ -16532,8 +16316,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.4
 ]
 ],
-"type": "sport",
-"notes": "끝 확보점 표시 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-027.webp",
@@ -16551,7 +16334,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 산청",
 "lat": 35.4,
 "lng": 127.9,
-"notes": "그림이 페이지에서 90° 돌아가 있어 rot 90 사용(제목은 세로). 난이도 표기를 선에 배정한 것은 표기 위치로 판단(일부 불확실, 루트 notes 참조). 정상 3P 지점으로 여러 선이 모임. 'A','B'는 태봉산 1P 이후 두 갈래로 해석. 오른쪽 아래에 '내려가는 길' 화살표(왼쪽 아래 방향), 오른쪽에 '주변 숲지대' 표기. 위치 좌표는 산청군 대략값."
+"notes": ""
 },
 {
 "page": {
@@ -16600,7 +16383,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 17m, 5.9, 볼트 7, 페이스. 그림 표기 ?(표와 다름). 그림에 난이도 표기 없음.. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "17m, 5.9, 볼트 7, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 2,
@@ -16639,7 +16422,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 18m, 5.9, 볼트 7, 페이스. 그림 표기 5.8(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "18m, 5.9, 볼트 7, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 3,
@@ -16682,7 +16465,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 18m, 5.9, 볼트 8, 페이스. 그림 표기 5.7(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "18m, 5.9, 볼트 8, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 4,
@@ -16733,7 +16516,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 16m, 5.10a, 볼트 9, 페이스. 그림 표기 5.9(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "16m, 5.10a, 볼트 9, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 5,
@@ -16780,7 +16563,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 17m, 5.10c, 볼트 8, 페이스. 그림 표기 5.9(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "17m, 5.10c, 볼트 8, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 6,
@@ -16823,7 +16606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 18m, 5.10b, 볼트 9, 페이스. 그림 표기 5.9(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "18m, 5.10b, 볼트 9, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 7,
@@ -16866,7 +16649,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 18m, 5.10c, 볼트 7, 페이스, 오버행. 그림 표기 5.10a(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "18m, 5.10c, 볼트 7, 페이스, 오버행. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 8,
@@ -16909,7 +16692,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 16m, 5.11b, 볼트 9, 페이스, 오버행. 그림 표기 5.10c(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "16m, 5.11b, 볼트 9, 페이스, 오버행. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 9,
@@ -16952,7 +16735,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 17m, 5.10d, 볼트 8, 페이스. 그림 표기 5.10b(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "17m, 5.10d, 볼트 8, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 10,
@@ -16995,7 +16778,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 16m, 5.10d, 볼트 7, 페이스. 그림 표기 5.10c(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "16m, 5.10d, 볼트 7, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 11,
@@ -17042,7 +16825,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 16m, 5.11a, 볼트 7, 페이스. 그림 표기 5.11b(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "16m, 5.11a, 볼트 7, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 12,
@@ -17085,7 +16868,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 16m, 5.10c, 볼트 7, 페이스. 그림 표기 5.10d(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "16m, 5.10c, 볼트 7, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 13,
@@ -17128,7 +16911,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 5m, 5.7, 볼트 5, 페이스. 그림 표기 5.10d(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "5m, 5.7, 볼트 5, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 14,
@@ -17171,7 +16954,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 5m, 5.8, 볼트 5, 페이스. 그림 표기 5.11a(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "5m, 5.8, 볼트 5, 페이스. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 },
 {
 "n": 15,
@@ -17210,7 +16993,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 5m, ?, 볼트 5, 오버행. 그림 표기 5.10c(표와 다름).. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
+"notes": "5m, ?, 볼트 5, 오버행. 개척 부산개인택시연합회 윤재환, 우한길, 오성규"
 }
 ],
 "img": "topos/bk1-028.webp",
@@ -17228,7 +17011,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "부산 서구 송도 암남공원",
 "lat": 35.07,
 "lng": 129.02,
-"notes": "표 제목 '거북암 루트 개요'. 그림의 루트 이름 표기(왼쪽 짧은 3개=푸른신호등·돛단배·오르시소)와 표의 난이도·길이가 서로 맞지 않음: 그림 4~15번 선의 난이도(5.9,5.9,5.9,5.10a,5.10c,5.10b,5.10c,5.11b,5.10d,5.10d,5.11a,5.10c)가 표 1~12번 난이도와 순서대로 일치하고, 그림 왼쪽 짧은 선(5.8, 5.7)은 표 13~15번(5m, 5.7/5.8/?)과 비슷함 → 표 또는 그림의 이름이 3칸 어긋났을 가능성. 그래서 p 에는 그림 난이도만 넣고 길이·볼트는 null, 표 값은 각 루트 notes 에 그대로 기록. 1번(푸른 신호등) 선에는 난이도 표기가 없어 표 값(5.9) 사용. 2번 이름은 표 '돛단배', 그림 '돗단배'. 접근: 오른쪽 '진입로', '구름다리 방향' 표시. 왼쪽: '물이 빠질 때에는 상어암 쪽으로 접근 가능'. 아래 '공터'."
+"notes": "접근: 오른쪽 '진입로', '구름다리 방향' 표시. 왼쪽: '물이 빠질 때에는 상어암 쪽으로 접근 가능'. 아래 '공터'"
 },
 {
 "page": {
@@ -17626,7 +17409,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 그림 표기는 '수산센타'. 개척 김철규, 우한길, 이춘우. 볼트 8개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 8개"
 },
 {
 "n": 9,
@@ -17766,7 +17549,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "부산 서구 송도 암남공원",
 "lat": 35.07,
 "lng": 129.02,
-"notes": "표 제목 '상어암 루트 개요'(바위 형태 전 루트 '페이스, 오버행', 개척자 김철규·우한길·이춘우). 표와 그림 난이도 일치. 10·11번(해변의 여인, 조스)은 오른쪽 아래 작은 바위의 짧은 루트. 접근: 오른쪽 '진입로'와 '구름다리' 방향, 왼쪽 '고래암' 방향 화살표, 아래 '바위 테라스'."
+"notes": ""
 },
 {
 "page": {
@@ -17873,7 +17656,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스. 표에는 2피치 5.11b(길이 없음)가 있으나 그림에는 1P까지만 그려짐. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개"
+"notes": "페이스. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개"
 },
 {
 "n": 3,
@@ -17911,7 +17694,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스. 표에는 2피치 5.11c(길이 없음)가 있으나 그림에는 1P까지만 그려짐. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개"
+"notes": "페이스. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개"
 },
 {
 "n": 4,
@@ -18012,7 +17795,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. 표에는 2피치 5.10a(길이 없음)가 있으나 그림에는 1P까지만 그려짐. 그림에 난이도 표기 없음(표 값). bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
+"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
 },
 {
 "n": 6,
@@ -18075,7 +17858,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. 그림에는 1피치 5.11b만 표기. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
+"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
 }
 ],
 "img": "topos/bk1-030.webp",
@@ -18093,7 +17876,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "부산 서구 송도 암남공원",
 "lat": 35.07,
 "lng": 129.02,
-"notes": "표 제목 '고래암 루트 개요'(등반길이·난이도·확보물·바위형태). 2·3·5번은 표에 2피치 난이도가 있지만 그림은 1P에서 끝남 → p 는 그림대로 1피치, 2피치 정보는 notes. 그림 난이도 표기: 벽우 2피치 5.11c, 연인의 길 5.11c, 버티칼 월드 5.11c, 힐러리 스텝 5.11b(표와 일치). 접근: 오른쪽 '상어암' 방향, 왼쪽 '우회로', 아래 '바위 테라스'."
+"notes": "접근: 오른쪽 '상어암' 방향, 왼쪽 '우회로', 아래 '바위 테라스'"
 },
 {
 "page": {
@@ -18145,8 +17928,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -18196,8 +17978,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -18236,7 +18017,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바닥이 아닌 턱(화살표 위치)에서 출발. 개척 ?"
+"notes": "바닥이 아닌 턱에서 출발"
 },
 {
 "n": 4,
@@ -18278,8 +18059,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -18333,8 +18113,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport",
-"notes": "5.10a 표기 두 개(억지·엉거주춤)의 배정은 위치로 판단. 개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -18388,8 +18167,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport",
-"notes": "y 49~56% 구간 선이 바위 선과 겹쳐 불분명. 개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -18456,7 +18234,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중간에 왼쪽으로 트래버스. 개척 ?"
+"notes": "중간에 왼쪽으로 트래버스"
 },
 {
 "n": 8,
@@ -18514,8 +18292,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -18573,8 +18350,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport",
-"notes": "사선으로 왼쪽 위 xx(억지 등과 공용)로 감. 개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -18630,8 +18406,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.1
 ]
 ],
-"type": "sport",
-"notes": "선이 중간 xx(기존C 종료점)를 지나 위 xx까지 이어짐. 2피치 난이도 표기 없음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -18677,8 +18452,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -18720,8 +18494,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -18755,8 +18528,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.5
 ]
 ],
-"type": "sport",
-"notes": "종료점 xx 표시 없음(오버행 아래에서 끝남). 개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -18802,8 +18574,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -18857,8 +18628,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 16,
@@ -18904,8 +18674,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -18947,8 +18716,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -18994,8 +18762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-032.webp",
@@ -19013,7 +18780,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "부산 금정산",
 "lat": 35.27,
 "lng": 129.05,
-"notes": "그림이 페이지에서 90° 돌아가 있어 rot 90(바위가 바로 선 방향) 기준 좌표. 책 쪽번호 64. 오른쪽 끝에 '부채바위 남벽' 방향 화살표. 왼쪽 중앙 xx(약 42,39)에서 위 xx(약 48,29)로 이어지는 2피치 선이 있으나 어느 루트의 연장인지 불명. 루트 종류(스포츠)·개척자·길이 정보 없음. 각 루트 이름은 바닥 화살표, 난이도는 선 옆 표기로 대응시킴."
+"notes": ""
 },
 {
 "page": {
@@ -19050,7 +18817,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 3번 구간. 그림에 '제3피치로 이어짐' 표기 — 이 선은 한 피치 구간만 그려짐. 개척 ?"
+"notes": "자일록 3번 구간"
 },
 {
 "n": 2,
@@ -19081,7 +18848,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 3번 구간. 그림에 '제3피치로 이어짐' 표기 — 이 선은 한 피치 구간만 그려짐. 개척 ?"
+"notes": "자일록 3번 구간"
 },
 {
 "n": 3,
@@ -19108,7 +18875,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 3번 구간. 그림에 '제3피치로 이어짐' 표기 — 이 선은 한 피치 구간만 그려짐. 개척 ?"
+"notes": "자일록 3번 구간"
 },
 {
 "n": 4,
@@ -19135,7 +18902,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 4번 구간. 그림에 '제2피치로 이어짐' 표기 — 이 선은 한 피치 구간만 그려짐. 개척 ?"
+"notes": "자일록 4번 구간"
 },
 {
 "n": 5,
@@ -19162,7 +18929,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 4번 구간. 그림에 '제2피치로 이어짐' 표기 — 이 선은 한 피치 구간만 그려짐. 개척 ?"
+"notes": "자일록 4번 구간"
 },
 {
 "n": 6,
@@ -19189,7 +18956,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 4번 구간. 그림에 '제2피치로 이어짐' 표기 — 이 선은 한 피치 구간만 그려짐. 이름상 인공(aid) 루트. 개척 ?"
+"notes": "자일록 4번 구간. 이름상 인공(aid) 루트"
 },
 {
 "n": 7,
@@ -19215,8 +18982,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "multipitch",
-"notes": "네 루트가 한 점으로 모여 빨간 화살표로 위로 이어짐(이어지는 선은 그림에 없음). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -19242,8 +19008,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "multipitch",
-"notes": "네 루트가 한 점으로 모여 빨간 화살표로 위로 이어짐(이어지는 선은 그림에 없음). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -19269,8 +19034,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "multipitch",
-"notes": "네 루트가 한 점으로 모여 빨간 화살표로 위로 이어짐(이어지는 선은 그림에 없음). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -19300,8 +19064,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "multipitch",
-"notes": "네 루트가 한 점으로 모여 빨간 화살표로 위로 이어짐(이어지는 선은 그림에 없음). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -19324,7 +19087,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 선이 바위 윤곽선과 겹쳐 시작점 불분명. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 12,
@@ -19351,7 +19114,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 13,
@@ -19378,7 +19141,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 14,
@@ -19405,7 +19168,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 15,
@@ -19432,7 +19195,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 16,
@@ -19459,7 +19222,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 17,
@@ -19482,7 +19245,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx. 화살표·선은 있으나 이름 표기 없음. 개척 ?"
+"notes": "자일록 1~2번 구간, 종료점 xx"
 },
 {
 "n": 18,
@@ -19560,8 +19323,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.7
 ]
 ],
-"type": "multipitch",
-"notes": "'리지 출발지점'(오른쪽 아래)에서 능선을 따라 왼쪽 위로, 뜀바위를 지나 왼쪽 끝 화살표로 빠짐. 피치 구분 표시 없음. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-033.webp",
@@ -19579,7 +19341,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "부산 금정산",
 "lat": 35.27,
 "lng": 129.05,
-"notes": "그림이 90° 돌아가 있어 rot 90(바위가 바로 선 방향) 기준 좌표. 책 쪽번호 67. 난이도·길이·개척자 표기 없음(모두 '?'). 바위 구역 표기: 자일록 1~2번(오른쪽 아래 xx 7개), 중앙벽, 자일록 3번(슬랩 3개, 제3피치로 이어짐), 자일록 4번(크랙 3개, 제2피치로 이어짐), 십자크랙, 뜀바위. 슬랩·크랙·소금 등 루트는 무명암리지의 중간 피치 변형으로 보이나 책에 명시 없음. 자일록 1~2번 구역 화살표 7개 중 가장 오른쪽 하나는 이름 없음."
+"notes": "슬랩·크랙·소금 등 루트는 무명암리지의 중간 피치 변형으로 보이나 책에 명시 없음"
 },
 {
 "page": {
@@ -19620,7 +19382,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 4개"
+"notes": "상단벽. 볼트 4개"
 },
 {
 "n": 2,
@@ -19663,7 +19425,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 출발 후 오른쪽 턱을 따라 트래버스한 뒤 5.10a 선으로 오름. 개척 ?. 볼트 4개"
+"notes": "상단벽. 출발 후 오른쪽 턱을 따라 트래버스한 뒤 5.10a 선으로 오름. 볼트 4개"
 },
 {
 "n": 3,
@@ -19702,7 +19464,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 5개"
+"notes": "상단벽. 볼트 5개"
 },
 {
 "n": 4,
@@ -19749,7 +19511,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 8개"
+"notes": "상단벽. 볼트 8개"
 },
 {
 "n": 5,
@@ -19800,7 +19562,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 크랙 옆 선. 아래쪽(y 37~44%)에서 선이 크랙 선과 겹쳐 경로 불분명. 볼트 표시 거의 없음(위쪽 1개). 개척 ?"
+"notes": "상단벽"
 },
 {
 "n": 6,
@@ -19851,7 +19613,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 5개"
+"notes": "상단벽. 볼트 5개"
 },
 {
 "n": 7,
@@ -19890,7 +19652,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 4개"
+"notes": "상단벽. 볼트 4개"
 },
 {
 "n": 8,
@@ -19937,7 +19699,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "상단벽. 난이도 표기 없음. 볼트(×) 표시 없이 크랙을 따라감. 개척 ?"
+"notes": "상단벽"
 },
 {
 "n": 9,
@@ -19980,7 +19742,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 6개"
+"notes": "상단벽. 볼트 6개"
 },
 {
 "n": 10,
@@ -20019,7 +19781,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 축제5와 종료점 공유. 개척 ?. 볼트 3개"
+"notes": "상단벽. 축제5와 종료점 공유. 볼트 3개"
 },
 {
 "n": 11,
@@ -20050,7 +19812,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. . 개척 ?. 볼트 3개"
+"notes": "상단벽. 볼트 3개"
 },
 {
 "n": 12,
@@ -20089,7 +19851,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 13,
@@ -20124,7 +19886,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 4개"
+"notes": "하단벽. 볼트 4개"
 },
 {
 "n": 14,
@@ -20159,7 +19921,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 4개"
+"notes": "하단벽. 볼트 4개"
 },
 {
 "n": 15,
@@ -20198,7 +19960,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 16,
@@ -20237,7 +19999,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 17,
@@ -20276,7 +20038,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 18,
@@ -20315,7 +20077,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 19,
@@ -20358,7 +20120,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 두드레기와 종료점 공유. 개척 ?. 볼트 5개"
+"notes": "하단벽. 두드레기와 종료점 공유. 볼트 5개"
 },
 {
 "n": 20,
@@ -20397,7 +20159,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 21,
@@ -20436,7 +20198,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 },
 {
 "n": 22,
@@ -20479,7 +20241,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 난이도 표기 없음. 신루트와 종료점 공유. 개척 ?. 볼트 5개"
+"notes": "하단벽. 신루트와 종료점 공유. 볼트 5개"
 },
 {
 "n": 23,
@@ -20522,7 +20284,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. . 개척 ?. 볼트 5개"
+"notes": "하단벽. 볼트 5개"
 }
 ],
 "img": "topos/bk1-034.webp",
@@ -20540,7 +20302,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "부산 금정산",
 "lat": 35.27,
 "lng": 129.05,
-"notes": "한 쪽에 개념도 2개(위: 상단벽 n1~11, 아래: 하단벽 n12~23). 책 쪽번호 75. 상단벽 오른쪽 '내려가는 길 →', 상단벽 아래 '↓ 하단벽', 하단벽 오른쪽 '상단벽' 방향 표시. 모두 싱글피치, 종료점 xx. bolts 는 그림의 × 개수(종료점 제외). 상단벽 기존D, 하단벽 숲속의 빈터는 난이도 표기 없음. 길이·개척자 정보 없음."
+"notes": "모두 싱글피치, 종료점 xx"
 },
 {
 "page": {
@@ -20646,8 +20408,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.7
 ]
 ],
-"type": "sport",
-"notes": "그림에서 박쥐 선(아래)이 큰 플레이크 왼쪽 가장자리에서 끊기고, 플레이크 안의 5.9 선이 바로 이어지는 것으로 판단함(연결 불확실)."
+"type": "sport"
 },
 {
 "n": 3,
@@ -20697,8 +20458,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.0
 ]
 ],
-"type": "sport",
-"notes": "출발 후 오른쪽으로 좁은 플레이크 아래로 가서 플레이크를 따라 오른 뒤(점선 없음), 플레이크 위 '부엉이' 화살표에서 다시 점선. 5.10c 표기는 위쪽 구간 옆."
+"type": "sport"
 },
 {
 "n": 4,
@@ -20720,8 +20480,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 69.7
 ]
 ],
-"type": "sport",
-"notes": "점선은 좁은 플레이크 아래(오른쪽)까지만 보임. 이후 경로·난이도 표기 없음."
+"type": "sport"
 },
 {
 "n": 5,
@@ -20775,8 +20534,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.5
 ]
 ],
-"type": "sport",
-"notes": "긴 사선 플레이크 오른쪽을 따라 오름."
+"type": "sport"
 },
 {
 "n": 6,
@@ -20911,7 +20669,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "플레이크(크랙)를 따라 1P(××, 나무 옆)까지 5.10c. 1P 위로 이어지는 선(2피치)은 난이도 표기 없음 — 이 루트의 2피치로 판단(불확실)."
+"notes": "플레이크(크랙)를 따라 1P(××, 나무 옆)까지 5.10c"
 },
 {
 "n": 8,
@@ -20980,7 +20738,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "오른쪽으로 긴 트래버스 후 1P(××). 이어서 오른쪽 위로 가다 위로 꺾어 2P에서 끝. 5.12c 표기는 2피치 구간 옆. 1피치 난이도 표기 없음. 2피치 중간 확보 근처에서 왼쪽 위로 짧은 점선 가지가 있음(의미 불명)."
+"notes": "오른쪽으로 긴 트래버스 후 1P(××)"
 },
 {
 "n": 9,
@@ -21014,8 +20772,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 65.5
 ]
 ],
-"type": "sport",
-"notes": "아래 이름표가 '크랙 / 고룡B / 다이렉트' 화살표 3개로 판단('고룡B 다이렉트' 한 이름일 가능성도 있음). 선은 '고룡A' 표기 지점(쐐기 바위 옆)에서 고룡A 선으로 이어짐."
+"type": "sport"
 },
 {
 "n": 10,
@@ -21061,8 +20818,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.8
 ]
 ],
-"type": "sport",
-"notes": "'고룡A' 표기가 쐐기 바위 옆(출발 지점으로 보임)과 끝 ××에 있음. 오른쪽 위로 사선 트래버스, 5.11b."
+"type": "sport"
 },
 {
 "n": 11,
@@ -21176,7 +20932,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 포항 내연산",
 "lat": 36.25,
 "lng": 129.27,
-"notes": "그림이 페이지에 옆으로 놓여 rot 90 으로 판독(제목·쪽번호는 세로). 바위 아래(오른쪽)는 계곡, 오른쪽 끝에 철다리와 연산폭포, 향로봉 방향 표시, 계곡 건너 연산암. 하강: 바위 꼭대기 중앙(하강 화살표) 및 오른쪽 철다리 옆 '하강', 아우 루트 오른쪽 위에 아래 방향 화살표. 바위 위 확보점 ×× 여러 개. 1피치 표기 1P/2P는 크랙·고룡B 선에만 있음. 루트 이름·출발 화살표 대응은 아래 이름표 위치 기준."
+"notes": ""
 },
 {
 "page": {
@@ -21212,8 +20968,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.5
 ]
 ],
-"type": "sport",
-"notes": "도약대 정면 / 1~3번 난이도(5.9/5.10b/5.8)는 라벨 순서로 대응(약간 불확실)"
+"type": "sport"
 },
 {
 "n": 2,
@@ -21243,8 +20998,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.6
 ]
 ],
-"type": "sport",
-"notes": "도약대 정면 / 1~3번 난이도 대응 약간 불확실"
+"type": "sport"
 },
 {
 "n": 3,
@@ -21278,8 +21032,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.1
 ]
 ],
-"type": "sport",
-"notes": "도약대 정면 / 1~3번 난이도 대응 약간 불확실"
+"type": "sport"
 },
 {
 "n": 4,
@@ -21287,8 +21040,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "도약대 정면 / 그림에서 선·번호를 찾지 못함"
+"type": "sport"
 },
 {
 "n": 104,
@@ -21326,8 +21078,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.4
 ]
 ],
-"type": "sport",
-"notes": "도약대 정면 / 오른쪽으로 가는 트래버스 점선을 이름(횡단도로)으로 판단해 4번에 배정, 5.12a 라벨이 출발부 옆(불확실). 트래버스 끝(9번 선과 만나는 곳) 위로 왼쪽 위로 가는 점선이 있음"
+"type": "sport"
 },
 {
 "n": 5,
@@ -21587,8 +21338,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.2
 ]
 ],
-"type": "sport",
-"notes": "도약대 정면 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 12,
@@ -21618,8 +21368,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.5
 ]
 ],
-"type": "sport",
-"notes": "도약대 측면 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 13,
@@ -21653,8 +21402,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.5
 ]
 ],
-"type": "sport",
-"notes": "도약대 측면 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 14,
@@ -21684,8 +21432,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.5
 ]
 ],
-"type": "sport",
-"notes": "도약대 측면 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 15,
@@ -21719,8 +21466,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.0
 ]
 ],
-"type": "sport",
-"notes": "용바위1 좌측 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 16,
@@ -21750,8 +21496,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.4
 ]
 ],
-"type": "sport",
-"notes": "용바위1 좌측 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 17,
@@ -21790,7 +21535,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "용바위1 우측 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록). 17·18 출발점 같음"
+"notes": "17·18 출발점 같음"
 },
 {
 "n": 18,
@@ -21824,8 +21569,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.8
 ]
 ],
-"type": "sport",
-"notes": "용바위1 우측 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 19,
@@ -21859,8 +21603,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.5
 ]
 ],
-"type": "sport",
-"notes": "용바위1 우측 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 20,
@@ -21894,8 +21637,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.8
 ]
 ],
-"type": "sport",
-"notes": "용바위2 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 21,
@@ -21929,8 +21671,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.5
 ]
 ],
-"type": "sport",
-"notes": "용바위2 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 22,
@@ -21964,8 +21705,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.4
 ]
 ],
-"type": "sport",
-"notes": "용바위2 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 23,
@@ -21995,8 +21735,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.4
 ]
 ],
-"type": "sport",
-"notes": "용바위2 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 24,
@@ -22030,8 +21769,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.8
 ]
 ],
-"type": "sport",
-"notes": "용바위2 / 책에는 '2.' 로 인쇄(5. 의 오식으로 보고 5.로 기록)."
+"type": "sport"
 },
 {
 "n": 25,
@@ -22295,8 +22033,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.6
 ]
 ],
-"type": "sport",
-"notes": "고바위1 / 31·32 선이 가까워 5.10a/5.11a 라벨 대응 불확실"
+"type": "sport"
 },
 {
 "n": 32,
@@ -22322,8 +22059,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.2
 ]
 ],
-"type": "sport",
-"notes": "고바위1 / 31·32 라벨 대응 불확실, 위쪽은 31번 선과 합쳐지는 듯"
+"type": "sport"
 },
 {
 "n": 33,
@@ -23023,7 +22759,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "대구 동구 연경동",
 "lat": 35.93,
 "lng": 128.63,
-"notes": "그림이 옆으로 놓여 rot 90 으로 판독. 바위 5곳(도약대 정면·측면, 용바위1 좌/우측, 용바위2, 고바위1 및 오른쪽 벽)이 하천 옆으로 늘어섬, 바위 아래(그림 아래쪽)에 하천과 길. 용바위1~2 쪽으로 하천에서 올라가는 점선(접근로)이 있음. 루트 이름은 번호 목록(표)에서, 난이도는 그림 라벨에서. 1~24번 일부 난이도가 '2.10b'처럼 인쇄됨(5.의 오식으로 판단해 5.로 기록). 모두 싱글피치 스포츠로 기록, 길이·볼트 수 정보 없음. 5번과 37번 이름이 모두 '때빵'으로 인쇄됨. 3-1번은 그림에서 못 찾음."
+"notes": ""
 },
 {
 "page": {
@@ -23082,7 +22818,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "총 길이 41m. 페이스, 크랙. 표 난이도 5.8은 루트 전체 등급(그림에서는 1피치 옆에 표기).. 개척 에이스산악회(1970)"
+"notes": "총 길이 41m. 페이스, 크랙. 표 난이도 5.8은 루트 전체 등급. 개척 에이스산악회(1970)"
 },
 {
 "n": 2,
@@ -23147,7 +22883,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "총 길이 42m. 페이스, 크랙. 표 난이도는 루트 전체 등급.. 개척 에로스산악회(1987)"
+"notes": "총 길이 42m. 페이스, 크랙. 표 난이도는 루트 전체 등급. 개척 에로스산악회(1987)"
 },
 {
 "n": 3,
@@ -23193,7 +22929,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 그림상 영대 1P 확보점에서 끝나는 1피치로 보임(이후 영대 2피치로 이어 오를 수 있는 듯).. 개척 에로스산악회(1987)"
+"notes": "페이스, 크랙. 개척 에로스산악회(1987)"
 },
 {
 "n": 4,
@@ -23266,7 +23002,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "총 길이 51m. 크랙 위주. 1피치 하단에 P(피톤) 표시. 표 난이도는 루트 전체 등급.. 개척 영대산악부(1969)"
+"notes": "총 길이 51m. 크랙 위주. 표 난이도는 루트 전체 등급. 개척 영대산악부(1969)"
 },
 {
 "n": 5,
@@ -23335,7 +23071,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "총 길이 46m. 슬랩, 크랙 위주. 2피치 중간에 'Ao'(A0) 표시. 표 난이도는 루트 전체 등급.. 개척 경북학생연맹(1970)"
+"notes": "총 길이 46m. 슬랩, 크랙 위주. 표 난이도는 루트 전체 등급. 개척 경북학생연맹(1970)"
 },
 {
 "n": 6,
@@ -23394,7 +23130,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "총 길이 49m, 난이도 표에 '?'. 슬랩, 크랙 위주. 그림에 1P, 중간 '2P' 확보점, 꼭대기 화살표에도 '2P' 표기가 있어 피치 구분 불확실(2피치일 수 있음). 2피치 구간에 '확보물 노후' 표시, '<'(피톤) 표시.. 개척 파이오니아(1979)"
+"notes": "슬랩, 크랙 위주. 개척 파이오니아(1979)"
 },
 {
 "n": 7,
@@ -23437,7 +23173,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "길이·개척 정보 없음, 난이도 '?'. 페이스, 크랙. 하단에 '<'(피톤) 여러 개, 오른쪽에 '동판' 표시.. 개척 ?"
+"notes": "페이스, 크랙"
 },
 {
 "n": 8,
@@ -23487,7 +23223,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "난이도 '?'. 재회와 같은 확보점(××)에서 끝나는 것으로 보임. 표 길이 54m이나 그림상 1피치로 그려짐.. 개척 아산산악회(1981)"
+"notes": "개척 아산산악회(1981)"
 },
 {
 "n": 9,
@@ -23528,8 +23264,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 '?'. 아산과 같은 확보점에서 끝나는 것으로 보임. 표 길이 54m이나 그림상 1피치로 그려짐.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -23556,7 +23291,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "이름·난이도 미상(표·그림 모두 '?'). 볼트 표시만 있고 위쪽 끝은 불분명.. 개척 ?"
+"notes": "이름·난이도 미상"
 },
 {
 "n": 11,
@@ -23631,7 +23366,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "총 길이 106m. 크랙, 슬랩, 오버행. 표 난이도는 루트 전체 등급. 2P 이후 오른쪽 위 능선을 따라 왼쪽으로 정상까지.. 개척 팔공산악회(1977)"
+"notes": "총 길이 106m. 크랙, 슬랩, 오버행. 표 난이도는 루트 전체 등급. 개척 팔공산악회(1977)"
 }
 ],
 "img": "topos/bk1-041.webp",
@@ -23649,7 +23384,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "대구 팔공산",
 "lat": 35.99,
 "lng": 128.7,
-"notes": "책 129쪽. 위쪽에 '병풍바위 루트 개요' 표(번호/이름/길이/난이도/바위형태/개척년도/개척산악회). 그림: 왼쪽 위 화살표 '걸어내려갈 수 있음', 오른쪽 위 '정상에서 나무를 이용하여 하강할 수 있음', 아래 '내려가는 길' 표시. ×=볼트, ××=확보점, <=피톤으로 보임. 무지개·영대는 같은 1P 확보점, 꽃·붉은 솔개는 같은 2P 지점, 아산·재회는 같은 확보점 공유로 보임. 피치별 난이도·길이는 책에 없음(표의 길이는 루트 총 길이)."
+"notes": "번호/이름/길이/난이도/바위형태/개척년도/개척산악회. 피치별 난이도·길이는 책에 없음(표의 길이는 루트 총 길이)"
 },
 {
 "page": {
@@ -23693,7 +23428,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "슬랩, 크랙.. 개척 에로스산악회(1982)"
+"notes": "슬랩, 크랙. 개척 에로스산악회(1982)"
 },
 {
 "n": 2,
@@ -23739,7 +23474,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 그림 중간에 'Ao' 표시.. 개척 에로스산악회(1987)"
+"notes": "슬랩. 개척 에로스산악회(1987)"
 },
 {
 "n": 3,
@@ -23769,7 +23504,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "슬랩, 크랙. 크랙을 따라 오르며 위쪽 끝은 그림상 불분명.. 개척 파라마운트산악회(1981)"
+"notes": "슬랩, 크랙. 개척 파라마운트산악회(1981)"
 },
 {
 "n": 4,
@@ -23823,7 +23558,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 위쪽에서 스카이 댄싱과 만나 꼭대기 화살표로.. 개척 에이스산악회(1981)"
+"notes": "슬랩, 크랙. 개척 에이스산악회(1981)"
 },
 {
 "n": 5,
@@ -23865,7 +23600,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 표 길이 12m이나 그림의 선은 바닥에서 에이스1 합류점까지 길게 그려져 있음.. 개척 수리뫼산악회(1989)"
+"notes": "슬랩, 크랙. 개척 수리뫼산악회(1989)"
 },
 {
 "n": 6,
@@ -23927,7 +23662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 오버행. '<'(피톤) 표시 있음.. 개척 수리뫼산악회(1988)"
+"notes": "크랙, 오버행. 개척 수리뫼산악회(1988)"
 },
 {
 "n": 7,
@@ -23969,7 +23704,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행.. 개척 설암등고회(1973)"
+"notes": "페이스, 오버행. 개척 설암등고회(1973)"
 },
 {
 "n": 8,
@@ -24027,7 +23762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙.. 개척 수리뫼산악회(1989)"
+"notes": "슬랩, 크랙. 개척 수리뫼산악회(1989)"
 },
 {
 "n": 9,
@@ -24073,7 +23808,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "슬랩, 크랙.. 개척 에이스산악회(1981)"
+"notes": "슬랩, 크랙. 개척 에이스산악회(1981)"
 },
 {
 "n": 10,
@@ -24131,7 +23866,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 오버행. 하단 크랙에 '<'(피톤) 표시. 에이스4와 같은 확보점(××)에서 끝남.. 개척 에이스산악회(1981)"
+"notes": "슬랩, 오버행. 개척 에이스산악회(1981)"
 },
 {
 "n": 11,
@@ -24177,7 +23912,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 오버행. 에이스3과 같은 확보점에서 끝나는 것으로 보임. 오른쪽 끝(x≈84~85)의 'Ao' 표시가 붙은 짧은 점선은 어느 루트인지 불분명(에이스4의 A0 구간일 수 있음).. 개척 에이스산악회(1981)"
+"notes": "슬랩, 오버행. 개척 에이스산악회(1981)"
 }
 ],
 "img": "topos/bk1-042.webp",
@@ -24195,7 +23930,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "대구 팔공산 수태골",
 "lat": 35.99,
 "lng": 128.68,
-"notes": "책 133쪽. 위쪽에 '바윗골 남벽 루트 개요' 표. 그림 왼쪽 위 화살표 '걸어내려갈 수 있음'. 아래 일반등산로: 왼쪽 '동봉방향', 오른쪽 '수태골주차장'. 오른쪽 끝에 'Ao' 표시의 짧은 점선(아래 출발점 없음)이 있으나 표에 해당 루트가 없음. 길이는 표의 루트 총 길이."
+"notes": "아래 일반등산로: 왼쪽 '동봉방향', 오른쪽 '수태골주차장'. 길이는 표의 루트 총 길이"
 },
 {
 "page": {
@@ -24236,7 +23971,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "길이 표에 없음. 위쪽 끝(확보점) 그림상 불분명.. 개척 원종국"
+"notes": "길이 표에 없음. 개척 원종국"
 },
 {
 "n": 2,
@@ -24278,7 +24013,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙 위주.. 개척 ?"
+"notes": "크랙 위주"
 },
 {
 "n": 3,
@@ -24324,7 +24059,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 위쪽 확보점 표시 없음.. 개척 이상훈(1991)"
+"notes": "페이스, 오버행. 개척 이상훈(1991)"
 },
 {
 "n": 4,
@@ -24378,7 +24113,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행.. 개척 황성기(1995)"
+"notes": "페이스, 오버행. 개척 황성기(1995)"
 },
 {
 "n": 5,
@@ -24432,7 +24167,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 위에서 왼쪽으로 트래버스해 확보점(××)으로 가는 것으로 보임.. 개척 황성기(1998)"
+"notes": "페이스, 오버행. 개척 황성기(1998)"
 },
 {
 "n": 6,
@@ -24478,7 +24213,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙 위주.. 개척 ?"
+"notes": "크랙 위주"
 },
 {
 "n": 7,
@@ -24536,7 +24271,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "칸테, 오버행.. 개척 배재영(1998). 볼트 9개"
+"notes": "칸테, 오버행. 개척 배재영(1998). 볼트 9개"
 },
 {
 "n": 8,
@@ -24590,7 +24325,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙.. 개척 신순구(1998). 볼트 6개"
+"notes": "페이스, 크랙. 개척 신순구(1998). 볼트 6개"
 },
 {
 "n": 9,
@@ -24640,7 +24375,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙.. 개척 장윤호(1998). 볼트 6개"
+"notes": "페이스, 크랙. 개척 장윤호(1998). 볼트 6개"
 },
 {
 "n": 10,
@@ -24694,7 +24429,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "침니, 크랙. 똥통과 출발 공유 후 왼쪽 갈래.. 개척 조무룡(1998). 볼트 6개"
+"notes": "침니, 크랙. 개척 조무룡(1998). 볼트 6개"
 },
 {
 "n": 11,
@@ -24744,7 +24479,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "침니, 크랙. 안무와 출발 공유 후 오른쪽 갈래.. 개척 최광남(1998). 볼트 6개"
+"notes": "침니, 크랙. 개척 최광남(1998). 볼트 6개"
 },
 {
 "n": 12,
@@ -24794,7 +24529,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙.. 개척 석도영(1998). 볼트 8개"
+"notes": "페이스, 크랙. 개척 석도영(1998). 볼트 8개"
 },
 {
 "n": 13,
@@ -24848,7 +24583,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 이름 판단 불확실: 그림의 '상록수' 화살표는 오른쪽 선(5.10c 표기)을 가리키는 것처럼 보이나, 표 순서와 난이도(5.10d)는 이 선(출발 화살표 없음, 5.10d 표기)과 맞음.. 개척 조경호(1998). 볼트 8개"
+"notes": "오버행, 페이스. 개척 조경호(1998). 볼트 8개"
 },
 {
 "n": 14,
@@ -24894,7 +24629,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 그림에 '삐딱이' 이름표 없음 — 이 선의 출발 화살표에는 '상록수'라고 적혀 있어 13번과 바뀌었을 수 있음. 위에서 13번과 같은 확보점으로 합류.. 개척 정시환(1998). 볼트 8개"
+"notes": "페이스, 크랙. 개척 정시환(1998). 볼트 8개"
 },
 {
 "n": 15,
@@ -24948,7 +24683,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 크랙. 공주와 같은 확보점.. 개척 허용도(1998). 볼트 5개"
+"notes": "오버행, 크랙. 개척 허용도(1998). 볼트 5개"
 },
 {
 "n": 16,
@@ -24998,7 +24733,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 번개와 같은 확보점.. 개척 이영아(1998). 볼트 6개"
+"notes": "슬랩, 크랙. 개척 이영아(1998). 볼트 6개"
 }
 ],
 "img": "topos/bk1-043.webp",
@@ -25016,7 +24751,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "대구 팔공산 수태골",
 "lat": 35.99,
 "lng": 128.68,
-"notes": "책 135쪽. 위쪽에 '바윗골 북벽 루트 개요' 표(번호/이름/길이/난이도/볼트/바위형태/개척자·연도). 바위 아래쪽에 계곡(물) 그림. 13 상록수/14 삐딱이는 그림 이름표와 표의 순서·난이도가 어긋나 이름 대응이 불확실. 안무·똥통은 출발 화살표 하나를 공유."
+"notes": "번호/이름/길이/난이도/볼트/바위형태/개척자·연도"
 },
 {
 "page": {
@@ -25056,8 +24791,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -25095,8 +24829,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -25134,8 +24867,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -25177,8 +24909,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -25220,8 +24951,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -25267,8 +24997,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -25314,8 +25043,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -25349,8 +25077,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -25408,8 +25135,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -25463,8 +25189,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -25506,8 +25231,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -25549,8 +25273,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -25596,8 +25319,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -25665,8 +25387,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.2
 ]
 ],
-"type": "multipitch",
-"notes": "그림에 1P 확보점 표시, 2피치로 꼭대기 ××까지. 5.10b 표기는 1피치 옆(루트 등급으로 보임).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -25730,8 +25451,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.8
 ]
 ],
-"type": "multipitch",
-"notes": "그림에 1P 확보점 표시, 2피치로 꼭대기 ××까지. 5.10b 표기는 1피치 옆(루트 등급으로 보임).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -25773,8 +25493,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -25828,8 +25547,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -25879,8 +25597,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -25930,8 +25647,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -25981,8 +25697,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -26036,8 +25751,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.1
 ]
 ],
-"type": "sport",
-"notes": "꼭대기 ×× 아래(약 y 49.7)에도 ×× 표시가 하나 더 있음 — 중간 확보점인지 불분명(1P 표기 없음).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -26087,8 +25801,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-044.webp",
@@ -26106,7 +25819,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "대구 용문산",
 "lat": null,
 "lng": null,
-"notes": "책 145쪽(경상/대구 용문산). 페이지가 90° 돌려 인쇄됨(rot 90이 바름). 루트 표 없음 — 길이·볼트 수·개척자 정보 없음(그림의 × 개수로 볼트 추정 가능하나 기록하지 않음). 바위 아래 계곡, 오른쪽 끝 '시내→' 방향 표시, 왼쪽 아래 화장실, 바위 앞 두 곳에 '공터'. 정확한 위치(좌표) 모름."
+"notes": "정확한 위치 모름"
 },
 {
 "page": {
@@ -26154,8 +25867,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "sport",
-"notes": "[가장 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -26209,8 +25921,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.8
 ]
 ],
-"type": "sport",
-"notes": "[가장 위 개념도] 출발 화살표 두 개(석가탄신일·연등회)가 붙어 있어 선 대응은 위치로 판단(왼쪽 화살표=5.12d 선).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -26253,7 +25964,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[가장 위 개념도] 석가탄신일과 출발점이 거의 같음.. 개척 ?"
+"notes": "[가장 위 개념도] 석가탄신일과 출발점이 거의 같음"
 },
 {
 "n": 4,
@@ -26295,8 +26006,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.1
 ]
 ],
-"type": "sport",
-"notes": "[가장 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -26334,8 +26044,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.2
 ]
 ],
-"type": "sport",
-"notes": "[가장 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -26377,8 +26086,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.1
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -26424,8 +26132,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.4
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -26467,8 +26174,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.7
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -26510,8 +26216,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.8
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -26553,8 +26258,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.9
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -26600,8 +26304,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.1
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -26647,8 +26350,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.4
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -26690,8 +26392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.4
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -26733,8 +26434,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.7
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -26776,8 +26476,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 65.5
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 16,
@@ -26819,8 +26518,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 63.4
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -26862,8 +26560,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.1
 ]
 ],
-"type": "sport",
-"notes": "[탕건바위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -26905,8 +26602,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.2
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -26948,8 +26644,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.9
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] 여명과 같은 꼭대기 확보점.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -26995,8 +26690,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.9
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] '여명/무척' 화살표 하나에서 출발해 중간에서 갈라짐. 왼쪽 갈래(5.11b, 석양과 같은 확보점)를 여명으로 판단 — 여명·무척 대응 불확실.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -27042,8 +26736,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.4
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] 여명과 출발 공유 후 오른쪽 갈래(5.11a). 여명·무척 대응 불확실.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -27089,8 +26782,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.2
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 23,
@@ -27132,8 +26824,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.0
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 24,
@@ -27175,8 +26866,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.6
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] . 개척 ?"
+"type": "sport"
 },
 {
 "n": 25,
@@ -27226,8 +26916,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.5
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] 난이도 표기 없음 — B양·백두 두 선 사이에 '5.12a' 하나만 있어 어느 루트 것인지 불확실.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 26,
@@ -27269,8 +26958,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.7
 ]
 ],
-"type": "sport",
-"notes": "[측면 위 개념도] '5.12a' 표기가 이 선 위에 겹쳐 있어 백두로 판단했으나 B양의 것일 수도 있음.. 개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-045.webp",
@@ -27288,7 +26976,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 김해 무척산",
 "lat": 35.33,
 "lng": 128.88,
-"notes": "책 153쪽(경상/김해 무척산). 페이지가 90° 돌려 인쇄됨(rot 90). 한 페이지에 개념도 3개: 왼쪽 위 '무척산 탕건바위 가장 위 개념도'(1~5번), 가운데 아래 '탕건바위 개념도'(6~17번), 오른쪽 위 '탕건바위 측면 위 개념도'(18~26번). 각 루트 notes 앞에 소속 그림 표시. 루트 표 없음 — 길이·볼트·개척자 정보 없음. 모두 싱글피치 스포츠 루트(끝에 ××). 좌표 대략."
+"notes": "모두 싱글피치 스포츠 루트(끝에 ××)"
 },
 {
 "page": {
@@ -27518,7 +27206,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 첫경험과 같은 확보점(××)에서 끝남. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
 }
 ],
 "img": "topos/bk1-047.webp",
@@ -27536,7 +27224,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 김해 무척산",
 "lat": null,
 "lng": null,
-"notes": "책 156쪽. 상단 '하늘벽 루트 개요' 표(6개 루트, 모두 길이 7m, 페이스, 1992년 백두산악회 개척). 바위 오른쪽으로 '내려가는 길'. 좌표 모름."
+"notes": "6개 루트, 모두 길이 7m, 페이스, 1992년 백두산악회 개척. 바위 오른쪽으로 '내려가는 길'"
 },
 {
 "page": {
@@ -27702,7 +27390,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 그림에서 선 아래쪽(출발부 위)에도 ×× 표시가 있음. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 5개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 5개"
 },
 {
 "n": 5,
@@ -27844,7 +27532,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 그림에서 야심과 중간(5.11d 표기 부근)에서 합쳐져 같은 확보점으로 끝나는 것으로 보임(판독 불확실). 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 8개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 8개"
 },
 {
 "n": 8,
@@ -27894,7 +27582,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 그림의 5.12b 표기가 야심 선 옆에 있어 기름/야심 선 구분이 다소 불확실. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 7개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 7개"
 },
 {
 "n": 9,
@@ -28276,7 +27964,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 김해 무척산",
 "lat": null,
 "lng": null,
-"notes": "책 159쪽(경상/김해 무척산). 상단 '숨은벽 루트 개요' 표(16개 루트, 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등). 그림 위쪽에 '북벽', 오른쪽 위에 '서벽' 표기. 표와 그림 난이도 일치. 기름·야심 선은 중간에서 합쳐지는 것으로 보이나 불확실. 좌표 모름."
+"notes": "16개 루트, 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등"
 },
 {
 "page": {
@@ -28370,7 +28058,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 표에는 5.10b, 그림에는 5.10으로 표기. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개"
+"notes": "페이스. 책의 표와 그림 난이도가 다름 (표 5.10b, 그림 5.10). 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개"
 },
 {
 "n": 3,
@@ -28610,7 +28298,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 김해 무척산",
 "lat": null,
 "lng": null,
-"notes": "책 160쪽. 상단 '가야벽 루트 개요' 표(7개 루트, 1992년 백두산악회 전삼식 외 회원들 개척, 모두 페이스). 그림 위쪽 바위에 '서벽', '북벽' 표기. 아라가야 난이도 표(5.10b)와 그림(5.10) 차이. 좌표 모름."
+"notes": "7개 루트, 1992년 백두산악회 전삼식 외 회원들 개척, 모두 페이스. 책의 표와 그림 난이도가 다름 (표 5.10b, 그림 5.10)"
 },
 {
 "page": {
@@ -28651,7 +28339,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 2,
@@ -28686,7 +28374,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 3,
@@ -28721,7 +28409,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 4,
@@ -28760,7 +28448,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 5,
@@ -28807,7 +28495,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 6,
@@ -28854,7 +28542,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 7,
@@ -28901,7 +28589,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 8,
@@ -28944,7 +28632,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 개척 ?"
+"notes": "좌벽"
 },
 {
 "n": 9,
@@ -28987,7 +28675,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽 우측면. 좌벽 우측면의 6개 선과 난이도 표기(5.8/5.10a/5.11b/5.12b/5.12b/5.11a)를 선 위치 순서로 짝지음 — 다소 불확실. 개척 ?"
+"notes": "좌벽 우측면"
 },
 {
 "n": 10,
@@ -29030,7 +28718,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽 우측면. 난이도 짝짓기 다소 불확실(연가 참고). 개척 ?"
+"notes": "좌벽 우측면"
 },
 {
 "n": 11,
@@ -29069,7 +28757,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽 우측면. 난이도 짝짓기 다소 불확실(연가 참고). 개척 ?"
+"notes": "좌벽 우측면"
 },
 {
 "n": 12,
@@ -29104,7 +28792,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽 우측면. 난이도 짝짓기 다소 불확실(연가 참고). 개척 ?"
+"notes": "좌벽 우측면"
 },
 {
 "n": 13,
@@ -29143,7 +28831,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽 우측면. 난이도 짝짓기 다소 불확실(연가 참고). 개척 ?"
+"notes": "좌벽 우측면"
 },
 {
 "n": 14,
@@ -29182,7 +28870,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽 우측면. 개척 ?"
+"notes": "좌벽 우측면"
 },
 {
 "n": 15,
@@ -29213,7 +28901,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 16,
@@ -29248,7 +28936,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽. 글자가 작아 '에불'로도 보임. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 17,
@@ -29279,7 +28967,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 18,
@@ -29326,7 +29014,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽 우측. 개척 ?"
+"notes": "중앙벽 우측"
 },
 {
 "n": 19,
@@ -29373,7 +29061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽 우측. 개척 ?"
+"notes": "중앙벽 우측"
 },
 {
 "n": 20,
@@ -29420,7 +29108,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽 우측. 개척 ?"
+"notes": "중앙벽 우측"
 },
 {
 "n": 21,
@@ -29463,7 +29151,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 22,
@@ -29510,7 +29198,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 23,
@@ -29549,7 +29237,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 24,
@@ -29588,7 +29276,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 25,
@@ -29627,7 +29315,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 26,
@@ -29666,7 +29354,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 27,
@@ -29713,7 +29401,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 28,
@@ -29760,7 +29448,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 29,
@@ -29806,7 +29494,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 165쪽 본문: 길이 10m, 퀵드로우 6개, 우벽 중앙 공터 앞에서 출발. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 30,
@@ -29845,7 +29533,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 31,
@@ -29880,7 +29568,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 32,
@@ -29919,7 +29607,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 33,
@@ -29958,7 +29646,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 34,
@@ -30001,7 +29689,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 35,
@@ -30056,7 +29744,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 회색 점선으로 그려짐. 아래쪽에서 삼각 바위 아래 턱까지 올라간 뒤 삼각 바위 안 회색 점선으로 이어지는 것으로 보임(위쪽 경로·끝 확보점 불확실). 그림의 5.12a 표기와 다음 쪽(165쪽) 본문 '...조(5.12a)'(천지창조로 보임)로 5.12a 기록. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 36,
@@ -30111,7 +29799,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 난이도 표기 없음. 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 37,
@@ -30142,7 +29830,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 삼각 바위(위쪽 작은 바위) 안의 회색 점선 루트, 출발 화살표 없음(턱에서 출발로 보임). 난이도 표기 없음(삼각 바위 안 5.12a 표기는 천지창조 것으로 판단). 개척 ?"
+"notes": "장군바위 우벽"
 },
 {
 "n": 38,
@@ -30193,7 +29881,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "장군바위 우벽. 삼각 바위 꼭대기 ××에서 오른쪽 아래로 내려오는 빨간 선으로 그려짐. 개척 ?"
+"notes": "장군바위 우벽"
 }
 ],
 "img": "topos/bk1-050.webp",
@@ -30211,7 +29899,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 김해 무척산",
 "lat": null,
 "lng": null,
-"notes": "책 163쪽(경상/김해 무척산). 페이지가 90° 돌려 인쇄됨(rot 90). 그림에 구역 표기: 좌벽, 좌벽 우측면, 중앙벽, 중앙벽 우측, 장군바위 우벽(각 루트 notes 앞에 표시). 루트 표 없음 — 길이·볼트·개척자 정보 없음. 번호 없음 → 왼쪽부터 번호 매김. 오른쪽 끝에 '내려가는 길→'. 불확실: 좌벽 우측면 난이도-선 짝짓기, 천지창조/사두 경마 선 구분(5.12a는 165쪽 본문 근거로 천지창조에 기록), 사두 경마·빛이 있으라 난이도 표기 없음. 좌표 모름."
+"notes": ""
 },
 {
 "page": {
@@ -30349,7 +30037,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 김해 무척산",
 "lat": null,
 "lng": null,
-"notes": "책 165쪽(경상/김해 무척산). 상단 '적벽 루트 개요' 표(3개 루트, 길이 6m, 볼트 4개, 페이스, 1992년 백두산악회). 그림 왼쪽 아래 '장군바위' 방향(↖), 오른쪽 아래 '내려가는 길→'. 아래 본문은 장군바위 설명의 이어짐: '...조(5.12a), 최후의 만찬(5.12c), 하늘과 땅(5.12b) 등 고난도 오버행 루트들이 있다', 루트 소개 '소돔 고모라(5.12a): 길이 10m로 퀵드로우 6개가 필요하다. 우벽 중앙의 공터 앞에서 시작되는 이 루트는 출발...'(다음 쪽으로 이어짐). 좌표 모름."
+"notes": "3개 루트, 길이 6m, 볼트 4개, 페이스, 1992년 백두산악회. 아래 본문은 장군바위 설명의 이어짐: '...조(5.12a), 최후의 만찬(5.12c), 하늘과 땅(5.12b) 등 고난도 오버행 루트들이 있다', 루트 소개 '소돔 고모라(5.12a): 길이 10m로 퀵드로우 6개가 필요하다. 우벽 중앙의 공터 앞에서 시작되는 이 루트는 출발...'(다음 쪽으로 이어짐)"
 },
 {
 "page": {
@@ -30389,8 +30077,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -30428,8 +30115,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -30490,7 +30176,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치는 박쥐와 공유(출발 화살표에 '개척/박쥐' 함께 표기). 1P 난이도 표기 없음. 개척 ?"
+"notes": "1피치는 박쥐와 공유"
 },
 {
 "n": 4,
@@ -30555,7 +30241,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치는 개척길과 공유. 꼭대기 2P 표기(박쥐 라벨 옆). 개척 ?"
+"notes": "1피치는 개척길과 공유"
 },
 {
 "n": 5,
@@ -30615,8 +30301,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -30680,8 +30365,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch",
-"notes": "1P 표기 없음. 약 y65 선반의 xx를 1피치 확보점으로 해석, 약 y55에도 xx가 있어 확보점일 수 있음(피치 수 불확실). 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -30759,8 +30443,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.5
 ]
 ],
-"type": "multipitch",
-"notes": "3~5피치 난이도 표기 없음. 5P 옆 하강 표시. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -30839,7 +30522,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P('2R'처럼 보임) 이후 날개의 3P로 합류해 3~5피치를 공유하는 것으로 해석 — 불확실. 개척 ?"
+"notes": "2P 이후 날개의 3P로 합류해 3~5피치를 공유하는 것으로 해석"
 },
 {
 "n": 9,
@@ -30914,7 +30597,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "동굴형 오버행 위를 왼쪽으로 트래버스(A0 표기)한 뒤 1P. 꼭대기 3P 옆 하강 표시. 개척 ?"
+"notes": "동굴형 오버행 위를 왼쪽으로 트래버스한 뒤 1P"
 }
 ],
 "img": "topos/bk1-052.webp",
@@ -30932,7 +30615,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 밀양 천황산",
 "lat": 35.54,
 "lng": 128.98,
-"notes": "회전 90°가 바름(바닥글 '경상/밀양 천황산', 191쪽). 오른쪽에 폭포, 아래 캠프장과 '내려가는 길' 표시. 왼쪽 그룹 꼭대기 부근(박쥐 왼쪽)과 날개 5P 옆, 울대 3P 옆에 하강 표시. 길이·볼트 수·개척자 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -31008,8 +30691,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.0
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -31085,8 +30767,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.8
 ]
 ],
-"type": "multipitch",
-"notes": "1·2피치에 A0 표기만 있고 자유등반 난이도 표기 없음. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -31171,7 +30852,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P 확보점(약 y49.6 xx)은 라벨 없음, 3P 라벨 xx와 4P 라벨로 피치 해석. 5.11d 표기는 2P~3P 구간 옆 — 소속 불확실(오른쪽 선일 수도). 1P는 으라차차 선과도 연결되어 그려짐. 개척 ?"
+"notes": "1P는 으라차차 선과도 연결되어 그려짐"
 },
 {
 "n": 4,
@@ -31251,8 +30932,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.3
 ]
 ],
-"type": "multipitch",
-"notes": "피치 표기 없음. 약 y61 지점에서 선이 갈라져 왼쪽 위 보릿고개 1P로도 이어짐 — 어느 쪽이 으라차차인지 불확실. 약 y45 xx를 확보점으로 해석, 피치 수 불확실. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -31322,8 +31002,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.2
 ]
 ],
-"type": "multipitch",
-"notes": "크랙을 따라 검은 × 표시(피톤으로 보임, 1·2피치는 빨간 점선 없음). 꼭대기 3P 표기 부근에서 끝남. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-053.webp",
@@ -31341,7 +31020,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 경주 문복산",
 "lat": 35.71,
 "lng": 129.03,
-"notes": "197쪽. 정상에서 오른쪽으로 걸어 내려갈 수 있음. 바위 아래 오른쪽 동굴(식수). 왼쪽 아래 전망대 쪽 '고정로프 설치, 쉽게 갈 수 있음'. 바위 앞 공터, 접근로·내려가는 길 표시. 꼭대기 부근 선들이 모여 확보점 소속 판독 불확실(4P xx 두 곳, 3P 표기 네 곳). 길이·볼트·개척자 표기 없음."
+"notes": "정상에서 오른쪽으로 걸어 내려갈 수 있음"
 },
 {
 "page": {
@@ -31381,7 +31060,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "소요 장비 퀵드로우3. 꼭대기 확보점 표시 없이 화살표로 끝남. 개척 동악회, 한벗산악회(1980년대 초)"
+"notes": "소요 장비 퀵드로우3. 개척 동악회, 한벗산악회(1980년대 초)"
 },
 {
 "n": 2,
@@ -31589,7 +31268,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "소요 장비 퀵드로우4. 북면·서남면 개념도 양쪽에 그려진 모서리 루트(pts는 북면 그림). 서남면 그림에서는 약 x51,y82→x54.5,y72. 개척 보라매 8900m(1987년)"
+"notes": "소요 장비 퀵드로우4. 북면·서남면 개념도 양쪽에 그려진 모서리 루트. 개척 보라매 8900m(1987년)"
 },
 {
 "n": 8,
@@ -31639,7 +31318,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "소요 장비 퀵드로우4. 서·남면 그림. 개척 보라매 8900m(1987년)"
+"notes": "소요 장비 퀵드로우4. 개척 보라매 8900m(1987년)"
 },
 {
 "n": 9,
@@ -31677,7 +31356,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "소요 장비 프렌드 다수. 서·남면 그림에서 이름 대신 '?'로 표기, 그림에 난이도 표기 없음. 표의 이름도 '크랙?'. 개척 보라매 8900m(1987년)"
+"notes": "소요 장비 프렌드 다수. 표의 이름도 '크랙?'. 개척 보라매 8900m(1987년)"
 }
 ],
 "img": "topos/bk1-054.webp",
@@ -31695,7 +31374,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 창원 마산 애기봉",
 "lat": null,
 "lng": null,
-"notes": "206쪽. 표 '주사위바위 루트 개요'(번호·이름·길이·난이도·소요 장비·개척자)와 북면 개념도·서·남면 개념도 두 그림. 1~6번 개척 동악회·한벗산악회(1980년대 초), 7~9번 보라매 8900m(1987년). 북면 왼쪽과 서남면 오른쪽에 '내려가는 길', 서남면 꼭대기는 '걸어서 내려갈 수 있음'. 모두 싱글피치."
+"notes": "1~6번 개척 동악회·한벗산악회(1980년대 초), 7~9번 보라매 8900m(1987년). 북면 왼쪽과 서남면 오른쪽에 '내려가는 길', 서남면 꼭대기는 '걸어서 내려갈 수 있음'. 모두 싱글피치"
 },
 {
 "page": {
@@ -31811,7 +31490,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "초등 임숙자 1989.8.24. 표에는 5.10a, 그림에는 5.11b 표기(노란 잠수함과 서로 바뀐 것으로 보임). 개척 보라매 8900m, 청람, 대동기공OB, 창원공단, 현대정공, 대림, 죽마, 일월, 대성, 형제, 천지, 용마산악회 등 합동 개척(1989년 9월)"
+"notes": "초등 임숙자 1989.8.24. 책의 표와 그림 난이도가 다름 (표 5.10a, 그림 5.11b). 개척 보라매 8900m, 청람, 대동기공OB, 창원공단, 현대정공, 대림, 죽마, 일월, 대성, 형제, 천지, 용마산악회 등 합동 개척(1989년 9월)"
 },
 {
 "n": 4,
@@ -31857,7 +31536,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "초등 정상영 1989.5.1. 표에는 5.11b, 그림에는 5.10a 표기(꼬마와 서로 바뀐 것으로 보임). 개척 보라매 8900m, 청람, 대동기공OB, 창원공단, 현대정공, 대림, 죽마, 일월, 대성, 형제, 천지, 용마산악회 등 합동 개척(1989년 9월)"
+"notes": "초등 정상영 1989.5.1. 책의 표와 그림 난이도가 다름 (표 5.11b, 그림 5.10a). 개척 보라매 8900m, 청람, 대동기공OB, 창원공단, 현대정공, 대림, 죽마, 일월, 대성, 형제, 천지, 용마산악회 등 합동 개척(1989년 9월)"
 },
 {
 "n": 5,
@@ -32183,7 +31862,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 창원 마산 애기봉",
 "lat": null,
 "lng": null,
-"notes": "209쪽(바닥글 '경상/마산 애기봉'). 표 '꼬시락바위 루트 개요'(번호·이름·초등자·초등일·난이도·길이·개척자). 모두 싱글피치, 꼭대기 xx 확보점. 바위 아래 테라스, 도로에서 진입로 표시(도로 왼쪽 진해·창원공단(봉암교), 오른쪽 한국중공업 방향). 그림에서 왼쪽 세 출발점은 개구쟁이·한여름의 축제·노란 잠수함 순(괄호 표기). 표와 그림의 꼬마/노란 잠수함 난이도가 서로 바뀌어 있음. 루트 번호는 표 번호(그림 왼→오 순서와 다름)."
+"notes": ""
 },
 {
 "page": {
@@ -32256,7 +31935,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. 완경사 비교적 양호한 홀드. 3피치로 나누어 할 수 있음. 소요 장비 퀵드로우 8개. 1P 확보점 위치는 그림에 표시 없음(화살표 끝으로 추정), 2P는 완경사 점선을 따라 정상으로 해석.. 개척 ?"
+"notes": "페이스, 오버행. 완경사 비교적 양호한 홀드. 3피치로 나누어 할 수 있음. 소요 장비 퀵드로우 8개"
 },
 {
 "n": 2,
@@ -32327,7 +32006,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. 완경사 비교적 양호한 홀드. 3피치로 나누어 할 수 있음. 퀵드로우 8개. 출발은 오버A·기존과 같음. 2P는 기존 루트와 합류해 정상으로.. 개척 ?"
+"notes": "페이스, 오버행. 완경사 비교적 양호한 홀드. 3피치로 나누어 할 수 있음. 퀵드로우 8개. 출발은 오버A·기존과 같음. 2P는 기존 루트와 합류해 정상으로"
 },
 {
 "n": 3,
@@ -32398,7 +32077,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스 완경사, 큼직한 홀드. P톤에서 우측으로 트레버스. 퀵드로우 8개. 그림의 '2P' 표기는 1P 확보점 위쪽 점선 위에 있음.. 개척 ?"
+"notes": "페이스 완경사, 큼직한 홀드. P톤에서 우측으로 트레버스. 퀵드로우 8개"
 },
 {
 "n": 4,
@@ -32457,7 +32136,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "루트 이름 미상(책에 '?'). 공터에서 곧바로 출발. 페이스, 미세한 홀드, 제2피치 양호한 홀드. 퀵드로우 8개. 표에는 1P 5.10a, 그림에는 5.10.. 개척 ?"
+"notes": "루트 이름 미상. 공터에서 곧바로 출발. 페이스, 미세한 홀드, 제2피치 양호한 홀드. 퀵드로우 8개"
 },
 {
 "n": 5,
@@ -32520,7 +32199,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "공터에서 곧바로 출발. 페이스, 미세한 홀드, 제2피치 양호한 홀드. 퀵드로우 8개. 표에는 1P 5.10, 그림에는 5.10d. 그림에 1P 확보점 표시가 없어 확보점 위치는 추정.. 개척 ?"
+"notes": "공터에서 곧바로 출발. 페이스, 미세한 홀드, 제2피치 양호한 홀드. 퀵드로우 8개"
 },
 {
 "n": 6,
@@ -32575,7 +32254,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "완경사 페이스, 비교적 양호한 홀드. 퀵드로우 8개.. 개척 ?"
+"notes": "완경사 페이스, 비교적 양호한 홀드. 퀵드로우 8개"
 }
 ],
 "img": "topos/bk1-056.webp",
@@ -32593,7 +32272,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 창원 마산 팔용산",
 "lat": 35.243,
 "lng": 128.603,
-"notes": "정상에 콘크리트 기둥, 오른쪽 어깨에서 하강 가능. 오른쪽 길은 정상 방향 일반 등산로, 아래 길은 수원지 방향. 오버A·오버B·기존은 같은 지점에서 출발."
+"notes": "정상에 콘크리트 기둥, 오른쪽 어깨에서 하강 가능. 오른쪽 길은 정상 방향 일반 등산로, 아래 길은 수원지 방향. 오버A·오버B·기존은 같은 지점에서 출발"
 },
 {
 "page": {
@@ -32633,8 +32312,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -32672,8 +32350,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.3
 ]
 ],
-"type": "sport",
-"notes": "하얀미소·피아노와 중간 볼트(31%,74%)에서 합류해 같은 확보점으로.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -32715,8 +32392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -32758,8 +32434,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -32793,8 +32468,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -32828,8 +32502,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 70.5
 ]
 ],
-"type": "trad",
-"notes": "점선 루트 없이 크랙(실선)을 가리키는 화살표만 있음. 난이도 표기 없음. pts는 크랙 실선을 따른 추정.. 개척 ?"
+"type": "trad"
 },
 {
 "n": 7,
@@ -32871,8 +32544,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 65.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -32906,8 +32578,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 64.5
 ]
 ],
-"type": "sport",
-"notes": "그림 표기는 '5.11o'처럼 보임(5.11c로 판독).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -32945,8 +32616,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.6
 ]
 ],
-"type": "sport",
-"notes": "중간 확보점(xx)에서 끝남.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -32984,8 +32654,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -33019,8 +32688,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -33059,7 +32727,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "난이도 표기가 '5.1?a'(점선에 가려 '5.1da'처럼 보임)로 판독 불가. 5.10a 또는 5.11a 가능성. 선크랙과 같은 꼭대기 확보점.. 개척 ?"
+"notes": "5.10a 또는 5.11a 가능성"
 }
 ],
 "img": "topos/bk1-057.webp",
@@ -33077,7 +32745,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 창원 마산 팔용산",
 "lat": 35.243,
 "lng": 128.603,
-"notes": "계곡 옆 바위로 위쪽은 자동차가 다닐 수 있는 넓은 등산로(오른쪽 시내 방향). 왼쪽 끝에 내려가는 길. 접근: 남해고속도로 서마산 또는 동마산 나들목→시내 관통→팔용산 수원지 입구. 입구에서 150여 m 들어가면 도로 좌측 밑 계곡에 계곡 암장. 상사바위 가는 길: 계곡 암장 옆 도로변 콘크리트 구조물·전봇대에서 도로 따라 50여 m 완경사 슬랩, 200여 m 더 가면 운동시설(야영 가능), 300m 더 가면 철대문, 50여 m 못 가서 좌측 계곡 쪽 좁은 길로 10여 m 내려가 작은 계곡을 건너 우측 능선 쪽 길로 20여 분 오르면 능선 꼭대기에서 상사바위가 좌측으로 보임. 루트 길이·볼트 수 표기 없음."
+"notes": "접근: 남해고속도로 서마산 또는 동마산 나들목→시내 관통→팔용산 수원지 입구. 입구에서 150여 m 들어가면 도로 좌측 밑 계곡에 계곡 암장"
 },
 {
 "page": {
@@ -33118,7 +32786,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 2,
@@ -33165,7 +32833,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 아래는 점선, 위쪽은 실선으로 그려짐.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 3,
@@ -33212,7 +32880,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 아래는 실선, 위쪽은 점선으로 그려짐.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 4,
@@ -33239,7 +32907,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 난이도 표기 없음.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 5,
@@ -33266,7 +32934,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 난이도 표기 없음.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 6,
@@ -33293,7 +32961,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 난이도 표기 없음.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 7,
@@ -33340,7 +33008,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. '5.13' 표기에서 화살표 3개가 새천년의 사랑·빅딜·클라이머의 꿈을 가리킴.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 8,
@@ -33383,7 +33051,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 5.13 화살표 공유.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 9,
@@ -33422,7 +33090,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 5.13 화살표 공유.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 10,
@@ -33465,7 +33133,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 출발 화살표는 있으나 이름 지시선이 없음. 난이도 표기 없음.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 11,
@@ -33508,7 +33176,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. '5.11b' 화살표가 이 루트 꼭대기 확보점을 가리킴.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 12,
@@ -33547,7 +33215,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 난이도 표기 없음.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 13,
@@ -33586,7 +33254,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 14,
@@ -33625,7 +33293,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 15,
@@ -33664,7 +33332,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽. 위쪽 '5.12c' 화살표가 이 루트 확보점을 가리킴.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 16,
@@ -33703,7 +33371,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 17,
@@ -33742,7 +33410,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동·남벽.. 개척 ?"
+"notes": "동·남벽"
 },
 {
 "n": 18,
@@ -33772,8 +33440,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 69.6
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(초급자 등반 코스 구역).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -33807,8 +33474,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 69.6
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(초급자 등반 코스 구역).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -33838,8 +33504,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 69.1
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(고급자 등반 코스 구역). 난이도 표기 없음.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -33873,8 +33538,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 68.6
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(고급자 등반 코스 구역).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -33904,8 +33568,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 68.4
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(고급자 등반 코스 구역). 난이도 표기 없음.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 23,
@@ -33939,8 +33602,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.5
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(중급 코스 구역).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 24,
@@ -33970,8 +33632,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.0
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(중급 코스 구역). 난이도 표기 없음.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 25,
@@ -34026,7 +33687,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북·서벽(루프 등반과 포켓 등반 코스 구역). 루프를 넘음.. 개척 ?"
+"notes": "루프를 넘음"
 },
 {
 "n": 26,
@@ -34068,8 +33729,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 63.2
 ]
 ],
-"type": "sport",
-"notes": "북·서벽(루프 등반과 포켓 등반 코스 구역).. 개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-058.webp",
@@ -34087,7 +33747,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 양산 원동·밀양 삼랑진 천태산",
 "lat": 35.385,
 "lng": 128.895,
-"notes": "한 페이지에 두 개념도: 위는 동·남벽(1~17), 아래는 북·서벽(18~26). 동·남벽 왼쪽 끝은 걸어서 정상으로 갈 수 있음(점선), 바위 아래 점선은 벽 밑 이동로로 북벽 쪽으로 이어짐. 프렌드 1~2호 표기(삐끼리/천둥소리 부근 크랙). 오른쪽 위 '나무하강'. 아래쪽 하단부 숲지대. 북·서벽 하단 구역 표시: 생태 보호 지구 / 초급자 등반 코스 / 고급자 등반 코스 / 중급 코스 / 루프 등반과 포켓 등반 코스. 길이·볼트 수 표기 없음. 책 하단 표기는 '경상 / 영동 천태산'이나, 60쪽 접근 설명상 경부선 삼랑진역 인근 낙동강변 천태산(원동)임."
+"notes": ""
 },
 {
 "page": {
@@ -34143,7 +33803,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 이청출. 볼트 11개"
+"notes": "페이스. 개척 이청출. 볼트 11개"
 },
 {
 "n": 2,
@@ -34185,7 +33845,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 표에 볼트 수 빈칸.. 개척 이청출"
+"notes": "페이스, 크랙. 표에 볼트 수 빈칸. 개척 이청출"
 },
 {
 "n": 3,
@@ -34235,7 +33895,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 채명락. 볼트 8개"
+"notes": "페이스. 개척 채명락. 볼트 8개"
 },
 {
 "n": 4,
@@ -34301,7 +33961,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 오버행. 표에는 5.10c, 그림에는 5.11c. 그림 위쪽(5.11c 표기 위) 경로는 볼트 표시를 따라 꼭대기 확보점으로 이은 추정.. 개척 채명락. 볼트 10개"
+"notes": "크랙, 오버행. 책의 표와 그림 난이도가 다름 (표 5.10c, 그림 5.11c). 개척 채명락. 볼트 10개"
 },
 {
 "n": 5,
@@ -34343,7 +34003,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 이청출. 볼트 5개"
+"notes": "페이스. 개척 이청출. 볼트 5개"
 }
 ],
 "img": "topos/bk1-059.webp",
@@ -34361,7 +34021,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 양산 원동·밀양 삼랑진 천태산",
 "lat": 35.385,
 "lng": 128.895,
-"notes": "위 사진 캡션은 '부채바위 북벽'(숨은벽 개념도와 별개 사진). 오른쪽 점선은 걸어가는 길(정상 방면), 시루봉까지 5분 거리. 주변 전체가 숲지대. 오른쪽 위 '천정'(정상부) 표기. 책 하단 표기는 '경상 / 영동 천태산'이나, 60쪽 접근 설명상 경부선 삼랑진역 인근 낙동강변 천태산(원동)임."
+"notes": "주변 전체가 숲지대"
 },
 {
 "page": {
@@ -34401,7 +34061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩.. 개척 이희정. 볼트 3개"
+"notes": "슬랩. 개척 이희정. 볼트 3개"
 },
 {
 "n": 2,
@@ -34435,7 +34095,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 계단길.. 개척 이상조. 볼트 3개"
+"notes": "슬랩, 계단길. 개척 이상조. 볼트 3개"
 },
 {
 "n": 3,
@@ -34469,7 +34129,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스.. 개척 정진언. 볼트 3개"
+"notes": "슬랩, 페이스. 개척 정진언. 볼트 3개"
 },
 {
 "n": 4,
@@ -34511,7 +34171,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스.. 개척 김영환. 볼트 5개"
+"notes": "슬랩, 페이스. 개척 김영환. 볼트 5개"
 },
 {
 "n": 5,
@@ -34549,7 +34209,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 이희정. 볼트 4개"
+"notes": "페이스. 개척 이희정. 볼트 4개"
 }
 ],
 "img": "topos/bk1-060.webp",
@@ -34567,7 +34227,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 양산 원동·밀양 삼랑진 천태산",
 "lat": 35.385,
 "lng": 128.895,
-"notes": "왼쪽(←)은 숨은벽 방향. 주변 전체 숲지대. 찾아가는 길(시루봉·숨은벽·천태암): 시루봉은 경부선 삼랑진역 가까운 낙동강변 천태산 지능선에 있음. 경주·울산·포항 방면은 언양→배내고개→원동→신불암고개→삼랑진→작원마을 코스, 마을에서 등산로 따라 암장으로. 김해·부산 방면은 1022번 국도로 삼랑진역→원동역 쪽 약 1km 가면 철도 건널목, 낙동강 쪽 작원마을(깐촌)까지 가서 마을 앞 공터 주차. 철도 따라 가다 터널 약 200~300m 못 가서 산길로 접어듦. 등산로 시작지점에 열차 신호등, 좁은 등산로로 약 20분. 낙동강변 공터 주차장에서 지능선 서북 방향의 자그마한 바위가 시루봉, 공터에서 30~40분. 시루봉에서 천태암과 숨은벽은 훤히 보이며 약 5분 거리. 책 하단 표기는 '영동 천태산'."
+"notes": "왼쪽(←)은 숨은벽 방향. 주변 전체 숲지대. 경주·울산·포항 방면은 언양→배내고개→원동→신불암고개→삼랑진→작원마을 코스, 마을에서 등산로 따라 암장으로. 김해·부산 방면은 1022번 국도로 삼랑진역→원동역 쪽 약 1km 가면 철도 건널목, 낙동강 쪽 작원마을(깐촌)까지 가서 마을 앞 공터 주차. 철도 따라 가다 터널 약 200~300m 못 가서 산길로 접어듦. 등산로 시작지점에 열차 신호등, 좁은 등산로로 약 20분. 시루봉에서 천태암과 숨은벽은 훤히 보이며 약 5분 거리"
 },
 {
 "page": {
@@ -34657,7 +34317,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
 },
 {
 "n": 3,
@@ -34703,7 +34363,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
 },
 {
 "n": 4,
@@ -34745,7 +34405,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
 },
 {
 "n": 5,
@@ -34791,7 +34451,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 6개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 6개"
 },
 {
 "n": 6,
@@ -34837,7 +34497,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 6개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 6개"
 },
 {
 "n": 7,
@@ -34887,7 +34547,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
 },
 {
 "n": 8,
@@ -34937,7 +34597,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
 },
 {
 "n": 9,
@@ -34983,7 +34643,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
 },
 {
 "n": 10,
@@ -35029,7 +34689,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
 }
 ],
 "img": "topos/bk1-061.webp",
@@ -35047,7 +34707,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 의령 부림면 신반리",
 "lat": 35.47,
 "lng": 128.34,
-"notes": "표 제목: 병풍암 우벽 루트 개요(Byeongpungam right wall Route Outline). 개척자는 표 전체에 '록파티산악회 부산지부 회원들'로 통합 표기. 1번 송암사의 바위 형태 빈칸. 왼쪽 바위벽은 미개척. 왼쪽 아래 화살표 방향 송광사. 위치(의령 부림면 신반리)는 지명으로 추정."
+"notes": "표 제목: 병풍암 우벽 루트 개요(Byeongpungam right wall Route Outline). 1번 송암사의 바위 형태 빈칸. 왼쪽 바위벽은 미개척"
 },
 {
 "page": {
@@ -35091,7 +34751,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Like a flying petal.. 개척 부산 록파티산악회 외(2004). 볼트 5개"
+"notes": "영문명 Like a flying petal. 개척 부산 록파티산악회 외(2004). 볼트 5개"
 },
 {
 "n": 2,
@@ -35133,7 +34793,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Like flowing water.. 개척 부산 록파티산악회 외(2004). 볼트 6개"
+"notes": "영문명 Like flowing water. 개척 부산 록파티산악회 외(2004). 볼트 6개"
 },
 {
 "n": 3,
@@ -35179,7 +34839,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Afflicted mind.. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 Afflicted mind. 개척 부산 록파티산악회 외(2004). 볼트 8개"
 },
 {
 "n": 4,
@@ -35221,7 +34881,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Ffapping(Flapping) for flight.. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 Ffapping(Flapping) for flight. 개척 부산 록파티산악회 외(2004). 볼트 8개"
 },
 {
 "n": 5,
@@ -35271,7 +34931,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Smiling you whenever see me.. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 Smiling you whenever see me. 개척 부산 록파티산악회 외(2004). 볼트 8개"
 },
 {
 "n": 6,
@@ -35355,7 +35015,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 One point. 61쪽 우벽 표에도 같은 이름(5.10c, 20m, 8볼트)이 있음.. 개척 부산 록파티산악회 외(2004). 볼트 4개"
+"notes": "영문명 One point. 개척 부산 록파티산악회 외(2004). 볼트 4개"
 }
 ],
 "img": "topos/bk1-062.webp",
@@ -35373,7 +35033,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 의령 부림면 신반리",
 "lat": 35.47,
 "lng": 128.34,
-"notes": "표 제목: 병풍암 우벽 우측면 루트 개요. 바위 형태(공통): 부분적으로 오버행이며 페이스 위주임, 초·중급자들에게 적합한 암장으로서 인기 있는 암장. 개척자/개척년도(공통): 부산 록파티산악회, 권순범, 장선철, 박정표, 강해윤, 김석관, 김웅영, 양기철 외 / 2004년. 바위 왼쪽 위는 숲."
+"notes": "표 제목: 병풍암 우벽 우측면 루트 개요. 바위 형태(공통): 부분적으로 오버행이며 페이스 위주임, 초·중급자들에게 적합한 암장으로서 인기 있는 암장. 개척자/개척년도(공통): 부산 록파티산악회, 권순범, 장선철, 박정표, 강해윤, 김석관, 김웅영, 양기철 외 / 2004년"
 },
 {
 "page": {
@@ -35429,8 +35089,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -35488,8 +35147,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -35543,8 +35201,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -35598,8 +35255,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -35653,8 +35309,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -35704,8 +35359,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -35747,8 +35401,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -35794,8 +35447,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -35837,8 +35489,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -35876,8 +35527,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.4
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -35919,8 +35569,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.3
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -35962,8 +35611,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -36009,8 +35657,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.4
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -36052,8 +35699,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.2
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -36091,8 +35737,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.7
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 16,
@@ -36130,8 +35775,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.7
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -36177,8 +35821,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.2
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림의 숫자 표기 위치로 루트에 대응시킴(표기와 선이 겹쳐 대응이 다소 불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -36224,8 +35867,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -36267,8 +35909,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -36306,8 +35947,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 21,
@@ -36345,8 +35985,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 22,
@@ -36384,8 +36023,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-063.webp",
@@ -36403,7 +36041,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 의령 부림면 신반리",
 "lat": 35.47,
 "lng": 128.34,
-"notes": "페이지가 옆으로 인쇄되어 rot 90으로 판독. 루트 22개, 길이·볼트·개척자 표기 없음(표는 다른 페이지일 수 있음). 왼쪽은 바위벽, 오른쪽 끝 화살표 방향 송광사. 각 루트 꼭대기에 확보점(xx)."
+"notes": ""
 },
 {
 "page": {
@@ -36451,8 +36089,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -36498,8 +36135,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -36537,8 +36173,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -36576,8 +36211,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -36611,8 +36245,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -36646,8 +36279,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -36685,8 +36317,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -36732,8 +36363,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -36779,8 +36409,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -36830,8 +36459,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -36881,8 +36509,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -36928,8 +36555,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.8
 ]
 ],
-"type": "sport",
-"notes": "이름에 '5.14'가 들어가지만 그림의 난이도 표기는 5.10b. 개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -36975,8 +36601,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -37022,8 +36647,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -37069,8 +36693,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-064.webp",
@@ -37088,7 +36711,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 의령 부림면 신반리",
 "lat": 35.47,
 "lng": 128.34,
-"notes": "회전 90°가 바름(바닥글 '경상/의령 신반리', 257쪽). 모두 싱글피치, 꼭대기 xx 확보점. 바위 아래 가운데로 진입로 표시. 난이도 라벨은 선 위에 겹쳐 있어 가장 가까운 선에 배정(가거라 IMF 5.11a/신반 공익요원 5.10b는 두 선이 가까워 약간 불확실). 길이·볼트·개척자 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -37368,7 +36991,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 'Be'와 '아카시아' 화살표가 나란히 있어 이 선이 Be로 판단(약간 불확실)"
+"notes": "좌벽"
 },
 {
 "n": 7,
@@ -37583,7 +37206,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 끝이 '2P' 표기 근처 — 일심동체처럼 2피치일 가능성 있음"
+"notes": "좌벽. 일심동체처럼 2피치일 가능성 있음"
 },
 {
 "n": 12,
@@ -37636,7 +37259,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 1P·2P 표기. 1P 구간 난이도 표기 없음, 2P 구간에 5.12a 표기. 1P 위치는 1P 글자 옆으로 추정"
+"notes": "좌벽"
 },
 {
 "n": 13,
@@ -37781,7 +37404,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우벽. 난이도 표기 없음"
+"notes": "우벽"
 },
 {
 "n": 16,
@@ -38151,7 +37774,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 의령 신반리",
 "lat": 35.48,
 "lng": 128.33,
-"notes": "페이지가 옆으로 누워 있어 rot 90. 좌벽(1~12)·우벽(13~23) 한 그림. 루트 이름은 한글+영문 병기 그대로. 길이·볼트 수·개척자 표기 없음. 좌벽 아래쪽에 나무가 줄지어 있는 사선 테라스. 이름-선 대응은 화살표 순서로 판단(좌벽 Be/아카시아, 우벽 미상/상견례 부근이 촘촘해 약간 불확실)."
+"notes": ""
 },
 {
 "page": {
@@ -38199,7 +37822,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "그림 표기 5.10a~b, 표에는 5.12a/b. 바위 형태: 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 8개"
+"notes": "책의 표와 그림 난이도가 다름 (그림 5.10a, 표 5.12a/b). 바위 형태: 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 8개"
 },
 {
 "n": 2,
@@ -38295,7 +37918,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 5.11a/b. 페이스, 오버행. 출발점 근처에서 오른쪽(코뿔소 기둥 왼쪽)으로 갈라져 올라가는 선이 하나 더 있음(어느 루트인지 불명). 개척 뫼무리산악회(1992~1993). 볼트 9개"
+"notes": "표 5.11a/b. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 9개"
 },
 {
 "n": 4,
@@ -38337,7 +37960,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 회색 기둥 안의 선. 개척 뫼무리산악회(1992~1993). 볼트 9개"
+"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 9개"
 },
 {
 "n": 5,
@@ -38513,7 +38136,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "뫼무리와 출발 공유. 그림의 공유 출발부 옆에 5.11b 표기가 있으나 어느 루트 것인지 불확실 — 표 값 5.11d 사용. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개"
+"notes": "뫼무리와 출발 공유. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개"
 },
 {
 "n": 9,
@@ -38657,7 +38280,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 양산 원효산",
 "lat": 35.44,
 "lng": 129.09,
-"notes": "표 제목 '병풍암 암장 루트 개요'. 모든 루트 길이 15m, 개척 뫼무리산악회 1992~1993. 암장 밑으로 계곡. 그림 아나벨리 난이도(5.10a~b)가 표(5.12a/b)와 크게 다름."
+"notes": "모든 루트 길이 15m, 개척 뫼무리산악회 1992~1993. 암장 밑으로 계곡"
 },
 {
 "page": {
@@ -38706,7 +38329,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 아래쪽은 크랙 따라 오름"
+"notes": "좌벽"
 },
 {
 "n": 2,
@@ -38823,7 +38446,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 5.10c 표기가 이 선 위에 걸쳐 있음(옆 기존B 것일 가능성 약간 있음)"
+"notes": "좌벽"
 },
 {
 "n": 5,
@@ -38870,7 +38493,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 아래쪽은 크랙 따라 오름. 난이도 표기 대응 불확실"
+"notes": "좌벽"
 },
 {
 "n": 6,
@@ -38913,7 +38536,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 나무 쪽으로 끝남. 오른쪽 루트들 근처에 5.11a, 5.9, 5.7 표기가 있으나 대응 불확실"
+"notes": "좌벽. 나무 쪽으로 끝남"
 },
 {
 "n": 7,
@@ -38952,7 +38575,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "좌벽. 선 바로 옆에 5.11a(위)·5.9(아래) 표기, 더 오른쪽 빈 면에 5.7 표기 — 어느 값인지 불확실"
+"notes": "좌벽"
 },
 {
 "n": 8,
@@ -38987,7 +38610,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우벽. 소금 루트와 교차하는 쌍볼트(xx)에서 끝나는 것으로 보임"
+"notes": "우벽"
 },
 {
 "n": 9,
@@ -39034,7 +38657,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우벽. 아래쪽은 크랙 따라 오름, 작은 돌출 바위 위 쌍볼트에서 끝"
+"notes": "우벽"
 },
 {
 "n": 10,
@@ -39093,7 +38716,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우벽. 중간에 쌍볼트(xx) 하나, 나무를 지나 맨 위 'xx 1P'까지. 1P 표기만 있고 그 위 피치 정보 없음"
+"notes": "우벽. 중간에 쌍볼트(xx) 하나, 나무를 지나 맨 위 'xx 1P'까지"
 },
 {
 "n": 11,
@@ -39128,7 +38751,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우벽. 5.7 표기가 현중과 기존A 선 사이에 있음. 선이 위에서 현중 선과 합쳐지는 것으로 보임(불확실)"
+"notes": "우벽"
 },
 {
 "n": 12,
@@ -39171,7 +38794,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우벽. 중간 쌍볼트 지나 위쪽 크랙 따라 오른 뒤 현중과 합류해 1P 지점으로 가는 것으로 보임"
+"notes": "우벽"
 },
 {
 "n": 13,
@@ -39228,7 +38851,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 밀양 백운산",
 "lat": 35.58,
 "lng": 128.98,
-"notes": "한 페이지에 좌벽(위)·우벽(아래) 두 개념도. 두 벽 모두 주변 전체 숲지대. 우벽 중간에 청남~기존A를 가로지르는 점선(레지/트래버스로 보임). 약도: 석남터널·휴게소 쪽, 남명초등학교, 넓은 공터(주차), 숨은벽·좌벽·중앙벽·우벽, 백운산·가지산·운문산, 밀양/언양/얼음골 방향. 좌벽 오른쪽 세 루트(기존B, B.B, 기존(우))의 난이도 표기(5.11a, 5.9, 5.7) 대응 불확실. 길이·볼트 수 표기 없음."
+"notes": "두 벽 모두 주변 전체 숲지대. 접근: 석남터널·휴게소 쪽, 남명초등학교, 넓은 공터(주차), 숨은벽·좌벽·중앙벽·우벽, 백운산·가지산·운문산, 밀양/언양/얼음골 방향"
 },
 {
 "page": {
@@ -39332,7 +38955,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "고정볼트 1P 1개, 2P 2개, 3P 3개(첫 확보물은 소나무 이용), 4P 없음(소나무 이용), 5P 2개. 1P 슬랩(쌍볼트 있음으로 보임), 2P 쉬운 슬랩·큰 소나무를 확보지점으로 이용, 3P 페이스 및 크랙·릿지 최난구간·쌍볼트 있음, 4P 쉬운 크랙·쌍볼트 있음, 5P 슬랩으로 고도감 절정·쌍볼트 있음. 길이는 '등반거리' 값. 볼트 8개"
+"notes": "고정볼트 1P 1개, 2P 2개, 3P 3개(첫 확보물은 소나무 이용), 4P 없음(소나무 이용), 5P 2개. 1P 슬랩, 2P 쉬운 슬랩·큰 소나무를 확보지점으로 이용, 3P 페이스 및 크랙·릿지 최난구간·쌍볼트 있음, 4P 쉬운 크랙·쌍볼트 있음, 5P 슬랩으로 고도감 절정·쌍볼트 있음. 길이는 '등반거리' 값"
 }
 ],
 "img": "topos/bk1-068.webp",
@@ -39350,7 +38973,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 밀양 산내면 백운산",
 "lat": 35.58,
 "lng": 128.98,
-"notes": "사진 개념도(자료제공: 한백산악회). 출발: 백운산 좌벽 좌측 끝 — 쉬운 크랙으로 오르지 않고 슬랩을 이용해 크랙을 오른다(일부 글자 판독 불가). 하산: 릿지를 마친 후 능선을 따라 30m 정도 오른 후 오른쪽으로 50m 트래버스하면 한백암의 화장실이 보인다. 중앙벽 한백암 하산로를 따라 하산. 5P 끝에서 100m 걸어가면 중앙벽 한백암. 사진 아래쪽 출발점의 빨간 글씨는 판독 불가. 찾아가는 길(백운산 한백 암장): 경남 밀양시 산내면 남명리. 경부고속도로 언양IC → 24번 국도, 가지산 터널 지나 얼음골 검문소에서 우회전, 석남 터널 방향 구도로 5분 가량 오르면 우측 '부산집 칼국수', 음식점 인근 넓은 공터에 주차(부산집 근처 공터는 사유지라 양해 필요, 아스팔트 갓길 주차 가능). 길 건너 '밀양얼음골사과주산지' 비석이 암장 들머리. '백운산' 표지판 길은 백운산 정상과 백운 암장 우벽으로, 200m 아래 표지기 달린 길로 약 30분 오르면 중앙벽과 좌벽."
+"notes": "출발: 백운산 좌벽 좌측 끝. 쉬운 크랙으로 오르지 않고 슬랩을 이용해 크랙을 오른다. 하산: 릿지를 마친 후 능선을 따라 30m 정도 오른 후 오른쪽으로 50m 트래버스하면 한백암의 화장실이 보인다. 중앙벽 한백암 하산로를 따라 하산. 5P 끝에서 100m 걸어가면 중앙벽 한백암. 찾아가는 길(백운산 한백 암장): 경남 밀양시 산내면 남명리. 길 건너 '밀양얼음골사과주산지' 비석이 암장 들머리. '백운산' 표지판 길은 백운산 정상과 백운 암장 우벽으로, 200m 아래 표지기 달린 길로 약 30분 오르면 중앙벽과 좌벽"
 },
 {
 "page": {
@@ -39395,7 +39018,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "초록물고기와 X자로 교차해 같은 쌍볼트에서 끝남. 이름-선 대응 약간 불확실"
+"notes": "초록물고기와 X자로 교차해 같은 쌍볼트에서 끝남"
 },
 {
 "n": 2,
@@ -39437,8 +39060,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.5
 ]
 ],
-"type": "sport",
-"notes": "아래쪽 쌍볼트(출발 지점으로 보임)에서 시작, 이름에서 그 쌍볼트까지 선이 이어짐"
+"type": "sport"
 },
 {
 "n": 3,
@@ -39476,8 +39098,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.0
 ]
 ],
-"type": "sport",
-"notes": "아래쪽 쌍볼트에서 오른쪽 위로 긴 사선"
+"type": "sport"
 },
 {
 "n": 4,
@@ -39523,8 +39144,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.5
 ]
 ],
-"type": "sport",
-"notes": "아래쪽 쌍볼트에서 시작"
+"type": "sport"
 },
 {
 "n": 5,
@@ -39573,8 +39193,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.3
 ]
 ],
-"type": "sport",
-"notes": "세 번째 글자가 바위 무늬에 가려 불분명('스'일 가능성)"
+"type": "sport"
 },
 {
 "n": 7,
@@ -39694,8 +39313,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.2
 ]
 ],
-"type": "multipitch",
-"notes": "노란 선, 1P·2P·3P 표기, 꼭대기 '한백 종료지점'"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -39730,7 +39348,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "첫 글자 'S'(숫자 8처럼 보이기도 함). S자 모양 선"
+"notes": "첫 글자 'S'(숫자 8처럼 보이기도 함)"
 },
 {
 "n": 12,
@@ -39820,8 +39438,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.4
 ]
 ],
-"type": "multipitch",
-"notes": "노란 선, 1P~4P 표기, 꼭대기 '만절필동 종료지점'"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -39861,8 +39478,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.0
 ]
 ],
-"type": "sport",
-"notes": "빨간 선, 중간에 쌍볼트(XX) 하나 — 피치 구분 표기(1P 등)는 없음"
+"type": "sport"
 },
 {
 "n": 15,
@@ -39892,8 +39508,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.5
 ]
 ],
-"type": "sport",
-"notes": "노란 선, 아래 끝(이름 옆)에 XX 표시, 위는 쌍볼트에서 끝. 첫 글자 '귀'로 판독. 위로 환희 선과 이어지는지 불분명"
+"type": "sport"
 },
 {
 "n": 16,
@@ -39934,7 +39549,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "빨간 선, 중간에 쌍볼트 하나 — 피치 표기 없음. 위 끝은 환희 2P 근처"
+"notes": "위 끝은 환희 2P 근처"
 },
 {
 "n": 17,
@@ -40000,8 +39615,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.9
 ]
 ],
-"type": "multipitch",
-"notes": "노란 선, 1P·2P·3P 표기, 2P 뒤 점선으로 왼쪽 트래버스 후 '환희 종료지점'. 아래 끝(이름 옆)에 XX 표시"
+"type": "multipitch"
 },
 {
 "n": 18,
@@ -40045,8 +39659,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.9
 ]
 ],
-"type": "sport",
-"notes": "빨간 선, 중간에 쌍볼트 하나 — 피치 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-069.webp",
@@ -40064,7 +39677,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 밀양 백운산",
 "lat": 35.58,
 "lng": 128.98,
-"notes": "페이지가 옆으로 누워 있어 rot 90. 사진 개념도, 루트 이름만 있고 난이도·길이·볼트 표기 없음(모두 '?'). 노란 선=멀티피치(한백 3P, 만절필동 4P, 환희 3P), 빨간 선=싱글(일부는 중간 쌍볼트 있음). 왼쪽 루트들(초록물고기·보틀넥·처음처럼)은 바위 아래쪽 쌍볼트까지 이름에서 선이 이어져 있어, pts 는 그 쌍볼트부터 기록. 중앙벽 한백암(p68 꿈꾸는 소나무 리지 하산로 언급)으로 보임. 페이지 바닥글: 경상 / 양산 원효산, 밀양 백운산."
+"notes": ""
 },
 {
 "page": {
@@ -40112,8 +39725,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기가 '5.1θa'처럼 보여 5.10a로 판독.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -40171,8 +39783,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -40234,8 +39845,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -40289,8 +39899,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -40348,8 +39957,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -40399,8 +40007,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -40446,8 +40053,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -40493,8 +40099,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.0
 ]
 ],
-"type": "sport",
-"notes": "책에 '5.13?'로 표기(미확정 난이도).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -40552,8 +40157,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -40619,8 +40223,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.6
 ]
 ],
-"type": "sport",
-"notes": "가족 사랑과 상단 일부 공유하는 것으로 판독.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -40682,8 +40285,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -40741,8 +40343,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -40808,8 +40409,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -40864,7 +40464,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "공갈포와 상단 공유.. 개척 ?"
+"notes": "공갈포와 상단 공유"
 },
 {
 "n": 15,
@@ -40910,8 +40510,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 16,
@@ -40945,8 +40544,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.4
 ]
 ],
-"type": "sport",
-"notes": "중간 확보점(xx)에서 끝나는 짧은 루트.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 17,
@@ -41008,8 +40606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 18,
@@ -41043,8 +40640,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.4
 ]
 ],
-"type": "sport",
-"notes": "놀이터·cameraman과 같은 중간 확보점(xx)에서 종료.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 19,
@@ -41086,8 +40682,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 20,
@@ -41149,8 +40744,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.7
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-070.webp",
@@ -41168,7 +40762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 밀양",
 "lat": 35.5,
 "lng": 128.75,
-"notes": "책 쪽번호 295 (경상/밀양). 루트 20개, 길이·볼트수·개척자 표기 없음. 루트 이름은 하단 화살표 라벨, 난이도는 선 옆 표기를 가장 가까운 선에 대응(선이 밀집한 천운/favorite/Ropeman/버팔로, 가족 사랑/하나로 대응은 확대 판독 기준). 여러 루트가 꼭대기 확보점을 공유. 위치 좌표는 밀양시 대략값."
+"notes": ""
 },
 {
 "page": {
@@ -41221,7 +40815,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(좌) 개념도. 왼쪽으로 올라 사선 트래버스 후 단독·기존B와 같은 종료점에 합류하는 것으로 판독(불확실).. 개척 ?"
+"notes": "슬랩(좌) 개념도"
 },
 {
 "n": 2,
@@ -41260,7 +40854,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(좌).. 개척 ?"
+"notes": "슬랩(좌)"
 },
 {
 "n": 3,
@@ -41299,7 +40893,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(좌).. 개척 ?"
+"notes": "슬랩(좌)"
 },
 {
 "n": 4,
@@ -41338,7 +40932,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "슬랩 사이 걸리 부근 출발, 크랙(검은 선) 따라 오름.. 개척 ?"
+"notes": "슬랩 사이 걸리 부근 출발, 크랙 따라 오름"
 },
 {
 "n": 5,
@@ -41365,7 +40959,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(우). 종료점(××)에서 볼트A 종료점 쪽으로 점선이 이어짐.. 개척 ?"
+"notes": "슬랩(우)"
 },
 {
 "n": 6,
@@ -41400,7 +40994,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(우). 5.8 표기가 볼트A·볼트C 사이에 있어 귀속 불확실.. 개척 ?"
+"notes": "슬랩(우)"
 },
 {
 "n": 7,
@@ -41431,7 +41025,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(우).. 개척 ?"
+"notes": "슬랩(우)"
 },
 {
 "n": 8,
@@ -41470,7 +41064,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(우). 중간 ×× 이후 위로 계속.. 개척 ?"
+"notes": "슬랩(우). 중간 ×× 이후 위로 계속"
 },
 {
 "n": 9,
@@ -41497,7 +41091,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽. 빨간 선은 하단만 보임. 왼쪽 위 검은 크랙 선에 5.9 표기(연결 여부 불명).. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 10,
@@ -41556,7 +41150,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "중앙벽. 아래 점선 후 크랙(× 표시) 따라 정상. 중간 크랙에서 역마살 ××쪽으로 트래버스 점선 있음.. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 11,
@@ -41591,7 +41185,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽. 역마살 중간 확보점(××)에 합류하는 것으로 판독(불확실).. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 12,
@@ -41638,7 +41232,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽.. 개척 ?"
+"notes": "중앙벽"
 },
 {
 "n": 13,
@@ -41697,7 +41291,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽 오른쪽 벽. 상단은 × 표시 크랙 따라감.. 개척 ?"
+"notes": "중앙벽 오른쪽 벽"
 },
 {
 "n": 14,
@@ -41706,7 +41300,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "중앙벽 오른쪽 벽. 이름만 있고 선이 보이지 않음.. 개척 ?"
+"notes": "중앙벽 오른쪽 벽"
 },
 {
 "n": 15,
@@ -41715,7 +41309,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "trad",
-"notes": "직벽 왼쪽 크랙(검은 선, × 표시). 빨간 선 없음.. 개척 ?"
+"notes": "직벽 왼쪽 크랙"
 },
 {
 "n": 16,
@@ -41754,7 +41348,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽.. 개척 ?"
+"notes": "직벽"
 },
 {
 "n": 17,
@@ -41797,7 +41391,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽. 크랙(× 표시) 따라 오름.. 개척 ?"
+"notes": "직벽. 크랙 따라 오름"
 },
 {
 "n": 18,
@@ -41840,7 +41434,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽. 상단은 검은 크랙 선, 경로 불확실.. 개척 ?"
+"notes": "직벽"
 },
 {
 "n": 19,
@@ -41883,7 +41477,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽. 5.10c 표기가 마차B 선 옆. 상단 경로 불확실.. 개척 ?"
+"notes": "직벽"
 },
 {
 "n": 20,
@@ -41926,7 +41520,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽.. 개척 ?"
+"notes": "직벽"
 },
 {
 "n": 21,
@@ -41965,7 +41559,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽.. 개척 ?"
+"notes": "직벽"
 },
 {
 "n": 22,
@@ -42012,7 +41606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "정상벽/북벽. 선 옆 5.10b 표기로 추정(불확실). 왼쪽에 '30m 5.10a' 표기.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 23,
@@ -42059,7 +41653,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "정상벽/북벽. 이름 지시선으로 선 귀속, 5.10c 귀속 모두 불확실.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 24,
@@ -42102,7 +41696,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "정상벽/북벽. 귀속 불확실.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 25,
@@ -42111,7 +41705,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽 중앙 밀집 구간. 선 귀속 판독 불가.. 개척 ?"
+"notes": "정상벽/북벽 중앙 밀집 구간"
 },
 {
 "n": 26,
@@ -42120,7 +41714,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 27,
@@ -42129,7 +41723,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 28,
@@ -42138,7 +41732,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 29,
@@ -42147,7 +41741,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 30,
@@ -42156,7 +41750,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 31,
@@ -42165,7 +41759,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 32,
@@ -42203,8 +41797,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 77.1
 ]
 ],
-"type": "sport",
-"notes": "정상벽 하단 1P(5.10)만 선 분명. 위로 이어지는 피치(3P·1P 표기 구간)는 판독 불가.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 33,
@@ -42251,7 +41844,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "정상벽 하단 1P(5.10b). 위로 계속 이어짐(상사 북벽 방향 추정).. 개척 ?"
+"notes": "정상벽 하단 1P(5.10b). 위로 계속 이어짐"
 },
 {
 "n": 34,
@@ -42260,7 +41853,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽.. 개척 ?"
+"notes": "정상벽/북벽"
 },
 {
 "n": 35,
@@ -42269,7 +41862,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "정상벽/북벽 오른쪽. 부근에 5.10a 표기.. 개척 ?"
+"notes": "정상벽/북벽 오른쪽"
 }
 ],
 "img": "topos/bk1-071.webp",
@@ -42287,7 +41880,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 사천 와룡산",
 "lat": 35.0,
 "lng": 128.04,
-"notes": "한 페이지에 슬랩(좌·우), 중앙벽, 직벽, 정상벽/북벽 5개 개념도. 정상벽/북벽은 루트가 매우 밀집해 이름·선·난이도 대응이 대부분 불확실: 보이는 난이도 표기 5.10a, 5.10b, 5.10c, 5.10a, 5.10b, 5.8, 5.9(4P 표기 우측 루트), 5.10a(우측 3P/1P/4P 구간), 5.12a, 5.11c, 5.10b, 5.9(중앙 3P·1P 표기), 5.11a·5.11c(왼쪽 아래 검은 크랙). 우측 정상벽 상단 쪽 5.9·4P 루트는 이름 없음. 같은 이름 '맥산'이 슬랩과 직벽 두 곳에 있음. 위치 이동: 슬랩→중앙벽→직벽·북벽, 정상벽 오른쪽 아래 야영장 방향."
+"notes": "우측 정상벽 상단 쪽 5.9·4P 루트는 이름 없음. 같은 이름 '맥산'이 슬랩과 직벽 두 곳에 있음"
 },
 {
 "page": {
@@ -42323,8 +41916,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 2,
@@ -42354,8 +41946,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -42385,8 +41976,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 4,
@@ -42416,8 +42006,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -42447,8 +42036,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.9
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -42478,8 +42066,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -42509,8 +42096,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -42540,8 +42126,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.3
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -42571,8 +42156,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -42598,8 +42182,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.1
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 11,
@@ -42625,8 +42208,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 12,
@@ -42652,8 +42234,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 13,
@@ -42679,8 +42260,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 60.0
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 14,
@@ -42706,8 +42286,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 60.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 15,
@@ -42733,8 +42312,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 64.6
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-072.webp",
@@ -42752,7 +42330,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "?",
 "lat": null,
 "lng": null,
-"notes": "사진 개념도(페이지 옆으로 돌아감, rot 90). 번호 1~15와 점선·종료 고리(앵커)만 있고 이름·난이도는 이 페이지에 없음(별도 표 페이지 참조 필요). 바다에 접한 해벽. 위치(시·군) 페이지에 없음."
+"notes": "바다에 접한 해벽"
 },
 {
 "page": {
@@ -42890,7 +42468,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 울릉군 울릉도 도동항",
 "lat": 37.484,
 "lng": 130.907,
-"notes": "울릉산악회 회원들과 서울 아트클라이밍 김형주 씨가 개척. 바위는 크지만 하단부 약 15m 한 피치 루트 3개, 약간 오버행. 퀵드로우 5개와 50m 자일 1동이면 등반 가능, 초·중급자용. 여객터미널 앞이라 관광객에게 피해 없도록 주의, 검은색 암질이라 초크 사용 금지. 낙석 조심(표 비고)."
+"notes": "울릉산악회 회원들과 서울 아트클라이밍 김형주 씨가 개척. 바위는 크지만 하단부 약 15m 한 피치 루트 3개, 약간 오버행. 퀵드로우 5개와 50m 자일 1동이면 등반 가능, 초·중급자용. 여객터미널 앞이라 관광객에게 피해 없도록 주의, 검은색 암질이라 초크 사용 금지. 낙석 조심(표 비고)"
 },
 {
 "page": {
@@ -42934,7 +42512,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 표에는 5.11b, 개념도 표기는 5.10b(개념도 값 사용).. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스, 오버행. 개척 울릉산악회. 볼트 4개"
 },
 {
 "n": 2,
@@ -42972,7 +42550,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행, 크랙.. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스, 오버행, 크랙. 개척 울릉산악회. 볼트 4개"
 },
 {
 "n": 3,
@@ -43006,7 +42584,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개념도에 난이도 표기 없음(표 값). 선 상단 종료점 불분명.. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스. 개척 울릉산악회. 볼트 4개"
 },
 {
 "n": 4,
@@ -43044,7 +42622,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 반침니.. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스, 반침니. 개척 울릉산악회. 볼트 4개"
 },
 {
 "n": 5,
@@ -43078,7 +42656,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 5·6번 미개척(페이스, 오버행, 크랙). 살강 종료점 위쪽 크랙, 하강나무 방향.. 개척 ?"
+"notes": "표 5·6번 미개척(페이스, 오버행, 크랙)"
 },
 {
 "n": 6,
@@ -43108,7 +42686,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 5·6번 미개척. 옥녀 종료점 위쪽.. 개척 ?"
+"notes": "표 5·6번 미개척"
 }
 ],
 "img": "topos/bk1-074.webp",
@@ -43126,7 +42704,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 울릉군 울릉도 도동항",
 "lat": 37.49,
 "lng": 130.9,
-"notes": "용바위골 계곡 입구에서 계곡 등산로 따라 접근. 바위 옆에 폭포·석간수, 위쪽 하강나무. 이 페이지 아래에 '선창 장군바위 루트 개요' 표(선창 5.10b 20m 4볼트, 장군 1피치 5.10a·2피치 5.10a 35m 10볼트, 두리 5.11b 25m 8, 지통 5.10a 25m 6, 지게 5.11a 25m 8, 삼선 5.10c 25m 8; 울릉산악회·아트클라이밍 김형주 2000년 5월)도 있음 → v1_p075(장군바위 개념도)에 합쳐 기록."
+"notes": "용바위골 계곡 입구에서 계곡 등산로 따라 접근"
 },
 {
 "page": {
@@ -43170,7 +42748,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스.. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 4개"
+"notes": "슬랩, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 4개"
 },
 {
 "n": 2,
@@ -43215,7 +42793,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙, 슬랩/페이스. 총 길이 35m(표). 1P 확보점 이후 크랙 따라 2P.. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 10개"
+"notes": "크랙, 슬랩/페이스. 총 길이 35m(표). 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 10개"
 },
 {
 "n": 3,
@@ -43261,7 +42839,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스.. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
+"notes": "오버행, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
 },
 {
 "n": 4,
@@ -43303,7 +42881,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 페이스.. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 6개"
+"notes": "크랙, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 6개"
 },
 {
 "n": 5,
@@ -43349,7 +42927,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "칸테, 페이스.. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
+"notes": "칸테, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
 },
 {
 "n": 6,
@@ -43399,7 +42977,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
+"notes": "페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
 }
 ],
 "img": "topos/bk1-075.webp",
@@ -43417,7 +42995,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 울릉군 울릉도 선창",
 "lat": null,
 "lng": null,
-"notes": "루트 표는 앞 페이지(v1_p074) 아래 '선창 장군바위 루트 개요'에서 가져옴. 해안도로변 페이스 해벽으로 접근 편리, 바로 옆에 석간수. 암장 앞 바다에 3개 암봉(삼선암: 일선암·아비바위·어미바위). 2000년 5월부터 울릉산악회 회원들과 김형주 씨가 개척, 약 25m 한 피치 루트 6개, 수직벽. 추가 개척 예정. 왼쪽은 선창 방향."
+"notes": "해안도로변 페이스 해벽으로 접근 편리, 바로 옆에 석간수. 암장 앞 바다에 3개 암봉(삼선암: 일선암·아비바위·어미바위). 2000년 5월부터 울릉산악회 회원들과 김형주 씨가 개척, 약 25m 한 피치 루트 6개, 수직벽. 추가 개척 예정. 왼쪽은 선창 방향"
 },
 {
 "page": {
@@ -43435,7 +43013,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "표만 있고 개념도에 선 없음. 프렌드·캐머롯, 크랙 페이스, 오버행.. 개척 왕골산악회"
+"notes": "프렌드·캐머롯, 크랙 페이스, 오버행. 개척 왕골산악회"
 },
 {
 "n": 2,
@@ -43494,7 +43072,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "표: 난이도 5.10b, 길이 100m, 프렌드·캐머롯, 크랙·페이스·오버행, 낙석 위험, 볼트 없음. 개념도에는 1P 5.8만 표기, 2P·3P 난이도 없음. 정상 향나무에서 하강.. 개척 울릉산악회"
+"notes": "난이도 5.10b, 길이 100m, 프렌드·캐머롯, 크랙·페이스·오버행, 낙석 위험, 볼트 없음. 정상 향나무에서 하강. 개척 울릉산악회"
 }
 ],
 "img": "topos/bk1-076.webp",
@@ -43512,7 +43090,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경북 울릉군 울릉도",
 "lat": null,
 "lng": null,
-"notes": "해안도로 앞 바다의 암봉 3개(일선암, 가운데 바위, 어미바위). 확보물 없음, 보트로 접근, 미개척 해벽. 어미바위는 정상 향나무 하강. 낙석 위험."
+"notes": "확보물 없음, 보트로 접근, 미개척 해벽. 어미바위는 정상 향나무 하강. 낙석 위험"
 },
 {
 "page": {
@@ -43583,7 +43161,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P 끝에서 오른쪽으로 꺾여 하강 쌍볼트 쪽으로 이어짐.. 개척 ?"
+"notes": "2P 끝에서 오른쪽으로 꺾여 하강 쌍볼트 쪽으로 이어짐"
 },
 {
 "n": 2,
@@ -43635,8 +43213,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.0
 ]
 ],
-"type": "multipitch",
-"notes": "1P 확보점 위치 근사.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -43700,8 +43277,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.7
 ]
 ],
-"type": "multipitch",
-"notes": "선 귀속(특히 1P 부근 합류) 불확실.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -43739,8 +43315,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.2
 ]
 ],
-"type": "sport",
-"notes": "상단에서 몽돌 1P 부근에 합류하는 것으로 보임(불확실).. 개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -43800,8 +43375,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.8
 ]
 ],
-"type": "multipitch",
-"notes": "하단에서 우정과 선이 교차해 경로 판독 불확실.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -43854,7 +43428,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "하단 5.10b. 중단부는 검은 크랙 선 따라가는 것으로 추정(불확실). 상단 하강 피톤 방향.. 개척 ?"
+"notes": "하단 5.10b. 상단 하강 피톤 방향"
 },
 {
 "n": 7,
@@ -43910,8 +43484,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.2
 ]
 ],
-"type": "multipitch",
-"notes": "2P 확보점(××)에서 하강 가능.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -43961,8 +43534,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.8
 ]
 ],
-"type": "sport",
-"notes": "꼭대기에 '2P' 표기가 있으나 1P 확보점 위치가 표시되지 않아 한 피치로 기록.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -44015,7 +43587,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P(××) 후 5.12a, 꼭대기 P(피톤) 확보.. 개척 ?"
+"notes": "1P(××) 후 5.12a, 꼭대기 P(피톤) 확보"
 },
 {
 "n": 10,
@@ -44064,7 +43636,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P(××) 후 5.10b, 꼭대기 P(피톤).. 개척 ?"
+"notes": "1P(××) 후 5.10b, 꼭대기 P(피톤)"
 },
 {
 "n": 11,
@@ -44112,8 +43684,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.8
 ]
 ],
-"type": "multipitch",
-"notes": "1P 확보점 P(피톤), 2P 5.10a, 꼭대기 P.. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-077.webp",
@@ -44131,7 +43702,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 거제시",
 "lat": null,
 "lng": null,
-"notes": "정상 부근 하강 쌍볼트(××)·하강 피톤(P) 있음, 알파인 2P에서 하강 가능. 왼쪽 끝 점선 화살표는 '걸어서 갈 수 있음'(도보 이동/하산로). 바위 아래 공터 3곳, 도로까지 10분. 왼쪽 루트 무리(실버A~우정)는 선이 교차해 1P 위치·귀속 다수 불확실."
+"notes": "정상 부근 하강 쌍볼트(××)·하강 피톤(P) 있음, 알파인 2P에서 하강 가능. 바위 아래 공터 3곳, 도로까지 10분"
 },
 {
 "page": {
@@ -44171,7 +43742,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "좌측 직벽. 크랙 선. 상단 바위에 슬링 묶어 확보. 볼트 제거됨. 상단 확보 후 톱로핑.. 개척 ?"
+"notes": "좌측 직벽. 상단 바위에 슬링 묶어 확보. 볼트 제거됨. 상단 확보 후 톱로핑"
 },
 {
 "n": 2,
@@ -44205,7 +43776,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "좌측 직벽. 바위에서 확보. 볼트 제거됨. 상단 확보 후 톱로핑.. 개척 ?"
+"notes": "좌측 직벽. 바위에서 확보. 볼트 제거됨. 상단 확보 후 톱로핑"
 },
 {
 "n": 3,
@@ -44239,7 +43810,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "좌측 직벽. 바위에서 확보. 볼트 제거됨. 상단 확보 후 톱로핑.. 개척 ?"
+"notes": "좌측 직벽. 바위에서 확보. 볼트 제거됨. 상단 확보 후 톱로핑"
 },
 {
 "n": 4,
@@ -44266,7 +43837,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "우측 벽. 난이도 표기 없음. 볼트 제거됨. 상단 확보 후 톱로핑.. 개척 ?"
+"notes": "우측 벽. 볼트 제거됨. 상단 확보 후 톱로핑"
 },
 {
 "n": 5,
@@ -44289,7 +43860,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "우측 벽, 소나무에서 확보(톱로핑).. 개척 ?"
+"notes": "우측 벽, 소나무에서 확보(톱로핑)"
 },
 {
 "n": 6,
@@ -44312,7 +43883,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "우측 벽, 소나무에서 확보(톱로핑).. 개척 ?"
+"notes": "우측 벽, 소나무에서 확보(톱로핑)"
 }
 ],
 "img": "topos/bk1-078.webp",
@@ -44330,7 +43901,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 거제시 능포동",
 "lat": 34.885,
 "lng": 128.73,
-"notes": "사실상 폐쇄된 암장(애바위·상사바위 개척 이전 거제 등반지). 장승포 연안부두~능포동 미진아파트 사이 2차선 해안도로 중간쯤, 도로변 노면 주차대(차량 5대)에서 계단 따라 해변으로 약 150m. 1989 동악회, 1992 대우조선산악회, 1996 우정알파인클럽 개척. 볼트·하켄의 녹물 때문에 모두 제거 → 상단부에서 슬링·로프로 확보 후 톱로핑. 좌측 직벽 15m, 세 곳 등반 가능. 우측 30여m 가면 직벽(15m)과 슬랩(20m, 초보 교육장, 해안 볼더링 가능). 왼쪽 아래 테라스."
+"notes": "사실상 폐쇄된 암장(애바위·상사바위 개척 이전 거제 등반지). 1989 동악회, 1992 대우조선산악회, 1996 우정알파인클럽 개척. 볼트·하켄의 녹물 때문에 모두 제거 → 상단부에서 슬링·로프로 확보 후 톱로핑. 좌측 직벽 15m, 세 곳 등반 가능. 우측 30여m 가면 직벽(15m)과 슬랩(20m, 초보 교육장, 해안 볼더링 가능)"
 },
 {
 "page": {
@@ -44370,7 +43941,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "페이스.. 개척 동악회"
+"notes": "페이스. 개척 동악회"
 },
 {
 "n": 2,
@@ -44404,7 +43975,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 프렌드 1~4번.. 개척 대우조선 산악회(1992)"
+"notes": "크랙. 프렌드 1~4번. 개척 대우조선 산악회(1992)"
 },
 {
 "n": 3,
@@ -44450,7 +44021,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스.. 개척 대우조선 산악회(1992). 볼트 6개"
+"notes": "페이스. 개척 대우조선 산악회(1992). 볼트 6개"
 },
 {
 "n": 4,
@@ -44484,7 +44055,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 프렌드.. 개척 동악회(1989)"
+"notes": "크랙. 프렌드. 개척 동악회(1989)"
 },
 {
 "n": 5,
@@ -44526,7 +44097,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "칸테(오른쪽 모서리). 표에 개척자 칸 비어 있음.. 개척 ?"
+"notes": "칸테(오른쪽 모서리)"
 }
 ],
 "img": "topos/bk1-079.webp",
@@ -44544,7 +44115,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 거제시 계룡산",
 "lat": 34.88,
 "lng": 128.61,
-"notes": "루트 길이 모두 20m. 접근: 시청과 포로수용소 사이 계룡사(사찰)에서 등산로 시작, 주차 가능. 공설운동장→절 약 5분, 절→정상 1시간쯤. 정상 바로 아래 절터, 그 밑에 암장. 정상 부근 능선에서 등산로 좌측 샛길로 100m 가량 내려가면 암장. (같은 페이지 '찾아가는 길'에 애바위: 두모 사거리 우회전→거제대학→구조라해수욕장 약 1km 지나 우측 좁은 길, 산길도로 약 2km 고갯마루 공터 주차, 표지판 따라 10여 분, 대중교통 없음 / 옥명 해벽: 장승포동 두모 사거리 좌회전, 미진아파트 쪽 우회전, 능포 해변도로 중간 주차대(5대)에서 계단으로 해변 150m.)"
+"notes": "루트 길이 모두 20m. 접근: 시청과 포로수용소 사이 계룡사(사찰)에서 등산로 시작, 주차 가능. 공설운동장→절 약 5분, 절→정상 1시간쯤. 정상 바로 아래 절터, 그 밑에 암장. 정상 부근 능선에서 등산로 좌측 샛길로 100m 가량 내려가면 암장"
 },
 {
 "page": {
@@ -44615,7 +44186,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 상단. 2피치(1P·2P 확보점). 난이도는 1피치 옆 5.10b만 표기, 2피치 난이도 표기 없음.. 개척 ?"
+"notes": "부채바위 상단"
 },
 {
 "n": 2,
@@ -44658,7 +44229,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 상단.. 개척 ?"
+"notes": "부채바위 상단"
 },
 {
 "n": 3,
@@ -44693,7 +44264,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 하단.. 개척 ?"
+"notes": "부채바위 하단"
 },
 {
 "n": 4,
@@ -44724,7 +44295,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 하단. 선 끝이 화살표로 위(상단 바위 쪽)로 이어짐.. 개척 ?"
+"notes": "부채바위 하단"
 },
 {
 "n": 5,
@@ -44759,7 +44330,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 하단. 종료 확보점 표기 없음.. 개척 ?"
+"notes": "부채바위 하단"
 },
 {
 "n": 6,
@@ -44790,7 +44361,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 하단. 종료 확보점 표기 없음.. 개척 ?"
+"notes": "부채바위 하단"
 },
 {
 "n": 7,
@@ -44821,7 +44392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 하단.. 개척 ?"
+"notes": "부채바위 하단"
 },
 {
 "n": 8,
@@ -44860,7 +44431,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부채바위 하단.. 개척 ?"
+"notes": "부채바위 하단"
 },
 {
 "n": 9,
@@ -44943,7 +44514,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 1P·2P·3P 표기. 5.10a는 1피치 옆 표기.. 개척 ?"
+"notes": "쌍사바위"
 },
 {
 "n": 10,
@@ -45022,7 +44593,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 난이도 표기 찾지 못함. 2P부터 왕초와 합류.. 개척 ?"
+"notes": "쌍사바위. 2P부터 왕초와 합류"
 },
 {
 "n": 11,
@@ -45095,7 +44666,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 출발 직후 직녀와 합류, 중간 확보점 없이 2P(왕초·함정과 공용)까지 오른 뒤 3P로 이어지는 것으로 판독. 피치 구분 불확실.. 개척 ?"
+"notes": "쌍사바위"
 },
 {
 "n": 12,
@@ -45168,7 +44739,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 견우와 같은 선을 공유(출발점만 다름). 피치 구분 불확실.. 개척 ?"
+"notes": "쌍사바위. 견우와 같은 선을 공유(출발점만 다름)"
 },
 {
 "n": 13,
@@ -45243,7 +44814,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 3피치째는 화살표로 위로 이어짐(3P).. 개척 ?"
+"notes": "쌍사바위"
 },
 {
 "n": 14,
@@ -45318,7 +44889,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 1P 이후 우정A와 합류.. 개척 ?"
+"notes": "쌍사바위. 1P 이후 우정A와 합류"
 },
 {
 "n": 15,
@@ -45397,7 +44968,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 2P에서 짱구와 합류.. 개척 ?"
+"notes": "쌍사바위. 2P에서 짱구와 합류"
 },
 {
 "n": 16,
@@ -45468,7 +45039,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "쌍사바위. 난이도 표기 '5.12c-d'.. 개척 ?"
+"notes": "쌍사바위"
 }
 ],
 "img": "topos/bk1-080.webp",
@@ -45486,7 +45057,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 통영",
 "lat": 34.85,
 "lng": 128.43,
-"notes": "책 쪽번호 347 (경상/통영). 한 쪽에 '부채바위 상단·하단 개념도'(위, 루트 1~8)와 '쌍사바위 개념도'(아래, 루트 9~16) 두 그림. 길이·볼트수·개척자 표기 없음. 루트 번호는 책에 없어 그림별 왼쪽→오른쪽 순. 쌍사바위 다피치 루트는 1P/2P/3P 표기만 있고 2·3피치 난이도 없음. 위치 좌표는 통영시 대략값."
+"notes": ""
 },
 {
 "page": {
@@ -45534,8 +45105,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.2
 ]
 ],
-"type": "trad",
-"notes": "붉은 루트 선 없이 출발 화살표와 5.9 표기만 있음. pts는 화살표 바로 위 크랙(벽 선)을 따라 기록한 것으로 추정 경로. 종류(type) 표기 없음, 볼트 표시 없어 trad로 둠(확인 필요).. 개척 ?"
+"type": "trad"
 }
 ],
 "img": "topos/bk1-082.webp",
@@ -45553,7 +45123,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 통영 소매물도",
 "lat": 34.62,
 "lng": 128.55,
-"notes": "책 쪽번호 361 (경상/통영). 개념도 표기: 왼쪽 취수장, 지옥문(동굴) 쪽 접근 화살표, 위쪽 '고래개 해벽 북벽(쪽빛)' 방향 화살표, 상단 두 곳에 하강 지점(한 곳은 xx 확보점). 같은 쪽 아래 '소매물도 암장 위치도'(지도): 여객선 선착장에서 섬을 남북으로 잇는 길, 상어굴·남대바위·하안산장·다솔커피숍·매죽리·망태봉·힐하우스·고래개 해벽(동쪽 해안)·초원야영지·고래등·공룡암·몽돌밭(해수욕 가능)·등대섬(매점, 등대)·글씽이바위·촛대바위·굴비도 표시, 등대 주변 확대도에 A~I 바위 구역 표시(설명 없음)."
+"notes": ""
 },
 {
 "page": {
@@ -45615,8 +45185,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.1
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx 확보점을 지나 꼭대기 xx까지 이어지므로 2피치로 기록(중간 xx가 별도 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -45647,7 +45216,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중간 높이 xx에서 종료.. 개척 ?"
+"notes": "중간 높이 xx에서 종료"
 },
 {
 "n": 3,
@@ -45699,8 +45268,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.0
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx 확보점을 지나 꼭대기 xx까지 이어지므로 2피치로 기록(중간 xx가 별도 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -45752,8 +45320,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.2
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx 확보점을 지나 꼭대기 xx까지 이어지므로 2피치로 기록(중간 xx가 별도 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -45788,7 +45355,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동굴 왼쪽으로 올라 xx에서 종료.. 개척 ?"
+"notes": "동굴 왼쪽으로 올라 xx에서 종료"
 },
 {
 "n": 6,
@@ -45823,7 +45390,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동굴(오버행) 안쪽에서 출발. 6·7번 종료 xx 두 개가 붙어 있어 어느 쪽이 6번인지 다소 불확실.. 개척 ?"
+"notes": "동굴(오버행) 안쪽에서 출발"
 },
 {
 "n": 7,
@@ -45854,7 +45421,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동굴 오른쪽에서 출발.. 개척 ?"
+"notes": "동굴 오른쪽에서 출발"
 }
 ],
 "img": "topos/bk1-083.webp",
@@ -45872,7 +45439,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 통영",
 "lat": null,
 "lng": null,
-"notes": "책 쪽번호 370. 사진이 옆으로 인쇄되어 rot 90으로 판독. 바다에 면한 해벽 사진에 루트 번호 1~7과 점선·xx만 있고 루트 이름·난이도·길이 표기 없음(다른 쪽 표에 있을 수 있음). 지역은 인접 쪽(371쪽) 바닥글 '경상/통영' 기준, 정확한 위치 불명."
+"notes": "지역은 인접 쪽 바닥글 '경상/통영' 기준, 정확한 위치 불명"
 },
 {
 "page": {
@@ -45905,7 +45472,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "낮은 xx에서 종료.. 개척 ?"
+"notes": "낮은 xx에서 종료"
 },
 {
 "n": 12,
@@ -45977,8 +45544,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.8
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -46046,8 +45612,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.8
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음). 마지막 피치가 12번과 같은 꼭대기 xx로 가는지 다소 불확실.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -46115,8 +45680,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.7
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -46184,8 +45748,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.7
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -46253,8 +45816,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.1
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -46322,8 +45884,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.0
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 18,
@@ -46394,7 +45955,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음). 19번과 같은 종료 xx.. 개척 ?"
+"notes": "19번과 같은 종료 xx"
 },
 {
 "n": 19,
@@ -46464,8 +46025,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.3
 ]
 ],
-"type": "multipitch",
-"notes": "중간 xx들을 피치 확보점으로 보고 다피치로 기록(각 xx가 싱글피치 하강점일 가능성도 있음).. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-084.webp",
@@ -46483,7 +46043,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경남 통영",
 "lat": null,
 "lng": null,
-"notes": "책 쪽번호 371 (경상/통영). 사진이 옆으로 인쇄되어 rot 90으로 판독. 바다에 면한 해벽 사진에 루트 번호 11~19와 점선·xx만 있고 이름·난이도·길이 표기 없음(1~10번은 '신선바위 좌측 도둑골 개념도' 372쪽). 상단부 선이 밀집해 위쪽 피치의 xx 연결은 확대 판독 기준이며 일부 불확실. 정확한 위치 불명."
+"notes": "정확한 위치 불명"
 },
 {
 "page": {
@@ -46580,7 +46140,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P는 아래 점선(접근) 구간으로 난이도·길이 표기 없음. 4P 확보점에서 오른쪽으로 트래버스 후 5.6 크랙. 5P 확보 후 귀바위 밑으로 트래버스하여 정상.. 개척 ?"
+"notes": "5P 확보 후 귀바위 밑으로 트래버스하여 정상"
 },
 {
 "n": 2,
@@ -46668,8 +46228,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.2
 ]
 ],
-"type": "multipitch",
-"notes": "4P 확보점에서 하강 가능. 4P는 볼트 따라 A0 표기만 있음. 2P~3P 경로 판독 불확실.. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-086.webp",
@@ -46687,7 +46246,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "피치 표기(nP/길이)는 각 피치 끝 확보점에 있는 것으로 해석. 왼쪽에 취나드B 루트 일부(화살표, P×× 확보점)가 보이나 난이도 표기 없음. 그림 중앙 '12P.Dm' 표기는 의미 불명. '벗' 표기 여러 곳(지형지물로 추정)."
+"notes": ""
 },
 {
 "page": {
@@ -46792,7 +46351,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "출발점(아래 '의대')에서 대슬랩 쪽 점선으로 'P 1P' 지점까지 오른 뒤(취나드B 1P 중간 볼트에서 왼쪽으로 트래버스해 합류하는 변형도 있음) 오아시스 옆으로 1P(27m). 2P 궁형 크랙 5.9. 5P 확보점에서 하강 가능. 6P 끝 P에서 10m 하강 후 정상으로 갈 수 있음.. 개척 ?"
+"notes": "2P 궁형 크랙 5.9. 6P 끝 P에서 10m 하강 후 정상으로 갈 수 있음"
 },
 {
 "n": 2,
@@ -46891,7 +46450,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 아래쪽 5.6, 위쪽(동판 부근) 5.7 표기. 4P는 쌍크랙 5.8. 5P 5.7 크랙 후 왼쪽 P로. 6P는 의대와 공용(5.10b, 6P/27m)으로 판단. 2P·3P 난이도 표기 없음.. 개척 ?"
+"notes": "4P는 쌍크랙 5.8. 5P 5.7 크랙 후 왼쪽 P로"
 }
 ],
 "img": "topos/bk1-087.webp",
@@ -46909,7 +46468,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "왼쪽에 오아시스(나무숲), 인수A 출발, 가운데 비원 루트 출발(2P/37m 부근)과 오른쪽 취나드A 일부가 보임. 5P/20m(의대)·P 5P/40m(취나드B) 확보점이 정상부에 근접. 정상방향(영자크랙) 표기. 피치 길이 표기는 피치 끝 확보점에 있는 것으로 해석."
+"notes": ""
 },
 {
 "page": {
@@ -47029,7 +46588,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 5.7. 2P의 5.7은 그림 왼쪽 빈 곳에 표기되어 있어 2P로 추정. 4P 끝(4P/25m)에서 동남면 대침니 쪽으로 팬듀럼해 5P/20m 확보점으로. 6P 볼트 5.10a. 7P~9P는 크랙(난이도 표기 없음). 9P 확보 후 인수봉 정상.. 개척 ?"
+"notes": "1P 크랙 5.7. 6P 볼트 5.10a. 7P~9P는 크랙. 9P 확보 후 인수봉 정상"
 }
 ],
 "img": "topos/bk1-088.webp",
@@ -47047,7 +46606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "같은 그림에 다른 루트 표기(선 없음 또는 일부): 건양(하단 볼트 ××), 거봉(4P 위 볼트), 여정, 동남면 대침니, 인수B, 생공사, 거룡(P××), 청맥, 동양, 하늘. 피치 길이 표기는 피치 끝 확보점으로 해석."
+"notes": ""
 },
 {
 "page": {
@@ -47166,7 +46725,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P는 출발 후 왼쪽으로 트래버스. 4P 크랙 5.8. 5P 크랙 끝에서 블록 아래로 왼쪽 트래버스 후 6P 볼트 A0. 1P·2P 난이도 표기 없음. 8P 확보 후 인수봉 정상.. 개척 ?"
+"notes": "1P는 출발 후 왼쪽으로 트래버스. 4P 크랙 5.8. 5P 크랙 끝에서 블록 아래로 왼쪽 트래버스 후 6P 볼트 A0. 8P 확보 후 인수봉 정상"
 }
 ],
 "img": "topos/bk1-089.webp",
@@ -47184,7 +46743,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "다른 루트 표기: 학교, 학교B, 청맥, 여정, 거룡, 크로니, 동남면 대침니, 빌라. 피치 길이 표기는 피치 끝 확보점으로 해석."
+"notes": ""
 },
 {
 "page": {
@@ -47306,7 +46865,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "출발 후 오른쪽으로 짧게 트래버스해 크랙(5.10a). 5P는 크랙 위에서 왼쪽으로 트래버스해 확보. 6P 아래쪽 5.8, 위쪽 5.10c 표기. 7P 확보점 옆이 서면 하강지점. 2P~5P, 7P 난이도 표기 없음.. 개척 ?"
+"notes": "출발 후 오른쪽으로 짧게 트래버스해 크랙(5.10a). 5P는 크랙 위에서 왼쪽으로 트래버스해 확보"
 }
 ],
 "img": "topos/bk1-090.webp",
@@ -47324,7 +46883,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "다른 루트 표기: 우리들의 만남, 대우사랑, 대우, 학교A, 꾸러기들의 합창, 동양, 거룡(P××), 여정, 청맥, 크로니. 서면 하강지점 두 곳 표기. 피치 길이 표기는 피치 끝 확보점으로 해석."
+"notes": ""
 },
 {
 "page": {
@@ -47437,7 +46996,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 5.8. 2P 볼트 5.12a. 5P는 4P 확보점에서 왼쪽으로 트래버스. 6P A2. '대부분 에코길로 등반하고 있음' — 4P 확보 후 에코길 크랙으로 올라 5P/25m 확보점으로 가는 것이 일반적. 3P·5P 난이도 표기 없음. 6P 확보 후 서면하강.. 개척 ?"
+"notes": "1P 크랙 5.8. 2P 볼트 5.12a. 6P A2. '대부분 에코길로 등반하고 있음'. 6P 확보 후 서면하강"
 }
 ],
 "img": "topos/bk1-091.webp",
@@ -47455,7 +47014,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "에코길 변형 마무리: 4P 확보점 옆 에코 크랙(×(54,30)→(54,24)→5P/25m ××(54,20)). 다른 루트 표기: 나그네, 검악A, 블루마운틴, 에코, 거룡. 피치 길이 표기는 피치 끝 확보점으로 해석."
+"notes": ""
 },
 {
 "page": {
@@ -47576,7 +47135,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P: 슬링 지점→5.7 크랙→A0 볼트→5.12a 트래버스(1P 안에 5.7, A0, 5.12a 표기). 2P 5.6 오른쪽 위로 사선 트래버스. 3P 5.10b로 P까지 오른 뒤 왼쪽으로 펜듀럼해 3P/28m 확보점. 4P 5.11a 후 P크랙. 6P 확보 후 왼쪽 하강지점.. 개척 ?"
+"notes": "1P: 슬링 지점→5.7 크랙→A0 볼트→5.12a 트래버스. 4P 5.11a 후 P크랙. 6P 확보 후 왼쪽 하강지점"
 }
 ],
 "img": "topos/bk1-092.webp",
@@ -47594,7 +47153,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "다른 루트 표기: 빌라, 미련, 마이러브린다, 하늘, 학교, 동양, 청맥, 크로니. 피치 길이 표기는 피치 끝 확보점으로 해석."
+"notes": ""
 },
 {
 "page": {
@@ -47662,8 +47221,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.0
 ]
 ],
-"type": "multipitch",
-"notes": "사진 위 빨간 선. 번호 동그라미 1~4를 확보점으로 봄. 4 이후 능선을 따라 정상 방향으로 선이 이어짐. 난이도·길이 표기 없음.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -47739,8 +47297,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.7
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선. 동그라미 1~3 확보점, 선은 서면벽3의 4번 확보점 부근에서 끝남.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -47820,8 +47377,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.0
 ]
 ],
-"type": "multipitch",
-"notes": "파란 선. 동그라미 1~3 확보점, 3 이후 정상 방향으로 이어짐.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -47865,8 +47421,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.3
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선. 동그라미 1 이후 사선 크랙을 따라 서면벽3의 3번 확보점 부근에서 끝남(이후 서면벽3과 합류로 보임).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -47930,8 +47485,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.3
 ]
 ],
-"type": "multipitch",
-"notes": "오른쪽 빨간 선. 동그라미 1~3 확보점, 4가 끝(정상부 테라스).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -48013,8 +47567,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 10.4
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 동그라미 1~4 확보점, 5가 끝(정상부 테라스). 4 이후 점선(가려진 구간).. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-093.webp",
@@ -48032,7 +47585,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "캡션 없는 전면 사진(인수봉 서면) — 제목은 사진 내용으로 붙임. 번호 동그라미는 확보점으로 해석. 왼쪽 능선 점선은 인수리지. 난이도·길이 정보 없음."
+"notes": ""
 },
 {
 "page": {
@@ -48112,8 +47665,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.6
 ]
 ],
-"type": "multipitch",
-"notes": "번호 동그라미 1~4 확보점. 2번 아래 ○○ 표시. 3번 이후 인수리지와 나란히 점선으로 정상까지. 난이도 표기 없음.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -48190,7 +47742,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 아래 동판. 3P는 '숲지대 걸어 감'(걷는 구간)으로 3번 P 확보점까지. 4P 5.10a 후 서면벽3과 합류(서면벽3 4번 확보점 부근).. 개척 ?"
+"notes": "1P 아래 동판"
 },
 {
 "n": 3,
@@ -48271,7 +47823,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "출발은 점선으로 ○ 지점까지 접근 후 크랙. 1P 5.10d, 2P 5.7, 3P 5.6(3번 바로 아래 표기). 3번 이후 점선으로 정상.. 개척 ?"
+"notes": "1P 5.10d, 2P 5.7, 3P 5.6"
 },
 {
 "n": 4,
@@ -48324,7 +47876,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙(난이도 표기 없음). 2P A2 사선 크랙 후 서면벽3 3번 확보점 부근에서 서면벽3과 합류.. 개척 ?"
+"notes": "1P 크랙"
 },
 {
 "n": 5,
@@ -48400,8 +47952,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.7
 ]
 ],
-"type": "multipitch",
-"notes": "점선+○(볼트) 루트. 1P에 5.10 표기, 1~2번 사이 ○○ 표시. 4번 확보점 옆이 서면하강지점.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -48492,7 +48043,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 5.9(위쪽 ○○ 표시). 2P 5.9 왼쪽으로. 3P 끝 ○○○ 구간 A1. 4P 5.10a 후 ○ 볼트 따라 A0 트래버스로 4번. 5P 검은 점선 후 5.9로 5번(정상부).. 개척 ?"
+"notes": "1P 크랙 5.9. 2P 5.9 왼쪽으로"
 }
 ],
 "img": "topos/bk1-094.webp",
@@ -48510,7 +48061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "서면하강지점 P 3곳(정상부 오른쪽). 왼쪽 파란 점선은 인수리지. 오른쪽에 후면오버행·비둘기 방향 화살표. 피치 길이 표기 없음. 앞쪽 사진 페이지(93쪽)와 같은 루트 구성."
+"notes": ""
 },
 {
 "page": {
@@ -48578,8 +48129,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.3
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선. 동그라미 1·2 확보점, 3이 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -48652,7 +48202,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "파란 선. 1번 이후 왼쪽으로 크게 돌아 오버행(지붕) 아래 2번, 지붕 밑을 오른쪽으로 트래버스해 3번, 4번이 끝.. 개척 ?"
+"notes": "1번 이후 왼쪽으로 크게 돌아 오버행(지붕) 아래 2번, 지붕 밑을 오른쪽으로 트래버스해 3번, 4번이 끝"
 },
 {
 "n": 3,
@@ -48708,8 +48258,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.4
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 1번 확보점, 2번이 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -48759,8 +48308,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.2
 ]
 ],
-"type": "multipitch",
-"notes": "빨간 선. 1·2번 확보점 후 화살표로 위로 이어짐(끝 표시 없음, 화살표 끝까지만 기록).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -48812,8 +48360,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.6
 ]
 ],
-"type": "multipitch",
-"notes": "파란 선. 1번 확보점, 2번이 끝(정상부 아래 턱).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -48881,8 +48428,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.1
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선. 아래 지붕 부근을 지그재그로 1번, 2번, 3번(가로 3번 옆) 확보 후 왼쪽 위로 서면슬랩 2번 부근까지 트래버스.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -48936,8 +48482,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.3
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선. 1·2번 확보점, 3번이 끝(늦바람 2번 옆).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -48995,8 +48540,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.3
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 1·2번 확보점, 3번이 끝(남측슬랩 3번 옆).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -49038,8 +48582,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 16.8
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선(이름만 표기). 비둘기 2~3번 사이 지붕에서 갈라져 왼쪽 위로. 시작·확보점 표시 없음.. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-095.webp",
@@ -49057,7 +48600,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "캡션 없는 전면 사진(인수봉 서면 오른쪽~남측 슬랩). 번호 동그라미는 확보점으로 해석, 각 선 마지막 번호가 끝. 난이도·길이 정보 없음. 루트 번호는 왼쪽→오른쪽 출발 순으로 붙임."
+"notes": ""
 },
 {
 "page": {
@@ -49129,8 +48672,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.9
 ]
 ],
-"type": "multipitch",
-"notes": "1P 난이도 표기 없음(아래쪽 5.7 표기는 비둘기 1P로 판단). 2번 확보점 P. 3번이 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -49215,7 +48757,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 5.7(표기 위치상 추정). 2P 왼쪽으로 크게 돌아 5.6 크랙 후 지붕 아래 2번(P). 3P 지붕 밑 오른쪽 트래버스, 끝부분 볼트 A0로 3번(P). 4P 5.7 크랙으로 4번(P), 왼쪽 서면하강지점.. 개척 ?"
+"notes": "1P 5.7. 2P 왼쪽으로 크게 돌아 5.6 크랙 후 지붕 아래 2번(P). 3P 지붕 밑 오른쪽 트래버스, 끝부분 볼트 A0로 3번(P). 4P 5.7 크랙으로 4번(P), 왼쪽 서면하강지점"
 },
 {
 "n": 3,
@@ -49287,8 +48829,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.9
 ]
 ],
-"type": "multipitch",
-"notes": "1번 확보점 P. 2번이 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -49350,8 +48891,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.5
 ]
 ],
-"type": "multipitch",
-"notes": "2번 확보점 이후 화살표로 위로 이어짐(끝 표시 없음, 화살표 끝까지만 기록). 1P 난이도 표기 없음.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -49420,7 +48960,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트(○) 루트. 2번이 끝.. 개척 ?"
+"notes": "볼트 루트"
 },
 {
 "n": 6,
@@ -49509,7 +49049,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 5.8. 3P는 남측A(곧장 위로 5.7, 기록한 선)와 남측B(2번에서 오른쪽 아래 가로 1번 쪽으로 간 뒤 5.10b로 ○○ 지나 3번) 두 갈래. 3번 이후 왼쪽으로 서면슬랩 2번 부근까지 트래버스.. 개척 ?"
+"notes": "1P 크랙 5.8. 3번 이후 왼쪽으로 서면슬랩 2번 부근까지 트래버스"
 },
 {
 "n": 7,
@@ -49584,7 +49124,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P는 책에 '5.11c,d'. 3P는 늦바람 2P와 나란히(난이도 표기 없음, 늦바람과 같은 5.10c일 가능성). 3번이 끝.. 개척 ?"
+"notes": "2P는 책에 '5.11c,d'. 3P는 늦바람 2P와 나란히"
 },
 {
 "n": 8,
@@ -49659,7 +49199,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 아래쪽 5.11c, 위쪽 5.10c 표기. 2P 5.10c, 3P 5.8. 3번이 끝(남측슬랩 3번 옆).. 개척 ?"
+"notes": "2P 5.10c, 3P 5.8"
 },
 {
 "n": 9,
@@ -49716,7 +49256,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "비둘기 3P 지붕 트래버스 중간에서 갈라져 오버행 5.13a로 P 확보, 이후 크랙으로 위로.. 개척 ?"
+"notes": "비둘기 3P 지붕 트래버스 중간에서 갈라져 오버행 5.13a로 P 확보, 이후 크랙으로 위로"
 }
 ],
 "img": "topos/bk1-096.webp",
@@ -49734,592 +49274,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "서면하강지점 P 여러 곳(왼쪽 위). 그림 가운데 P P P 표기(의미 미상, 확보/하강 지점으로 추정). 왼쪽 아래 서면벽3 방향, 오른쪽 아래 알핀로제스·에코 방향 화살표. 번호 동그라미=확보점, ○=볼트. 피치 길이 표기 없음."
-},
-{
-"page": {
-"vol": 1,
-"page": 97,
-"title": "인수봉 남면 (캡션 없는 루트 사진)",
-"routes": [
-{
-"n": 1,
-"name": "알핀로제스 (Alpine Roses)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-20.5,
-57.7
-],
-[
-17.8,
-53.0
-],
-[
-19.6,
-50.3
-],
-[
-25.0,
-47.8
-],
-[
-30.1,
-46.8
-],
-[
-36.9,
-43.5
-],
-[
-37.8,
-39.2,
-1
-],
-[
-39.7,
-32.2
-],
-[
-42.7,
-22.6
-],
-[
-44.7,
-19.6,
-1
-],
-[
-42.5,
-16.7
-],
-[
-35.0,
-13.0
-],
-[
-27.0,
-12.3
-],
-[
-21.5,
-10.3
-]
-],
-"type": "multipitch",
-"notes": "빨간 선. 1·2번 확보점, 3번이 끝.. 개척 ?"
-},
-{
-"n": 2,
-"name": "에코 (Echo)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-22.5,
-59.6
-],
-[
-18.8,
-52.5
-],
-[
-25.0,
-49.6
-],
-[
-31.0,
-46.6
-],
-[
-41.0,
-44.3
-],
-[
-47.5,
-42.4,
-1
-],
-[
-54.7,
-42.0
-],
-[
-58.0,
-37.0
-],
-[
-62.3,
-28.7
-],
-[
-59.6,
-26.5,
-1
-],
-[
-59.9,
-24.2
-],
-[
-58.8,
-18.4
-],
-[
-56.4,
-15.3
-],
-[
-51.5,
-13.0
-],
-[
-50.6,
-12.2
-]
-],
-"type": "multipitch",
-"notes": "파란 선. 1번 이후 크랙(턱)을 따라 오른쪽으로 간 뒤 위로 2번, 3번이 끝.. 개척 ?"
-},
-{
-"n": 3,
-"name": "청죽 (Cheongjuk)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-31.4,
-63.3
-],
-[
-32.7,
-54.9
-],
-[
-36.9,
-50.3
-],
-[
-40.7,
-46.2
-],
-[
-44.4,
-43.4,
-1
-],
-[
-45.5,
-38.7
-],
-[
-46.0,
-31.7
-],
-[
-48.4,
-25.9
-],
-[
-48.0,
-21.7,
-1
-],
-[
-50.3,
-20.6
-],
-[
-51.0,
-15.1
-],
-[
-49.1,
-12.5
-]
-],
-"type": "multipitch",
-"notes": "주황 선. 1·2번 확보점, 3번이 끝(에코 3번 옆).. 개척 ?"
-},
-{
-"n": 4,
-"name": "검악A (Geomak A)",
-"p": [
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-36.8,
-66.4
-],
-[
-38.6,
-63.0
-],
-[
-41.5,
-62.9
-],
-[
-47.0,
-59.0
-],
-[
-47.4,
-54.9
-],
-[
-47.0,
-53.6,
-1
-],
-[
-44.1,
-48.7
-],
-[
-41.9,
-45.3
-],
-[
-46.2,
-43.3,
-1
-],
-[
-55.4,
-42.4
-],
-[
-65.5,
-40.8,
-1
-],
-[
-70.3,
-40.2
-],
-[
-73.2,
-39.6
-],
-[
-77.7,
-39.4
-]
-],
-"type": "multipitch",
-"notes": "초록 선. 1~3번 확보점, 3번 이후 오른쪽으로 트래버스해 4번이 끝.. 개척 ?"
-},
-{
-"n": 5,
-"name": "블루마운틴 (Blue mountain)",
-"p": [
-"?"
-],
-"pts": [
-[
-46.4,
-73.4
-],
-[
-46.1,
-69.5
-],
-[
-49.1,
-64.6
-],
-[
-54.6,
-60.5
-],
-[
-58.6,
-57.1
-],
-[
-62.2,
-52.5
-],
-[
-63.8,
-48.9
-]
-],
-"type": "multipitch",
-"notes": "파란 선. 번호는 1번만 있고 그 위로 선이 분명하지 않아 1번까지만 기록.. 개척 ?"
-},
-{
-"n": 6,
-"name": "빌라 (Villa)",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-69.5,
-88.0
-],
-[
-64.7,
-77.9
-],
-[
-60.3,
-70.5
-],
-[
-55.4,
-66.4
-],
-[
-53.9,
-67.5,
-1
-],
-[
-53.6,
-60.0
-],
-[
-56.9,
-52.1
-],
-[
-61.5,
-49.3,
-1
-],
-[
-66.4,
-44.2
-],
-[
-67.3,
-40.8,
-1
-],
-[
-69.3,
-33.4
-],
-[
-66.3,
-28.8,
-1
-],
-[
-59.6,
-26.5
-],
-[
-51.8,
-23.9
-],
-[
-45.3,
-18.2,
-1
-],
-[
-40.0,
-12.8
-],
-[
-33.7,
-9.9
-]
-],
-"type": "multipitch",
-"notes": "보라 선. 1~5번 확보점, 6번이 끝. 4→5 구간은 에코 2번 부근을 지나 왼쪽 위로. 91쪽 빌라 개념도(6피치)와 대응.. 개척 ?"
-},
-{
-"n": 7,
-"name": "써미트A (Summit A)",
-"p": [
-"?"
-],
-"pts": [
-[
-75.6,
-90.3
-],
-[
-74.4,
-88.2
-],
-[
-71.8,
-85.0
-],
-[
-67.6,
-80.7
-],
-[
-65.1,
-76.0
-],
-[
-63.0,
-72.3
-],
-[
-62.0,
-70.3
-]
-],
-"type": "multipitch",
-"notes": "초록 선. 1번까지만 표시됨.. 개척 ?"
-},
-{
-"n": 8,
-"name": "나그네 (Nageune/Wanderer)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-80.0,
-91.6
-],
-[
-76.9,
-87.5
-],
-[
-73.5,
-81.0
-],
-[
-69.0,
-73.0
-],
-[
-64.5,
-66.5
-],
-[
-61.5,
-65.0,
-1
-],
-[
-64.7,
-59.3
-],
-[
-69.7,
-56.5
-],
-[
-72.0,
-52.5
-],
-[
-72.5,
-47.9,
-1
-],
-[
-71.2,
-43.5
-],
-[
-70.3,
-40.1
-]
-],
-"type": "multipitch",
-"notes": "빨간 선. 긴 사선 크랙으로 1번, 오른쪽 위로 2번, 3번이 끝(검악A 3·4번 사이).. 개척 ?"
-},
-{
-"n": 9,
-"name": "써미트B (Summit B)",
-"p": [
-"?",
-"?"
-],
-"pts": [
-[
-81.1,
-89.7
-],
-[
-82.2,
-87.2
-],
-[
-81.5,
-85.3
-],
-[
-79.0,
-80.1
-],
-[
-76.3,
-77.0
-],
-[
-75.8,
-75.7,
-1
-],
-[
-76.9,
-69.8
-],
-[
-77.3,
-66.7
-],
-[
-74.7,
-63.6
-]
-],
-"type": "multipitch",
-"notes": "파란 선. 1번 확보점, 2번이 끝.. 개척 ?"
-}
-],
-"img": "topos/bk1-097.webp",
-"aspect": 0.7708,
-"crop": [
-1.0,
-1.0,
-99.0,
-94.6
-]
-},
-"crag": "인수봉",
-"sector": "남면",
-"region": "서울·경기",
-"area": "서울 강북구 북한산",
-"lat": 37.662,
-"lng": 126.99,
-"notes": "캡션 없는 전면 사진. 다음 쪽(98쪽) '인수봉 남면 개념도 1'과 같은 루트 구성이라 남면으로 판단. 번호 동그라미=확보점, 각 선 마지막 번호를 끝으로 해석. 난이도·길이 정보 없음(98쪽 참조)."
+"notes": ""
 },
 {
 "page": {
@@ -50404,7 +49359,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 아래 짧은 크랙 후 볼트(○) 따라 5.11c. 3번 확보점 P가 끝.. 개척 ?"
+"notes": "1P 아래 짧은 크랙 후 볼트 따라 5.11c"
 },
 {
 "n": 2,
@@ -50487,7 +49442,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 후 사선 턱을 따라 오른쪽 위로(난이도 표기 없음). 2P 볼트 아래쪽 A0, 위쪽 5.11d 표기. 3P 크랙 5.8.. 개척 ?"
+"notes": "3P 크랙 5.8"
 },
 {
 "n": 3,
@@ -50566,7 +49521,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트(○) 루트. 3번이 끝(에코 3번 옆).. 개척 ?"
+"notes": "볼트 루트"
 },
 {
 "n": 4,
@@ -50647,7 +49602,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1번 확보점 P. 2P 크랙. 3P 턱을 따라 오른쪽 트래버스. 4번 이후 화살표로 오른쪽으로 계속(끝 표시 없음).. 개척 ?"
+"notes": "2P 크랙. 3P 턱을 따라 오른쪽 트래버스"
 },
 {
 "n": 5,
@@ -50706,7 +49661,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트(○) 루트. 1번(빌라 2번 옆)까지만 표시.. 개척 ?"
+"notes": "볼트 루트"
 },
 {
 "n": 6,
@@ -50802,8 +49757,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.7
 ]
 ],
-"type": "multipitch",
-"notes": "1P 크랙 5.8, 2P 볼트 5.12a, 3P 5.10b, 4P 5.11c, 5P 에코 2번 부근을 지나 왼쪽 위 크랙 5.9, 6P 지붕 아래 A2. 91쪽 빌라 개념도와 3P~5P 난이도가 다름(91쪽: 3P ?, 4P 5.10c, 5P ?).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -50846,7 +49800,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트(○) 루트. 1번까지만 표시.. 개척 ?"
+"notes": "볼트 루트"
 },
 {
 "n": 8,
@@ -50925,7 +49879,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 긴 사선 크랙 5.9. 2P 볼트 아래쪽 5.10a, 위쪽 A0 표기. 3P 5.10a. 3번이 끝.. 개척 ?"
+"notes": "3P 5.10a"
 },
 {
 "n": 9,
@@ -50990,7 +49944,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 5.10a, 2P 볼트 5.10b. 2번이 끝.. 개척 ?"
+"notes": "1P 크랙 5.10a, 2P 볼트 5.10b"
 }
 ],
 "img": "topos/bk1-098.webp",
@@ -51008,775 +49962,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "왼쪽 아래 가로 방향 화살표. 번호 동그라미=확보점, ○=볼트, 빗금선=크랙. 피치 길이 표기 없음. 97쪽 사진과 같은 루트 구성."
-},
-{
-"page": {
-"vol": 1,
-"page": 99,
-"title": "인수봉 남면 (캡션 없는 루트 사진)",
-"routes": [
-{
-"n": 1,
-"name": "거룡 (Georyeong/Big Dragon)",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-16.5,
-56.9
-],
-[
-19.9,
-50.0
-],
-[
-24.4,
-44.5
-],
-[
-25.3,
-39.9
-],
-[
-28.5,
-37.4
-],
-[
-31.9,
-33.9
-],
-[
-35.3,
-30.1,
-1
-],
-[
-40.2,
-27.2
-],
-[
-50.5,
-24.4
-],
-[
-54.3,
-23.2,
-1
-],
-[
-53.7,
-20.0
-],
-[
-50.2,
-18.8
-],
-[
-44.6,
-16.9,
-1
-],
-[
-44.8,
-8.1
-],
-[
-48.2,
-7.3,
-1
-],
-[
-59.1,
-7.1
-],
-[
-58.6,
-5.3,
-1
-],
-[
-56.0,
-2.5
-]
-],
-"type": "multipitch",
-"notes": "주황 선. 1~5번 확보점, 6번이 끝. 3번 위에서 고리 모양(펜듀럼 구간으로 추정).. 개척 ?"
-},
-{
-"n": 2,
-"name": "마이러브린다 (My love Linda)",
-"p": [
-"?"
-],
-"pts": [
-[
-19.5,
-59.8
-],
-[
-20.4,
-54.4
-],
-[
-24.9,
-47.2
-],
-[
-26.8,
-43.5
-],
-[
-29.2,
-40.8
-],
-[
-30.3,
-39.5
-]
-],
-"type": "multipitch",
-"notes": "빨간 선. 1번까지만 표시.. 개척 ?"
-},
-{
-"n": 3,
-"name": "미련 (Miryeon/Stupidity)",
-"p": [
-"?"
-],
-"pts": [
-[
-21.4,
-62.6
-],
-[
-24.4,
-55.7
-],
-[
-27.2,
-51.3
-],
-[
-31.3,
-45.6
-],
-[
-33.5,
-42.2
-]
-],
-"type": "multipitch",
-"notes": "보라 선. 1번까지만 표시.. 개척 ?"
-},
-{
-"n": 4,
-"name": "우리들의 만남 (Meet for us)",
-"p": [
-"?"
-],
-"pts": [
-[
-29.6,
-70.3
-],
-[
-29.8,
-68.9
-],
-[
-29.6,
-65.8
-],
-[
-28.5,
-63.7
-],
-[
-26.2,
-63.3
-]
-],
-"type": "multipitch",
-"notes": "파란 선. 짧게 1번까지만 표시.. 개척 ?"
-},
-{
-"n": 5,
-"name": "대우사랑 (Daewoo sarang)",
-"p": [
-"?"
-],
-"pts": [
-[
-31.5,
-69.9
-],
-[
-31.5,
-64.5
-],
-[
-33.4,
-62.9
-],
-[
-33.7,
-58.2
-],
-[
-34.3,
-50.0
-],
-[
-34.5,
-45.3
-],
-[
-35.0,
-42.2
-]
-],
-"type": "multipitch",
-"notes": "초록 선. 1번까지만 표시(미련 1번 옆).. 개척 ?"
-},
-{
-"n": 6,
-"name": "하늘 (Haneul/Sky)",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-27.4,
-70.8
-],
-[
-34.3,
-70.3
-],
-[
-33.9,
-64.0
-],
-[
-39.5,
-64.8
-],
-[
-38.6,
-55.0
-],
-[
-37.2,
-52.0,
-1
-],
-[
-41.4,
-50.8
-],
-[
-40.5,
-45.0
-],
-[
-40.1,
-39.3,
-1
-],
-[
-48.3,
-28.4
-],
-[
-48.9,
-26.2,
-1
-],
-[
-57.0,
-23.6
-],
-[
-60.2,
-20.1
-],
-[
-65.7,
-18.0
-],
-[
-64.1,
-14.7,
-1
-],
-[
-63.6,
-10.0
-],
-[
-61.5,
-8.1,
-1
-],
-[
-61.4,
-3.4,
-1
-],
-[
-55.4,
-1.1
-],
-[
-52.5,
-0.9
-]
-],
-"type": "multipitch",
-"notes": "빨간 선. 1~6번 확보점, 7번(정상부, 주황색 동그라미로 보임)이 끝. 90쪽 하늘 개념도(7피치)와 대응.. 개척 ?"
-},
-{
-"n": 7,
-"name": "학교A (Hakgyo A/School A)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-33.2,
-79.0
-],
-[
-33.5,
-72.4
-],
-[
-39.9,
-70.7
-],
-[
-42.0,
-68.3
-],
-[
-43.1,
-62.3
-],
-[
-42.9,
-55.0
-],
-[
-42.6,
-52.7,
-1
-],
-[
-45.5,
-45.9
-],
-[
-48.2,
-40.0
-],
-[
-50.0,
-38.4,
-1
-],
-[
-52.6,
-35.3
-],
-[
-51.0,
-33.8
-],
-[
-47.5,
-31.8
-],
-[
-47.3,
-29.6
-],
-[
-50.5,
-26.3
-],
-[
-51.9,
-25.2
-]
-],
-"type": "multipitch",
-"notes": "보라 선. 1·2번 확보점, 3번이 끝.. 개척 ?"
-},
-{
-"n": 8,
-"name": "꾸러기들의 합창 (Overindulger chorus)",
-"p": [
-"?"
-],
-"pts": [
-[
-33.4,
-77.0
-],
-[
-35.6,
-74.6
-],
-[
-38.2,
-73.3
-],
-[
-38.9,
-72.2
-]
-],
-"type": "multipitch",
-"notes": "주황 선. 짧게 1번까지만 표시.. 개척 ?"
-},
-{
-"n": 9,
-"name": "학교B (Hakgyo B/School B)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-37.3,
-82.3
-],
-[
-40.3,
-81.1
-],
-[
-49.3,
-80.1
-],
-[
-49.8,
-77.1
-],
-[
-48.9,
-73.3
-],
-[
-46.3,
-70.8
-],
-[
-46.3,
-67.0
-],
-[
-47.5,
-64.5,
-1
-],
-[
-48.0,
-62.3
-],
-[
-51.9,
-57.4
-],
-[
-54.5,
-48.1
-],
-[
-54.9,
-42.1
-],
-[
-55.0,
-38.5,
-1
-],
-[
-55.7,
-35.1
-],
-[
-54.4,
-31.0
-],
-[
-55.4,
-29.3
-],
-[
-58.0,
-26.5
-],
-[
-57.2,
-24.4
-]
-],
-"type": "multipitch",
-"notes": "초록 선. 1·2번 확보점, 3번이 끝.. 개척 ?"
-},
-{
-"n": 10,
-"name": "동양 (Dongyang/Oriental)",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-60.9,
-89.9
-],
-[
-59.2,
-84.7
-],
-[
-54.9,
-83.1
-],
-[
-51.9,
-80.3,
-1
-],
-[
-57.0,
-75.2
-],
-[
-62.6,
-72.6
-],
-[
-67.4,
-66.1
-],
-[
-70.4,
-62.3
-],
-[
-73.7,
-57.9,
-1
-],
-[
-72.5,
-48.1
-],
-[
-69.6,
-41.7,
-1
-],
-[
-64.5,
-30.1
-],
-[
-60.0,
-23.6,
-1
-],
-[
-65.7,
-18.2
-],
-[
-62.5,
-14.7,
-1
-],
-[
-53.1,
-14.0
-],
-[
-54.1,
-7.3,
-1
-],
-[
-48.0,
-3.7,
-1
-],
-[
-50.5,
-1.0
-]
-],
-"type": "multipitch",
-"notes": "파란 선. 1~7번 확보점, 8번(정상부)이 끝. 89쪽 동양 개념도(8피치)와 대응.. 개척 ?"
-},
-{
-"n": 11,
-"name": "칠갑산 (Chilgapsan)",
-"p": [
-"?"
-],
-"pts": [
-[
-72.5,
-93.5
-],
-[
-73.1,
-87.2
-],
-[
-74.2,
-78.4
-],
-[
-78.9,
-72.9
-],
-[
-80.2,
-69.6
-]
-],
-"type": "multipitch",
-"notes": "빨간 선. 번호 없음. 위로 올라가 청맥 선(1번 아래)에 합류하는 데까지만 그려짐.. 개척 ?"
-},
-{
-"n": 12,
-"name": "청맥 (Cheongmaek)",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-88.2,
-93.5
-],
-[
-86.5,
-81.2
-],
-[
-85.4,
-77.1
-],
-[
-80.5,
-69.9
-],
-[
-78.1,
-65.1
-],
-[
-77.2,
-60.1
-],
-[
-76.7,
-57.7,
-1
-],
-[
-77.5,
-42.1
-],
-[
-74.2,
-38.0
-],
-[
-70.0,
-31.0
-],
-[
-67.0,
-26.9,
-1
-],
-[
-65.5,
-23.0
-],
-[
-63.4,
-19.0
-],
-[
-61.3,
-13.6,
-1
-],
-[
-59.7,
-7.9,
-1
-],
-[
-57.1,
-6.5
-],
-[
-54.7,
-2.8
-]
-],
-"type": "multipitch",
-"notes": "보라 선. 1~4번 확보점, 5번(정상부)이 끝.. 개척 ?"
-}
-],
-"img": "topos/bk1-099.webp",
-"aspect": 0.7481,
-"crop": [
-1.0,
-0,
-99.0,
-96.5
-]
-},
-"crag": "인수봉",
-"sector": "남면",
-"region": "서울·경기",
-"area": "서울 강북구 북한산",
-"lat": 37.662,
-"lng": 126.99,
-"notes": "캡션 없는 전면 사진. 다음 쪽(100쪽) '인수봉 남면 개념도 2'와 같은 루트 구성이라 남면으로 판단. 번호 동그라미=확보점, 각 선 마지막 번호를 끝으로 해석. 정상부 동그라미(7·8)는 사진 위 가장자리에 걸려 있음. 난이도·길이 정보 없음(100쪽 참조). 루트 번호는 범례 순서."
+"notes": ""
 },
 {
 "page": {
@@ -51879,7 +50065,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙·볼트 5.12b. 2P 턱을 따라 오른쪽 위로(표기 없음). 3P 5.10b 후 왼쪽으로 펜듀럼(화살표)해 3번. 4P 5.11b. 5번·6번 옆 P 표기. 92쪽 거룡 개념도와 1P(5.12a)·4P(5.11a)·6P(5.10a) 난이도가 다름.. 개척 ?"
+"notes": "1P 크랙·볼트 5.12b. 3P 5.10b 후 왼쪽으로 펜듀럼해 3번. 4P 5.11b"
 },
 {
 "n": 2,
@@ -51926,7 +50112,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙 여러 개를 이어 1번까지.. 개척 ?"
+"notes": "크랙 여러 개를 이어 1번까지"
 },
 {
 "n": 3,
@@ -51969,7 +50155,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트(○) 루트, 1번까지.. 개척 ?"
+"notes": "볼트 루트, 1번까지"
 },
 {
 "n": 4,
@@ -52004,7 +50190,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "짧은 크랙 후 왼쪽 1번까지.. 개척 ?"
+"notes": "짧은 크랙 후 왼쪽 1번까지"
 },
 {
 "n": 5,
@@ -52054,8 +50240,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.9
 ]
 ],
-"type": "multipitch",
-"notes": "볼트 후 긴 크랙으로 1번(미련 1번 옆)까지.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -52162,7 +50347,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 오른쪽으로 옮겨 1번(난이도 표기 없음). 2P 크랙 5.9, 3P 5.8, 4P 오른쪽 크랙 5.8, 5P 크랙 5.7, 6P 5.8, 7P 5.10c로 정상부 7번. 90쪽 하늘 개념도(1P 5.10a, 6P 5.8~5.10c)와 피치 구분·난이도가 다름.. 개척 ?"
+"notes": "1P 크랙 오른쪽으로 옮겨 1번. 2P 크랙 5.9, 3P 5.8, 4P 오른쪽 크랙 5.8, 5P 크랙 5.7, 6P 5.8, 7P 5.10c로 정상부 7번"
 },
 {
 "n": 7,
@@ -52249,7 +50434,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 아래쪽 5.11a, 위쪽 5.12c 표기. 2P 5.12d. 3번이 끝.. 개척 ?"
+"notes": "2P 5.12d"
 },
 {
 "n": 8,
@@ -52280,7 +50465,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트(○), 1번까지.. 개척 ?"
+"notes": "볼트, 1번까지"
 },
 {
 "n": 9,
@@ -52367,7 +50552,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 오른쪽 트래버스 5.10b 후 크랙. 2P 크랙 후 볼트 A0(크랙 구간 난이도 표기 없음). 3P 5.11d. 3번이 끝.. 개척 ?"
+"notes": "1P 오른쪽 트래버스 5.10b 후 크랙. 2P 크랙 후 볼트 A0. 3P 5.11d"
 },
 {
 "n": 10,
@@ -52472,7 +50657,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "4P 크랙 5.8. 6P 볼트 왼쪽 트래버스 A0 후 위로 5.8. 89쪽 동양 개념도(8피치)와 대체로 일치(89쪽 1P·2P 표기 없음, 5P 5.8, 7P 5.10b).. 개척 ?"
+"notes": "4P 크랙 5.8. 6P 볼트 왼쪽 트래버스 A0 후 위로 5.8"
 },
 {
 "n": 11,
@@ -52515,7 +50700,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "번호 없음. 크랙 후 볼트로 올라 청맥 1P 중간에 합류하는 데까지만 그려짐.. 개척 ?"
+"notes": "크랙 후 볼트로 올라 청맥 1P 중간에 합류하는 데까지만 그려짐"
 },
 {
 "n": 12,
@@ -52606,7 +50791,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 크랙 후 볼트 5.11b. 2P 5.11d. 3P 5.11b. 4P 볼트 A0. 5P 표기 없음, 5번이 끝(정상부).. 개척 ?"
+"notes": "1P 크랙 후 볼트 5.11b. 2P 5.11d. 3P 5.11b. 4P 볼트 A0"
 }
 ],
 "img": "topos/bk1-100.webp",
@@ -52624,1101 +50809,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "정상부(7·8번 동그라미 부근)가 페이지 위 가장자리에서 잘려 있음. 번호 동그라미=확보점, ○=볼트, 빗금선=크랙, 점선=볼트/연결 구간. 오른쪽 아래 크로니·여정 방향 화살표. 피치 길이 표기 없음. 99쪽 사진과 같은 루트 구성. 루트 번호는 범례 순서."
-},
-{
-"page": {
-"vol": 1,
-"page": 101,
-"title": "인수봉 남면 (사진 개념도)",
-"routes": [
-{
-"n": 1,
-"name": "여정",
-"p": [
-"5.10c",
-"5.9",
-"?",
-"5.9",
-"?",
-"5.8",
-"5.8"
-],
-"pts": [
-[
-11.4,
-71.4
-],
-[
-14.3,
-65.0
-],
-[
-17.0,
-61.5
-],
-[
-22.4,
-56.4,
-1
-],
-[
-30.0,
-51.0
-],
-[
-38.0,
-45.5
-],
-[
-46.6,
-39.5,
-1
-],
-[
-48.0,
-34.0
-],
-[
-50.0,
-29.5,
-1
-],
-[
-52.5,
-25.0
-],
-[
-54.1,
-21.6,
-1
-],
-[
-55.5,
-18.5
-],
-[
-59.5,
-15.6
-],
-[
-64.9,
-14.2,
-1
-],
-[
-68.0,
-11.5
-],
-[
-70.8,
-8.8,
-1
-],
-[
-74.0,
-6.0
-],
-[
-78.0,
-3.7
-]
-],
-"type": "multipitch",
-"notes": "5P는 크로니 7P와 같은 크랙(크로니 쪽 5.8 표기)으로 여정 쪽 난이도 표기 없음.. 개척 ?"
-},
-{
-"n": 2,
-"name": "짬뽕",
-"p": [
-"5.10a"
-],
-"pts": [
-[
-13.1,
-73.5
-],
-[
-15.4,
-67.8
-],
-[
-17.4,
-63.8
-],
-[
-18.7,
-62.2
-]
-],
-"type": "sport",
-"notes": "개척 ?"
-},
-{
-"n": 3,
-"name": "거봉",
-"p": [
-"5.8",
-"5.10a",
-"5.9",
-"A0"
-],
-"pts": [
-[
-15.0,
-75.0
-],
-[
-17.4,
-68.0
-],
-[
-20.0,
-63.8
-],
-[
-23.7,
-57.3
-],
-[
-26.0,
-56.2,
-1
-],
-[
-32.0,
-51.5
-],
-[
-40.0,
-46.0
-],
-[
-50.1,
-38.8,
-1
-],
-[
-53.0,
-35.0
-],
-[
-56.5,
-30.5
-],
-[
-58.4,
-28.0,
-1
-],
-[
-61.0,
-24.0
-],
-[
-64.0,
-20.0
-],
-[
-66.1,
-17.3
-]
-],
-"type": "multipitch",
-"notes": "개척 ?"
-},
-{
-"n": 4,
-"name": "덴발",
-"p": [
-"5.11b"
-],
-"pts": [
-[
-15.1,
-77.6
-],
-[
-17.3,
-73.0
-],
-[
-19.4,
-68.8
-],
-[
-21.0,
-65.0
-],
-[
-22.5,
-61.9
-]
-],
-"type": "sport",
-"notes": "개척 ?"
-},
-{
-"n": 5,
-"name": "임을 위한 행진곡",
-"p": [
-"5.12b"
-],
-"pts": [
-[
-15.9,
-79.2
-],
-[
-18.0,
-74.0
-],
-[
-20.0,
-69.3
-],
-[
-22.0,
-63.5
-]
-],
-"type": "sport",
-"notes": "끝 확보점 번호 없음. 개척 ?"
-},
-{
-"n": 6,
-"name": "해우",
-"p": [
-"5.11b"
-],
-"pts": [
-[
-15.7,
-79.0
-],
-[
-18.0,
-73.5
-],
-[
-20.5,
-67.5
-],
-[
-22.8,
-62.8
-]
-],
-"type": "sport",
-"notes": "끝 확보점 번호 없음. 개척 ?"
-},
-{
-"n": 7,
-"name": "아가씨",
-"p": [
-"5.12a"
-],
-"pts": [
-[
-16.4,
-79.4
-],
-[
-19.4,
-73.0
-],
-[
-21.7,
-68.0
-],
-[
-22.6,
-66.5
-]
-],
-"type": "sport",
-"notes": "개척 ?"
-},
-{
-"n": 8,
-"name": "아직도 생각중",
-"p": [
-"5.11a"
-],
-"pts": [
-[
-17.3,
-80.0
-],
-[
-20.0,
-74.1
-],
-[
-22.9,
-66.7
-],
-[
-24.3,
-62.3
-]
-],
-"type": "sport",
-"notes": "개척 ?"
-},
-{
-"n": 9,
-"name": "거듭 태어나기",
-"p": [
-"5.11a"
-],
-"pts": [
-[
-17.6,
-81.4
-],
-[
-20.0,
-75.2
-],
-[
-22.5,
-70.5
-]
-],
-"type": "sport",
-"notes": "개척 ?"
-},
-{
-"n": 10,
-"name": "아미동",
-"p": [
-"5.6",
-"5.9",
-"5.6",
-"5.10a",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-21.0,
-80.6
-],
-[
-24.0,
-73.0
-],
-[
-25.7,
-66.7
-],
-[
-28.6,
-60.8
-],
-[
-29.9,
-57.6,
-1
-],
-[
-35.7,
-54.5
-],
-[
-42.6,
-52.0
-],
-[
-48.0,
-48.0
-],
-[
-55.0,
-44.0
-],
-[
-63.0,
-37.4,
-1
-],
-[
-72.0,
-37.6
-],
-[
-79.5,
-37.6
-],
-[
-84.2,
-34.1
-],
-[
-85.1,
-32.4,
-1
-],
-[
-82.2,
-30.2
-],
-[
-81.9,
-25.9
-],
-[
-78.4,
-21.1,
-1
-],
-[
-79.0,
-17.3
-],
-[
-79.4,
-15.1,
-1
-],
-[
-85.4,
-11.2
-],
-[
-88.3,
-8.2
-],
-[
-91.8,
-6.6,
-1
-],
-[
-93.6,
-4.0
-]
-],
-"type": "multipitch",
-"notes": "3P: 5.5 트래버스 후 5.6 크랙.. 개척 ?"
-},
-{
-"n": 11,
-"name": "변소금지",
-"p": [
-"?"
-],
-"pts": [
-[
-29.1,
-83.2
-],
-[
-31.4,
-76.8
-],
-[
-30.7,
-73.0
-],
-[
-31.4,
-66.7
-],
-[
-33.1,
-63.0
-],
-[
-34.6,
-60.6
-]
-],
-"type": "multipitch",
-"notes": "1P 확보점까지만 표기, 난이도 표기 없음. 개척 ?"
-},
-{
-"n": 12,
-"name": "건양",
-"p": [
-"?",
-"?",
-"5.9",
-"?",
-"A0"
-],
-"pts": [
-[
-35.6,
-85.7
-],
-[
-37.4,
-76.2
-],
-[
-38.8,
-71.3,
-1
-],
-[
-40.0,
-66.7
-],
-[
-41.7,
-60.4
-],
-[
-43.7,
-55.4,
-1
-],
-[
-46.9,
-52.0
-],
-[
-52.0,
-47.0
-],
-[
-58.0,
-41.5
-],
-[
-64.5,
-37.5,
-1
-],
-[
-64.5,
-32.5
-],
-[
-64.5,
-28.2,
-1
-],
-[
-65.5,
-23.0
-],
-[
-67.5,
-19.0
-],
-[
-69.9,
-16.4
-]
-],
-"type": "multipitch",
-"notes": "개척 ?"
-},
-{
-"n": 13,
-"name": "미상?",
-"p": [
-"?"
-],
-"pts": [
-[
-48.0,
-86.1
-],
-[
-49.1,
-81.5
-],
-[
-51.0,
-75.0
-],
-[
-55.0,
-65.0
-],
-[
-60.0,
-57.0
-],
-[
-64.5,
-51.5
-],
-[
-67.6,
-48.9
-]
-],
-"type": "multipitch",
-"notes": "이름 미상(책 표기 '미상?'). 1P 확보점 이후 불명.. 개척 ?"
-},
-{
-"n": 14,
-"name": "크로니",
-"p": [
-"5.7",
-"5.7",
-"?",
-"5.8",
-"?",
-"5.9",
-"5.8",
-"5.7",
-"5.8"
-],
-"pts": [
-[
-60.7,
-80.8
-],
-[
-60.2,
-72.0
-],
-[
-59.9,
-66.6
-],
-[
-54.0,
-66.3
-],
-[
-49.8,
-65.5
-],
-[
-49.1,
-59.1,
-1
-],
-[
-50.6,
-52.1
-],
-[
-57.0,
-52.0
-],
-[
-62.9,
-52.0
-],
-[
-63.0,
-49.9,
-1
-],
-[
-64.5,
-45.0
-],
-[
-66.4,
-37.6,
-1
-],
-[
-70.5,
-36.5
-],
-[
-71.6,
-32.8
-],
-[
-70.8,
-30.2
-],
-[
-68.4,
-28.9
-],
-[
-61.0,
-28.2
-],
-[
-56.6,
-28.0,
-1
-],
-[
-53.0,
-31.5
-],
-[
-50.5,
-31.8
-],
-[
-48.9,
-28.5,
-1
-],
-[
-50.5,
-25.0
-],
-[
-52.4,
-21.7,
-1
-],
-[
-55.5,
-18.5
-],
-[
-59.9,
-14.6,
-1
-],
-[
-63.0,
-12.0
-],
-[
-66.6,
-9.1,
-1
-],
-[
-70.0,
-6.5
-],
-[
-76.2,
-3.6
-]
-],
-"type": "multipitch",
-"notes": "5P는 펜듈럼(왼쪽으로 진자 이동) 표기. 7P는 여정과 같은 크랙.. 개척 ?"
-},
-{
-"n": 15,
-"name": "생공사",
-"p": [
-"5.10a",
-"5.10a",
-"5.10c",
-"5.9",
-"?",
-"?"
-],
-"pts": [
-[
-67.8,
-79.0
-],
-[
-68.1,
-74.3
-],
-[
-76.9,
-73.4
-],
-[
-78.5,
-62.0
-],
-[
-79.0,
-54.8
-],
-[
-83.6,
-51.8
-],
-[
-83.6,
-49.7
-],
-[
-81.4,
-48.5,
-1
-],
-[
-84.2,
-41.5
-],
-[
-86.6,
-39.7
-],
-[
-91.2,
-36.7
-],
-[
-92.2,
-33.1,
-1
-],
-[
-89.5,
-31.1
-],
-[
-91.0,
-25.9
-],
-[
-91.0,
-22.0,
-1
-],
-[
-89.5,
-19.4
-],
-[
-88.0,
-16.0
-],
-[
-86.6,
-12.9,
-1
-],
-[
-86.6,
-10.8
-],
-[
-89.5,
-8.2
-],
-[
-93.9,
-6.9,
-1
-],
-[
-95.3,
-3.7
-]
-],
-"type": "multipitch",
-"notes": "1P는 긴 트래버스 접근 후 크랙.. 개척 ?"
-},
-{
-"n": 16,
-"name": "동남대침니",
-"p": [
-"?",
-"?"
-],
-"pts": [
-[
-75.2,
-45.8
-],
-[
-77.5,
-43.2
-],
-[
-77.8,
-38.9
-],
-[
-70.0,
-37.5
-],
-[
-62.0,
-37.8
-],
-[
-53.6,
-38.0,
-1
-],
-[
-51.5,
-35.5
-],
-[
-51.2,
-32.0
-],
-[
-53.0,
-28.0
-],
-[
-55.0,
-24.5
-],
-[
-57.9,
-21.6
-]
-],
-"type": "multipitch",
-"notes": "트래버스 후 1P 확보, 2P 대침니. 난이도 표기 없음.. 개척 ?"
-},
-{
-"n": 17,
-"name": "인수B",
-"p": [
-"5.7",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-80.1,
-46.2
-],
-[
-82.2,
-39.7
-],
-[
-84.5,
-36.7
-],
-[
-86.7,
-32.9,
-1
-],
-[
-87.7,
-29.8
-],
-[
-89.5,
-25.0
-],
-[
-88.8,
-22.9,
-1
-],
-[
-88.9,
-19.4
-],
-[
-87.1,
-16.8
-],
-[
-82.9,
-14.5,
-1
-],
-[
-87.0,
-14.8
-],
-[
-93.0,
-12.0
-],
-[
-99.0,
-9.0
-]
-],
-"type": "multipitch",
-"notes": "개척 ?"
-},
-{
-"n": 18,
-"name": "검악B",
-"p": [
-"5.9",
-"5.9",
-"5.7"
-],
-"pts": [
-[
-86.6,
-49.7
-],
-[
-85.4,
-46.6
-],
-[
-89.5,
-42.3
-],
-[
-93.6,
-37.1
-],
-[
-90.7,
-36.9
-],
-[
-89.6,
-32.8,
-1
-],
-[
-91.8,
-30.2
-],
-[
-93.9,
-26.3
-],
-[
-93.8,
-22.5,
-1
-],
-[
-93.3,
-19.9
-],
-[
-89.5,
-16.8
-],
-[
-81.3,
-15.3
-],
-[
-77.3,
-15.1
-]
-],
-"type": "multipitch",
-"notes": "2P 하단 A0 구간 있음.. 개척 ?"
-}
-],
-"img": "topos/bk1-101.webp",
-"aspect": 0.7446,
-"crop": [
-1.0,
-0,
-100,
-98.0
-]
-},
-"crag": "인수봉",
-"sector": "남면",
-"region": "서울·경기",
-"area": "서울 강북구 북한산",
-"lat": 37.662,
-"lng": 126.99,
-"notes": "사진 개념도로 페이지에 난이도 표기 없음. 루트·확보점 번호가 102쪽 '인수봉 남면 개념도③'과 같아 난이도는 102쪽 표기를 옮김(102쪽 표기 없는 피치는 '?'). 원 안 숫자는 피치 끝 확보점. 인수B 4번 확보점은 사진 오른쪽 밖으로 잘림. 왼쪽 아래 1피치 루트들은 선이 겹쳐 pts 대략. 루트 번호는 책에 없어 102쪽과 같은 순서로 매김."
+"notes": ""
 },
 {
 "page": {
@@ -53818,8 +50909,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 4.5
 ]
 ],
-"type": "multipitch",
-"notes": "5P는 크로니 7P와 같은 크랙(크로니 쪽 5.8 표기)으로 여정 쪽 난이도 표기 없음.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -53845,8 +50935,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -53918,8 +51007,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.1
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -53945,8 +51033,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.8
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 5,
@@ -53972,8 +51059,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 65.8
 ]
 ],
-"type": "sport",
-"notes": "끝 확보점 번호 없음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -53995,8 +51081,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 69.5
 ]
 ],
-"type": "sport",
-"notes": "끝 확보점 번호 없음. 개척 ?"
+"type": "sport"
 },
 {
 "n": 7,
@@ -54022,8 +51107,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.4
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 8,
@@ -54053,8 +51137,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 9,
@@ -54084,8 +51167,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 70.2
 ]
 ],
-"type": "sport",
-"notes": "개척 ?"
+"type": "sport"
 },
 {
 "n": 10,
@@ -54200,7 +51282,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3P: 5.5 트래버스 후 5.6 크랙.. 개척 ?"
+"notes": "3P: 5.5 트래버스 후 5.6 크랙"
 },
 {
 "n": 11,
@@ -54234,8 +51316,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 60.6
 ]
 ],
-"type": "multipitch",
-"notes": "1P 확보점까지만 표기, 난이도 표기 없음. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 12,
@@ -54313,8 +51394,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.2
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -54353,7 +51433,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "이름 미상(책 표기 '미상?'). 1P 확보점 이후 불명.. 개척 ?"
+"notes": "이름 미상"
 },
 {
 "n": 14,
@@ -54484,7 +51564,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "5P는 펜듈럼(왼쪽으로 진자 이동) 표기. 7P는 여정과 같은 크랙.. 개척 ?"
+"notes": "7P는 여정과 같은 크랙"
 },
 {
 "n": 15,
@@ -54601,7 +51681,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P는 긴 트래버스 접근 후 크랙.. 개척 ?"
+"notes": "1P는 긴 트래버스 접근 후 크랙"
 },
 {
 "n": 16,
@@ -54662,7 +51742,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "트래버스 후 1P 확보, 2P 대침니. 난이도 표기 없음.. 개척 ?"
+"notes": "트래버스 후 1P 확보, 2P 대침니"
 },
 {
 "n": 17,
@@ -54738,8 +51818,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.7
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 18,
@@ -54814,7 +51893,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P 하단 A0 구간 있음.. 개척 ?"
+"notes": "2P 하단 A0 구간 있음"
 }
 ],
 "img": "topos/bk1-102.webp",
@@ -54832,707 +51911,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "선화 개념도. 원 안 숫자는 피치 끝 확보점 번호(마지막 번호=종료점). 루트 번호는 책에 없어 왼쪽 출발부터 임의로 매김. 피치 길이 표기 없음. 난이도 표기 없는 피치는 '?'. 왼쪽 아래 짧은 루트(짬뽕~거듭 태어나기)는 1피치 스포츠 루트로 판단, 점선이 겹쳐 pts는 대략. 그림 안 '거룡', '동양' 방향 화살표, 정상 표기. 같은 남면 사진은 101쪽."
-},
-{
-"page": {
-"vol": 1,
-"page": 103,
-"title": "인수봉 동면 (사진 개념도)",
-"routes": [
-{
-"n": 1,
-"name": "생공사",
-"p": [
-"5.10a",
-"5.10a",
-"5.10c",
-"5.9",
-"?",
-"?"
-],
-"pts": [
-[
-2.5,
-98.0
-],
-[
-2.1,
-87.5,
-1
-],
-[
-4.0,
-84.0
-],
-[
-8.0,
-80.0
-],
-[
-10.5,
-73.0
-],
-[
-12.5,
-69.0
-],
-[
-17.0,
-66.5
-],
-[
-21.0,
-64.0
-],
-[
-24.0,
-60.0
-],
-[
-25.9,
-57.5,
-1
-],
-[
-21.5,
-53.5
-],
-[
-22.0,
-50.0
-],
-[
-25.0,
-42.5
-],
-[
-25.7,
-39.5,
-1
-],
-[
-24.8,
-35.0
-],
-[
-24.5,
-30.0
-],
-[
-21.9,
-21.6,
-1
-],
-[
-21.0,
-18.0
-],
-[
-25.0,
-12.5
-],
-[
-32.0,
-10.0
-],
-[
-41.6,
-6.8,
-1
-],
-[
-44.5,
-4.5
-],
-[
-43.1,
-0.8
-]
-],
-"type": "multipitch",
-"notes": "이 그림에는 1P 난이도 표기 없음 → 1P는 102쪽(남면 개념도③) 값.. 개척 ?"
-},
-{
-"n": 2,
-"name": "검악B",
-"p": [
-"5.9",
-"5.9",
-"5.7"
-],
-"pts": [
-[
-12.5,
-87.4
-],
-[
-10.0,
-82.6
-],
-[
-15.0,
-77.9
-],
-[
-18.6,
-71.0
-],
-[
-23.6,
-66.0
-],
-[
-20.7,
-65.5
-],
-[
-20.4,
-60.5
-],
-[
-21.8,
-57.7,
-1
-],
-[
-22.9,
-55.3
-],
-[
-25.7,
-47.4
-],
-[
-30.0,
-41.0
-],
-[
-30.9,
-37.1,
-1
-],
-[
-29.3,
-30.5
-],
-[
-25.0,
-29.2
-],
-[
-15.0,
-28.3
-],
-[
-5.4,
-27.3
-]
-],
-"type": "multipitch",
-"notes": "2P 하단 A0 구간 있음.. 개척 ?"
-},
-{
-"n": 3,
-"name": "우정A",
-"p": [
-"?",
-"5.9",
-"5.9",
-"5.6"
-],
-"pts": [
-[
-25.4,
-85.3
-],
-[
-27.9,
-73.7
-],
-[
-31.0,
-64.0
-],
-[
-34.6,
-62.5,
-1
-],
-[
-35.5,
-56.0
-],
-[
-37.0,
-50.0
-],
-[
-39.1,
-47.4,
-1
-],
-[
-37.5,
-42.1
-],
-[
-37.1,
-36.8
-],
-[
-41.4,
-34.2
-],
-[
-42.5,
-33.3,
-1
-],
-[
-40.4,
-29.5
-],
-[
-36.4,
-26.3
-],
-[
-33.6,
-24.1
-]
-],
-"type": "multipitch",
-"notes": "1번 확보점이 두 곳: 크랙 옆(왼쪽)과 오른쪽으로 트래버스한 곳. 오른쪽 1번에서 5.9 페이스로 2번 확보점에 오르는 변형 선도 있음. pts는 크랙 따라.. 개척 ?"
-},
-{
-"n": 4,
-"name": "봔트",
-"p": [
-"5.6",
-"5.10b",
-"?",
-"5.10a",
-"5.10a"
-],
-"pts": [
-[
-47.2,
-86.5
-],
-[
-47.3,
-75.0
-],
-[
-47.4,
-64.5,
-1
-],
-[
-46.8,
-55.0
-],
-[
-46.6,
-48.4,
-1
-],
-[
-46.5,
-43.0
-],
-[
-48.0,
-40.0
-],
-[
-45.9,
-33.3,
-1
-],
-[
-44.5,
-28.0
-],
-[
-42.0,
-22.0
-],
-[
-42.4,
-18.1,
-1
-],
-[
-45.0,
-13.0
-],
-[
-50.0,
-10.5
-],
-[
-54.6,
-9.2
-]
-],
-"type": "multipitch",
-"notes": "개척 ?"
-},
-{
-"n": 5,
-"name": "패시",
-"p": [
-"?",
-"5.9",
-"5.10c",
-"?",
-"?"
-],
-"pts": [
-[
-73.6,
-81.6
-],
-[
-64.3,
-74.7
-],
-[
-58.6,
-67.9
-],
-[
-59.3,
-63.9,
-1
-],
-[
-55.0,
-63.2
-],
-[
-52.9,
-55.3
-],
-[
-51.8,
-49.5
-],
-[
-56.2,
-48.6,
-1
-],
-[
-55.0,
-46.3
-],
-[
-52.5,
-38.0
-],
-[
-50.4,
-33.7
-],
-[
-51.9,
-28.3,
-1
-],
-[
-56.4,
-26.3
-],
-[
-57.1,
-22.6
-],
-[
-59.1,
-15.8,
-1
-],
-[
-55.7,
-10.5
-],
-[
-56.7,
-9.3
-]
-],
-"type": "multipitch",
-"notes": "1번 확보점은 출발 크랙 오른쪽 옆. 2P는 왼쪽 크랙(5.9) 후 오른쪽으로 트래버스.. 개척 ?"
-},
-{
-"n": 6,
-"name": "산천지",
-"p": [
-"?",
-"5.10d",
-"5.11a",
-"5.9",
-"5.9"
-],
-"pts": [
-[
-75.0,
-79.0
-],
-[
-68.6,
-70.5
-],
-[
-64.3,
-64.5
-],
-[
-61.5,
-63.9,
-1
-],
-[
-59.3,
-55.3
-],
-[
-58.6,
-51.0
-],
-[
-58.2,
-49.7,
-1
-],
-[
-58.9,
-43.2
-],
-[
-64.3,
-36.8
-],
-[
-67.1,
-30.5
-],
-[
-69.4,
-27.6,
-1
-],
-[
-70.0,
-21.0
-],
-[
-69.3,
-17.0,
-1
-],
-[
-68.6,
-13.7
-],
-[
-67.3,
-11.9
-]
-],
-"type": "multipitch",
-"notes": "3P는 아래 5.8 페이스 후 3번 확보점 아래 크랙 5.11a.. 개척 ?"
-},
-{
-"n": 7,
-"name": "우정B",
-"p": [
-"?",
-"5.8",
-"5.9",
-"?"
-],
-"pts": [
-[
-81.4,
-76.8
-],
-[
-80.0,
-71.0
-],
-[
-80.7,
-65.8
-],
-[
-80.9,
-62.3,
-1
-],
-[
-77.1,
-58.4
-],
-[
-70.7,
-54.7
-],
-[
-70.4,
-50.5
-],
-[
-70.9,
-49.1,
-1
-],
-[
-73.6,
-46.3
-],
-[
-76.4,
-36.8
-],
-[
-77.9,
-26.3
-],
-[
-80.7,
-23.0,
-1
-],
-[
-86.4,
-24.0
-],
-[
-84.3,
-20.0
-],
-[
-78.6,
-15.3
-],
-[
-74.3,
-13.2
-],
-[
-70.7,
-11.8
-]
-],
-"type": "multipitch",
-"notes": "2P 시작 부분 5.6 표기, 2번 확보점 직전 5.8. 3P는 5.9 크랙 후 5.6 크랙(이중선). 4P는 여명 3번 확보점 쪽으로 트래버스 후 위로.. 개척 ?"
-},
-{
-"n": 8,
-"name": "여명",
-"p": [
-"5.8",
-"5.11a",
-"5.7",
-"5.7"
-],
-"pts": [
-[
-97.1,
-74.7
-],
-[
-95.4,
-70.0
-],
-[
-89.6,
-67.4
-],
-[
-93.6,
-62.1
-],
-[
-91.6,
-60.2,
-1
-],
-[
-91.1,
-55.0
-],
-[
-91.4,
-50.5
-],
-[
-84.3,
-49.0
-],
-[
-83.6,
-44.0
-],
-[
-83.6,
-39.7,
-1
-],
-[
-84.3,
-32.0
-],
-[
-84.3,
-26.0
-],
-[
-87.0,
-24.2,
-1
-],
-[
-87.5,
-21.0
-],
-[
-89.3,
-17.4
-],
-[
-86.8,
-15.5
-],
-[
-87.9,
-11.1
-]
-],
-"type": "multipitch",
-"notes": "2P는 5.11a 크랙 후 왼쪽 트래버스, A0 구간.. 개척 ?"
-}
-],
-"img": "topos/bk1-103.webp",
-"aspect": 0.7369,
-"crop": [
-0,
-0,
-100,
-100
-]
-},
-"crag": "인수봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 강북구 북한산",
-"lat": 37.662,
-"lng": 126.99,
-"notes": "사진 개념도로 페이지에 난이도 표기 없음. 루트·확보점 번호가 104쪽 '인수봉 동면 개념도①'과 같아 난이도는 104쪽 표기를 옮김. 원 안 숫자는 피치 끝 확보점. 루트 번호는 104쪽과 같은 순서."
+"notes": ""
 },
 {
 "page": {
@@ -55646,8 +52025,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 2.6
 ]
 ],
-"type": "multipitch",
-"notes": "이 그림에는 1P 난이도 표기 없음 → 1P는 102쪽(남면 개념도③) 값.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -55742,7 +52120,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P 하단 A0 구간 있음.. 개척 ?"
+"notes": "2P 하단 A0 구간 있음"
 },
 {
 "n": 3,
@@ -55818,8 +52196,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.2
 ]
 ],
-"type": "multipitch",
-"notes": "1번 확보점이 두 곳: 크랙 옆(왼쪽)과 오른쪽으로 트래버스한 곳. 오른쪽 1번에서 5.9 페이스로 2번 확보점에 오르는 변형 선도 있음. pts는 크랙 따라.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -55901,8 +52278,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.6
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -56005,7 +52381,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1번 확보점은 출발 크랙 오른쪽 옆. 2P는 왼쪽 크랙(5.9) 후 오른쪽으로 트래버스.. 개척 ?"
+"notes": "2P는 왼쪽 크랙(5.9) 후 오른쪽으로 트래버스"
 },
 {
 "n": 6,
@@ -56095,8 +52471,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.2
 ]
 ],
-"type": "multipitch",
-"notes": "3P는 아래 5.8 페이스 후 3번 확보점 아래 크랙 5.11a.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -56188,8 +52563,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.1
 ]
 ],
-"type": "multipitch",
-"notes": "2P 시작 부분 5.6 표기, 2번 확보점 직전 5.8. 3P는 5.9 크랙 후 5.6 크랙(이중선). 4P는 여명 3번 확보점 쪽으로 트래버스 후 위로.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -56282,7 +52656,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P는 5.11a 크랙 후 왼쪽 트래버스, A0 구간.. 개척 ?"
+"notes": "2P는 5.11a 크랙 후 왼쪽 트래버스, A0 구간"
 }
 ],
 "img": "topos/bk1-104.webp",
@@ -56300,678 +52674,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "선화 개념도. 원 안 숫자는 피치 끝 확보점 번호(마지막 번호=종료점). 루트 번호는 책에 없어 왼쪽부터 매김. 피치 길이 표기 없음. 난이도 표기 없는 피치는 '?'. 인수B는 방향 화살표만 있음. 오른쪽 아래 오아시스(숲)와 하강 지점(P 피톤, 쌍볼트) 표기. 정상 방향 화살표 왼쪽 위. 같은 벽 사진은 103쪽."
-},
-{
-"page": {
-"vol": 1,
-"page": 105,
-"title": "인수봉 동면 (사진 개념도)",
-"routes": [
-{
-"n": 1,
-"name": "영",
-"p": [
-"5.10b",
-"?"
-],
-"pts": [
-[
-42.1,
-74.5
-],
-[
-42.9,
-70.0
-],
-[
-43.6,
-62.6
-],
-[
-45.3,
-60.0
-],
-[
-45.7,
-53.7
-],
-[
-46.6,
-50.4,
-1
-],
-[
-46.8,
-42.1
-],
-[
-47.0,
-37.7
-]
-],
-"type": "multipitch",
-"notes": "1P 중간 링 모양 오버행 표기. 2번 확보점 위로 크랙 따라 계속(화살표)되나 이 그림은 2피치까지.. 개척 ?"
-},
-{
-"n": 2,
-"name": "민남",
-"p": [
-"5.10d"
-],
-"pts": [
-[
-47.1,
-76.3
-],
-[
-48.9,
-68.4
-],
-[
-49.3,
-57.9
-],
-[
-48.3,
-50.9
-]
-],
-"type": "sport",
-"notes": "1번 확보점까지만 표기.. 개척 ?"
-},
-{
-"n": 3,
-"name": "인수A",
-"p": [
-"5.7",
-"5.7",
-"5.8",
-"5.7"
-],
-"pts": [
-[
-50.9,
-78.9
-],
-[
-52.9,
-68.4
-],
-[
-54.6,
-57.9
-],
-[
-57.6,
-55.0,
-1
-],
-[
-56.5,
-50.0
-],
-[
-55.5,
-45.0
-],
-[
-54.7,
-40.6,
-1
-],
-[
-54.6,
-33.0
-],
-[
-54.3,
-28.0
-],
-[
-54.1,
-23.6,
-1
-],
-[
-53.6,
-20.0
-],
-[
-53.1,
-16.9
-]
-],
-"type": "multipitch",
-"notes": "A변형(1번 확보점에서 왼쪽 쌍볼트 거쳐 영 2번 옆 확보점으로)과 B변형(2번 확보점에서 왼쪽 위 크랙으로) 표기. 4번 확보점에서 끝.. 개척 ?"
-},
-{
-"n": 4,
-"name": "궁형",
-"p": [
-"?",
-"5.7",
-"5.10a",
-"?"
-],
-"pts": [
-[
-51.8,
-80.0
-],
-[
-54.5,
-74.0
-],
-[
-56.4,
-71.0
-],
-[
-58.2,
-65.8
-],
-[
-59.9,
-62.1,
-1
-],
-[
-58.6,
-52.6
-],
-[
-60.0,
-44.7
-],
-[
-60.4,
-42.0,
-1
-],
-[
-58.5,
-35.0
-],
-[
-57.1,
-28.9
-],
-[
-58.3,
-25.1,
-1
-],
-[
-55.7,
-20.0
-],
-[
-54.3,
-15.8
-],
-[
-56.2,
-10.9
-]
-],
-"type": "multipitch",
-"notes": "출발부 고리 모양(오버행) 표기.. 개척 ?"
-},
-{
-"n": 5,
-"name": "인덕",
-"p": [
-"?",
-"?",
-"5.11a",
-"5.10b"
-],
-"pts": [
-[
-55.2,
-78.0
-],
-[
-55.4,
-75.8
-],
-[
-57.0,
-65.0
-],
-[
-58.7,
-52.4,
-1
-],
-[
-59.0,
-46.0
-],
-[
-59.0,
-39.9,
-1
-],
-[
-57.0,
-36.0
-],
-[
-55.7,
-31.5
-],
-[
-55.0,
-28.4
-],
-[
-51.4,
-29.2
-],
-[
-48.6,
-25.8
-],
-[
-48.6,
-22.1,
-1
-],
-[
-47.0,
-17.4
-],
-[
-44.6,
-12.1
-],
-[
-41.3,
-8.0
-]
-],
-"type": "multipitch",
-"notes": "3P는 5.11a 후 펜듈럼(왼쪽으로 진자 이동)하여 3번 확보점으로.. 개척 ?"
-},
-{
-"n": 6,
-"name": "의대",
-"p": [
-"?",
-"5.10a",
-"A0",
-"5.8",
-"5.6",
-"?"
-],
-"pts": [
-[
-53.2,
-84.7
-],
-[
-56.4,
-76.3
-],
-[
-59.3,
-68.4
-],
-[
-60.6,
-63.2
-],
-[
-60.7,
-60.6,
-1
-],
-[
-60.7,
-55.3
-],
-[
-62.9,
-49.5
-],
-[
-64.1,
-48.3,
-1
-],
-[
-65.7,
-47.4
-],
-[
-66.5,
-40.0
-],
-[
-66.9,
-32.7,
-1
-],
-[
-66.6,
-25.0
-],
-[
-66.1,
-19.5
-],
-[
-61.8,
-18.4,
-1
-],
-[
-61.9,
-14.5
-],
-[
-61.9,
-11.1,
-1
-],
-[
-54.3,
-11.1
-],
-[
-55.0,
-7.0
-],
-[
-57.1,
-4.2
-],
-[
-63.0,
-1.9
-]
-],
-"type": "multipitch",
-"notes": "6P는 영자크랙 아래로 돌아 의대 6번 확보점(정상부).. 개척 ?"
-},
-{
-"n": 7,
-"name": "양지",
-"p": [
-"5.9",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-61.0,
-97.0
-],
-[
-60.2,
-93.4,
-1
-],
-[
-60.9,
-85.0
-],
-[
-61.0,
-80.0
-],
-[
-60.5,
-77.0
-],
-[
-61.4,
-73.4,
-1
-],
-[
-62.9,
-63.2
-],
-[
-66.4,
-55.3
-],
-[
-67.5,
-50.5
-],
-[
-68.9,
-47.9,
-1
-],
-[
-68.6,
-42.1
-],
-[
-67.9,
-34.2
-],
-[
-68.8,
-30.9
-]
-],
-"type": "multipitch",
-"notes": "4번 확보점에서 끝.. 개척 ?"
-},
-{
-"n": 8,
-"name": "취나드B",
-"p": [
-"?",
-"5.9",
-"5.6",
-"5.7",
-"5.6"
-],
-"pts": [
-[
-63.5,
-97.5
-],
-[
-62.3,
-93.5,
-1
-],
-[
-65.5,
-90.0
-],
-[
-68.8,
-87.5
-],
-[
-69.7,
-81.0
-],
-[
-71.5,
-76.0
-],
-[
-70.5,
-71.6
-],
-[
-70.6,
-71.4,
-1
-],
-[
-76.5,
-69.0
-],
-[
-75.2,
-66.0
-],
-[
-74.8,
-62.6
-],
-[
-73.0,
-60.0
-],
-[
-75.7,
-56.3
-],
-[
-77.1,
-55.7,
-1
-],
-[
-73.0,
-46.0
-],
-[
-71.1,
-36.8
-],
-[
-72.0,
-28.8,
-1
-],
-[
-70.5,
-21.0
-],
-[
-68.6,
-13.2
-],
-[
-66.3,
-11.1
-]
-],
-"type": "multipitch",
-"notes": "1번 확보점은 출발 지점. 3P는 오른쪽 트래버스 후 크랙.. 개척 ?"
-},
-{
-"n": 9,
-"name": "비원",
-"p": [
-"?",
-"5.11a",
-"?",
-"5.10c",
-"5.11b"
-],
-"pts": [
-[
-82.0,
-98.0
-],
-[
-80.4,
-94.4,
-1
-],
-[
-78.7,
-87.5
-],
-[
-76.4,
-79.0
-],
-[
-75.6,
-75.0
-],
-[
-73.7,
-72.5
-],
-[
-66.1,
-72.0,
-1
-],
-[
-66.8,
-68.0
-],
-[
-67.5,
-62.0
-],
-[
-66.8,
-52.6
-],
-[
-65.9,
-48.2,
-1
-],
-[
-64.8,
-41.0
-],
-[
-62.0,
-35.0
-],
-[
-60.7,
-31.7,
-1
-],
-[
-59.0,
-25.0
-],
-[
-57.5,
-18.0
-],
-[
-56.4,
-12.6
-],
-[
-58.1,
-10.8
-]
-],
-"type": "multipitch",
-"notes": "1번 확보점은 출발 지점. 2P는 5.11a 후 왼쪽 트래버스. 4P 중간 A0 구간. 4번 확보점 옆 하강용 피톤(P).. 개척 ?"
-}
-],
-"img": "topos/bk1-105.webp",
-"aspect": 0.7297,
-"crop": [
-1.0,
-0,
-100,
-100
-]
-},
-"crag": "인수봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 강북구 북한산",
-"lat": 37.662,
-"lng": 126.99,
-"notes": "사진 개념도로 페이지에 난이도 표기 없음. 루트·확보점 번호가 106쪽 '인수봉 동면 개념도②'와 같아 난이도는 106쪽 표기를 옮김. 원 안 숫자는 피치 끝 확보점. 왼쪽 위 '영' 옆에 영 2번 확보점 부근의 다른 초록 2번(인수A 변형)도 보임. 의대 6번 확보점은 사진 위쪽 끝. pts는 대략."
+"notes": ""
 },
 {
 "page": {
@@ -57025,8 +52728,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.7
 ]
 ],
-"type": "multipitch",
-"notes": "1P 중간 링 모양 오버행 표기. 2번 확보점 위로 크랙 따라 계속(화살표)되나 이 그림은 2피치까지.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -57060,8 +52762,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.7
 ]
 ],
-"type": "sport",
-"notes": "1번 확보점까지만 표기.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 3,
@@ -57129,8 +52830,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.0
 ]
 ],
-"type": "multipitch",
-"notes": "A변형(1번 확보점에서 왼쪽 쌍볼트 거쳐 영 2번 옆 확보점으로)과 B변형(2번 확보점에서 왼쪽 위 크랙으로) 표기. 4번 확보점에서 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -57202,8 +52902,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.0
 ]
 ],
-"type": "multipitch",
-"notes": "출발부 고리 모양(오버행) 표기.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -57287,8 +52986,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.2
 ]
 ],
-"type": "multipitch",
-"notes": "3P는 5.11a 후 펜듈럼(왼쪽으로 진자 이동)하여 3번 확보점으로.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -57388,8 +53086,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 3.2
 ]
 ],
-"type": "multipitch",
-"notes": "6P는 영자크랙 아래로 돌아 의대 6번 확보점(정상부).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -57465,8 +53162,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.6
 ]
 ],
-"type": "multipitch",
-"notes": "4번 확보점에서 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -57577,7 +53273,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1번 확보점은 출발 지점. 3P는 오른쪽 트래버스 후 크랙.. 개척 ?"
+"notes": "3P는 오른쪽 트래버스 후 크랙"
 },
 {
 "n": 9,
@@ -57688,7 +53384,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1번 확보점은 출발 지점. 2P는 5.11a 후 왼쪽 트래버스. 4P 중간 A0 구간. 4번 확보점 옆 하강용 피톤(P).. 개척 ?"
+"notes": "2P는 5.11a 후 왼쪽 트래버스. 4P 중간 A0 구간"
 }
 ],
 "img": "topos/bk1-106.webp",
@@ -57706,13 +53402,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "선화 개념도. 원 안 숫자는 피치 끝 확보점 번호(마지막 번호=종료점, 1번이 출발점에 있는 루트도 있음). 루트 번호는 책에 없어 왼쪽부터 매김. 피치 길이 표기 없음. 난이도 표기 없는 피치는 '?'. 지형 표기: 정상 방향, 영자크랙, 귀바위, 오아시스, 하강(P 피톤·쌍볼트), '여명'·'벗' 방향 화살표. 같은 벽 사진은 105쪽."
+"notes": ""
 },
 {
 "page": {
 "vol": 1,
 "page": 107,
-"title": "인수봉 동면 (사진 개념도)",
+"title": "인수봉 동면",
 "routes": [
 {
 "n": 1,
@@ -57819,7 +53515,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3P는 왼쪽 크랙에서 오른쪽 크랙으로 건너감. 3번 확보점 옆 하강용 피톤(P).. 개척 ?"
+"notes": "3P는 왼쪽 크랙에서 오른쪽 크랙으로 건너감"
 },
 {
 "n": 2,
@@ -57891,8 +53587,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.1
 ]
 ],
-"type": "multipitch",
-"notes": "4번 확보점(취나드B 3번 옆)에서 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -57986,8 +53681,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.0
 ]
 ],
-"type": "multipitch",
-"notes": "3번 확보점 옆 하강용 피톤(P). 106쪽 개념도②와는 1번 확보점 위치·피치별 난이도 표기가 다름(106쪽: 2P 5.11a, 4P 5.10c/A0).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -58047,8 +53741,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.5
 ]
 ],
-"type": "multipitch",
-"notes": "4번 확보점(취나드B 3번 옆)에서 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -58146,8 +53839,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 10.5
 ]
 ],
-"type": "multipitch",
-"notes": "5P는 오른쪽 크랙 거쳐 왼쪽 위로.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -58246,7 +53938,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "4P는 위 크랙 따라 왼쪽으로 길게 트래버스. 5P 크랙 후 A0.. 개척 ?"
+"notes": "4P는 위 크랙 따라 왼쪽으로 길게 트래버스. 5P 크랙 후 A0"
 }
 ],
 "img": "topos/bk1-107.webp",
@@ -58264,7 +53956,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "사진 개념도로 페이지에 난이도 표기 없음. 루트·확보점 번호가 112쪽 '인수봉 동면 개념도③'과 같아 난이도는 112쪽 표기를 옮김(108~111쪽 전체 개념도가 사이에 끼어 있음). 원 안 숫자는 피치 끝 확보점. pts는 대략."
+"notes": ""
 },
 {
 "page": {
@@ -58377,7 +54069,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3P는 왼쪽 크랙에서 오른쪽 크랙으로 건너감. 3번 확보점 옆 하강용 피톤(P).. 개척 ?"
+"notes": "3P는 왼쪽 크랙에서 오른쪽 크랙으로 건너감"
 },
 {
 "n": 2,
@@ -58461,8 +54153,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.2
 ]
 ],
-"type": "multipitch",
-"notes": "4번 확보점(취나드B 3번 옆)에서 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -58564,8 +54255,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 10.8
 ]
 ],
-"type": "multipitch",
-"notes": "3번 확보점 옆 하강용 피톤(P). 106쪽 개념도②와는 1번 확보점 위치·피치별 난이도 표기가 다름(106쪽: 2P 5.11a, 4P 5.10c/A0).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -58641,8 +54331,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.4
 ]
 ],
-"type": "multipitch",
-"notes": "4번 확보점(취나드B 3번 옆)에서 끝.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -58768,8 +54457,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 10.3
 ]
 ],
-"type": "multipitch",
-"notes": "5P는 오른쪽 크랙 거쳐 왼쪽 위로.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -58896,7 +54584,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "4P는 위 크랙 따라 왼쪽으로 길게 트래버스. 5P 크랙 후 A0.. 개척 ?"
+"notes": "4P는 위 크랙 따라 왼쪽으로 길게 트래버스. 5P 크랙 후 A0"
 }
 ],
 "img": "topos/bk1-112.webp",
@@ -58914,356 +54602,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "선화 개념도. 원 안 숫자는 피치 끝 확보점 번호(마지막 번호=종료점). 루트 번호는 책에 없어 왼쪽부터 매김. 피치 길이 표기 없음. 난이도 표기 없는 피치는 '?'. 모설·은정은 취나드B 3번 확보점 부근(벗·교대 4번과 모이는 곳)에서 끝. 오른쪽에 '취나드A' 방향 화살표. 같은 벽 사진은 107쪽."
-},
-{
-"page": {
-"vol": 1,
-"page": 113,
-"title": "인수봉 동면 귀바위 아래 (사진 개념도)",
-"routes": [
-{
-"n": 1,
-"name": "심우",
-"p": [
-"5.6",
-"5.6",
-"5.10a",
-"5.9",
-"A0"
-],
-"pts": [
-[
-30.7,
-68.4
-],
-[
-31.4,
-63.2
-],
-[
-33.7,
-60.2,
-1
-],
-[
-37.0,
-58.5
-],
-[
-41.5,
-56.5
-],
-[
-44.3,
-52.6
-],
-[
-43.6,
-47.4,
-1
-],
-[
-42.0,
-45.0
-],
-[
-41.4,
-42.4,
-1
-],
-[
-42.1,
-38.0
-],
-[
-43.0,
-34.0
-],
-[
-42.2,
-31.5,
-1
-],
-[
-43.5,
-29.0
-],
-[
-43.6,
-26.0
-],
-[
-45.0,
-23.5
-],
-[
-45.3,
-21.3
-]
-],
-"type": "multipitch",
-"notes": "5번 확보점(취나드A 4번 오른쪽)에서 끝. 86쪽 개념도와는 피치 구분·난이도 표기가 다름.. 개척 ?"
-},
-{
-"n": 2,
-"name": "취나드A",
-"p": [
-"5.6",
-"5.7",
-"5.8",
-"5.10a",
-"5.6"
-],
-"pts": [
-[
-35.7,
-68.9
-],
-[
-35.0,
-63.2
-],
-[
-35.7,
-60.0,
-1
-],
-[
-37.9,
-58.4
-],
-[
-40.7,
-55.0
-],
-[
-40.7,
-50.5
-],
-[
-39.7,
-45.6,
-1
-],
-[
-39.3,
-39.5
-],
-[
-39.4,
-35.4,
-1
-],
-[
-39.3,
-29.5
-],
-[
-40.7,
-22.1
-],
-[
-41.1,
-20.6,
-1
-],
-[
-43.0,
-20.0
-],
-[
-45.7,
-15.8
-],
-[
-45.0,
-13.2
-],
-[
-44.1,
-12.3
-]
-],
-"type": "multipitch",
-"notes": "5번 확보점은 귀바위 천장 아래. 86쪽 개념도에서는 1P 난이도 표기 없음.. 개척 ?"
-},
-{
-"n": 3,
-"name": "고독의 길",
-"p": [
-"?"
-],
-"pts": [
-[
-41.4,
-65.8
-],
-[
-44.3,
-63.2
-],
-[
-47.1,
-57.9
-],
-[
-51.4,
-52.6
-],
-[
-55.0,
-47.0
-],
-[
-58.6,
-41.1
-],
-[
-56.4,
-36.8
-],
-[
-52.1,
-31.6
-],
-[
-51.0,
-26.0
-],
-[
-50.0,
-21.0
-],
-[
-47.9,
-14.7
-],
-[
-47.1,
-12.6
-]
-],
-"type": "multipitch",
-"notes": "파란 점선만 있고 확보점·난이도 표기 없음. 귀바위 위쪽 왼편으로 이어지는 점선 일부도 보임(연결 불확실).. 개척 ?"
-},
-{
-"n": 4,
-"name": "귀바위천장",
-"p": [
-"A0",
-"?"
-],
-"pts": [
-[
-44.1,
-12.3
-],
-[
-47.0,
-10.5
-],
-[
-51.0,
-9.5
-],
-[
-49.8,
-7.5,
-1
-],
-[
-47.5,
-5.5
-],
-[
-45.4,
-4.6
-]
-],
-"type": "multipitch",
-"notes": "취나드A 5번 확보점에서 오른쪽으로 귀바위 천장 아래 A0(볼트 연속) 후 1·2번 확보점으로 귀바위 위로.. 개척 ?"
-},
-{
-"n": 5,
-"name": "구조대",
-"p": [
-"?"
-],
-"pts": [
-[
-98.9,
-98.9
-],
-[
-96.4,
-89.5
-],
-[
-90.0,
-76.0
-],
-[
-85.0,
-68.4
-],
-[
-78.6,
-57.9
-],
-[
-71.4,
-50.0
-],
-[
-62.1,
-44.7
-],
-[
-56.4,
-39.5
-],
-[
-51.4,
-33.7
-],
-[
-50.0,
-26.3
-],
-[
-49.3,
-16.8
-],
-[
-46.4,
-13.7
-],
-[
-40.0,
-11.6
-]
-],
-"type": "multipitch",
-"notes": "분홍 점선만 있고 확보점·난이도 표기 없음. 아래 오른쪽에서 길게 올라와 귀바위 왼쪽으로.. 개척 ?"
-}
-],
-"img": "topos/bk1-113.webp",
-"aspect": 0.7297,
-"crop": [
-1.0,
-0,
-100,
-100
-]
-},
-"crag": "인수봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 강북구 북한산",
-"lat": 37.662,
-"lng": 126.99,
-"notes": "사진 개념도로 페이지에 난이도 표기 없음. 루트·확보점 번호가 114쪽 '인수봉 동면 개념도④'와 같아 난이도는 114쪽 표기를 옮김. 원 안 숫자는 피치 끝 확보점. 고독의 길(하늘색 점선)·구조대(분홍 점선)는 확보점 없음. pts는 대략."
+"notes": ""
 },
 {
 "page": {
@@ -59359,8 +54698,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.2
 ]
 ],
-"type": "multipitch",
-"notes": "5번 확보점(취나드A 4번 오른쪽)에서 끝. 86쪽 개념도와는 피치 구분·난이도 표기가 다름.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -59438,8 +54776,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.9
 ]
 ],
-"type": "multipitch",
-"notes": "5번 확보점은 귀바위 천장 아래. 86쪽 개념도에서는 1P 난이도 표기 없음.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -59501,8 +54838,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.4
 ]
 ],
-"type": "multipitch",
-"notes": "파란 점선만 있고 확보점·난이도 표기 없음. 귀바위 위쪽 왼편으로 이어지는 점선 일부도 보임(연결 불확실).. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -59542,8 +54878,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 4.6
 ]
 ],
-"type": "multipitch",
-"notes": "취나드A 5번 확보점에서 오른쪽으로 귀바위 천장 아래 A0(볼트 연속) 후 1·2번 확보점으로 귀바위 위로.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -59613,8 +54948,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.7
 ]
 ],
-"type": "multipitch",
-"notes": "분홍 점선만 있고 확보점·난이도 표기 없음. 아래 오른쪽에서 길게 올라와 귀바위 왼쪽으로.. 개척 ?"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-114.webp",
@@ -59632,13 +54966,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 강북구 북한산",
 "lat": 37.662,
 "lng": 126.99,
-"notes": "선화 개념도. 원 안 숫자는 피치 끝 확보점 번호(마지막 번호=종료점). 루트 번호는 책에 없어 왼쪽부터 매김. 피치 길이 표기 없음. 난이도 표기 없는 피치는 '?'. 고독의 길·구조대는 점선만(확보점 없음). '벗' 방향 화살표 두 곳. 같은 벽 사진은 113쪽."
+"notes": ""
 },
 {
 "page": {
 "vol": 1,
 "page": 115,
-"title": "노적봉 서면 (사진 개념도, 펼침면 왼쪽)",
+"title": "노적봉 서면",
 "routes": [
 {
 "n": 1,
@@ -59706,8 +55040,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.3
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -59773,8 +55106,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.2
 ]
 ],
-"type": "multipitch",
-"notes": "2P는 왼쪽 위로 휘는 크랙(실선) 따라 오른쪽으로.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -59844,8 +55176,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.6
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -59907,8 +55238,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "multipitch",
-"notes": "개척 ?"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -59942,8 +55272,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.3
 ]
 ],
-"type": "sport",
-"notes": "1P 옆 난이도 글자가 흐려 5.10a인지 5.10c인지 불분명하여 '?'.. 개척 ?"
+"type": "sport"
 },
 {
 "n": 6,
@@ -60005,8 +55334,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.5
 ]
 ],
-"type": "multipitch",
-"notes": "책 표기 '미상'.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -60090,8 +55418,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 13.7
 ]
 ],
-"type": "multipitch",
-"notes": "2·3번 확보점은 페이지 오른쪽 끝에 걸침.. 개척 ?"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -60099,8 +55426,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "이름 표지·선이 페이지 오른쪽 끝에서 잘림(116쪽에 '광클사랑 B'). pts 생략.. 개척 ?"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-115.webp",
@@ -60118,7 +55444,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.66,
 "lng": 126.978,
-"notes": "사진 개념도, 116쪽과 펼침면(오른쪽 페이지 116). 원 안 숫자는 피치 끝 확보점. 난이도 표기는 마징가방망이 2P 5.10b 외에 거의 없어 '?'. 피치 길이 정보 없음. 노란 점선: 왼쪽 '즐거운 편지'·'노적봉 릿지'(화살표) 및 벽 위를 지나는 길. 오른쪽 위 '걸어서 내려갈 수 있음'(하산) 표기와 '아미…'(잘림). 오른쪽 아래 초록 표지 '남…'은 잘려서 판독 불가."
+"notes": ""
 },
 {
 "page": {
@@ -60193,7 +55519,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "빨간 선. 이름이 왼쪽(앞) 페이지로 잘림. 5번 확보점 이후 선이 페이지 밖(왼쪽)으로 이어짐. 4번 근처에서도 점이 왼쪽으로 나감"
+"notes": "4번 근처에서도 점이 왼쪽으로 나감"
 },
 {
 "n": 2,
@@ -60261,8 +55587,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 16.5
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선. 5번 확보점 이후 페이지 밖(왼쪽)으로 이어짐"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -60330,8 +55655,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.5
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 한글 이름 첫 글자 잘림. 5번 확보점 이후 페이지 밖(왼쪽)으로 이어짐"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -60419,8 +55743,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 2.4
 ]
 ],
-"type": "multipitch",
-"notes": "파란 선. 2피치 난이도(5.9) 글씨 흐림. 꼭대기 확보점 번호는 잘림"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -60504,8 +55827,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 2.9
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선. 2피치 난이도 '5.?' 가려져 판독 불가"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -60513,8 +55835,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "회색 표시, '확보물 노후'. 선 경로 판독 불가(라벨에서 하늘 출발점 쪽으로 화살표만)"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -60601,7 +55922,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "빨간 선. 3피치는 오른쪽으로 트래버스"
+"notes": "3피치는 오른쪽으로 트래버스"
 },
 {
 "n": 8,
@@ -60659,8 +55980,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.5
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선. 3번 확보점(편락 표기)에서 끝남"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -60712,8 +56032,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.5
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 2번 확보점(라벨 표기)에서 끝남"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -60757,8 +56076,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.4
 ]
 ],
-"type": "multipitch",
-"notes": "파란 선. 2번 확보점 이후 선 안 보임"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -60822,8 +56140,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.9
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선. 4번 확보점(빨대 표기)에서 끝남"
+"type": "multipitch"
 },
 {
 "n": 12,
@@ -60893,8 +56210,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.3
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선. 1·2·4·5번 확보점은 보이나 3번 표시는 확인 안 됨 → pts의 3번 확보점 위치는 2·4번 사이 선 위 추정. 5번(불장난 표기)에서 끝남"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -60948,8 +56264,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.0
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 라벨(중앙 테라스 부근)에서 출발, 3번(중앙슬랩 표기)에서 끝남"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -60993,8 +56308,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.3
 ]
 ],
-"type": "multipitch",
-"notes": "파란 선(1피치 실선, 2피치 점선). 2번 확보점(뫼우리1 표기) 이후 선 안 보임"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -61052,8 +56366,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 13.5
 ]
 ],
-"type": "multipitch",
-"notes": "보라 실선. 2번 확보점 이후 크랙을 따라 왼쪽 위로 화살표까지 이어짐"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -61115,8 +56428,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.0
 ]
 ],
-"type": "multipitch",
-"notes": "빨간 실선(침니), 2번 확보점 이후 빨간 점선으로 능선 따라 정상 쪽(하늘 7번 부근)으로 이어짐"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-116.webp",
@@ -61134,7 +56446,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.66,
 "lng": 126.978,
-"notes": "사진 개념도. 펼침면 오른쪽 페이지로 왼쪽 루트(…ve A, 광클사랑 B, …은 먼곳에)와 아미고스 꼭대기가 페이지 왼쪽 끝에서 잘림. 원 안의 숫자는 피치 끝 확보점 번호. 노란 점선: 서북횡단·노적릿지 등 접근/릿지 길. 오른쪽 아래 슬랩 두 곳 '교육장으로 적합'. T침니 오른쪽에 '코바위' 방향 화살표. 형제 루트는 확보물 노후. 난이도 표기가 없는 피치는 '?'. 이 페이지에는 피치 길이 정보 없음."
+"notes": "형제 루트는 확보물 노후"
 },
 {
 "page": {
@@ -61172,8 +56484,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.9
 ]
 ],
-"type": "multipitch",
-"notes": "파란 점선. 2번 확보점 이후 선 안 보임 (서면 개념도의 중앙슬랩)"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -61209,8 +56520,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.6
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선(1피치 실선, 2피치 점선)"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -61254,8 +56564,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.7
 ]
 ],
-"type": "multipitch",
-"notes": "빨간 점선. 뫼우리·T침니와 함께 왼쪽 아래 '출발지점'(약 [20,93])에서 빨간 점선 접근로로 올라옴"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -61295,8 +56604,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.4
 ]
 ],
-"type": "multipitch",
-"notes": "주황 실선. 2번 확보점 이후 선 불분명"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -61342,8 +56650,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.8
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 3번(기존B 표기) 위로 화살표 계속"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -61385,8 +56692,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.4
 ]
 ],
-"type": "multipitch",
-"notes": "파란 점선. 1번 아래 출발 부분 선 없음. 3번(미상? 표기)에서 끝"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -61424,8 +56730,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.1
 ]
 ],
-"type": "multipitch",
-"notes": "빨간 선(1번 위 점선, 이후 실선). 1번 아래 출발 부분 선 없음. 3번 위로 화살표"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -61477,8 +56782,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.4
 ]
 ],
-"type": "multipitch",
-"notes": "보라 점선. 1번 아래 출발 부분 선 없음. 4번(써제이 표기) 위로 화살표"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -61536,8 +56840,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.4
 ]
 ],
-"type": "multipitch",
-"notes": "주황 점선. 3번(하얀마음 표기) 위로 화살표"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -61573,8 +56876,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.0
 ]
 ],
-"type": "multipitch",
-"notes": "초록 점선. 2번(미상? 표기)에서 끝"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -61624,8 +56926,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.5
 ]
 ],
-"type": "multipitch",
-"notes": "파란 점선. 아래 출발은 오른쪽 아래 라벨에서 점선"
+"type": "multipitch"
 },
 {
 "n": 12,
@@ -61667,8 +56968,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.3
 ]
 ],
-"type": "multipitch",
-"notes": "보라 점선"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -61718,8 +57018,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.4
 ]
 ],
-"type": "multipitch",
-"notes": "빨간 점선. 3번(반도C 표기) 위로 화살표"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -61759,8 +57058,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.3
 ]
 ],
-"type": "multipitch",
-"notes": "주황 점선. 1→2번 사이 선은 불분명(반도C 선 근처), 2번(만추 표기)에서 끝"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -61795,7 +57093,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "초록 점선 1피치, 만추 1번 근처에서 끝나는 것으로 보임. 개척 대우공? 개척 (글씨 흐림)"
+"notes": "개척 대우공? 개척 (글씨 흐림)"
 },
 {
 "n": 16,
@@ -61845,8 +57143,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.4
 ]
 ],
-"type": "multipitch",
-"notes": "파란 점선. 3번(반도E 표기) 위로 화살표"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -61888,8 +57185,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 14.0
 ]
 ],
-"type": "trad",
-"notes": "보라 실선(크랙), 확보점·난이도 표시 없음. 위쪽 화살표까지"
+"type": "trad"
 }
 ],
 "img": "topos/bk1-117.webp",
@@ -61907,7 +57203,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.66,
 "lng": 126.978,
-"notes": "사진 개념도. 페이지 캡션: '루트 개요는 93페이지 옆, 날개 뒷면에 있습니다'. 원 숫자는 피치 끝 확보점. 왼쪽 아래 빨간 글씨 '뫼우리, T침니, 코바위 출발지점'에서 점선으로 접근. 노란 점선: 서북횡단 길. 꼭대기 쪽 정상 루트 4번(주황, 약 [58.5,7])은 어느 루트의 연장인지 불분명. 대부분 피치 길이 표시 없음, 난이도 표시 없는 피치는 '?'."
+"notes": ""
 },
 {
 "page": {
@@ -61954,7 +57250,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙(볼트 사다리 표시)"
+"notes": "1피치 크랙"
 },
 {
 "n": 2,
@@ -62012,8 +57308,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.5
 ]
 ],
-"type": "multipitch",
-"notes": "2P 위로 선이 바위 꼭대기까지 이어짐(3P 표기 없음). 1P와 2P 사이 약 [38.6,50]에도 쌍볼트(xx) 표시"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -62071,8 +57366,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.2
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 볼트 사다리 구간에 '5.11'과 'A0' 표기. 2P·3P는 오른쪽 '미상'과 공유하는 것으로 보임"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -62130,8 +57424,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.2
 ]
 ],
-"type": "multipitch",
-"notes": "코오롱 대회와 2P·3P 공유로 보임"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -62175,8 +57468,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.6
 ]
 ],
-"type": "multipitch",
-"notes": "2P를 병풍A와 공유하는 것으로 보임"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -62224,8 +57516,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.6
 ]
 ],
-"type": "multipitch",
-"notes": "5.10C 표기가 1피치 오른쪽에 있음"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -62275,8 +57566,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.5
 ]
 ],
-"type": "multipitch",
-"notes": "왼쪽으로 휘어 오른 뒤 [57.8,52] 부근에서 오른쪽 가지(중앙크랙 1P 쪽)와 왼쪽 위 크랙(5.8)으로 갈림. 아래·위에 각각 5.8 표기, 중간 확보점 표기 없음 → 피치 구분 불명"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -62368,7 +57658,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "쌍볼트(xx, 약 [66.6,57.7])까지. 바로 위 '5.11a' 표기는 여기서 왼쪽(중앙크랙 1P 쪽) 또는 오른쪽 트래버스 구간의 난이도로 보이나 불확실"
+"notes": "쌍볼트까지"
 },
 {
 "n": 10,
@@ -62439,7 +57729,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙(우측 볼트 사다리 옆 5.10a). 2피치 오른쪽으로 긴 트래버스 후 2P, 3피치 'Ao' 사다리 구간 후 3P. 피치별 난이도 배정 일부 불확실"
+"notes": "1피치 크랙(우측 볼트 사다리 옆 5.10a). 2피치 오른쪽으로 긴 트래버스 후 2P, 3피치 'Ao' 사다리 구간 후 3P"
 },
 {
 "n": 11,
@@ -62502,7 +57792,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.655,
 "lng": 126.985,
-"notes": "그림이 페이지에 옆으로 놓여 있어 rot 90 으로 봄(제목은 옆으로 됨). 인쇄 쪽번호 108. 왼쪽 아래 용암문, 왼쪽 '만경대 리지'(↗), 오른쪽 위 '만경대 리지 →', '위문, 백운대 방향 →'. 피치 길이 표기 없음. 1P/2P/3P = 피치 끝 확보점, × = 볼트."
+"notes": ""
 },
 {
 "page": {
@@ -62563,7 +57853,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "왼쪽 크랙/코너(톱니 표시)를 따름. 확보점 표기 없음"
+"notes": "왼쪽 크랙/코너를 따름"
 },
 {
 "n": 2,
@@ -62623,8 +57913,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.3
 ]
 ],
-"type": "multipitch",
-"notes": "1번과 같은 크랙으로 1P까지, 이후 점선으로 오른쪽 위 오버행(톱니) 밑까지. 5.10d 표기는 2피치 선 옆"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -62693,7 +57982,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3·4·5·6번 공통 출발(오른쪽 아래 화살표)에서 1P(공통). 2피치는 왼쪽으로 크게 휘었다가(5.9) '3번' 표기 선을 따라 위로, 꼭대기 능선까지. 선이 여러 개 겹쳐 경로 일부 불확실"
+"notes": "3·4·5·6번 공통 출발에서 1P(공통)"
 },
 {
 "n": 4,
@@ -62763,8 +58052,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.0
 ]
 ],
-"type": "multipitch",
-"notes": "공통 1P에서 오른쪽 크랙(5.8)으로 2P, 이후 '4번' 점선으로 올라 바위턱(플레이크)을 돌아 꼭대기로. 경로 일부 불확실"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -62822,8 +58110,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.4
 ]
 ],
-"type": "multipitch",
-"notes": "4번과 2P까지 공유로 보이며, 이후 회색 띠(볼트 사다리 표시)를 따라 오른쪽 위로(5.8). 끝 지점 불분명"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -62877,8 +58164,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.7
 ]
 ],
-"type": "multipitch",
-"notes": "공통 1P 이후 오른쪽 크랙 띠를 따라 2P(xx), 다시 띠를 따라 오른쪽 위로. 1P→2P 경로는 그림상 불분명(추정)"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -62926,8 +58212,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.9
 ]
 ],
-"type": "multipitch",
-"notes": "'7번' 화살표에서 2P(xx)로, 이후 점선이 크게 위로 돌아 꼭대기 능선(3·4번 종점 부근)으로. 책 표기가 '2P'이므로 아래쪽 피치(그림에 선 없음)가 하나 더 있을 수 있음"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -62988,7 +58273,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 옆에 나무. 2P에서 하강(화살표)"
+"notes": "1P 옆에 나무. 2P에서 하강"
 },
 {
 "n": 9,
@@ -63041,7 +58326,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.662,
 "lng": 126.979,
-"notes": "그림이 옆으로 놓여 있어 rot 90 으로 봄. 인쇄 쪽번호 112. 왼쪽 위 '숨은벽리지', 꼭대기 'P 하강', 왼쪽 중간 'P 하강'. 아래 가운데 '공터'. 1번 왼쪽 출발 화살표 '숨은벽1번·2번', 오른쪽 '3, 4, 5, 6' 공통 출발. 점선이 많이 겹쳐 3~7번 경로는 일부 추정. 피치 길이 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -63055,8 +58340,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 1번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기, 선 판독 불가"
+"type": "sport"
 },
 {
 "n": 2,
@@ -63064,8 +58348,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 2번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기, 선 판독 불가"
+"type": "sport"
 },
 {
 "n": 3,
@@ -63073,8 +58356,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 3번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기, 선 판독 불가"
+"type": "sport"
 },
 {
 "n": 4,
@@ -63096,8 +58378,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.6
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 4번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기"
+"type": "sport"
 },
 {
 "n": 5,
@@ -63105,8 +58386,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 5번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기, 선 판독 불가"
+"type": "sport"
 },
 {
 "n": 6,
@@ -63136,8 +58416,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.6
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 6번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기"
+"type": "sport"
 },
 {
 "n": 7,
@@ -63145,8 +58424,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 크랙 구역('크랙 교육장으로 적합') 짧은 루트 7번째(위→아래 화살표 순). 이름·난이도 '(?)'로 표기, 선 판독 불가"
+"type": "sport"
 },
 {
 "n": 8,
@@ -63196,8 +58474,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.5
 ]
 ],
-"type": "multipitch",
-"notes": "2P 위로 화살표가 이어짐(3피치 이상)"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -63397,8 +58674,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.2
 ]
 ],
-"type": "sport",
-"notes": "중간 약 [67.3,53.8]에 쌍볼트(xx) 있으나 피치 표기 없음. 위로 화살표 계속"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-120.webp",
@@ -63416,7 +58692,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.659,
 "lng": 126.977,
-"notes": "인쇄 쪽번호 115. 그림: 위 백운대정상, 왼쪽 '일반 등산로', '←위문', '하강' 화살표, 오른쪽 '호랑이굴 크랙·숨은벽' 방향. 본문: 1990년대 초 백운대 일반등산로 오른쪽 옆 가파른 페이스에 일본인들이 한 피치짜리 자유등반 루트 개척(5.11+ 정도, 미세 홀드 페이스로 비교적 어려움), 나머지 루트는 대부분 중급이면 오를 수 있고 큰 등반성은 없음. 사진 설명: 백운대슬랩은 슬랩 등반보다 교육장으로 많이 이용, 뒤로 인수봉 서면 하강지점. 찾아가는 길(백운대 슬랩): 백운대 슬랩은 보통 백운대 하단부 슬랩. 우이동 도선사 주차장·백운대 매표소에서 넓은 등산로로 인수산장까지, 인수산장을 우측으로 하고 등산로 약 30분 더 오르면 백운산장, 백운산장을 우측에 끼고 좌측 등산로와 산장 중간의 백운대 슬랩 방향 약 5분. 매표소에서 약 1시간."
+"notes": "1990년대 초 백운대 일반등산로 오른쪽 옆 가파른 페이스에 일본인들이 한 피치짜리 자유등반 루트 개척(5.11+ 정도, 미세 홀드 페이스로 비교적 어려움), 나머지 루트는 대부분 중급이면 오를 수 있고 큰 등반성은 없음. 백운대슬랩은 슬랩 등반보다 교육장으로 많이 이용, 뒤로 인수봉 서면 하강지점. 찾아가는 길(백운대 슬랩): 백운대 슬랩은 보통 백운대 하단부 슬랩. 우이동 도선사 주차장·백운대 매표소에서 넓은 등산로로 인수산장까지, 인수산장을 우측으로 하고 등산로 약 30분 더 오르면 백운산장, 백운산장을 우측에 끼고 좌측 등산로와 산장 중간의 백운대 슬랩 방향 약 5분. 매표소에서 약 1시간"
 },
 {
 "page": {
@@ -63672,8 +58948,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.7
 ]
 ],
-"type": "sport",
-"notes": "윗부분이 마디와 가까이 붙어 갈라짐이 불분명"
+"type": "sport"
 },
 {
 "n": 6,
@@ -63715,8 +58990,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.5
 ]
 ],
-"type": "sport",
-"notes": "오른쪽에 회색 점선(크랙) 표시"
+"type": "sport"
 },
 {
 "n": 7,
@@ -63850,7 +59124,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.652,
 "lng": 126.973,
-"notes": "인쇄 쪽번호 121. 위쪽 절반은 사진(약수암을 오르고 있는 최원일 씨). 개념도에 난이도·길이 표기 없음(모두 '?'), × = 볼트, ×× = 확보점. 왼쪽 '←구파발', 오른쪽 '백운대→'."
+"notes": "왼쪽 '←구파발', 오른쪽 '백운대→'"
 },
 {
 "page": {
@@ -63864,8 +59138,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 2,
@@ -63873,8 +59146,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 3,
@@ -63882,8 +59154,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 4,
@@ -63891,8 +59162,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 5,
@@ -63900,8 +59170,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 6,
@@ -63909,8 +59178,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 7,
@@ -63918,8 +59186,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 8,
@@ -63927,8 +59194,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 벽. 이 구역 표기 난이도: 5.10b, 5.11a, 5.11b. 선이 겹쳐 루트별 배정·선 판독 불확실"
+"type": "sport"
 },
 {
 "n": 9,
@@ -63936,8 +59202,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "가운데 큰 슬랩(아래 출발). 이 구역 표기 난이도: 5.10c, 5.10c, 5.11d, 5.10b, 5.10c, 5.11c, 5.10a, 5.10a, 5.10c, 5.10a. 선이 촘촘해 루트별 배정·선 판독 불확실. 일부는 위쪽 ①·② 확보점(기존·보랏빛 목련·산바우·중간 표기)까지 이어지는 멀티피치로 보임"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -63945,8 +59210,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "가운데 큰 슬랩(아래 출발). 이 구역 표기 난이도: 5.10c, 5.10c, 5.11d, 5.10b, 5.10c, 5.11c, 5.10a, 5.10a, 5.10c, 5.10a. 선이 촘촘해 루트별 배정·선 판독 불확실. 일부는 위쪽 ①·② 확보점(기존·보랏빛 목련·산바우·중간 표기)까지 이어지는 멀티피치로 보임"
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -63954,8 +59218,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "가운데 큰 슬랩(아래 출발). 이 구역 표기 난이도: 5.10c, 5.10c, 5.11d, 5.10b, 5.10c, 5.11c, 5.10a, 5.10a, 5.10c, 5.10a. 선이 촘촘해 루트별 배정·선 판독 불확실. 일부는 위쪽 ①·② 확보점(기존·보랏빛 목련·산바우·중간 표기)까지 이어지는 멀티피치로 보임"
+"type": "multipitch"
 },
 {
 "n": 12,
@@ -63963,8 +59226,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "가운데 큰 슬랩(아래 출발). 이 구역 표기 난이도: 5.10c, 5.10c, 5.11d, 5.10b, 5.10c, 5.11c, 5.10a, 5.10a, 5.10c, 5.10a. 선이 촘촘해 루트별 배정·선 판독 불확실. 일부는 위쪽 ①·② 확보점(기존·보랏빛 목련·산바우·중간 표기)까지 이어지는 멀티피치로 보임"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -63972,8 +59234,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "가운데 큰 슬랩(아래 출발). 이 구역 표기 난이도: 5.10c, 5.10c, 5.11d, 5.10b, 5.10c, 5.11c, 5.10a, 5.10a, 5.10c, 5.10a. 선이 촘촘해 루트별 배정·선 판독 불확실. 일부는 위쪽 ①·② 확보점(기존·보랏빛 목련·산바우·중간 표기)까지 이어지는 멀티피치로 보임"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -63981,8 +59242,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "가운데 큰 슬랩(아래 출발). 이 구역 표기 난이도: 5.10c, 5.10c, 5.11d, 5.10b, 5.10c, 5.11c, 5.10a, 5.10a, 5.10c, 5.10a. 선이 촘촘해 루트별 배정·선 판독 불확실. 일부는 위쪽 ①·② 확보점(기존·보랏빛 목련·산바우·중간 표기)까지 이어지는 멀티피치로 보임"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -63991,8 +59251,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "슬랩 오른쪽 아래에서 출발, 위쪽 '기존 ②' 확보점까지로 보임. 경로·난이도 판독 불확실"
+"type": "multipitch"
 },
 {
 "n": 16,
@@ -64001,8 +59260,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.10a",
 "?"
 ],
-"type": "multipitch",
-"notes": "아래 출발 라벨 '선바우', 위쪽 '산바우 ②'. 1피치 근처 5.10a 표기. 경로 불확실"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -64010,8 +59268,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10c"
 ],
-"type": "sport",
-"notes": "슬랩 오른쪽 끝, 선 옆 5.10c 표기. 끝 지점 불분명"
+"type": "sport"
 },
 {
 "n": 18,
@@ -64021,8 +59278,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "위쪽 '③ 중간' 표기로 3피치로 보임. 경로·난이도(주변 5.10c, 5.10a, 5.11b, 5.11c, 5.11a 등) 배정 불확실"
+"type": "multipitch"
 },
 {
 "n": 19,
@@ -64031,7 +59287,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "중간 높이 라벨(나무 두 그루 옆). 주변에 ①확보점 여럿. 경로 판독 불확실"
+"notes": "중간 높이 라벨(나무 두 그루 옆)"
 },
 {
 "n": 20,
@@ -64104,8 +59360,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "5.10c"
 ],
-"type": "multipitch",
-"notes": "아래에서 곧게 오른 뒤 폐쇄회로 선과 만나고, ①에서 5.10c로 '② 마루' 확보점([56.6,15.4])까지. 1피치 경로 불확실"
+"type": "multipitch"
 },
 {
 "n": 22,
@@ -64173,8 +59428,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.1
 ]
 ],
-"type": "sport",
-"notes": "책 라벨 '상아 교육슬랩'이 두 화살표에 걸쳐 있어 '상아', '교육슬랩' 두 루트로 봄"
+"type": "sport"
 },
 {
 "n": 24,
@@ -64251,8 +59505,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "trad",
-"notes": "빨간 실선(인공등반 구간으로 보임) 후 점선, 테라스 턱까지. 선 일부만 판독"
+"type": "trad"
 },
 {
 "n": 27,
@@ -64260,8 +59513,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "①·A0 표기 근처 중간 라벨. 위쪽 5.10c 선(①→꼭대기 ②)과 관련 있어 보이나 배정 불확실"
+"type": "multipitch"
 },
 {
 "n": 28,
@@ -64269,8 +59521,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "①·A0 표기 근처 중간 라벨. 배정 불확실"
+"type": "multipitch"
 },
 {
 "n": 29,
@@ -64279,8 +59530,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "A1",
 "5.10b"
 ],
-"type": "multipitch",
-"notes": "위쪽 테라스 회색 띠를 따라 A1 볼트 트래버스 후 ①, 이어서 5.10b로 ②까지로 보임. 배정 불확실"
+"type": "multipitch"
 },
 {
 "n": 30,
@@ -64289,8 +59539,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "5.10b"
 ],
-"type": "multipitch",
-"notes": "위쪽 테라스에서 출발, ①을 거쳐 ②로 보임. 배정 불확실"
+"type": "multipitch"
 },
 {
 "n": 31,
@@ -64298,8 +59547,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10b"
 ],
-"type": "sport",
-"notes": "출발부에 'A6'(또는 A0) 표기. 배정 불확실"
+"type": "sport"
 },
 {
 "n": 32,
@@ -64307,8 +59555,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10b"
 ],
-"type": "sport",
-"notes": "배정 불확실"
+"type": "sport"
 },
 {
 "n": 33,
@@ -64346,8 +59593,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.3
 ]
 ],
-"type": "sport",
-"notes": "크랙(톱니) 따라 오른쪽 위로, A0 구간 후 ①"
+"type": "sport"
 },
 {
 "n": 34,
@@ -64385,8 +59631,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.7
 ]
 ],
-"type": "sport",
-"notes": "① 확보점까지"
+"type": "sport"
 },
 {
 "n": 35,
@@ -64795,7 +60040,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.611,
 "lng": 126.942,
-"notes": "그림이 옆으로 놓여 있어 rot 90 으로 봄. 인쇄 쪽번호 128. 루트 47개로 매우 촘촘해 선이 분명한 루트만 pts 기록, 나머지는 이름만(규칙상 30개 이상). 원 숫자 ①②③ = 확보점(피치 끝). 위 '안테나', '능선등산로→', 왼쪽 '능선 등산로', 왼쪽 아래 '←진입로', '진달래길 20m'. 오른쪽 아래 별도 그림은 '본 개념도는 아빠길 아래로 30m 내려가서 있는 독립바위'. 피치 길이 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -64840,7 +60085,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. 왼쪽 크랙(톱니 표시) 따라 볼트(×)까지"
+"notes": "나이스뵌트 1. 왼쪽 크랙 따라 볼트(×)까지"
 },
 {
 "n": 2,
@@ -64887,7 +60132,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. 이름 '(?)'로 표기. 빨간 점선"
+"notes": "나이스뵌트 1"
 },
 {
 "n": 3,
@@ -64926,7 +60171,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. 크랙(톱니) 따라 꼭대기 쌍볼트까지. 난이도 표기 없음"
+"notes": "나이스뵌트 1. 크랙(톱니) 따라 꼭대기 쌍볼트까지"
 },
 {
 "n": 4,
@@ -64957,7 +60202,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. 위쪽은 크랙(톱니)으로 이어지며 끝 지점 불분명"
+"notes": "나이스뵌트 1"
 },
 {
 "n": 5,
@@ -64992,7 +60237,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. "
+"notes": "나이스뵌트 1"
 },
 {
 "n": 6,
@@ -65019,7 +60264,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. 출발 화살표는 아래 턱([24.3,74.6]) 밑"
+"notes": "나이스뵌트 2"
 },
 {
 "n": 7,
@@ -65050,7 +60295,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. 라벨 '뛰어바위사랑'이 두 화살표에 걸쳐 있음 → '뛰어'와 '바위사랑' 두 루트로 보았으나 한 이름일 수도 있음"
+"notes": "나이스뵌트 2"
 },
 {
 "n": 8,
@@ -65077,7 +60322,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. 볼트 사다리(톱니) 선. 아래 옆 5.12c 표기는 이 루트 또는 강산의 것(불확실)"
+"notes": "나이스뵌트 2"
 },
 {
 "n": 9,
@@ -65112,7 +60357,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. 위쪽은 톱니(크랙/오버행) 따라 쌍볼트로 보임. 5.12c 배정 불확실"
+"notes": "나이스뵌트 2"
 },
 {
 "n": 10,
@@ -65155,7 +60400,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. "
+"notes": "나이스뵌트 2"
 },
 {
 "n": 11,
@@ -65198,7 +60443,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. "
+"notes": "나이스뵌트 2"
 },
 {
 "n": 12,
@@ -65237,7 +60482,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2. 아래 크랙(톱니) 후 점선"
+"notes": "나이스뵌트 2"
 }
 ],
 "img": "topos/bk1-123.webp",
@@ -65255,7 +60500,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": null,
 "lng": null,
-"notes": "인쇄 쪽번호 136. 한 페이지에 두 개념도: 위 '나이스뵌트 1'(루트 1~5), 아래 '나이스뵌트 2'(루트 6~12). 모두 싱글피치로 보이며 길이·볼트 수 표기 없음. ××=확보점, ×=볼트, 톱니선=크랙/볼트 사다리."
+"notes": ""
 },
 {
 "page": {
@@ -65366,7 +60611,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P~9P 표기 후 쇠말뚝 쪽으로 정상까지(10피치). 1피치 구간 빨간 실선. 1피치 왼쪽의 볼트 열에 '볼트불량' 표기. 6P 위 '탈출로'(오른쪽 김개남장군 쪽). 난이도·길이는 다음 쪽(시인 신동엽 개념도) 참고"
+"notes": "6P 위 '탈출로'(오른쪽 김개남장군 쪽). 난이도·길이는 다음 쪽(시인 신동엽 개념도) 참고"
 },
 {
 "n": 2,
@@ -65471,8 +60716,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.3
 ]
 ],
-"type": "sport",
-"notes": "녹두장군 왼쪽 '?' 표기 화살표 루트, 볼트 열. 끝은 녹두장군 2P 쪽으로 보이나 불분명"
+"type": "sport"
 },
 {
 "n": 4,
@@ -65532,8 +60776,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.1
 ]
 ],
-"type": "multipitch",
-"notes": "2P에서 3P(백운대 일반등산로 옆)로 점선, 4P 정상 아래에서 김개남장군 5P와 만남"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-124.webp",
@@ -65551,7 +60794,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.658,
 "lng": 126.976,
-"notes": "인쇄 쪽번호 140. 백운대 남서면 전체 그림. 이 쪽에는 난이도 표기 없음(시인 신동엽, 김개남장군·녹두장군 세부 개념도는 다음 쪽). 접근: 왼쪽 아래 구파발 방향에서 입산금지 표지판을 지나 약수암·약수터 쪽 점선으로 시인 신동엽 출발점, 또는 오른쪽 위문·계단·용암문 쪽 점선. 오른쪽 위 인수봉, 백운대·백운산장 방향 표시. 쇠말뚝 구간을 지나 백운대 정상."
+"notes": "접근: 왼쪽 아래 구파발 방향에서 입산금지 표지판을 지나 약수암·약수터 쪽 점선으로 시인 신동엽 출발점, 또는 오른쪽 위문·계단·용암문 쪽 점선. 쇠말뚝 구간을 지나 백운대 정상"
 },
 {
 "page": {
@@ -65693,7 +60936,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치는 출발 화살표 3개(왼쪽 5.7, 오른쪽 5.9 변형, 회색 점선 사선)로 1P(25m)에 모임 → p 첫 피치는 5.7로 적고 5.9 변형 있음. 3P·4P 부근 '테라스', 4P '전망대'. 6P 위 '탈출로'(김개남장군 쪽, 위문·백운산장 방향). 7P 구간 난이도 표기 없음. 9P 이후 석판·쇠말뚝 지나 백운대 정상"
+"notes": "3P·4P 부근 '테라스', 4P '전망대'. 6P 위 '탈출로'(김개남장군 쪽, 위문·백운산장 방향). 9P 이후 석판·쇠말뚝 지나 백운대 정상"
 },
 {
 "n": 2,
@@ -65799,7 +61042,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2P 옆 '샘터', 여기서 왼쪽 위로 '백운대 탈출로'. 4피치 '프렌드' 표기(캠 사용 구간), 난이도 없음. 5P에서 백운대 정상. 왼쪽에 '시인 신동엽길 6피치 지점' 방향 표시"
+"notes": "5P에서 백운대 정상"
 },
 {
 "n": 3,
@@ -65847,8 +61090,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.6
 ]
 ],
-"type": "multipitch",
-"notes": "'작은고개'에서 오르는 '?' 표기 루트. 1P, 2P 표기(길이·난이도 없음). 2P 이후 선 없음"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -65951,7 +61193,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 구간에 5.9와 5.10a 두 표기(5.9는 왼쪽 '?' 루트 것일 수도 있음). 3P는 '테라스'. 4P 이후 백운대 정상/하산로(위문) 쪽으로. 오른쪽 점선은 등산로"
+"notes": "3P는 '테라스'. 4P 이후 백운대 정상/하산로(위문) 쪽으로"
 }
 ],
 "img": "topos/bk1-125.webp",
@@ -65969,7 +61211,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.658,
 "lng": 126.976,
-"notes": "그림이 옆으로 놓여 있어 rot 90 으로 봄. 인쇄 쪽번호 141. 오른쪽 그림 '시인 신동엽 개념도'(루트 1), 왼쪽 그림 제목은 '김계남 장군·녹두장군 개념도'로 인쇄(그림 안 라벨은 '김개남장군'). 접근: 구파발에서 점선으로 작은고개, 오른쪽 위문·계단·용암문·만경대·백운산장 방향 표시. 길이 단위 m."
+"notes": "접근: 구파발에서 점선으로 작은고개, 오른쪽 위문·계단·용암문·만경대·백운산장 방향 표시. 길이 단위 m"
 },
 {
 "page": {
@@ -66031,8 +61273,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.7
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선. 라벨 위치(써미트 A 1번 옆)에서 출발"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -66120,8 +61361,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.8
 ]
 ],
-"type": "multipitch",
-"notes": "빨간 선. 2피치는 1번에서 오른쪽으로 긴 A0 트래버스"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -66195,8 +61435,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.7
 ]
 ],
-"type": "multipitch",
-"notes": "보라 선. 2피치 구간에 5.10a와 5.9 두 표기(5.9는 2번 바로 아래)"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -66262,8 +61501,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.4
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -66341,8 +61579,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.6
 ]
 ],
-"type": "multipitch",
-"notes": "파란 선. 1피치 구간에 5.10d(아래)와 5.11a(위, 1번 직전) 두 표기"
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -66408,8 +61645,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.0
 ]
 ],
-"type": "multipitch",
-"notes": "초록 선(오른쪽). 2번에서 왼쪽으로 나가 위로, 써미트 A 3번 부근에서 끝나는 것으로 보임"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-126.webp",
@@ -66427,7 +61663,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.658,
 "lng": 126.977,
-"notes": "사진 개념도. 원 숫자 = 피치 끝 확보점. 왼쪽 노란 점선 '시인신동엽길'. 피치 길이 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -66528,7 +61764,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "빨간 선. 4피치 구간에 5.10a(아래)와 5.10b(위) 두 표기 → 5.10b로 기록. 5피치 짧은 크랙(톱니) 5.6. 옆 쪽(141쪽) 그림에서는 1피치 5.11b(30m)로 표기되어 차이 있음"
+"notes": "5피치 짧은 크랙(톱니) 5.6"
 },
 {
 "n": 2,
@@ -66622,8 +61858,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 3.8
 ]
 ],
-"type": "multipitch",
-"notes": "주황 선(오른쪽 출발, 실선). 1번에서 왼쪽으로 트래버스 후 위로. 3번 이후 점선으로 왼쪽 위 4번, 5번(정상부 바위). 오른쪽 '위문 접근로 →', 위쪽 '백운대정상' 화살표"
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -66689,8 +61924,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.0
 ]
 ],
-"type": "multipitch",
-"notes": "주황 점선으로 아래에서 왼쪽으로 돌아 올라 왼쪽 1번(실선 구간 후), 2번을 거쳐 녹두장군 3번에서 합류. 난이도 표기 없음"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-127.webp",
@@ -66708,7 +61942,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.658,
 "lng": 126.976,
-"notes": "사진 개념도(제목 캡션 없음, 루트 라벨만). 원 숫자 = 피치 끝 확보점, 흰 동그라미 = 볼트. 피치 길이 표기 없음(141쪽 그림 참고)."
+"notes": ""
 },
 {
 "page": {
@@ -66752,8 +61986,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.6
 ]
 ],
-"type": "sport",
-"notes": "책 표기 '5.10a~b'"
+"type": "sport"
 },
 {
 "n": 2,
@@ -66795,8 +62028,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.2
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음(옆 '5.11c,d'는 동굴 것으로 봄)"
+"type": "sport"
 },
 {
 "n": 3,
@@ -66830,8 +62062,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.5
 ]
 ],
-"type": "sport",
-"notes": "책 표기 '5.11c,d'. 표기가 산·우진 선과도 가까워 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 4,
@@ -66865,8 +62096,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.7
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 5,
@@ -66904,8 +62134,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.5
 ]
 ],
-"type": "sport",
-"notes": "책 표기 '5.10a~b'"
+"type": "sport"
 },
 {
 "n": 6,
@@ -66957,8 +62186,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.2
 ]
 ],
-"type": "multipitch",
-"notes": "이름 '?'. 1P 이후 볼트 열 따라 꼭대기 쌍볼트, 왼쪽에 '하강' 화살표"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -67027,7 +62255,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 후 왼쪽 위로 트래버스해 1P(쌍볼트). 1P 아래 '하강용 볼트'(xx, 약 [42.4,57.5]). 2피치는 크랙 따라 꼭대기 '여행' 쌍볼트, 오른쪽 '하강' 화살표. 1피치 위쪽 경로 일부 추정"
+"notes": "1P 아래 '하강용 볼트'"
 },
 {
 "n": 8,
@@ -67083,8 +62311,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.7
 ]
 ],
-"type": "multipitch",
-"notes": "1P 위 테라스(P) 이후 중간 경로는 그림에서 불분명(직선 연결), 위쪽 구간에 5.9 표기 두 개, 꼭대기 'P 반달B'"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -67118,8 +62345,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.3
 ]
 ],
-"type": "sport",
-"notes": "아래 라벨 '?'. 테라스 위 P(확보점)까지"
+"type": "sport"
 },
 {
 "n": 10,
@@ -67157,8 +62383,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.9
 ]
 ],
-"type": "sport",
-"notes": "아래 라벨 '?'. 1P 표기 확보점까지"
+"type": "sport"
 },
 {
 "n": 11,
@@ -67211,7 +62436,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "테라스의 P 확보점들 위로 5.10a 볼트 열 → 2P → 꼭대기 쌍볼트('반달A, 설변, 막내' 종점). 아래 어느 루트의 연장인지 불명"
+"notes": "아래 어느 루트의 연장인지 불명"
 },
 {
 "n": 12,
@@ -67275,8 +62500,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.1
 ]
 ],
-"type": "multipitch",
-"notes": "아래 크랙(5.8) 후 2P(xx) 표기 확보점, 이어 5.10a 볼트 열로 꼭대기('반달A, 설변, 막내'). 1피치 경로·피치 번호 불확실"
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -67342,8 +62566,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.1
 ]
 ],
-"type": "multipitch",
-"notes": "1P(나무 옆) 후 왼쪽 위, 회색 화살표 따라 '2P 막내', 이후 5.10a로 꼭대기. 경로 일부 추정"
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -67383,8 +62606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.0
 ]
 ],
-"type": "multipitch",
-"notes": "1P 이후 막내 선과 합류해 꼭대기('반달A, 설변, 막내')로 가는 것으로 보임"
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -67436,8 +62658,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.9
 ]
 ],
-"type": "multipitch",
-"notes": "라벨 '?' 두 곳. 1P 후 화살표가 막내 2P 쪽을 향함"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk1-128.webp",
@@ -67455,7 +62676,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "북한산",
 "lat": 37.662,
 "lng": 126.972,
-"notes": "그림이 옆으로 놓여 있어 rot 90 으로 봄. 인쇄 쪽번호 150. 위쪽 염초리지, '리지로 걸어서 내려갈 수 있음', '하강' 화살표 여러 곳, '백운대 정상' 방향. 아래 '공터', '내려가는 길 → 약수암'. P/1P/2P = 확보점, × = 볼트. 오른쪽 구역은 선과 화살표가 얽혀 있어 루트별 경로 배정 일부 추정. 피치 길이 표기 없음."
+"notes": "아래 '공터', '내려가는 길 → 약수암'"
 },
 {
 "page": {
@@ -67561,8 +62782,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.8
 ]
 ],
-"type": "sport",
-"notes": "[야외음악당·상어바위] "
+"type": "sport"
 },
 {
 "n": 4,
@@ -67640,7 +62860,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[야외음악당·상어바위] 상어바위. 출발 직후 쌍볼트에서 왼쪽으로 가 토왕폭 선과 합류하는 것으로 보임(불확실)"
+"notes": "[야외음악당·상어바위] 상어바위"
 },
 {
 "n": 6,
@@ -67666,8 +62886,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.4
 ]
 ],
-"type": "sport",
-"notes": "[야외음악당·상어바위] "
+"type": "sport"
 },
 {
 "n": 7,
@@ -67813,7 +63032,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[투구바위·두부바위·선물] 선물바위. 난이도 표기 없음"
+"notes": "[투구바위·두부바위·선물] 선물바위"
 },
 {
 "n": 11,
@@ -67844,7 +63063,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[천연암장·대슬랩] 서면중앙벽 쪽에도 같은 이름 루트가 있음. 난이도 배정 불확실"
+"notes": "[천연암장·대슬랩] 서면중앙벽 쪽에도 같은 이름 루트가 있음"
 },
 {
 "n": 12,
@@ -67852,8 +63071,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.9"
 ],
-"type": "sport",
-"notes": "[천연암장·대슬랩] 선·난이도 배정 불확실"
+"type": "sport"
 },
 {
 "n": 13,
@@ -67862,7 +63080,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "[천연암장·대슬랩] 라벨 두 곳(위·아래). 선 판독 불확실"
+"notes": "[천연암장·대슬랩] 라벨 두 곳(위·아래)"
 },
 {
 "n": 14,
@@ -67871,7 +63089,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "[천연암장·대슬랩] 서면중앙벽 '숨은길(상단)'으로 이어짐. 선 판독 불확실"
+"notes": "[천연암장·대슬랩] 서면중앙벽 '숨은길(상단)'으로 이어짐"
 },
 {
 "n": 15,
@@ -67909,8 +63127,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.0
 ]
 ],
-"type": "sport",
-"notes": "[천연암장·대슬랩] ①P에서 서면중앙벽 '나하나만의 길(상단)'으로 이어지는 것으로 보임. 경로 불확실"
+"type": "sport"
 },
 {
 "n": 16,
@@ -68062,7 +63279,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "[천연암장·대슬랩] P①P까지. 난이도 없음"
+"notes": "[천연암장·대슬랩] P①P까지"
 },
 {
 "n": 20,
@@ -68096,8 +63313,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 72.8
 ]
 ],
-"type": "sport",
-"notes": "[천연암장·대슬랩] 위쪽 빨간 곡선이 'P 하강'으로 이어지는 것으로 봄(불확실). 난이도 없음"
+"type": "sport"
 },
 {
 "n": 21,
@@ -68220,7 +63436,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "[서면 중앙벽] 오른쪽 P에서 왼쪽으로 긴 트래버스(5.8) 후 허리길 P로. 1피치 경로 불확실"
+"notes": "[서면 중앙벽] 오른쪽 P에서 왼쪽으로 긴 트래버스(5.8) 후 허리길 P로"
 },
 {
 "n": 24,
@@ -68261,7 +63477,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "[서면 중앙벽] 아래 5.8(옆 5.10d 표기는 어린아이 것으로 봄), P 후 5.12로 꼭대기 쌍볼트('3학년1반' 표기)"
+"notes": "[서면 중앙벽] 아래 5.8, P 후 5.12로 꼭대기 쌍볼트"
 },
 {
 "n": 25,
@@ -68318,8 +63534,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.7
 ]
 ],
-"type": "sport",
-"notes": "[서면 중앙벽] "
+"type": "sport"
 },
 {
 "n": 27,
@@ -68353,8 +63568,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.7
 ]
 ],
-"type": "sport",
-"notes": "[서면 중앙벽] "
+"type": "sport"
 }
 ],
 "img": "topos/bk1-129.webp",
@@ -68372,7 +63586,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 서대문구 안산",
 "lat": 37.578,
 "lng": 126.945,
-"notes": "인쇄 쪽번호 159. 서울 서대문 안산 암장, 한 페이지에 개념도 4개(루트 notes 앞 [ ]로 구분). 접근: 일반 등산로, 약수터, 홍제역(등산로), 접근로 점선. 서면중앙벽 위 정상(봉화대)·안테나(철탑), 선물 옆 '하강 지점', '나무하강'. 피치 길이 표기 없음. 선이 작고 촘촘해 일부 루트는 경로 배정 불확실."
+"notes": "접근: 일반 등산로, 약수터, 홍제역(등산로), 접근로 점선. 서면중앙벽 위 정상(봉화대)·안테나(철탑), 선물 옆 '하강 지점', '나무하강'"
 },
 {
 "page": {
@@ -68409,7 +63623,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위. 확보점 표시 불분명, 볼트(×)까지만"
+"notes": "엄마바위"
 },
 {
 "n": 2,
@@ -68448,7 +63662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위."
+"notes": "엄마바위"
 },
 {
 "n": 3,
@@ -68487,7 +63701,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위."
+"notes": "엄마바위"
 },
 {
 "n": 4,
@@ -68526,7 +63740,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위. 햇살과 같은 확보점"
+"notes": "엄마바위"
 },
 {
 "n": 5,
@@ -68565,7 +63779,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위. 나무타기와 같은 확보점"
+"notes": "엄마바위"
 },
 {
 "n": 6,
@@ -68604,7 +63818,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위."
+"notes": "엄마바위"
 },
 {
 "n": 7,
@@ -68647,7 +63861,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위."
+"notes": "엄마바위"
 },
 {
 "n": 8,
@@ -68690,7 +63904,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "엄마바위."
+"notes": "엄마바위"
 },
 {
 "n": 9,
@@ -68741,7 +63955,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 상단부(확보점까지)의 선 연결은 판독 불확실"
+"notes": "아빠바위"
 },
 {
 "n": 10,
@@ -68792,7 +64006,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 5.11b 표기가 MR 상단과 이 선 사이에 있어 귀속 불확실. 하단은 '?' 루트와 거의 붙어 올라옴. 중간(44,54~45,50) 연결 불확실"
+"notes": "아빠바위"
 },
 {
 "n": 11,
@@ -68823,7 +64037,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 책에 화살표만 있고 이름 자리에 '(?)' 표기. 인클의 힘과 같은 선으로 합류하는 것으로 보임"
+"notes": "아빠바위"
 },
 {
 "n": 12,
@@ -68878,7 +64092,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 5.10b 표기가 이 선과 오른쪽 선(확보점 54.3,29.8) 사이에 있어 귀속 불확실"
+"notes": "아빠바위"
 },
 {
 "n": 13,
@@ -68943,7 +64157,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "아빠바위. 그림에 1P/2P 표시가 있는 2피치 선(1P 5.10a, 2P 5.10c). 테라스 화살표에서 출발하는 것으로 판독했으나 49.4,63.4 부근에서 나무 쪽으로 갈라지는 선도 있어 귀속 불확실"
+"notes": "아빠바위"
 },
 {
 "n": 14,
@@ -68982,7 +64196,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 이름 없는 선(나무 부근에서 위로). 5.10b 일 가능성. 하단은 테라스/인클 선과 연결되는 것으로 보이나 불확실"
+"notes": "아빠바위. 5.10b 일 가능성"
 },
 {
 "n": 15,
@@ -69025,7 +64239,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 선 끝에 오른쪽 위로 향하는 화살표(하산/이동 방향 추정)"
+"notes": "아빠바위"
 },
 {
 "n": 16,
@@ -69072,7 +64286,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 화산과 같은 확보점"
+"notes": "아빠바위"
 },
 {
 "n": 17,
@@ -69119,7 +64333,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아빠바위. 존재의 이유와 같은 확보점"
+"notes": "아빠바위"
 },
 {
 "n": 18,
@@ -69162,7 +64376,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아기바위."
+"notes": "아기바위"
 },
 {
 "n": 19,
@@ -69209,7 +64423,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아기바위."
+"notes": "아기바위"
 }
 ],
 "img": "topos/bk1-131.webp",
@@ -69227,7 +64441,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안양 삼성산",
 "lat": 37.43,
 "lng": 126.93,
-"notes": "선화 개념도가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 왼쪽부터 엄마바위(1~8), 아빠바위(9~17), 아기바위(18~19). 길이·볼트 수 표기 없음. 위쪽 능선등산로, 왼쪽 제2전망대(하산로), 오른쪽 안양예술공원 방향 하산로. 아빠바위 왼쪽 부분은 선이 얽혀 있어 MR/인클의 힘/(?)/인클/테라스와 선·난이도 대응이 불확실(루트별 notes 참고)."
+"notes": "왼쪽부터 엄마바위(1~8), 아빠바위(9~17), 아기바위(18~19)"
 },
 {
 "page": {
@@ -69355,8 +64569,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.2
 ]
 ],
-"type": "sport",
-"notes": "5.14a/5.12b 표기가 두 검은 선 사이에 있어 귀속은 위치로 판단"
+"type": "sport"
 },
 {
 "n": 4,
@@ -69504,8 +64717,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.8
 ]
 ],
-"type": "sport",
-"notes": "이름이 괄호 안에 '(악)'으로 표기됨"
+"type": "sport"
 },
 {
 "n": 8,
@@ -69539,8 +64751,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 16.4
 ]
 ],
-"type": "sport",
-"notes": "옆에 보라색 '■ 몽판'(?) 표기"
+"type": "sport"
 },
 {
 "n": 9,
@@ -69680,8 +64891,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.0
 ]
 ],
-"type": "trad",
-"notes": "책에 '인공등반 (확보물 없음)'으로만 표기, 난이도 없음"
+"type": "trad"
 },
 {
 "n": 13,
@@ -69719,8 +64929,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.4
 ]
 ],
-"type": "sport",
-"notes": "아래쪽 바위(공터 아래)"
+"type": "sport"
 },
 {
 "n": 14,
@@ -69754,8 +64963,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.6
 ]
 ],
-"type": "sport",
-"notes": "아래쪽 바위"
+"type": "sport"
 },
 {
 "n": 15,
@@ -69789,8 +64997,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 67.6
 ]
 ],
-"type": "sport",
-"notes": "아래쪽 바위"
+"type": "sport"
 },
 {
 "n": 16,
@@ -69828,8 +65035,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.6
 ]
 ],
-"type": "sport",
-"notes": "오른쪽 아래 작은 바위"
+"type": "sport"
 },
 {
 "n": 17,
@@ -69867,8 +65073,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.8
 ]
 ],
-"type": "sport",
-"notes": "오른쪽 아래 작은 바위"
+"type": "sport"
 },
 {
 "n": 18,
@@ -69934,7 +65139,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "boulder",
-"notes": "책에 '061127 (볼더)' 표기, 난이도 없음. 맨 오른쪽 바위"
+"notes": "맨 오른쪽 바위"
 },
 {
 "n": 20,
@@ -69983,7 +65188,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안양 삼성산",
 "lat": 37.43,
 "lng": 126.93,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 큰 벽 아래 공터, 왼쪽 아래 하산길 표시. '■ 몽판' 표기 의미 불명."
+"notes": ""
 },
 {
 "page": {
@@ -70063,8 +65268,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.4
 ]
 ],
-"type": "multipitch",
-"notes": "1P·2P·3P 표시가 있는 3피치. 1피치만 5.10a 표기, 2·3피치 난이도 없음. 3피치는 능선 위로 화살표로 이어짐"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -70190,8 +65394,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.1
 ]
 ],
-"type": "sport",
-"notes": "이름 화살표 없음. 빗금 친 모서리를 따라 볼트(×)가 있고 지붕 위로 검은 점선이 확보점까지 이어짐. 5.10a 표기 귀속 불확실(특급열차일 수도), 출발점 불명"
+"type": "sport"
 },
 {
 "n": 5,
@@ -70233,8 +65436,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.4
 ]
 ],
-"type": "sport",
-"notes": "5.12a 표기는 지붕(오버행) 부근 선 옆. 선 중간 옆의 5.10a 표기가 이 루트 것일 수도 있음"
+"type": "sport"
 },
 {
 "n": 6,
@@ -70385,7 +65587,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오리궁뎅이와 같은 곳에서 출발(빗금 모서리를 따라 오름)"
+"notes": "오리궁뎅이와 같은 곳에서 출발"
 },
 {
 "n": 9,
@@ -70466,8 +65668,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.2
 ]
 ],
-"type": "sport",
-"notes": "화살표 옆 이름 자리에 '(?)'로 보이는 녹색 표기. 난이도 표기 없음. 오리궁뎅이와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 11,
@@ -70571,8 +65772,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.7
 ]
 ],
-"type": "sport",
-"notes": "점선 없이 빗금 친 왼쪽 모서리를 따라가는 것으로 추정. 선·난이도 귀속 불확실"
+"type": "sport"
 },
 {
 "n": 13,
@@ -70606,8 +65806,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.8
 ]
 ],
-"type": "sport",
-"notes": "5.10a/5.9 표기와 탈춤/영보의전설 대응은 위치로 추정"
+"type": "sport"
 },
 {
 "n": 14,
@@ -70649,8 +65848,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.8
 ]
 ],
-"type": "sport",
-"notes": "빗금 친 오른쪽 모서리를 따라가는 것으로 추정, 확보점 위치 불명. 귀속 불확실"
+"type": "sport"
 },
 {
 "n": 15,
@@ -70766,8 +65964,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.1
 ]
 ],
-"type": "multipitch",
-"notes": "1P·2P·3P 표시 3피치. 1피치만 5.10c 표기. 3P 표시가 두 군데(41.5,27.1 확보점 옆, 39.6,24.6)이고 선은 40.9,24.0 까지 이어짐"
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -70821,8 +66018,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.3
 ]
 ],
-"type": "trad",
-"notes": "가운데 작은 바위. 이름 없이 'A2'만 표기(인공등반 등급으로 추정). 점선 없이 볼트(×)만 그려짐"
+"type": "trad"
 },
 {
 "n": 18,
@@ -70865,7 +66061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "가운데 작은 바위. 이름 없이 'A1'만 표기(인공등반 등급으로 추정). 볼트(×)만 그려짐"
+"notes": "볼트(×)만 그려짐"
 },
 {
 "n": 19,
@@ -70900,7 +66096,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오른쪽 작은 바위. 난이도 표기 없음"
+"notes": "오른쪽 작은 바위"
 },
 {
 "n": 20,
@@ -70943,7 +66139,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오른쪽 작은 바위. 난이도 표기 없음"
+"notes": "오른쪽 작은 바위"
 },
 {
 "n": 21,
@@ -70982,7 +66178,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오른쪽 작은 바위. 난이도 표기 없음"
+"notes": "오른쪽 작은 바위"
 }
 ],
 "img": "topos/bk1-133.webp",
@@ -71000,7 +66196,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안양 삼성산",
 "lat": 37.43,
 "lng": 126.93,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 왼쪽 큰 바위(1~16), 가운데 작은 바위(A1·A2), 오른쪽 작은 바위(아쉬움·형·이우). 오른쪽 바위 꼭대기 아래 띠 모양 표시 있음. 길이·볼트 수 표기 없음. 가운데 아래 '내려가는 길' 표시. 왼쪽 바위 가운데의 빗금 모서리 루트들(SR로드/탈춤/영보의전설, 안아줘~특급열차 사이)은 선·난이도 대응 불확실."
+"notes": ""
 },
 {
 "page": {
@@ -71040,8 +66236,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.8
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 바위, 이름 표기 없음"
+"type": "sport"
 },
 {
 "n": 2,
@@ -71075,8 +66270,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.4
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 바위, 이름 표기 없음"
+"type": "sport"
 },
 {
 "n": 3,
@@ -71110,8 +66304,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.3
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 아래 작은 바위, 이름 표기 없음"
+"type": "sport"
 },
 {
 "n": 4,
@@ -71439,8 +66632,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.8
 ]
 ],
-"type": "sport",
-"notes": "선 끝(꼭대기) 확보점 표시가 보이지 않음"
+"type": "sport"
 },
 {
 "n": 12,
@@ -71474,8 +66666,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "sport",
-"notes": "이 선 옆에 난이도 표기를 찾지 못함"
+"type": "sport"
 },
 {
 "n": 13,
@@ -71915,7 +67106,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안양 삼성산",
 "lat": 37.43,
 "lng": 126.93,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 왼쪽 아래 작은 바위 3개 루트는 이름 없음. 아래쪽 '내려가는 길' 표시. 난이도 표기 위치로 귀속을 판단했으며 찬남은 난이도를 찾지 못함(5.8 표기는 종국 선 옆)."
+"notes": ""
 },
 {
 "page": {
@@ -72035,8 +67226,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.9
 ]
 ],
-"type": "sport",
-"notes": "아리수와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 4,
@@ -72074,8 +67264,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.9
 ]
 ],
-"type": "sport",
-"notes": "코이노니아와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 5,
@@ -72417,8 +67606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.4
 ]
 ],
-"type": "sport",
-"notes": "점선은 64.1,30.9 에서 끊기고 위쪽 확보점(63.6,21.4)까지 선이 없음 — 확보점 귀속 추정"
+"type": "sport"
 },
 {
 "n": 13,
@@ -72542,7 +67730,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안양 삼성산",
 "lat": 37.43,
 "lng": 126.93,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 양쪽 끝에 '초당암(100m)' 방향 표시, 왼쪽 아래 하산길."
+"notes": ""
 },
 {
 "page": {
@@ -72602,8 +67790,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.8
 ]
 ],
-"type": "sport",
-"notes": "선 끝 화살표가 위 확보점(새솔과 공용으로 보임)으로 이어짐"
+"type": "sport"
 },
 {
 "n": 2,
@@ -72649,8 +67836,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.8
 ]
 ],
-"type": "sport",
-"notes": "선 끝 화살표가 위 확보점으로 이어짐"
+"type": "sport"
 },
 {
 "n": 3,
@@ -73304,8 +68490,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.4
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 18,
@@ -73335,8 +68520,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 19,
@@ -73366,8 +68550,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.8
 ]
 ],
-"type": "sport",
-"notes": "책 표기 'Flog'. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 20,
@@ -73397,8 +68580,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.8
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 21,
@@ -73428,8 +68610,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.7
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 22,
@@ -73463,8 +68644,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.9
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-136.webp",
@@ -73482,7 +68662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 중구 무의도 하나개",
 "lat": 37.38,
 "lng": 126.42,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 바닷가 해벽(아래쪽이 바다). 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 오른쪽 끝 6개 루트(큰엄마~썸머엔젤)는 난이도 표기 없음. 왼쪽 아래 '고동바위' 방향 표시. 위치(무의도 하나개)는 제목으로 추정."
+"notes": ""
 },
 {
 "page": {
@@ -73568,8 +68748,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.4
 ]
 ],
-"type": "sport",
-"notes": "맵사리와 같은 확보점(선 끝 화살표)"
+"type": "sport"
 },
 {
 "n": 3,
@@ -73611,8 +68790,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.4
 ]
 ],
-"type": "sport",
-"notes": "보리무득과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 4,
@@ -73692,8 +68870,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.9
 ]
 ],
-"type": "sport",
-"notes": "선이 46.9,46.3 에서 끝남. 확보점은 피뿔과 공용으로 추정. 5.10c 표기가 두 개(피뿔·보말 근처)"
+"type": "sport"
 },
 {
 "n": 6,
@@ -73731,8 +68908,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 '5.10'으로만 표기"
+"type": "sport"
 },
 {
 "n": 7,
@@ -73770,8 +68946,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.3
 ]
 ],
-"type": "sport",
-"notes": "어께뿔과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 8,
@@ -73913,7 +69088,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 중구 무의도 하나개",
 "lat": 37.38,
 "lng": 126.42,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 바닷가 해벽, 꼭대기에 나무 숲. 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 오른쪽 '하나개월' 방향, 왼쪽 아래 '호룡골' 방향 표시. 제목 글자는 '고둥바위'(p136 의 '고동바위' 표기와 같은 바위로 보임)."
+"notes": "바닷가 해벽, 꼭대기에 나무 숲. 제목 글자는 '고둥바위'"
 },
 {
 "page": {
@@ -73957,8 +69132,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.7
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정"
+"type": "sport"
 },
 {
 "n": 2,
@@ -73996,8 +69170,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.3
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정"
+"type": "sport"
 },
 {
 "n": 3,
@@ -74039,8 +69212,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.4
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정. 납작콩과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 4,
@@ -74086,8 +69258,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.4
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정. 쑥붙이와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 5,
@@ -74133,8 +69304,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.6
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정. 길거이와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 6,
@@ -74180,8 +69350,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.6
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정. 선 끝 화살표가 납작이 확보점으로 이어짐"
+"type": "sport"
 },
 {
 "n": 7,
@@ -74223,8 +69392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.0
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정"
+"type": "sport"
 },
 {
 "n": 8,
@@ -74262,8 +69430,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.2
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정"
+"type": "sport"
 },
 {
 "n": 9,
@@ -74309,8 +69476,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.1
 ]
 ],
-"type": "sport",
-"notes": "이름-선 대응은 바위 틈(물길) 안의 화살표 순서(왼쪽→오른쪽)로 추정"
+"type": "sport"
 }
 ],
 "img": "topos/bk1-138.webp",
@@ -74328,7 +69494,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 중구 무의도",
 "lat": 37.38,
 "lng": 126.42,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 바닷가 바위로 모든 루트가 가운데 바위 틈(바닷물이 드는 홈) 안에서 부채꼴로 출발. 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 오른쪽 아래 '톱로핑 쌍볼트' 표기와 ×× 두 개(약 48.5,69 / 49.3,72) 있음. 왼쪽 '까치놀골/샛골', 오른쪽 '고둥바위' 방향 표시. 쪽 하단 표기 '서울·경기 / 무의도'."
+"notes": ""
 },
 {
 "page": {
@@ -74418,8 +69584,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.3
 ]
 ],
-"type": "sport",
-"notes": "5.10a/5.11d/5.11b 표기와 세 선의 대응은 위치로 추정"
+"type": "sport"
 },
 {
 "n": 3,
@@ -74461,8 +69626,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.9
 ]
 ],
-"type": "sport",
-"notes": "난이도 귀속 추정"
+"type": "sport"
 },
 {
 "n": 4,
@@ -74500,8 +69664,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.9
 ]
 ],
-"type": "sport",
-"notes": "난이도 귀속 추정"
+"type": "sport"
 },
 {
 "n": 5,
@@ -74539,8 +69702,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.1
 ]
 ],
-"type": "trad",
-"notes": "크랙 루트(빗금 선), 확보점 표시 없이 끝에 화살표. 5.8 표기 두 개 중 하나가 크랙과 꽃놀 사이에 있어 이 루트 것으로 추정"
+"type": "trad"
 },
 {
 "n": 6,
@@ -74582,8 +69744,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.1
 ]
 ],
-"type": "sport",
-"notes": "책 표기 'Fower sunset'"
+"type": "sport"
 },
 {
 "n": 7,
@@ -74625,8 +69786,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.9
 ]
 ],
-"type": "sport",
-"notes": "청다리와 같은 확보점(선 끝 화살표)"
+"type": "sport"
 },
 {
 "n": 8,
@@ -74668,8 +69828,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.9
 ]
 ],
-"type": "sport",
-"notes": "개꿩과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 9,
@@ -74733,7 +69892,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 중구 무의도",
 "lat": 37.38,
 "lng": 126.42,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 바닷가 해벽. 모두 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 꼭대기 근처 소나무 표시. 왼쪽 '동죽골' 방향 표시. p138 에는 '까치놀골'로 적혀 있으나 이 쪽 제목은 '까치날골'."
+"notes": "바닷가 해벽"
 },
 {
 "page": {
@@ -74853,8 +70012,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.9
 ]
 ],
-"type": "sport",
-"notes": "아래쪽에서 바지락과 선이 엇갈려 5.11c/5.10d 귀속은 위치로 추정"
+"type": "sport"
 },
 {
 "n": 4,
@@ -74896,8 +70054,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.4
 ]
 ],
-"type": "sport",
-"notes": "난이도 귀속 추정"
+"type": "sport"
 },
 {
 "n": 5,
@@ -74981,8 +70138,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.2
 ]
 ],
-"type": "sport",
-"notes": "확보점 표시 없이 끝에 화살표(위로 이어짐)"
+"type": "sport"
 },
 {
 "n": 7,
@@ -75020,8 +70176,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.6
 ]
 ],
-"type": "sport",
-"notes": "퇴와 같은 확보점 부근"
+"type": "sport"
 },
 {
 "n": 8,
@@ -75067,8 +70222,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.0
 ]
 ],
-"type": "trad",
-"notes": "빗금 친 크랙을 따라가는 선, 난이도 표기 없음. 끝에 화살표"
+"type": "trad"
 },
 {
 "n": 9,
@@ -75124,7 +70278,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 중구 무의도",
 "lat": 37.38,
 "lng": 126.42,
-"notes": "선화가 페이지 안에서 옆으로 누워 있어 rot 90 으로 판독. 바닷가 해벽(바위 틈 물길에서 출발하는 루트 다수), 꼭대기 숲. 싱글피치(×× 확보점), 길이·볼트 수 표기 없음. 왼쪽 '하나개해수욕장', 오른쪽 '까치놀골' 방향 표시."
+"notes": "바닷가 해벽(바위 틈 물길에서 출발하는 루트 다수), 꼭대기 숲"
 },
 {
 "page": {
@@ -75168,7 +70322,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010). 볼트 3개"
+"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010)"
 },
 {
 "n": 2,
@@ -75210,7 +70364,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010). 볼트 2개"
+"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010)"
 },
 {
 "n": 3,
@@ -75252,7 +70406,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010). 볼트 2개"
+"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010)"
 },
 {
 "n": 4,
@@ -75294,7 +70448,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010). 볼트 3개"
+"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010)"
 },
 {
 "n": 5,
@@ -75332,7 +70486,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 1개+캠. 개척 윤길수(2010). 볼트 1개"
+"notes": "크랙. 볼트 1개+캠. 개척 윤길수(2010)"
 },
 {
 "n": 6,
@@ -75472,7 +70626,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 캠. 무추비와 같은 확보점. 개척 윤길수(2010)"
+"notes": "크랙. 캠. 개척 윤길수(2010)"
 },
 {
 "n": 10,
@@ -75790,7 +70944,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 선 끝(꼭대기) 확보점 위치 불분명. 개척 윤길수. 볼트 4개"
+"notes": "페이스. 개척 윤길수. 볼트 4개"
 }
 ],
 "img": "topos/bk1-141.webp",
@@ -75808,7 +70962,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 강화 마니산",
 "lat": 37.62,
 "lng": 126.45,
-"notes": "사진 위 색선 개념도 + 표 '함허동천 루트 개요 (꿈나무 2)'. 모든 루트 길이 15m. 볼트 수는 표 값('3개/캠' 등은 볼트+캠 병용, '캠'은 볼트 없음). 바위 형태(크랙/페이스/침니/오버행)는 notes 에. 쪽 하단 표기 '서울·경기 / 강화 마니산'."
+"notes": "모든 루트 길이 15m"
 },
 {
 "page": {
@@ -75990,7 +71144,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/슬랩. 볼트 4개+캠. 개척 왕청식. 볼트 4개"
+"notes": "페이스/슬랩. 볼트 4개+캠. 개척 왕청식"
 },
 {
 "n": 5,
@@ -76032,7 +71186,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/슬랩. 확보점은 타는 가슴과 공용으로 보임. 개척 왕청식. 볼트 4개"
+"notes": "페이스/슬랩. 개척 왕청식. 볼트 4개"
 },
 {
 "n": 6,
@@ -76104,7 +71258,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙. 왼쪽 삽입 사진(노란 화살표가 가리키는 바위). 개척 이종필(2011). 볼트 4개"
+"notes": "크랙. 왼쪽 삽입 사진. 개척 이종필(2011). 볼트 4개"
 },
 {
 "n": 8,
@@ -76138,7 +71292,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 2개+캠 1세트. 오른쪽 삽입 사진의 가는 빨간 선. 개척 이종필(2011). 볼트 2개"
+"notes": "크랙. 볼트 2개+캠 1세트. 개척 이종필(2011)"
 },
 {
 "n": 9,
@@ -76168,7 +71322,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 오른쪽 끝 삽입 사진이 잘려 일부만 보임. 개척 이종필(2011). 볼트 2개"
+"notes": "페이스. 개척 이종필(2011). 볼트 2개"
 },
 {
 "n": 10,
@@ -76198,7 +71352,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 강화 마니산",
 "lat": 37.62,
 "lng": 126.45,
-"notes": "사진 개념도(왼쪽·오른쪽 삽입 사진 포함) + 표 '꿈나무 3 암장 루트개요'. 값은 표 기준. 사진 속 이름 라벨은 번호/이름 정도만 판독되고 난이도는 읽히지 않음. 함허동천(강화 마니산) 꿈나무 암장 시리즈로 보아 crag 를 함허동천으로 둠. 오른쪽 위 IAF ALPINE SCHOOL(인천등산학교) 로고."
+"notes": "값은 표 기준. 함허동천(강화 마니산) 꿈나무 암장 시리즈로 보아 crag 를 함허동천으로 둠"
 },
 {
 "page": {
@@ -76508,7 +71662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "흰 선. 위쪽 끝(확보점) 위치 불분명. 개척 애스트로맨 윤길수 외(2011). 볼트 5개"
+"notes": "개척 애스트로맨 윤길수 외(2011). 볼트 5개"
 },
 {
 "n": 9,
@@ -76632,7 +71786,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "인천 강화 마니산",
 "lat": 37.62,
 "lng": 126.45,
-"notes": "사진 위 색선 개념도 + 표 '아만바히 루트 개요(Amanbahi Route Outline)'. 사진 라벨의 난이도와 표 값 일치. 바위 형태는 notes 에(1~4, 8~11 페이스 / 5~7 페이스·오버행). 쪽 하단 표기 '서울·경기 / 강화 마니산'."
+"notes": ""
 },
 {
 "page": {
@@ -76650,8 +71804,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.7",
 "5.8"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 10쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -76661,8 +71814,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "5.10a"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 10쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -76671,8 +71823,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.10d",
 "5.7"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 10쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -76680,8 +71831,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "피치·난이도는 10쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "sport"
 },
 {
 "n": 5,
@@ -76691,8 +71841,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.11c",
 "5.10c"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 10쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -76703,8 +71852,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.9",
 "5.9"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -76713,8 +71861,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.11b",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -76727,8 +71874,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.6",
 "5.8"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -76739,8 +71885,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.10a",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -76752,8 +71897,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.10a",
 "5.9"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 11,
@@ -76761,8 +71905,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "sport"
 },
 {
 "n": 12,
@@ -76774,8 +71917,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.8",
 "5.7"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -76787,8 +71929,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 12쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -76799,8 +71940,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.11c",
 "5.8/A0"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 15,
@@ -76808,8 +71948,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "trad",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "trad"
 },
 {
 "n": 16,
@@ -76822,8 +71961,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.11c",
 "5.9"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 17,
@@ -76831,8 +71969,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10c"
 ],
-"type": "sport",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "sport"
 },
 {
 "n": 18,
@@ -76843,8 +71980,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.11b",
 "5.11a"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 19,
@@ -76856,8 +71992,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "5.10a"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 20,
@@ -76865,8 +72000,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "trad",
-"notes": "피치·난이도는 14쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "trad"
 },
 {
 "n": 21,
@@ -76875,8 +72009,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 15쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 22,
@@ -76887,8 +72020,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 15쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 23,
@@ -76919,8 +72051,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 3쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 24,
@@ -76930,8 +72061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 15쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 25,
@@ -76943,8 +72073,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 15쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 26,
@@ -76956,8 +72085,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "피치·난이도는 15쪽 상세 개념도에서 옮김. 이 쪽 그림의 표기와 피치별로 일일이 대조하지는 않음."
+"type": "multipitch"
 },
 {
 "n": 27,
@@ -76966,7 +72094,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "오른쪽 가장자리(2쪽으로 이어짐) 루트. 상세 개념도가 맡은 범위 안에 없고 그림이 페이지 경계에 걸쳐 판독하지 않음 — 피치 수·난이도 미상. 꼭대기 부근 '학교 6' 확보점 표시(6피치로 보임)."
+"notes": "오른쪽 가장자리 루트. 피치 수·난이도 미상"
 },
 {
 "n": 28,
@@ -76975,7 +72103,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "오른쪽 가장자리(2쪽으로 이어짐) 루트. 상세 개념도가 맡은 범위 안에 없고 그림이 페이지 경계에 걸쳐 판독하지 않음 — 피치 수·난이도 미상."
+"notes": "오른쪽 가장자리 루트. 피치 수·난이도 미상"
 },
 {
 "n": 29,
@@ -76984,7 +72112,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "오른쪽 가장자리(2쪽으로 이어짐) 루트. 상세 개념도가 맡은 범위 안에 없고 그림이 페이지 경계에 걸쳐 판독하지 않음 — 피치 수·난이도 미상."
+"notes": "오른쪽 가장자리 루트. 피치 수·난이도 미상"
 },
 {
 "n": 30,
@@ -76993,7 +72121,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "오른쪽 가장자리(2쪽으로 이어짐) 루트. 상세 개념도가 맡은 범위 안에 없고 그림이 페이지 경계에 걸쳐 판독하지 않음 — 피치 수·난이도 미상."
+"notes": "오른쪽 가장자리 루트. 피치 수·난이도 미상"
 },
 {
 "n": 31,
@@ -77002,7 +72130,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "오른쪽 가장자리(2쪽으로 이어짐) 루트. 상세 개념도가 맡은 범위 안에 없고 그림이 페이지 경계에 걸쳐 판독하지 않음 — 피치 수·난이도 미상."
+"notes": "오른쪽 가장자리 루트. 피치 수·난이도 미상"
 }
 ]
 },
@@ -77012,13 +72140,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "2쪽과 이어지는 펼침면 전체 개관도(사진 위 채색 일러스트, 루트 30개 이상). 범례: 슬랩·페이스(점선), 크랙, 좌향크랙, 우향크랙, 침니, 펜듈럼, 피치확보지점(번호 동그라미), 볼트(○), 쌍볼트(∞), 하강용 피톤(P), 밴드, 오버행, 등반방향, 난이도. 선이 매우 밀집해 pts는 생략함 — 같은 루트의 선 좌표는 7~15쪽 상세(사진·선화) 개념도에 있음. 학교·막내·경송B·선인C·써미트연습은 오른쪽 가장자리에서 2쪽으로 이어짐."
+"notes": ""
 },
 {
 "page": {
 "vol": 2,
 "page": 2,
-"title": "도봉산 선인봉 등반루트 (펼침면 오른쪽 쪽)",
+"title": "도봉산 선인봉 등반루트",
 "routes": [
 {
 "n": 1,
@@ -77027,7 +72155,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "왼쪽 밀집 구간. 1피치 볼트 5.11c, 2피치 5.11b로 보이나 이후 선이 다른 루트와 겹쳐 판독 곤란 — 피치 수 미상."
+"notes": "왼쪽 밀집 구간. 피치 수 미상"
 },
 {
 "n": 2,
@@ -77039,8 +72167,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "꼭대기 '써미트B 5' 확보점으로 끝남(5피치로 보임). 선이 밀집해 피치별 난이도 판독 곤란."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -77049,7 +72176,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "왼쪽 밀집 구간, 선 판독 곤란 — 피치 수·난이도 미상."
+"notes": "피치 수·난이도 미상"
 },
 {
 "n": 4,
@@ -77058,7 +72185,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "왼쪽 밀집 구간(5.10b 볼트 표기 부근), 판독 곤란 — 피치 수·난이도 미상."
+"notes": "피치 수·난이도 미상"
 },
 {
 "n": 5,
@@ -77066,8 +72193,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "multipitch",
-"notes": "출발부에 '와이어' 표시. 볼트 점선 5.9 후 1번 확보점, 이후 판독 곤란."
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -77081,8 +72207,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "꼭대기 '청암 7' 확보점으로 끝남(7피치로 보임). 상부 5·6피치 부근 크랙에 5.8 표기, 그 아래 5.10b 등. 피치별 대응 판독 곤란."
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -77095,8 +72220,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "꼭대기 '알피니즘 6' 확보점으로 끝남(6피치로 보임). 중간에 5.10a, 5.9, 5.6 등 표기. 피치별 대응 판독 곤란."
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -77105,7 +72229,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "multipitch",
-"notes": "판독 곤란 — 피치 수·난이도 미상."
+"notes": "피치 수·난이도 미상"
 },
 {
 "n": 9,
@@ -77116,8 +72240,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?",
 "?"
 ],
-"type": "multipitch",
-"notes": "꼭대기 '구조대 4' 확보점으로 끝남(4피치로 보임). 5.11a 크랙, 5.10b 등 표기. 피치별 대응 판독 곤란."
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -77190,7 +72313,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙 5.6, 2·3피치 볼트 5.8, 4피치 크랙 5.7. 4번(은벽)에서 끝남."
+"notes": "1피치 크랙 5.6, 2·3피치 볼트 5.8, 4피치 크랙 5.7"
 },
 {
 "n": 11,
@@ -77269,7 +72392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙 후 볼트 5.10b, 2피치 5.9(쌍볼트 지남), 3피치 5.10c, 4피치 크랙 5.10a, 5피치 A0·5.10b. 5번(경송A)에서 끝남."
+"notes": "1피치 크랙 후 볼트 5.10b, 2피치 5.9(쌍볼트 지남), 3피치 5.10c, 4피치 크랙 5.10a, 5피치 A0·5.10b"
 },
 {
 "n": 12,
@@ -77315,8 +72438,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.1
 ]
 ],
-"type": "multipitch",
-"notes": "볼트 점선. 3번(진달래)에서 끝남."
+"type": "multipitch"
 },
 {
 "n": 13,
@@ -77394,8 +72516,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.6
 ]
 ],
-"type": "multipitch",
-"notes": "볼트 점선. 5번(명심하나)에서 끝남."
+"type": "multipitch"
 },
 {
 "n": 14,
@@ -77446,7 +72567,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 볼트 5.9, 2피치 크랙 5.10d, 3피치 볼트 5.10a까지 판독. 이후 선이 외벽·명심하나 선과 겹쳐 확보점 판독 불가, 정상의 '명심둘' 표기(명심하나 5번 옆)에서 끝나는 것으로 보임 — 피치가 더 있을 수 있음."
+"notes": "피치가 더 있을 수 있음"
 },
 {
 "n": 15,
@@ -77511,7 +72632,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙 위주. 3피치 볼트 인공 A2. 4피치 난이도 글자 가려져 판독 불가. 4번(어센트)에서 끝남."
+"notes": "크랙 위주. 3피치 볼트 인공 A2"
 },
 {
 "n": 16,
@@ -77548,7 +72669,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙(난이도 표기 없음), 2피치 볼트 5.11b. 2번 이후 선이 외벽 선과 겹쳐 연결 판독 불가."
+"notes": "1피치 크랙, 2피치 볼트 5.11b"
 },
 {
 "n": 17,
@@ -77618,8 +72739,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.0
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 크랙 후 점선 트래버스(난이도 표기 없음). 4번 확보점에 P. 5번(외벽)에서 끝남."
+"type": "multipitch"
 },
 {
 "n": 18,
@@ -77684,7 +72804,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트 점선. 4번(영우, P)에서 끝남."
+"notes": "4번(영우, P)에서 끝남"
 },
 {
 "n": 19,
@@ -77729,7 +72849,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "루트명 '미상?(Unknown)' 붉은 선(맨 오른쪽). 1피치 크랙 5.7·5.8, 2피치 볼트 5.8. 2번 이후 영우 선과 합쳐져 이후 판독 불가."
+"notes": "1피치 크랙 5.7·5.8, 2피치 볼트 5.8"
 }
 ],
 "img": "topos/bk2-002.webp",
@@ -77747,7 +72867,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "1쪽과 이어지는 펼침면 그림(사진 위 채색 일러스트). 피치 길이 표기 없음. 왼쪽 가장자리의 6·4(?) 확보점·5.19(아마 5.10 오식/판독불가)·5.10b·5.10c 등은 1쪽 오른쪽 루트(학교·써미트연습·선인C 등)가 이어진 것. 왼쪽 밀집 구간(한솔·써미트B·처음처럼·참사랑·날라리·청암·알피니즘·삼선·구조대)은 선이 겹쳐 피치별 판독을 하지 않음 — 별도 상세 개념도 쪽 참고 필요. 오른쪽 구간 루트는 그림 그대로 판독."
+"notes": "별도 상세 개념도 쪽 참고 필요"
 },
 {
 "page": {
@@ -77852,7 +72972,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "개요표: 루트길이 236m(여덟 피치), 소요장비 프렌드 1조·퀵드로우 8개·로프 2동, 최고난이도 5.11a(제1피치), 바위형태 크랙·슬랩, 등반시간 2시간 30분, 위치 '연대배첼로'와 '한마음' 사이 석굴암 뒤편 약간 우측. 중급자 루트, 제1·2·3피치 크랙이 백미. 그림에는 6피치(합 189m)만 표시되어 표의 '여덟 피치/236m'와 다름. 3피치 구간에 5.10d·5.10c 두 표기가 있어 높은 값을 적음. 4피치 난이도 표기 없음."
+"notes": "개요표: 루트길이 236m(여덟 피치), 소요장비 프렌드 1조·퀵드로우 8개·로프 2동, 최고난이도 5.11a(제1피치), 바위형태 크랙·슬랩, 등반시간 2시간 30분, 위치 '연대배첼로'와 '한마음' 사이 석굴암 뒤편 약간 우측. 중급자 루트, 제1·2·3피치 크랙이 백미"
 }
 ],
 "img": "topos/bk2-003.webp",
@@ -77870,7 +72990,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "도봉산 선인봉 요델버트레스 단일 루트 개념도. 주변 루트(하늘, 선인B, 설우, 써미트, 연대배첼로, 선인C, 한마음) 출발 위치가 화살표로 표시됨. 정상 직하 6P/38m는 A1. 표(8피치 236m)와 그림(6피치) 피치 수 불일치."
+"notes": "도봉산 선인봉 요델버트레스 단일 루트 개념도. 정상 직하 6P/38m는 A1"
 },
 {
 "page": {
@@ -77965,7 +73085,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "개요표: 루트길이 150m(네 피치), 소요장비 프렌드 3호 2개·퀵드로우 5개·로프 2동, 최고난이도 5.10a(제3피치), 바위형태 크랙 위주, 등반시간 1시간(2인 1조), 위치 '표범' 우측에서 시작, 전면 중앙의 큰 소나무를 지나감. 초급자 루트, 제1·2피치 크랙이 재미있음. 2피치는 5.8 트래버스 끝에 '×× 2P' 표시가 따로 있고 박쥐테라스 소나무에 'P 2P/35m' 표시 — 확보점 위치 불확실. 3피치는 5.9 붉은 점선(박쥐테라스→허리테라스) 변형 있음. 4피치는 우측 5.8 크랙(4P) 변형도 그려져 있음."
+"notes": "개요표: 루트길이 150m(네 피치), 소요장비 프렌드 3호 2개·퀵드로우 5개·로프 2동, 최고난이도 5.10a(제3피치), 바위형태 크랙 위주, 등반시간 1시간(2인 1조), 위치 '표범' 우측에서 시작, 전면 중앙의 큰 소나무를 지나감. 초급자 루트, 제1·2피치 크랙이 재미있음. 4피치는 우측 5.8 크랙(4P) 변형도 그려져 있음"
 }
 ],
 "img": "topos/bk2-004.webp",
@@ -77983,7 +73103,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "도봉산 선인봉 박쥐 단일 루트 개념도. 출발점 아래 표범·선암·박쥐, 우측 선인A 화살표. 1P·2P·허리테라스에 P(하강용 피톤) 표시."
+"notes": "도봉산 선인봉 박쥐 단일 루트 개념도"
 },
 {
 "page": {
@@ -78088,7 +73208,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "개요표: 루트길이 188m(여섯 피치), 소요장비 프렌드 1조·퀵드로우 8개·로프 2동, 최고난이도 5.10c(제1피치), 바위형태 크랙·슬랩, 등반시간 2시간, 위치 '박쥐' '선암' 좌측. 제1·2피치가 크랙으로 대표적인 피치. 제2피치 등반을 마치고 로프 2동으로 한 번에 바닥까지 내려갈 수 있음. 1피치에는 5.10a(하단)와 5.10c(1P 확보점 직하) 두 표기가 있음."
+"notes": "개요표: 루트길이 188m(여섯 피치), 소요장비 프렌드 1조·퀵드로우 8개·로프 2동, 최고난이도 5.10c(제1피치), 바위형태 크랙·슬랩, 등반시간 2시간, 위치 '박쥐' '선암' 좌측. 제1·2피치가 크랙으로 대표적인 피치. 제2피치 등반을 마치고 로프 2동으로 한 번에 바닥까지 내려갈 수 있음"
 }
 ],
 "img": "topos/bk2-005.webp",
@@ -78106,7 +73226,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "도봉산 선인봉 표범 단일 루트 개념도. 4P/25m 확보점이 허리테라스(P). 하강: 허리테라스 아래, 박쥐날개 크랙 쪽 소나무(P/60m), 6P 부근에서 '하강' 화살표. 출발점 하단에 영·표범·선암·박쥐 화살표, 아래로 석굴암자. 정상으로 등반길 화살표."
+"notes": "도봉산 선인봉 표범 단일 루트 개념도"
 },
 {
 "page": {
@@ -78201,7 +73321,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "개요표: 루트길이 146m(네 피치), 소요장비 프렌드 1조·퀵드로우 15개·로프 2동, 최고난이도 5.11b(제3피치), 바위형태 크랙 위주·슬랩 볼트길, 등반시간 2시간, 위치 석굴암 뒤편 '설우'와 '현암' 쪽으로 시작. 수직으로 갈라진 제3피치 크랙이 백미, 인기 있는 상급자 루트. 3피치에 5.9·5.11b·5.11a 표기, 4피치는 볼트 연속 구간 'Ao'와 5.8 표기."
+"notes": "개요표: 루트길이 146m(네 피치), 소요장비 프렌드 1조·퀵드로우 15개·로프 2동, 최고난이도 5.11b(제3피치), 바위형태 크랙 위주·슬랩 볼트길, 등반시간 2시간, 위치 석굴암 뒤편 '설우'와 '현암' 쪽으로 시작. 수직으로 갈라진 제3피치 크랙이 백미, 인기 있는 상급자 루트"
 }
 ],
 "img": "topos/bk2-006.webp",
@@ -78219,328 +73339,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "도봉산 선인봉 하늘(거미) 단일 루트 개념도. 1P·2P·3P·4P(테라스) 부근에 '하강' 화살표. 4P 위로 요델(요델버트레스) 연결. 주변 선인A·선인B·현암·설우·푸른길 표시."
-},
-{
-"page": {
-"vol": 2,
-"page": 7,
-"title": "선인봉 남면 (사진, 페이지 제목 없음)",
-"routes": [
-{
-"n": 1,
-"name": "양지",
-"p": [
-"5.8",
-"5.6",
-"5.9",
-"5.7/A1"
-],
-"pts": [
-[
-47.0,
-70.2
-],
-[
-60.0,
-69.0
-],
-[
-59.5,
-62.0
-],
-[
-55.0,
-55.0
-],
-[
-51.8,
-50.5,
-1
-],
-[
-50.5,
-45.0
-],
-[
-48.0,
-38.6,
-1
-],
-[
-46.5,
-34.0
-],
-[
-39.0,
-31.5
-],
-[
-36.7,
-27.0,
-1
-],
-[
-38.0,
-22.0
-],
-[
-41.0,
-15.0
-],
-[
-44.0,
-10.0
-],
-[
-46.2,
-7.7
-]
-],
-"type": "multipitch",
-"notes": "난이도는 8쪽 남면 개념도❶에서 옮김. 4피치 구간에 5.7과 A1 표기, '하켄노후'(하켄 노후) 주의 표시. 1·2피치는 점선(에스침니와 같은 크랙을 나란히 오름)."
-},
-{
-"n": 2,
-"name": "에스침니",
-"p": [
-"?",
-"?",
-"5.8"
-],
-"pts": [
-[
-47.0,
-71.5
-],
-[
-60.0,
-69.0
-],
-[
-59.5,
-62.0
-],
-[
-55.0,
-55.0
-],
-[
-51.8,
-50.5,
-1
-],
-[
-50.0,
-43.0
-],
-[
-48.7,
-37.6,
-1
-],
-[
-50.3,
-30.0
-],
-[
-50.5,
-28.0
-],
-[
-54.5,
-24.5
-],
-[
-56.5,
-22.0
-],
-[
-60.5,
-20.3
-]
-],
-"type": "multipitch",
-"notes": "난이도는 8쪽 남면 개념도❶에서 옮김. 1·2피치는 양지와 나란히 같은 크랙을 오르며 난이도 표기는 양지 색(5.8, 5.6)으로만 되어 있어 '?'로 둠. 사진에는 에스침니 1번 확보점 표시가 양지 1번과 겹쳐 따로 보이지 않음."
-},
-{
-"n": 3,
-"name": "남측",
-"p": [
-"5.7",
-"5.6",
-"5.6"
-],
-"pts": [
-[
-50.0,
-73.5
-],
-[
-59.5,
-68.3
-],
-[
-59.5,
-62.0
-],
-[
-57.0,
-56.0
-],
-[
-55.5,
-53.5,
-1
-],
-[
-53.5,
-47.5
-],
-[
-55.0,
-45.2,
-1
-],
-[
-58.0,
-43.0
-],
-[
-62.0,
-40.0
-],
-[
-67.0,
-38.6
-]
-],
-"type": "multipitch",
-"notes": "난이도는 8쪽 남면 개념도❶에서 옮김. 3번 확보점 이후 점선으로 우측 '○ 남측' 지점으로 이어지는 화살표(하강/이동로로 보임). 사진의 남측 1번 동그라미는 선에서 약간 오른쪽(61.5,55)에 있음."
-},
-{
-"n": 4,
-"name": "남측오버행",
-"p": [
-"5.11c"
-],
-"pts": [
-[
-48.0,
-74.5
-],
-[
-58.0,
-70.5
-],
-[
-62.5,
-68.0
-],
-[
-64.5,
-68.5
-],
-[
-66.0,
-67.8
-],
-[
-68.5,
-68.2
-],
-[
-70.3,
-70.0
-],
-[
-70.3,
-63.0
-],
-[
-69.5,
-59.5
-]
-],
-"type": "trad",
-"notes": "난이도는 8쪽 남면 개념도❶에서 옮김. 출발 지점까지 점선 접근 후 단일 피치 5.11c, 끝에 확보점 1."
-},
-{
-"n": 5,
-"name": "코너크랙",
-"p": [
-"5.10c",
-"5.10d",
-"5.7"
-],
-"pts": [
-[
-77.5,
-70.5
-],
-[
-77.0,
-65.0
-],
-[
-75.0,
-61.5
-],
-[
-73.9,
-60.8,
-1
-],
-[
-75.5,
-57.5
-],
-[
-77.0,
-56.0
-],
-[
-77.0,
-52.0
-],
-[
-75.5,
-48.2,
-1
-],
-[
-73.0,
-44.0
-],
-[
-70.5,
-41.0
-],
-[
-67.8,
-39.7
-]
-],
-"type": "multipitch",
-"notes": "난이도는 8쪽 남면 개념도❶에서 옮김. 출발점 옆에 하강볼트(쌍볼트) 표시."
-}
-],
-"img": "topos/bk2-007.webp",
-"aspect": 0.737,
-"crop": [
-1.0,
-0,
-100,
-99.0
-]
-},
-"crag": "선인봉",
-"sector": "남면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "페이지에 제목 없음 — 8쪽 '선인봉 남면 개념도❶'과 같은 바위·루트의 사진판. 좌하단에 '만장봉등산로' 화살표. 루트명: 양지, 에스침니, 남측, 남측오버행, 코너크랙."
+"notes": "도봉산 선인봉 하늘(거미) 단일 루트 개념도. 4P 위로 요델(요델버트레스) 연결"
 },
 {
 "page": {
@@ -78618,8 +73417,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 7.8
 ]
 ],
-"type": "multipitch",
-"notes": "4피치 구간에 5.7과 A1 표기, '하켄노후'(하켄 노후) 주의 표시. 1·2피치는 점선(에스침니와 같은 크랙을 나란히 오름)."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -78681,8 +73479,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.2
 ]
 ],
-"type": "multipitch",
-"notes": "1·2피치는 양지와 나란히 같은 크랙을 오르며 난이도 표기는 양지 색(5.8, 5.6)으로만 되어 있어 '?'로 둠."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -78744,8 +73541,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.5
 ]
 ],
-"type": "multipitch",
-"notes": "3번 확보점 이후 점선으로 우측 '○ 남측' 지점으로 이어지는 화살표(하강/이동로로 보임)."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -78787,8 +73583,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.5
 ]
 ],
-"type": "trad",
-"notes": "출발 지점까지 점선 접근 후 단일 피치 5.11c, 끝에 확보점 1."
+"type": "trad"
 },
 {
 "n": 5,
@@ -78846,8 +73641,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.0
 ]
 ],
-"type": "multipitch",
-"notes": "출발점 옆에 하강볼트(쌍볼트) 표시."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-008.webp",
@@ -78865,344 +73659,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "피치 길이·볼트 수 표기 없음. 번호 동그라미는 각 피치 끝 확보점(마지막 번호는 루트 끝). 우측 하단 '하강볼트', '뜀바위', '측면' 방향 화살표. 7쪽 사진 개념도와 같은 루트."
-},
-{
-"page": {
-"vol": 2,
-"page": 9,
-"title": "선인봉 남면 (사진, 페이지 제목 없음)",
-"routes": [
-{
-"n": 1,
-"name": "측면",
-"p": [
-"5.7",
-"5.8",
-"5.8",
-"5.7",
-"5.8"
-],
-"pts": [
-[
-26.0,
-61.0
-],
-[
-30.0,
-58.0
-],
-[
-30.5,
-54.0
-],
-[
-31.0,
-50.3,
-1
-],
-[
-36.0,
-46.0
-],
-[
-40.5,
-42.0,
-1
-],
-[
-40.5,
-37.0
-],
-[
-43.0,
-34.0
-],
-[
-45.7,
-31.5,
-1
-],
-[
-48.0,
-26.0
-],
-[
-50.2,
-19.3,
-1
-],
-[
-51.5,
-12.0
-],
-[
-53.2,
-3.2
-]
-],
-"type": "multipitch",
-"notes": "난이도는 10쪽 남면 개념도❷에서 옮김. 크랙 위주(실선). 1번 확보점 = 뜀바위. 3피치는 크랙이 둘로 갈라졌다 합쳐지는 구간. 4번 확보점 부근에서 남측 3번(남면 개념도❶)과 만남."
-},
-{
-"n": 2,
-"name": "허리",
-"p": [
-"?",
-"?",
-"5.10a"
-],
-"pts": [
-[
-27.5,
-63.0
-],
-[
-31.0,
-59.5
-],
-[
-34.0,
-56.5
-],
-[
-36.5,
-55.3,
-1
-],
-[
-39.0,
-55.3
-],
-[
-43.5,
-55.0
-],
-[
-46.5,
-55.0,
-1
-],
-[
-49.0,
-55.5
-],
-[
-51.0,
-56.7
-],
-[
-55.5,
-51.5
-],
-[
-56.8,
-50.3
-],
-[
-60.0,
-50.4
-],
-[
-63.0,
-50.6
-]
-],
-"type": "multipitch",
-"notes": "난이도는 10쪽 남면 개념도❷에서 옮김. 1·2피치는 볼트 점선(슬랩/페이스)으로 난이도 표기 없음. 1번 확보점에 P(하강 피톤). 1·2번에서 아래로 꺾인 화살표 실선(트래버스/변형으로 보임) 있음. 3번 확보점 = 허리테라스(P)."
-},
-{
-"n": 3,
-"name": "물개",
-"p": [
-"5.10d",
-"5.7"
-],
-"pts": [
-[
-28.5,
-67.0
-],
-[
-31.0,
-63.0
-],
-[
-33.5,
-59.0
-],
-[
-36.5,
-57.0
-],
-[
-39.5,
-56.0
-],
-[
-42.0,
-55.0,
-1
-],
-[
-41.8,
-51.0
-],
-[
-43.0,
-49.0
-],
-[
-45.0,
-48.5
-],
-[
-50.0,
-48.2
-],
-[
-53.5,
-48.6
-],
-[
-55.5,
-49.6
-],
-[
-62.8,
-49.8
-]
-],
-"type": "multipitch",
-"notes": "난이도는 10쪽 남면 개념도❷에서 옮김. 1피치 볼트+실선 5.10d, 2피치 크랙 후 오른쪽으로 허리테라스까지 5.7. 2번 확보점 = 허리테라스."
-},
-{
-"n": 4,
-"name": "미상?",
-"p": [
-"?"
-],
-"pts": [
-[
-29.0,
-71.0
-],
-[
-31.0,
-67.0
-],
-[
-34.0,
-62.0
-],
-[
-37.0,
-59.0
-],
-[
-40.0,
-57.0
-],
-[
-41.5,
-56.0
-]
-],
-"type": "sport",
-"notes": "난이도는 10쪽 남면 개념도❷에서 옮김. 루트명 '미상?(Unknown)'. 볼트 점선 한 피치, 난이도 표기 없음. 끝 확보점 1에서 정양/물개 쪽과 가까움."
-},
-{
-"n": 5,
-"name": "정양",
-"p": [
-"5.9/A0",
-"5.11c",
-"5.10c"
-],
-"pts": [
-[
-37.0,
-92.0
-],
-[
-40.0,
-85.0
-],
-[
-43.0,
-79.0
-],
-[
-45.0,
-77.3
-],
-[
-49.0,
-74.0
-],
-[
-48.5,
-72.0
-],
-[
-45.7,
-71.0,
-1
-],
-[
-42.5,
-72.0
-],
-[
-38.5,
-67.0
-],
-[
-39.5,
-62.0
-],
-[
-43.0,
-57.5
-],
-[
-45.5,
-54.0,
-1
-],
-[
-47.0,
-50.0
-],
-[
-48.0,
-48.5
-],
-[
-64.3,
-49.8
-]
-],
-"type": "multipitch",
-"notes": "난이도는 10쪽 남면 개념도❷에서 옮김. 1피치 크랙 5.9와 A0 구간(쌍볼트 ∞ 지점에서 A0 이동), 우측 다른 출발선(실선) 있음. 2피치는 1번에서 왼쪽 아래로 내려가(화살표) 크랙 후 볼트 점선 5.11c·5.11a. 3피치 볼트 점선 5.10c 후 허리테라스. 3번 확보점 = 허리테라스."
-}
-],
-"img": "topos/bk2-009.webp",
-"aspect": 0.737,
-"crop": [
-1.0,
-0,
-100,
-99.0
-]
-},
-"crag": "선인봉",
-"sector": "남면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "페이지에 제목 없음 — 10쪽 '선인봉 남면 개념도❷'와 같은 루트(측면, 허리, 물개, 미상?, 정양)의 사진판. 허리테라스에 물개2·정양3·허리3."
+"notes": ""
 },
 {
 "page": {
@@ -79287,7 +73744,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙 위주(실선). 1번 확보점 = 뜀바위. 3피치는 크랙이 둘로 갈라졌다 합쳐지는 구간. 4번 확보점 부근에서 남측 3번(남면 개념도❶)과 만남."
+"notes": "3피치는 크랙이 둘로 갈라졌다 합쳐지는 구간"
 },
 {
 "n": 2,
@@ -79353,8 +73810,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.2
 ]
 ],
-"type": "multipitch",
-"notes": "1·2피치는 볼트 점선(슬랩/페이스)으로 난이도 표기 없음. 1번 확보점에 P(하강 피톤). 1·2번에서 아래로 꺾인 화살표 실선(트래버스/변형으로 보임) 있음. 3번 확보점 = 허리테라스(P)."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -79418,8 +73874,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.3
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 볼트+실선 5.10d, 2피치 크랙 후 오른쪽으로 허리테라스까지 5.7. 2번 확보점 = 허리테라스."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -79453,8 +73908,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.8
 ]
 ],
-"type": "sport",
-"notes": "루트명 '미상?(Unknown)'. 볼트 점선 한 피치, 난이도 표기 없음. 끝 확보점 1에서 정양/물개 쪽과 가까움."
+"type": "sport"
 },
 {
 "n": 5,
@@ -79528,8 +73982,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.4
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 크랙 5.9와 A0 구간(쌍볼트 ∞ 지점에서 A0 이동), 우측 다른 출발선(실선) 있음. 2피치는 1번에서 왼쪽 아래로 내려가(화살표) 크랙 후 볼트 점선 5.11c·5.11a. 3피치 볼트 점선 5.10c 후 허리테라스. 3번 확보점 = 허리테라스."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-010.webp",
@@ -79547,595 +74000,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "피치 길이 표기 없음. 번호 동그라미 = 각 피치 끝 확보점(마지막 번호는 루트 끝). 허리테라스에 물개 2·정양 3·허리 3 확보점(P). 상단 4번 우측에서 점선으로 요델 방향 이동로, 그 외 코너크랙·남측오버행·박쥐·영·표범·선인A 방향 화살표. 9쪽 사진과 같은 루트."
-},
-{
-"page": {
-"vol": 2,
-"page": 11,
-"title": "선인봉 동면 (사진, 페이지 제목 없음)",
-"routes": [
-{
-"n": 1,
-"name": "영",
-"p": [
-"5.9",
-"5.10a/A0",
-"5.9",
-"5.9"
-],
-"pts": [
-[
-39.8,
-82.5
-],
-[
-34.0,
-79.5
-],
-[
-33.0,
-77.0
-],
-[
-30.0,
-76.7
-],
-[
-31.0,
-73.0
-],
-[
-31.2,
-68.7,
-1
-],
-[
-32.0,
-63.0
-],
-[
-32.3,
-58.0
-],
-[
-32.3,
-53.6,
-1
-],
-[
-34.0,
-49.0
-],
-[
-35.5,
-45.5
-],
-[
-38.0,
-43.0
-],
-[
-40.6,
-41.2,
-1
-],
-[
-42.8,
-35.0
-],
-[
-43.8,
-28.5
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 1피치 크랙 5.9, 2피치 볼트길 A0·5.10a·A0, 3·4피치 볼트 점선 5.9. 4번 확보점 = 허리테라스."
-},
-{
-"n": 2,
-"name": "청악",
-"p": [
-"5.11b",
-"?"
-],
-"pts": [
-[
-46.5,
-85.5
-],
-[
-45.8,
-78.0
-],
-[
-45.8,
-72.0
-],
-[
-46.0,
-65.1,
-1
-],
-[
-46.5,
-62.0
-],
-[
-48.0,
-56.0
-],
-[
-49.5,
-50.0
-],
-[
-50.0,
-46.9
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 볼트 점선(페이스). 1피치 5.11b, 2피치 난이도 표기 없음. 2번 확보점에서 끝남(이후 연결 표시 없음)."
-},
-{
-"n": 3,
-"name": "표범",
-"p": [
-"5.10a",
-"5.9",
-"5.9",
-"5.7",
-"5.6",
-"5.8"
-],
-"pts": [
-[
-54.5,
-85.0
-],
-[
-52.0,
-73.0
-],
-[
-49.0,
-66.8
-],
-[
-45.6,
-66.3,
-1
-],
-[
-47.5,
-62.0
-],
-[
-41.0,
-55.0
-],
-[
-35.4,
-53.1,
-1
-],
-[
-32.0,
-46.0
-],
-[
-29.7,
-40.8,
-1
-],
-[
-36.0,
-34.0
-],
-[
-41.0,
-29.0,
-1
-],
-[
-33.5,
-22.0
-],
-[
-32.8,
-10.0,
-1
-],
-[
-40.0,
-9.0
-],
-[
-51.8,
-1.7
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 1피치 크랙 5.10a(5쪽 표범 개념도에는 1피치 최고 5.10c). 4번 확보점 = 허리테라스(P). 하단에 짧은 크랙 출발선 2개 더 그려져 있음."
-},
-{
-"n": 4,
-"name": "선암",
-"p": [
-"5.12a",
-"A0",
-"5.10a",
-"?"
-],
-"pts": [
-[
-57.5,
-86.0
-],
-[
-59.0,
-78.0
-],
-[
-59.0,
-73.0
-],
-[
-56.5,
-68.0
-],
-[
-53.8,
-64.7,
-1
-],
-[
-53.3,
-58.0
-],
-[
-53.5,
-52.0
-],
-[
-54.7,
-47.2,
-1
-],
-[
-58.0,
-42.0
-],
-[
-62.0,
-36.0
-],
-[
-66.0,
-27.0
-],
-[
-68.4,
-17.0,
-1
-],
-[
-70.5,
-12.0
-],
-[
-72.0,
-6.0
-],
-[
-72.0,
-4.5
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 볼트 점선. 4피치 난이도 표기 없음. 2번 확보점 부근(박쥐 3번 P)에서 '60m 한번에 하강 가능' 표시."
-},
-{
-"n": 5,
-"name": "박쥐",
-"p": [
-"5.7",
-"5.8",
-"?",
-"5.10a",
-"5.9"
-],
-"pts": [
-[
-69.0,
-88.0
-],
-[
-70.0,
-80.0
-],
-[
-66.0,
-75.0
-],
-[
-63.3,
-70.3,
-1
-],
-[
-61.5,
-65.0
-],
-[
-64.5,
-64.0
-],
-[
-70.3,
-58.9,
-1
-],
-[
-66.0,
-53.0
-],
-[
-57.0,
-47.5,
-1
-],
-[
-52.5,
-41.5
-],
-[
-51.0,
-36.0
-],
-[
-58.5,
-31.5
-],
-[
-44.6,
-29.3,
-1
-],
-[
-50.0,
-13.0
-],
-[
-52.8,
-1.7
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 1번 확보점 P. 3번 확보점(P, 박쥐테라스 소나무)에서 60m 로프로 한 번에 하강 가능. 4피치 5.10a 크랙 후 허리테라스로 트래버스(왼쪽 5.9 점선 변형). 5피치는 우측의 다른 크랙(박쥐 5, 화살표 '박쥐')으로 오르는 변형도 있음. 4쪽 박쥐 개념도는 같은 루트를 4피치(2·3피치 합쳐 2P 5.8)로 표기."
-},
-{
-"n": 6,
-"name": "다람쥐",
-"p": [
-"?"
-],
-"pts": [
-[
-69.5,
-87.5
-],
-[
-72.0,
-85.0
-],
-[
-75.0,
-82.0
-],
-[
-78.0,
-77.0
-],
-[
-78.0,
-73.0
-],
-[
-74.0,
-68.0
-],
-[
-73.5,
-64.0
-],
-[
-74.5,
-61.0
-],
-[
-72.3,
-58.9
-]
-],
-"type": "sport",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 볼트 점선 후 짧은 크랙, 박쥐 2번 확보점 옆 1번에서 끝남. 난이도 표기 없음."
-},
-{
-"n": 7,
-"name": "재원",
-"p": [
-"5.12",
-"5.9/A0",
-"5.9/A0",
-"5.8",
-"5.7"
-],
-"pts": [
-[
-73.5,
-86.5
-],
-[
-76.0,
-81.0
-],
-[
-78.5,
-77.0
-],
-[
-80.8,
-73.0
-],
-[
-80.3,
-68.0
-],
-[
-76.2,
-62.0
-],
-[
-74.3,
-56.2,
-1
-],
-[
-69.5,
-47.0
-],
-[
-68.4,
-45.2,
-1
-],
-[
-74.0,
-43.0
-],
-[
-72.5,
-36.0
-],
-[
-68.7,
-27.3,
-1
-],
-[
-70.8,
-17.0,
-1
-],
-[
-72.0,
-12.0
-],
-[
-73.5,
-4.3
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 1피치 난이도 '5.12' 뒤 글자가 세우 2번 동그라미에 가려 읽을 수 없음(5.12?). 2피치는 A0 후 두 갈래(둘 다 5.9). 3피치 5.9 후 크랙, A0 볼트."
-},
-{
-"n": 8,
-"name": "세우",
-"p": [
-"?",
-"5.9",
-"5.10c",
-"?",
-"?"
-],
-"pts": [
-[
-84.0,
-89.0
-],
-[
-86.0,
-86.0
-],
-[
-86.8,
-83.0,
-1
-],
-[
-86.0,
-78.0
-],
-[
-82.0,
-76.0
-],
-[
-80.5,
-70.0
-],
-[
-80.2,
-64.0,
-1
-],
-[
-78.0,
-57.0
-],
-[
-74.5,
-47.5
-],
-[
-72.0,
-46.0,
-1
-],
-[
-62.0,
-44.5
-],
-[
-52.0,
-42.5
-],
-[
-42.3,
-41.3,
-1
-],
-[
-42.6,
-37.0
-],
-[
-43.8,
-28.8
-]
-],
-"type": "multipitch",
-"notes": "난이도는 12쪽 동면 개념도❶에서 옮김. 1피치 크랙(난이도 표기 없음), 2피치 볼트 5.9, 3피치 5.10c(볼트+크랙). 3번에서 왼쪽으로 긴 점선 트래버스해 4번(영 3번 옆), 이후 '세우' 화살표로 허리테라스까지(영 4피치 선과 같은 방향). 4·5피치 난이도 표기 없음."
-}
-],
-"img": "topos/bk2-011.webp",
-"aspect": 0.737,
-"crop": [
-1.0,
-0,
-100,
-99.0
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "페이지에 제목 없음 — 12쪽 '선인봉 동면 개념도❶'과 같은 루트(영, 청악, 표범, 선암, 박쥐, 다람쥐, 재원, 세우)의 사진판."
+"notes": ""
 },
 {
 "page": {
@@ -80213,8 +74078,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.1
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 크랙 5.9, 2피치 볼트길 A0·5.10a·A0, 3·4피치 볼트 점선 5.9. 4번 확보점 = 허리테라스."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -80262,8 +74126,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.4
 ]
 ],
-"type": "multipitch",
-"notes": "볼트 점선(페이스). 1피치 5.11b, 2피치 난이도 표기 없음. 2번 확보점에서 끝남(이후 연결 표시 없음)."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -80344,7 +74207,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙 5.10a(5쪽 표범 개념도에는 1피치 최고 5.10c). 4번 확보점 = 허리테라스(P). 하단에 짧은 크랙 출발선 2개 더 그려져 있음."
+"notes": "1피치 크랙 5.10a"
 },
 {
 "n": 4,
@@ -80420,8 +74283,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.5
 ]
 ],
-"type": "multipitch",
-"notes": "볼트 점선. 4피치 난이도 표기 없음. 2번 확보점 부근(박쥐 3번 P)에서 '60m 한번에 하강 가능' 표시."
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -80500,7 +74362,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1번 확보점 P. 3번 확보점(P, 박쥐테라스 소나무)에서 60m 로프로 한 번에 하강 가능. 4피치 5.10a 크랙 후 허리테라스로 트래버스(왼쪽 5.9 점선 변형). 5피치는 우측의 다른 크랙(박쥐 5, 화살표 '박쥐')으로 오르는 변형도 있음. 4쪽 박쥐 개념도는 같은 루트를 4피치(2·3피치 합쳐 2P 5.8)로 표기."
+"notes": "5피치는 우측의 다른 크랙으로 오르는 변형도 있음"
 },
 {
 "n": 6,
@@ -80546,8 +74408,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.4
 ]
 ],
-"type": "sport",
-"notes": "볼트 점선 후 짧은 크랙, 박쥐 2번 확보점 옆 1번에서 끝남. 난이도 표기 없음."
+"type": "sport"
 },
 {
 "n": 7,
@@ -80626,7 +74487,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 난이도 '5.12' 뒤 글자가 세우 2번 동그라미에 가려 읽을 수 없음(5.12?). 2피치는 A0 후 두 갈래(둘 다 5.9). 3피치 5.9 후 크랙, A0 볼트."
+"notes": "3피치 5.9 후 크랙, A0 볼트"
 },
 {
 "n": 8,
@@ -80705,7 +74566,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙(난이도 표기 없음), 2피치 볼트 5.9, 3피치 5.10c(볼트+크랙). 3번에서 왼쪽으로 긴 점선 트래버스해 4번(영 3번 옆), 이후 '세우' 화살표로 허리테라스까지(영 4피치 선과 같은 방향). 4·5피치 난이도 표기 없음."
+"notes": "1피치 크랙, 2피치 볼트 5.9, 3피치 5.10c(볼트+크랙)"
 }
 ],
 "img": "topos/bk2-012.webp",
@@ -80723,474 +74584,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "피치 길이 표기 없음. 번호 동그라미 = 각 피치 끝 확보점(마지막 번호는 루트 끝). 허리테라스(P)에 영·세우·표범·박쥐 4번 확보점. 정상 표시는 상단 중앙. 좌하 정양, 우측 현암·선인A 방향 화살표. 11쪽 사진과 같은 루트."
-},
-{
-"page": {
-"vol": 2,
-"page": 13,
-"title": "선인봉 동면 (사진, 페이지 제목 없음)",
-"routes": [
-{
-"n": 1,
-"name": "하늘",
-"p": [
-"5.8",
-"5.9",
-"5.11c",
-"5.8/A0"
-],
-"pts": [
-[
-35.0,
-87.5
-],
-[
-33.5,
-80.0
-],
-[
-41.0,
-80.0
-],
-[
-48.5,
-75.8,
-1
-],
-[
-52.0,
-72.5
-],
-[
-43.5,
-65.0
-],
-[
-46.5,
-59.5
-],
-[
-52.8,
-57.3,
-1
-],
-[
-54.0,
-49.0
-],
-[
-52.5,
-35.5
-],
-[
-51.0,
-29.0
-],
-[
-48.2,
-27.8,
-1
-],
-[
-45.0,
-21.0
-],
-[
-41.5,
-12.0
-],
-[
-45.0,
-8.6
-]
-],
-"type": "multipitch",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 1피치 크랙 후 오른쪽 점선 트래버스, 5.8. 2피치 크랙 5.9 후 점선 트래버스. 3피치 크랙 5.9·5.11b, 상단 볼트 5.11c. 4피치 볼트 A0·5.8. 6쪽 하늘(거미) 개념도는 3피치를 5.9·5.11b·5.11a로 표기(이 쪽은 5.11c) — 차이 확인 필요."
-},
-{
-"n": 2,
-"name": "선인A",
-"p": [
-"?"
-],
-"pts": [
-[
-40.5,
-88.5
-],
-[
-41.0,
-85.0
-],
-[
-41.5,
-79.0
-],
-[
-38.0,
-70.0
-],
-[
-35.0,
-60.0
-],
-[
-33.0,
-50.0
-],
-[
-32.0,
-40.0
-],
-[
-33.0,
-28.0
-],
-[
-35.5,
-20.0
-],
-[
-37.5,
-10.0
-],
-[
-39.0,
-2.0
-]
-],
-"type": "trad",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 좌측 긴 크랙 선. 이 쪽에서는 참고선으로만 그려져 확보점·난이도 표기 없음(피치 수 미상)."
-},
-{
-"n": 3,
-"name": "현암",
-"p": [
-"5.9",
-"5.11c",
-"A0",
-"5.9",
-"5.11c",
-"5.9"
-],
-"pts": [
-[
-45.3,
-91.5
-],
-[
-45.8,
-82.0
-],
-[
-46.2,
-75.8,
-1
-],
-[
-41.5,
-74.0
-],
-[
-37.0,
-60.0
-],
-[
-36.8,
-58.2,
-1
-],
-[
-44.5,
-49.0
-],
-[
-43.8,
-45.5,
-1
-],
-[
-42.5,
-38.0
-],
-[
-41.3,
-34.5,
-1
-],
-[
-37.0,
-34.5
-],
-[
-36.3,
-28.0
-],
-[
-37.0,
-22.3,
-1
-],
-[
-37.0,
-13.0
-],
-[
-43.8,
-8.2
-]
-],
-"type": "multipitch",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 1피치 크랙 5.9, 2피치 볼트 5.11c, 3피치 볼트 A0, 4피치 볼트 5.9 후 가로 크랙 위 4번, 5피치 쌍볼트 지나 5.11c, 6피치 볼트(5.9 표기, 하늘 볼트선 옆이라 소속 약간 불확실)."
-},
-{
-"n": 4,
-"name": "골수",
-"p": [
-"5.10c"
-],
-"pts": [
-[
-48.0,
-93.0
-],
-[
-48.0,
-86.0
-],
-[
-48.5,
-81.0
-],
-[
-49.5,
-77.0
-],
-[
-50.1,
-76.1
-]
-],
-"type": "sport",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 볼트 점선 한 피치, 1번(남색)에서 끝남."
-},
-{
-"n": 5,
-"name": "설우",
-"p": [
-"5.9",
-"5.11c",
-"5.11b",
-"5.11a"
-],
-"pts": [
-[
-47.8,
-93.0
-],
-[
-48.0,
-86.0
-],
-[
-53.5,
-80.0
-],
-[
-56.0,
-75.0,
-1
-],
-[
-59.0,
-72.0
-],
-[
-58.8,
-66.0
-],
-[
-61.5,
-53.0
-],
-[
-63.8,
-50.4,
-1
-],
-[
-63.0,
-44.0
-],
-[
-61.8,
-36.0
-],
-[
-60.0,
-33.3,
-1
-],
-[
-60.5,
-28.0
-],
-[
-64.0,
-22.0
-],
-[
-62.5,
-19.0
-]
-],
-"type": "multipitch",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 볼트 점선 위주. 2피치는 5.10c 볼트 후 크랙, 5.11c. 3피치 5.10b·5.11b 표기."
-},
-{
-"n": 6,
-"name": "푸른",
-"p": [
-"5.9",
-"5.11a",
-"5.11a",
-"?",
-"5.10a"
-],
-"pts": [
-[
-52.5,
-90.5
-],
-[
-53.0,
-86.0
-],
-[
-54.2,
-82.0
-],
-[
-54.6,
-75.0,
-1
-],
-[
-54.6,
-67.0
-],
-[
-54.8,
-58.3,
-1
-],
-[
-56.0,
-50.0
-],
-[
-55.3,
-40.0
-],
-[
-54.0,
-34.2,
-1
-],
-[
-55.0,
-28.0
-],
-[
-54.2,
-23.5,
-1
-],
-[
-51.0,
-20.0
-],
-[
-49.5,
-16.0
-],
-[
-48.5,
-9.2
-]
-],
-"type": "multipitch",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 1피치 크랙 5.9, 2·3피치 볼트 5.11a(두 표기 모두 둘째 '1'이 선인B 선과 겹쳐 흐림), 3피치 상단은 크랙. 4피치 난이도 표기 없음. 5피치 볼트 5.10a."
-},
-{
-"n": 7,
-"name": "선인B",
-"p": [
-"?"
-],
-"pts": [
-[
-61.5,
-87.0
-],
-[
-60.5,
-80.0
-],
-[
-58.5,
-76.0
-],
-[
-56.0,
-70.0
-],
-[
-56.5,
-62.0
-],
-[
-57.5,
-50.0
-],
-[
-57.0,
-40.0
-],
-[
-55.5,
-30.0
-],
-[
-54.8,
-20.0
-],
-[
-55.0,
-10.0
-]
-],
-"type": "trad",
-"notes": "난이도는 14쪽 동면 개념도❷에서 옮김. 우측 긴 크랙 선(중간에 갈라지는 크랙 여러 갈래). 이 쪽에서는 참고선으로만 그려져 확보점·난이도 표기 없음(피치 수 미상)."
-}
-],
-"img": "topos/bk2-013.webp",
-"aspect": 0.737,
-"crop": [
-1.0,
-0,
-100,
-99.0
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "페이지에 제목 없음 — 14쪽 '선인봉 동면 개념도❷'와 같은 루트(하늘, 선인A, 현암, 골수, 설우, 푸른, 선인B)의 사진판."
+"notes": ""
 },
 {
 "page": {
@@ -81273,7 +74667,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙 후 오른쪽 점선 트래버스, 5.8. 2피치 크랙 5.9 후 점선 트래버스. 3피치 크랙 5.9·5.11b, 상단 볼트 5.11c. 4피치 볼트 A0·5.8. 6쪽 하늘(거미) 개념도는 3피치를 5.9·5.11b·5.11a로 표기(이 쪽은 5.11c) — 차이 확인 필요."
+"notes": "3피치 크랙 5.9·5.11b, 상단 볼트 5.11c. 4피치 볼트 A0·5.8. 차이 확인 필요"
 },
 {
 "n": 2,
@@ -81323,8 +74717,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.0
 ]
 ],
-"type": "trad",
-"notes": "좌측 긴 크랙 선. 이 쪽에서는 참고선으로만 그려져 확보점·난이도 표기 없음(피치 수 미상)."
+"type": "trad"
 },
 {
 "n": 3,
@@ -81405,7 +74798,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙 5.9, 2피치 볼트 5.11c, 3피치 볼트 A0, 4피치 볼트 5.9 후 가로 크랙 위 4번, 5피치 쌍볼트 지나 5.11c, 6피치 볼트(5.9 표기, 하늘 볼트선 옆이라 소속 약간 불확실)."
+"notes": "1피치 크랙 5.9, 2피치 볼트 5.11c, 3피치 볼트 A0, 4피치 볼트 5.9 후 가로 크랙 위 4번, 5피치 쌍볼트 지나 5.11c, 6피치 볼트"
 },
 {
 "n": 4,
@@ -81439,8 +74832,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 76.3
 ]
 ],
-"type": "sport",
-"notes": "볼트 점선 한 피치, 1번(남색)에서 끝남."
+"type": "sport"
 },
 {
 "n": 5,
@@ -81517,7 +74909,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "볼트 점선 위주. 2피치는 5.10c 볼트 후 크랙, 5.11c. 3피치 5.10b·5.11b 표기."
+"notes": "2피치는 5.10c 볼트 후 크랙, 5.11c"
 },
 {
 "n": 6,
@@ -81596,7 +74988,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙 5.9, 2·3피치 볼트 5.11a(두 표기 모두 둘째 '1'이 선인B 선과 겹쳐 흐림), 3피치 상단은 크랙. 4피치 난이도 표기 없음. 5피치 볼트 5.10a."
+"notes": "1피치 크랙 5.9, 2·3피치 볼트 5.11a, 3피치 상단은 크랙. 5피치 볼트 5.10a"
 },
 {
 "n": 7,
@@ -81646,8 +75038,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.7
 ]
 ],
-"type": "trad",
-"notes": "우측 긴 크랙 선(중간에 갈라지는 크랙 여러 갈래). 이 쪽에서는 참고선으로만 그려져 확보점·난이도 표기 없음(피치 수 미상)."
+"type": "trad"
 }
 ],
 "img": "topos/bk2-014.webp",
@@ -81665,565 +75056,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "피치 길이 표기 없음. 번호 동그라미 = 각 피치 끝 확보점(마지막 번호는 루트 끝). 루트 끝: 하늘 4·현암 6·푸른 5·설우 4 (정상부). 13쪽 사진과 같은 루트."
-},
-{
-"page": {
-"vol": 2,
-"page": 15,
-"title": "선인봉 동면 우측 (사진, 페이지 제목 없음)",
-"routes": [
-{
-"n": 1,
-"name": "설우",
-"p": [
-"5.9",
-"5.11c",
-"5.11b",
-"5.11a"
-],
-"pts": [
-[
-13.0,
-92.0
-],
-[
-17.0,
-87.5
-],
-[
-22.6,
-84.4,
-1
-],
-[
-27.0,
-81.5
-],
-[
-31.0,
-78.5
-],
-[
-35.0,
-72.0
-],
-[
-37.0,
-68.2,
-1
-],
-[
-38.6,
-63.4
-],
-[
-40.0,
-59.0
-],
-[
-41.4,
-55.8,
-1
-],
-[
-44.3,
-51.6
-],
-[
-46.1,
-48.1
-]
-],
-"type": "multipitch",
-"notes": "이 쪽에는 난이도 표기 없음 — 14쪽 동면 개념도❷의 설우 값을 옮김(4피치, 4번에서 끝). 사진 각도가 달라 왼쪽 아래에서 비스듬히 보임."
-},
-{
-"n": 2,
-"name": "선인B",
-"p": [
-"?"
-],
-"pts": [
-[
-24.5,
-89.0
-],
-[
-25.5,
-85.0
-],
-[
-30.0,
-78.5
-],
-[
-35.0,
-70.0
-],
-[
-40.0,
-60.0
-],
-[
-43.0,
-52.0
-],
-[
-44.1,
-50.0
-],
-[
-44.6,
-39.5
-],
-[
-45.4,
-36.8
-]
-],
-"type": "trad",
-"notes": "긴 크랙 선, 확보점·난이도 표기 없음(참고선). 위쪽은 '선인B' 글자 부근까지 보임."
-},
-{
-"n": 3,
-"name": "요델버트레스",
-"p": [
-[
-"5.11a",
-33.0
-],
-[
-"5.9",
-36.0
-],
-[
-"5.10d",
-26.0
-],
-[
-"?",
-20.0
-],
-[
-"5.8",
-36.0
-],
-[
-"A1",
-38.0
-]
-],
-"pts": [
-[
-51.1,
-86.0
-],
-[
-49.5,
-75.3
-],
-[
-48.6,
-72.0,
-1
-],
-[
-48.9,
-63.4
-],
-[
-48.0,
-56.4,
-1
-],
-[
-50.0,
-49.7
-],
-[
-51.0,
-45.7,
-1
-],
-[
-48.2,
-49.0
-],
-[
-45.4,
-38.7
-],
-[
-36.4,
-38.2,
-1
-],
-[
-43.9,
-32.6
-],
-[
-49.5,
-25.8
-],
-[
-55.0,
-16.8,
-1
-],
-[
-62.1,
-8.7
-],
-[
-73.5,
-4.2
-]
-],
-"type": "multipitch",
-"notes": "이 쪽에는 난이도 표기 없음 — 3쪽 요델버트레스 개념도의 피치 값을 옮김(6피치, 사진의 확보점 1~6과 일치). 3번 후 왼쪽 아래로 내려가 트래버스하여 4번."
-},
-{
-"n": 4,
-"name": "미상? (붉은색)",
-"p": [
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-48.8,
-90.3
-],
-[
-47.1,
-80.3
-],
-[
-45.3,
-76.3,
-1
-],
-[
-45.7,
-72.6
-],
-[
-46.8,
-66.6
-],
-[
-49.3,
-60.4,
-1
-],
-[
-49.6,
-56.8
-],
-[
-51.4,
-48.9
-],
-[
-53.6,
-44.0
-],
-[
-54.0,
-40.3,
-1
-],
-[
-50.4,
-36.6
-],
-[
-50.5,
-30.3
-],
-[
-51.6,
-28.0
-]
-],
-"type": "multipitch",
-"notes": "루트명 '미상?(Unknown)' 붉은 선. 난이도 표기 없음. 4번 확보점에서 끝남."
-},
-{
-"n": 5,
-"name": "한마음",
-"p": [
-"?",
-"?"
-],
-"pts": [
-[
-47.5,
-94.0
-],
-[
-47.3,
-87.4
-],
-[
-43.6,
-85.0
-],
-[
-42.9,
-80.3
-],
-[
-40.9,
-79.6,
-1
-],
-[
-41.0,
-77.0
-],
-[
-41.6,
-74.9
-]
-],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 2번 확보점에서 끝남."
-},
-{
-"n": 6,
-"name": "미상? (주황색)",
-"p": [
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-54.6,
-77.1
-],
-[
-52.1,
-72.6
-],
-[
-50.7,
-67.9
-],
-[
-50.4,
-63.6,
-1
-],
-[
-50.7,
-59.7
-],
-[
-51.4,
-52.9
-],
-[
-52.9,
-47.6
-],
-[
-55.6,
-42.0,
-1
-],
-[
-55.5,
-36.0
-],
-[
-55.5,
-31.3
-]
-],
-"type": "multipitch",
-"notes": "루트명 '미상?(Unknown)' 주황 선. 난이도 표기 없음. 3번 확보점에서 끝남."
-},
-{
-"n": 7,
-"name": "연대배첼로",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-55.4,
-75.1
-],
-[
-55.7,
-71.6
-],
-[
-51.8,
-66.6
-],
-[
-51.6,
-63.4
-],
-[
-53.2,
-58.2
-],
-[
-56.4,
-53.4,
-1
-],
-[
-53.9,
-47.6
-],
-[
-56.4,
-43.6,
-1
-],
-[
-51.4,
-38.7
-],
-[
-53.2,
-32.6
-],
-[
-54.4,
-24.6,
-1
-],
-[
-55.7,
-21.6
-],
-[
-59.6,
-18.2,
-1
-],
-[
-66.4,
-10.5
-],
-[
-74.9,
-3.7
-]
-],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 5번 확보점(정상부, 요델버트레스 6·써미트 5 옆)에서 끝남."
-},
-{
-"n": 8,
-"name": "써미트",
-"p": [
-"?",
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-63.6,
-71.8
-],
-[
-58.6,
-66.0
-],
-[
-55.0,
-59.7
-],
-[
-58.3,
-54.2,
-1
-],
-[
-59.6,
-49.5
-],
-[
-62.5,
-43.7
-],
-[
-61.4,
-39.1,
-1
-],
-[
-63.6,
-34.7
-],
-[
-62.3,
-27.9
-],
-[
-61.7,
-26.5,
-1
-],
-[
-61.8,
-19.5
-],
-[
-66.7,
-14.1,
-1
-],
-[
-67.9,
-11.6
-],
-[
-72.9,
-7.9
-],
-[
-74.8,
-4.9
-]
-],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 5번 확보점(정상부)에서 끝남."
-}
-],
-"img": "topos/bk2-015.webp",
-"aspect": 0.737,
-"crop": [
-1.0,
-0,
-100,
-99.0
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "페이지에 제목·난이도 표기 없음. 사진 위에 루트선과 확보점 번호만 있음: 설우, 선인B, 요델버트레스, 미상?(붉은), 한마음, 미상?(주황), 연대배첼로, 써미트. 요델버트레스·설우 난이도는 3쪽·14쪽에서 옮김, 나머지는 '?'. 이 쪽의 선화 개념도는 맡은 범위(1~15쪽) 밖일 수 있음."
+"notes": "루트 끝: 하늘 4·현암 6·푸른 5·설우 4 (정상부)"
 },
 {
 "page": {
@@ -82305,8 +75138,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.6
 ]
 ],
-"type": "multipitch",
-"notes": "2피치 구간에 5.10c·5.11c, 3피치 구간에 5.11b·5.10b 두 표기가 있어 높은 값을 적음. 4피치 끝(설우④)은 요델버트레스 ③에서 화살표로 이어짐."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -82356,8 +75188,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.3
 ]
 ],
-"type": "multipitch",
-"notes": "이 그림에는 실선(피치 번호·난이도 없음)과 진행 방향 화살표만 있음. 위쪽 끝이 불분명하여 보이는 데까지만 기록."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -82409,8 +75240,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 74.6
 ]
 ],
-"type": "multipitch",
-"notes": "그림에 ②까지만 표시됨. 1피치 표기는 5.10d로 보이나 일부 가려짐."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -82494,8 +75324,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.7
 ]
 ],
-"type": "multipitch",
-"notes": "빨간색 '미상? Unknown' 루트. 난이도 표기 없음(4피치 근처 5.11a·5.9 표기는 색으로 보아 연대배첼로 것으로 판단)."
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -82603,8 +75432,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 3.6
 ]
 ],
-"type": "multipitch",
-"notes": "3피치 근처에 5.10c(또는 5.10d)로 보이는 표기가 하나 더 있음. ③에서 설우④ 쪽으로 화살표 후 크랙(5.9)으로 올라 왼쪽 ④ 테라스로 감."
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -82671,7 +75499,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "주황색 '미상? Unknown' 루트(오른쪽). 난이도 표기 없음. ③에서 끝남."
+"notes": "③에서 끝남"
 },
 {
 "n": 7,
@@ -82753,8 +75581,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 3.2
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 5.8 표기는 연대배첼로 크랙과 써미트 크랙 사이에 있어 귀속이 불확실. 3피치는 5.11a·5.9 표기와 ③ 직전 A0 구간이 있음. 4피치 표기 없음."
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -82848,8 +75675,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 4.3
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 시작부 크랙 여러 줄의 연결이 불분명. 3피치(지붕 아래 통과) 표기 없음."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-016.webp",
@@ -82867,329 +75693,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "원은 피치 끝 확보점 번호(①=1피치 끝). 그림에 피치 길이 표기 없음. 하단 화살표 '하늘'·'푸른'·'선인B', 오른쪽 '학교'·'선인C'는 이웃 루트 방향 표시."
-},
-{
-"page": {
-"vol": 2,
-"page": 17,
-"title": "선인봉 동면 (사진, 개념도④ 대응)",
-"routes": [
-{
-"n": 1,
-"name": "학교",
-"p": [
-"5.8",
-"?",
-"5.8",
-"5.9",
-"5.8",
-"5.8"
-],
-"pts": [
-[
-30.0,
-81.8
-],
-[
-31.4,
-76.8
-],
-[
-34.3,
-73.7
-],
-[
-35.0,
-65.0
-],
-[
-38.6,
-61.6
-],
-[
-40.7,
-59.8,
-1
-],
-[
-42.5,
-51.9,
-1
-],
-[
-42.7,
-46.5,
-1
-],
-[
-45.7,
-42.1
-],
-[
-50.0,
-36.8
-],
-[
-53.6,
-35.4,
-1
-],
-[
-58.1,
-28.5,
-1
-],
-[
-58.6,
-24.2
-],
-[
-62.1,
-21.1
-],
-[
-67.9,
-15.8
-],
-[
-71.4,
-10.4
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도④(p18) 값."
-},
-{
-"n": 2,
-"name": "선인C",
-"p": [
-"?"
-],
-"pts": [
-[
-40.4,
-89.5
-],
-[
-40.7,
-81.3
-],
-[
-46.0,
-67.9
-],
-[
-47.1,
-64.5
-],
-[
-51.4,
-50.0
-],
-[
-52.5,
-45.8
-]
-],
-"type": "multipitch",
-"notes": "사진에는 '선인C' 이름표와 방향 화살표만 있음. pts는 화살표 위치."
-},
-{
-"n": 3,
-"name": "막내",
-"p": [
-"5.11a",
-"5.10c",
-"5.11d",
-"5.9/A0",
-"A0",
-"5.7/A0"
-],
-"pts": [
-[
-43.2,
-83.2
-],
-[
-50.0,
-76.8
-],
-[
-52.9,
-72.6,
-1
-],
-[
-57.1,
-66.3
-],
-[
-62.9,
-64.2
-],
-[
-64.3,
-61.6
-],
-[
-65.6,
-57.9,
-1
-],
-[
-66.8,
-52.6
-],
-[
-69.3,
-46.3
-],
-[
-70.2,
-42.9,
-1
-],
-[
-68.6,
-46.3
-],
-[
-61.1,
-41.8
-],
-[
-62.5,
-37.4
-],
-[
-57.7,
-33.5,
-1
-],
-[
-62.1,
-27.4
-],
-[
-65.1,
-22.6,
-1
-],
-[
-68.6,
-18.4
-],
-[
-72.1,
-14.2
-],
-[
-75.4,
-11.3
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도④(p18) 값."
-},
-{
-"n": 4,
-"name": "경송B",
-"p": [
-"5.12a",
-"5.10c",
-"5.10c",
-"5.10b"
-],
-"pts": [
-[
-46.1,
-71.8
-],
-[
-50.0,
-65.0
-],
-[
-51.4,
-61.0
-],
-[
-53.4,
-58.2,
-1
-],
-[
-55.0,
-53.2
-],
-[
-59.3,
-49.7
-],
-[
-64.3,
-47.6
-],
-[
-67.9,
-46.3
-],
-[
-68.4,
-42.7,
-1
-],
-[
-68.9,
-40.0
-],
-[
-70.7,
-31.6
-],
-[
-72.1,
-24.7
-],
-[
-73.4,
-21.4,
-1
-],
-[
-74.6,
-15.3
-],
-[
-75.7,
-12.6
-],
-[
-77.1,
-11.6
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도④(p18) 값."
-}
-],
-"img": "topos/bk2-017.webp",
-"aspect": 0.7369,
-"crop": [
-0,
-0,
-100,
-100
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "캡션 없는 사진 페이지(개념도④ p18과 같은 루트). 원 숫자는 피치 끝 확보점 번호."
+"notes": ""
 },
 {
 "page": {
@@ -83295,8 +75799,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 10.1
 ]
 ],
-"type": "multipitch",
-"notes": "1피치에 5.8 표기 2곳. 2피치(①→②) 난이도 표기 없음."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -83330,8 +75833,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.4
 ]
 ],
-"type": "multipitch",
-"notes": "이 그림에는 출발 표시선과 '선인C' 방향 화살표 2개만 있음(루트 선·난이도 없음). pts는 화살표 위치."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -83455,8 +75957,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.0
 ]
 ],
-"type": "multipitch",
-"notes": "2피치 끝 아래와 ③ 근처에 P 표시. 4피치는 ③에서 왼쪽으로 화살표·A0 트래버스 후 크랙(5.9)으로 ④. 5.11d 표기는 ②와 ③ 사이 오른쪽에 있음."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -83560,8 +76061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.3
 ]
 ],
-"type": "multipitch",
-"notes": "2피치에 5.10b·5.10c, 4피치에 5.10b·5.9 표기가 있어 높은 값을 적음. ② 아래 P 표시."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-018.webp",
@@ -83579,517 +76079,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "원 숫자는 피치 끝 확보점 번호. 피치 길이 표기 없음. P는 확보/중간 지점 표시로 보임(의미 불명). 왼쪽 아래 '연대배첼로' 화살표는 왼쪽 이웃 루트 방향, 위쪽 '붉은벽' 표기. 사진은 p17."
-},
-{
-"page": {
-"vol": 2,
-"page": 19,
-"title": "선인봉 동면 (사진, 개념도⑤ 대응)",
-"routes": [
-{
-"n": 1,
-"name": "써미트연습",
-"p": [
-"5.10b"
-],
-"pts": [
-[
-37.1,
-76.8
-],
-[
-38.6,
-68.4
-],
-[
-39.5,
-63.3
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. 1피치(①까지)만 표시. 그림에는 첫 피치만 있어 전체 피치 수 불명."
-},
-{
-"n": 2,
-"name": "한솔",
-"p": [
-"5.11c",
-"5.11b"
-],
-"pts": [
-[
-41.1,
-78.4
-],
-[
-41.8,
-66.3
-],
-[
-42.7,
-64.5,
-1
-],
-[
-46.4,
-58.9
-],
-[
-45.7,
-52.6
-],
-[
-44.9,
-50.2
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. ②까지 표시."
-},
-{
-"n": 3,
-"name": "써미트B",
-"p": [
-"5.10b",
-"5.11a",
-"5.11c",
-"5.10a/A0",
-"5.9"
-],
-"pts": [
-[
-43.6,
-79.7
-],
-[
-46.4,
-66.8
-],
-[
-47.6,
-65.2,
-1
-],
-[
-52.9,
-62.9
-],
-[
-54.6,
-57.9
-],
-[
-53.6,
-52.6
-],
-[
-50.9,
-49.2,
-1
-],
-[
-47.9,
-41.1
-],
-[
-45.7,
-34.2
-],
-[
-43.1,
-28.6,
-1
-],
-[
-41.4,
-21.1
-],
-[
-38.1,
-14.9,
-1
-],
-[
-35.7,
-10.5
-],
-[
-34.3,
-9.1
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. 2피치 5.11a 표기는 참사랑 ②와 가까워 귀속이 약간 불확실. ⑤ 직전 구간 점선."
-},
-{
-"n": 4,
-"name": "처음처럼",
-"p": [
-"5.10a"
-],
-"pts": [
-[
-45.7,
-82.1
-],
-[
-47.1,
-73.7
-],
-[
-49.3,
-67.9
-],
-[
-50.1,
-65.8
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. 1피치(①까지)만 표시. 그림에는 첫 피치만 있어 전체 피치 수 불명."
-},
-{
-"n": 5,
-"name": "참사랑",
-"p": [
-"5.10b",
-"5.10a"
-],
-"pts": [
-[
-48.6,
-84.2
-],
-[
-50.4,
-72.6
-],
-[
-51.1,
-67.9
-],
-[
-55.0,
-66.6
-],
-[
-56.9,
-66.6,
-1
-],
-[
-56.4,
-60.5
-],
-[
-56.1,
-56.8
-],
-[
-54.8,
-54.5
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. ①에서 오른쪽으로 짧게 트래버스 후 위로. ②까지 표시."
-},
-{
-"n": 6,
-"name": "날라리",
-"p": [
-"5.9"
-],
-"pts": [
-[
-48.6,
-84.2
-],
-[
-52.9,
-82.6
-],
-[
-52.9,
-68.4
-],
-[
-52.4,
-65.9
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. 출발부에 '와이어' 표시(고정 와이어 구간으로 보임). 1피치(①까지)만 표시. 그림에는 첫 피치만 있어 전체 피치 수 불명."
-},
-{
-"n": 7,
-"name": "청암",
-"p": [
-"5.8",
-"5.10a",
-"5.11a",
-"5.10c",
-"5.10b/A0",
-"5.8",
-"5.8"
-],
-"pts": [
-[
-56.1,
-90.5
-],
-[
-56.8,
-82.1
-],
-[
-57.4,
-78.9,
-1
-],
-[
-58.6,
-73.7
-],
-[
-61.9,
-68.4,
-1
-],
-[
-61.4,
-62.1
-],
-[
-57.1,
-55.1,
-1
-],
-[
-54.3,
-50.5
-],
-[
-50.0,
-44.2
-],
-[
-48.6,
-40.8,
-1
-],
-[
-44.3,
-34.7
-],
-[
-39.5,
-28.8,
-1
-],
-[
-37.1,
-22.1
-],
-[
-34.9,
-20.0,
-1
-],
-[
-32.9,
-15.8
-],
-[
-30.9,
-11.3
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. 5피치는 A0·5.10b 표기, ⑥ 부근에서 다른 실선(경송B·막내 쪽 P 지점에서 올라오는 선)과 만남."
-},
-{
-"n": 8,
-"name": "알피니즘",
-"p": [
-"5.6",
-"5.8",
-"5.8",
-"5.9",
-"5.9",
-"5.10a"
-],
-"pts": [
-[
-65.4,
-91.6
-],
-[
-61.4,
-84.2
-],
-[
-60.7,
-80.8,
-1
-],
-[
-62.1,
-73.2
-],
-[
-63.9,
-69.7,
-1
-],
-[
-62.1,
-63.2
-],
-[
-60.2,
-56.6,
-1
-],
-[
-57.1,
-48.4
-],
-[
-55.0,
-42.4,
-1
-],
-[
-51.4,
-32.6
-],
-[
-50.2,
-29.1,
-1
-],
-[
-47.1,
-22.1
-],
-[
-42.9,
-14.7
-],
-[
-40.2,
-10.5
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값."
-},
-{
-"n": 9,
-"name": "삼선",
-"p": [
-"?"
-],
-"pts": [
-[
-72.9,
-90.3
-],
-[
-72.1,
-82.1
-],
-[
-70.6,
-77.5
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. ①까지만 표시, 난이도 표기 없음. 그림에는 첫 피치만 있어 전체 피치 수 불명."
-},
-{
-"n": 10,
-"name": "구조대",
-"p": [
-"?",
-"?",
-"?",
-"?"
-],
-"pts": [
-[
-75.7,
-92.4
-],
-[
-76.4,
-78.9
-],
-[
-74.3,
-73.7
-],
-[
-71.6,
-70.8,
-1
-],
-[
-68.6,
-66.3
-],
-[
-66.1,
-54.8,
-1
-],
-[
-61.4,
-44.7
-],
-[
-57.4,
-37.8,
-1
-],
-[
-54.3,
-33.7
-],
-[
-50.0,
-26.3
-],
-[
-45.7,
-18.4
-],
-[
-42.3,
-10.9
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑤(p20) 값. 난이도 표기 없음. 출발부에 점선 옆으로 빨간 실선(크랙/모서리)이 나란히 있음."
-}
-],
-"img": "topos/bk2-019.webp",
-"aspect": 0.7369,
-"crop": [
-0,
-0,
-100,
-100
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "캡션 없는 사진 페이지(개념도⑤ p20과 같은 루트). 원 숫자는 피치 끝 확보점 번호."
+"notes": ""
 },
 {
 "page": {
@@ -84137,8 +76127,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 63.6
 ]
 ],
-"type": "multipitch",
-"notes": "1피치(①까지)만 표시. 그림에는 첫 피치만 있어 전체 피치 수 불명."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -84198,8 +76187,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.4
 ]
 ],
-"type": "multipitch",
-"notes": "②까지 표시."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -84305,8 +76293,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.3
 ]
 ],
-"type": "multipitch",
-"notes": "2피치 5.11a 표기는 참사랑 ②와 가까워 귀속이 약간 불확실. ⑤ 직전 구간 점선."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -84348,8 +76335,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.1
 ]
 ],
-"type": "multipitch",
-"notes": "1피치(①까지)만 표시. 그림에는 첫 피치만 있어 전체 피치 수 불명."
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -84406,7 +76392,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "①에서 오른쪽으로 짧게 트래버스 후 위로. ②까지 표시."
+"notes": "①에서 오른쪽으로 짧게 트래버스 후 위로"
 },
 {
 "n": 6,
@@ -84448,8 +76434,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.2
 ]
 ],
-"type": "multipitch",
-"notes": "출발부에 '와이어' 표시(고정 와이어 구간으로 보임). 1피치(①까지)만 표시. 그림에는 첫 피치만 있어 전체 피치 수 불명."
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -84571,8 +76556,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.6
 ]
 ],
-"type": "multipitch",
-"notes": "5피치는 A0·5.10b 표기, ⑥ 부근에서 다른 실선(경송B·막내 쪽 P 지점에서 올라오는 선)과 만남."
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -84718,8 +76702,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 77.8
 ]
 ],
-"type": "multipitch",
-"notes": "①까지만 표시, 난이도 표기 없음. 그림에는 첫 피치만 있어 전체 피치 수 불명."
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -84819,8 +76802,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.3
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 출발부에 점선 옆으로 빨간 실선(크랙/모서리)이 나란히 있음."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-020.webp",
@@ -84838,250 +76820,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "원 숫자는 피치 끝 확보점 번호. 피치 길이 표기 없음. 왼쪽의 '경송B'·'막내'·'선인C' 화살표와 P 표시는 이웃 루트(개념도④) 방향/지점."
-},
-{
-"page": {
-"vol": 2,
-"page": 21,
-"title": "선인봉 동면 (사진, 개념도⑥ 대응)",
-"routes": [
-{
-"n": 1,
-"name": "은벽",
-"p": [
-"?",
-"5.8",
-"5.8",
-"5.7"
-],
-"pts": [
-[
-32.1,
-92.6
-],
-[
-32.9,
-82.1
-],
-[
-35.4,
-76.3
-],
-[
-37.1,
-71.8,
-1
-],
-[
-40.0,
-68.4
-],
-[
-43.6,
-62.6
-],
-[
-44.1,
-53.4,
-1
-],
-[
-45.7,
-43.7
-],
-[
-45.9,
-33.6,
-1
-],
-[
-42.1,
-32.4
-],
-[
-38.6,
-31.8
-],
-[
-37.9,
-23.7
-],
-[
-38.9,
-15.8
-],
-[
-38.6,
-8.4
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑥(p22) 값. 1피치(출발→①) 난이도 표기 없음. ③에서 왼쪽으로 트래버스 후 실선(크랙)으로 ④."
-},
-{
-"n": 2,
-"name": "경송A",
-"p": [
-"5.10b",
-"5.9",
-"5.10c",
-"5.10a",
-"5.10b/A0"
-],
-"pts": [
-[
-42.1,
-90.0
-],
-[
-45.7,
-85.8
-],
-[
-47.9,
-82.6
-],
-[
-47.5,
-78.9
-],
-[
-46.1,
-73.7,
-1
-],
-[
-42.1,
-73.2
-],
-[
-43.2,
-62.4
-],
-[
-41.1,
-61.7,
-1
-],
-[
-40.7,
-52.6
-],
-[
-41.1,
-43.9,
-1
-],
-[
-37.6,
-43.2
-],
-[
-37.6,
-36.8
-],
-[
-38.9,
-34.2
-],
-[
-41.9,
-33.4,
-1
-],
-[
-42.5,
-28.4
-],
-[
-45.0,
-22.1
-],
-[
-43.6,
-17.4
-],
-[
-45.0,
-14.7
-],
-[
-44.1,
-7.6
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑥(p22) 값. 이름표는 '경송 Gyeongsong A'. 출발부 크랙(실선) 후 점선. ①·③에서 왼쪽으로 옮겨 감. 5피치에 A0 구간과 5.10b 표기."
-},
-{
-"n": 3,
-"name": "진달래",
-"p": [
-"5.8",
-"5.11c",
-"5.8"
-],
-"pts": [
-[
-54.6,
-83.2
-],
-[
-52.9,
-75.3
-],
-[
-50.0,
-70.0
-],
-[
-49.1,
-68.7,
-1
-],
-[
-48.6,
-57.9
-],
-[
-48.6,
-50.6,
-1
-],
-[
-50.0,
-42.1
-],
-[
-51.1,
-32.6
-],
-[
-51.1,
-28.1
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑥(p22) 값."
-}
-],
-"img": "topos/bk2-021.webp",
-"aspect": 0.7369,
-"crop": [
-0,
-0,
-100,
-100
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "캡션 없는 사진 페이지(개념도⑥ p22와 같은 루트). 원 숫자는 피치 끝 확보점 번호."
+"notes": ""
 },
 {
 "page": {
@@ -85167,8 +76906,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 8.2
 ]
 ],
-"type": "multipitch",
-"notes": "1피치(출발→①) 난이도 표기 없음. ③에서 왼쪽으로 트래버스 후 실선(크랙)으로 ④."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -85283,7 +77021,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "이름표는 '경송 Gyeongsong A'. 출발부 크랙(실선) 후 점선. ①·③에서 왼쪽으로 옮겨 감. 5피치에 A0 구간과 5.10b 표기."
+"notes": "이름표는 '경송 Gyeongsong A'. ①·③에서 왼쪽으로 옮겨 감"
 },
 {
 "n": 3,
@@ -85367,472 +77105,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "원 숫자는 피치 끝 확보점 번호. 피치 길이 표기 없음. 왼쪽 아래 '구조대' 화살표는 이웃 루트 방향."
-},
-{
-"page": {
-"vol": 2,
-"page": 23,
-"title": "선인봉 동면 (사진, 개념도⑦ 대응)",
-"routes": [
-{
-"n": 1,
-"name": "명심하나",
-"p": [
-"5.10c",
-"5.10b",
-"A1",
-"5.10b",
-"5.7"
-],
-"pts": [
-[
-53.6,
-90.0
-],
-[
-52.5,
-78.9
-],
-[
-51.4,
-73.7
-],
-[
-50.4,
-68.9,
-1
-],
-[
-48.6,
-60.5
-],
-[
-46.8,
-53.4,
-1
-],
-[
-51.4,
-48.4
-],
-[
-56.4,
-40.1,
-1
-],
-[
-54.3,
-33.7
-],
-[
-51.3,
-28.4,
-1
-],
-[
-47.1,
-20.0
-],
-[
-40.0,
-14.2
-],
-[
-36.1,
-11.1
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. 이름표 'Myeongsim 1'. ②→③ A1 구간."
-},
-{
-"n": 2,
-"name": "명심둘",
-"p": [
-"5.9",
-"5.10d",
-"5.10a",
-"5.10b",
-"5.7"
-],
-"pts": [
-[
-59.6,
-87.4
-],
-[
-57.1,
-76.3
-],
-[
-54.3,
-68.4
-],
-[
-52.7,
-65.5,
-1
-],
-[
-55.0,
-62.1
-],
-[
-57.0,
-55.9,
-1
-],
-[
-56.8,
-47.4
-],
-[
-56.4,
-40.1,
-1
-],
-[
-54.3,
-33.7
-],
-[
-51.3,
-28.4,
-1
-],
-[
-47.1,
-20.0
-],
-[
-40.0,
-14.2
-],
-[
-36.1,
-11.1
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. 이름표 'Myeongsim 2'. 3피치 끝(③)부터 명심하나와 같은 선으로 ⑤에서 끝남(⑤ 이름표 '명심하나/명심둘'). 4·5피치 난이도는 명심하나 값."
-},
-{
-"n": 3,
-"name": "어센트",
-"p": [
-"5.8",
-"5.6",
-"A2",
-"5.7"
-],
-"pts": [
-[
-66.4,
-85.3
-],
-[
-64.3,
-78.9
-],
-[
-60.7,
-71.1
-],
-[
-56.4,
-67.9
-],
-[
-52.9,
-64.2
-],
-[
-52.3,
-61.8,
-1
-],
-[
-50.0,
-56.8
-],
-[
-47.1,
-51.6
-],
-[
-42.9,
-46.3
-],
-[
-37.5,
-39.5,
-1
-],
-[
-40.0,
-35.8
-],
-[
-40.7,
-31.6
-],
-[
-44.3,
-26.8
-],
-[
-47.1,
-25.4,
-1
-],
-[
-44.3,
-21.1
-],
-[
-41.4,
-14.7
-],
-[
-40.0,
-12.6
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. 2피치 긴 크랙에 5.6 표기 2곳. 3피치는 크랙 후 A2 볼트 사다리."
-},
-{
-"n": 4,
-"name": "쇼생크탈출",
-"p": [
-"?",
-"5.11b"
-],
-"pts": [
-[
-68.2,
-82.6
-],
-[
-67.1,
-76.3
-],
-[
-65.0,
-71.1
-],
-[
-64.1,
-68.3,
-1
-],
-[
-63.6,
-62.1
-],
-[
-60.5,
-59.6
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. 1피치 난이도 표기 없음. ②까지 표시."
-},
-{
-"n": 5,
-"name": "외벽",
-"p": [
-"?",
-"5.10c",
-"5.10b",
-"5.9",
-"5.8"
-],
-"pts": [
-[
-68.9,
-77.9
-],
-[
-66.4,
-69.5
-],
-[
-62.4,
-68.7,
-1
-],
-[
-59.3,
-65.8
-],
-[
-60.0,
-61.6
-],
-[
-62.1,
-59.5,
-1
-],
-[
-60.0,
-52.6
-],
-[
-58.2,
-46.3
-],
-[
-58.2,
-39.6,
-1
-],
-[
-56.4,
-34.2
-],
-[
-53.1,
-28.3,
-1
-],
-[
-51.4,
-22.1
-],
-[
-46.8,
-16.2
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. 1피치 난이도 표기 없음. 출발부에 실선과 크랙(빗금)이 나란히 있어 정확한 출발선 불확실. ②·④·⑤ 근처 P 표시."
-},
-{
-"n": 6,
-"name": "영우",
-"p": [
-"5.7",
-"A0",
-"5.9/A0",
-"5.9"
-],
-"pts": [
-[
-71.4,
-75.3
-],
-[
-70.7,
-71.1
-],
-[
-68.4,
-66.7,
-1
-],
-[
-66.4,
-60.5
-],
-[
-67.1,
-56.8
-],
-[
-68.4,
-53.7,
-1
-],
-[
-65.7,
-47.4
-],
-[
-62.9,
-40.0
-],
-[
-61.6,
-38.3,
-1
-],
-[
-59.3,
-32.1
-],
-[
-52.9,
-23.7
-],
-[
-50.0,
-18.9
-],
-[
-48.4,
-16.2
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. ④(꼭대기) 옆 P 표시."
-},
-{
-"n": 7,
-"name": "미상?",
-"p": [
-"5.8",
-"5.8"
-],
-"pts": [
-[
-74.6,
-72.6
-],
-[
-71.4,
-65.8
-],
-[
-70.0,
-57.9
-],
-[
-69.5,
-48.9,
-1
-],
-[
-65.7,
-42.1
-],
-[
-64.3,
-38.4
-]
-],
-"type": "multipitch",
-"notes": "사진에는 난이도 없음 — 난이도는 개념도⑦(p24) 값. 빨간색 '미상? Unknown'. 1피치에 5.7·5.8 표기(높은 값 기록). ② 이후 영우 4피치 선과 합류."
-}
-],
-"img": "topos/bk2-023.webp",
-"aspect": 0.7369,
-"crop": [
-0,
-0,
-100,
-100
-]
-},
-"crag": "선인봉",
-"sector": "동면",
-"region": "서울·경기",
-"area": "서울 도봉구 도봉산",
-"lat": 37.695,
-"lng": 127.018,
-"notes": "캡션 없는 사진 페이지(개념도⑦ p24와 같은 루트). 원 숫자는 피치 끝 확보점 번호."
+"notes": ""
 },
 {
 "page": {
@@ -85945,7 +77218,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "이름표 'Myeongsim 1'. ②→③ A1 구간."
+"notes": "이름표 'Myeongsim 1'. ②→③ A1 구간"
 },
 {
 "n": 2,
@@ -86052,7 +77325,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "이름표 'Myeongsim 2'. 3피치 끝(③)부터 명심하나와 같은 선으로 ⑤에서 끝남(⑤ 이름표 '명심하나/명심둘'). 4·5피치 난이도는 명심하나 값."
+"notes": "이름표 'Myeongsim 2'. 3피치 끝(③)부터 명심하나와 같은 선으로 ⑤에서 끝남(⑤ 이름표 '명심하나/명심둘'). 4·5피치 난이도는 명심하나 값"
 },
 {
 "n": 3,
@@ -86173,7 +77446,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2피치 긴 크랙에 5.6 표기 2곳. 3피치는 크랙 후 A2 볼트 사다리."
+"notes": "3피치는 크랙 후 A2 볼트 사다리"
 },
 {
 "n": 4,
@@ -86233,8 +77506,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.2
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 난이도 표기 없음. ②까지 표시."
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -86352,8 +77624,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 14.9
 ]
 ],
-"type": "multipitch",
-"notes": "1피치 난이도 표기 없음. 출발부에 실선과 크랙(빗금)이 나란히 있어 정확한 출발선 불확실. ②·④·⑤ 근처 P 표시."
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -86453,8 +77724,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.1
 ]
 ],
-"type": "multipitch",
-"notes": "④(꼭대기) 옆 P 표시."
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -86514,8 +77784,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "multipitch",
-"notes": "빨간색 '미상? Unknown'. 1피치에 5.7·5.8 표기(높은 값 기록). ② 이후 영우 4피치 선과 합류."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-024.webp",
@@ -86533,7 +77802,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.695,
 "lng": 127.018,
-"notes": "원 숫자는 피치 끝 확보점 번호. 피치 길이 표기 없음. P 표시는 의미 불명(확보/중간 지점으로 보임)."
+"notes": ""
 },
 {
 "page": {
@@ -86605,8 +77874,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.5
 ]
 ],
-"type": "multipitch",
-"notes": "전면(동면) 그림. 왼쪽 크랙으로 올라 오른쪽으로 트래버스(나무), 가운데 크랙으로 정상. 상부에서 두 갈래(가운데 크랙/왼쪽)로 보임. 난이도·피치 표기 없음."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -86660,8 +77928,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 6.5
 ]
 ],
-"type": "multipitch",
-"notes": "전면(동면) 그림 오른쪽 침니. 난이도·피치 표기 없음."
+"type": "multipitch"
 },
 {
 "n": 3,
@@ -86728,7 +77995,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "서면(후면) 그림. 왼쪽 크랙으로 올라 천장(지붕) 아래를 왼쪽으로 트래버스한 뒤 슬랩으로 정상. 난이도·피치 표기 없음."
+"notes": "왼쪽 크랙으로 올라 천장(지붕) 아래를 왼쪽으로 트래버스한 뒤 슬랩으로 정상"
 },
 {
 "n": 4,
@@ -86770,8 +78037,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 15.3
 ]
 ],
-"type": "multipitch",
-"notes": "서면 그림 출발 표시 '?' (이름 미상). 위쪽은 천장 루트 선과 합쳐지는 것으로 보임."
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -86840,7 +78106,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "본문: 1940년 10월 초등으로 알려짐, 길이 약 30m, 두 피치로 나눠 등반. 그림에서 피치 경계 표시는 불분명하여 중간 테라스('K크랙' 화살표 지점)를 확보점으로 둠(추정). 하단부는 대각선으로 오른쪽 테라스까지 갔다 돌아오는 것으로 보임.. 개척 양두철, 엄흥섭, 주형렬 (1940년 10월)"
+"notes": "1940년 10월 초등으로 알려짐, 길이 약 30m, 두 피치로 나눠 등반. 개척 양두철, 엄흥섭, 주형렬 (1940년 10월)"
 },
 {
 "n": 6,
@@ -86866,8 +78132,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 16.8
 ]
 ],
-"type": "multipitch",
-"notes": "서면 그림 설명: '삼단벽루트 엄마바위 쪽으로 트래버스한 다음 직상하면 정상이다.' 서면 출발 화살표는 오른쪽 아래에 있으나 이어지는 선은 오른쪽 모서리의 짧은 구간(× 표시)만 보임. 전면 그림에도 왼쪽 테라스에 '삼단벽' 표시."
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-025.webp",
@@ -86885,7 +78150,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.699,
 "lng": 127.016,
-"notes": "한 페이지에 주봉 전면(동면)·서면(후면) 개념도 2개. 난이도·피치 길이 표기 없음, ×는 확보물 위치로 보임. 정상 P 옆 '하강' 표시. 전면 오른쪽에 '능선방향 등산로' 화살표. 본문(앞쪽 루트에서 이어짐, 루트명 페이지에 없음): 제2피치 약 18m, 소나무에서 직상하여 만나는 반침니가 가장 어려움, 중간 확보물 없어 큰 캐머롯 필요, 쌍볼트 테라스에서 피치 끊음. 제3피치 약 15m, 크랙 5~6m 후 우측 크랙으로 진입해 침니로 정상, 확보물 직접 설치, 우측 트래버스 구간 주의."
+"notes": "제2피치 약 18m, 소나무에서 직상하여 만나는 반침니가 가장 어려움, 중간 확보물 없어 큰 캐머롯 필요, 쌍볼트 테라스에서 피치 끊음. 제3피치 약 15m, 크랙 5~6m 후 우측 크랙으로 진입해 침니로 정상, 확보물 직접 설치, 우측 트래버스 구간 주의"
 },
 {
 "page": {
@@ -86934,7 +78199,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3봉. 출발 '?' 왼쪽 루트. 아래쪽 '완경사 슬랩구간' 표시, 중간 P 두 곳 지나 위로 이어짐(화살표)."
+"notes": "3봉"
 },
 {
 "n": 2,
@@ -86965,7 +78230,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3봉. 출발 '?' 가운데 루트(×× 확보점 하나). 위로 화살표."
+"notes": "3봉"
 },
 {
 "n": 3,
@@ -86996,7 +78261,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "3봉. 출발 '?' 오른쪽 루트(×× 확보점 하나). 위로 화살표."
+"notes": "3봉"
 },
 {
 "n": 4,
@@ -87027,7 +78292,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2봉. 출발 '?' 왼쪽 루트. '확보물 노후 불확실함' 표시 구역."
+"notes": "2봉"
 },
 {
 "n": 5,
@@ -87070,7 +78335,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2봉. 출발 '?' 가운데 루트(× 다수). '확보물 노후 불확실함' 표시 구역."
+"notes": "2봉"
 },
 {
 "n": 6,
@@ -87113,7 +78378,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2봉. 출발 '?' 오른쪽 루트. 옆에 '등반가능' 표시."
+"notes": "2봉"
 },
 {
 "n": 7,
@@ -87148,7 +78413,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1봉. 출발 '?' 왼쪽 루트. 위로 화살표."
+"notes": "1봉"
 },
 {
 "n": 8,
@@ -87179,7 +78444,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1봉. 출발 '?' 오른쪽 루트. 위로 화살표."
+"notes": "1봉"
 }
 ],
 "img": "topos/bk2-026.webp",
@@ -87197,7 +78462,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "도봉산 오봉 (서울 도봉구·경기 양주 경계)",
 "lat": 37.7,
 "lng": 127.002,
-"notes": "위쪽 사진 캡션 '우이암에서 바라본 오봉.' 개념도는 5봉~1봉(왼쪽→오른쪽) 선화, 루트 이름·난이도 없이 출발점이 모두 '?'로 표시됨. 3봉 상단 정상부 ×× 줄(리지/하강 확보), 1봉 오른쪽 '리지등반 시작', 아래 '공터'. ※리지등반 중 하강할 수 있도록 피톤이 설치되어 있음. 본문: 바위가 크지 않고 고도감이 적어 초심자들이 즐겨 찾음. 제1·2·3봉에서 본격 등반, 크랙의 하켄 등이 노후되어 불안하나 등반성 높은 곳도 있음. 제3봉 크랙으로 올라 슬랩을 통해 정상에 오르는 루트가 인기(볼트 양호), 우측 루트는 소나무 쪽 크랙, 좌측 루트는 계속 슬랩으로 정상. 제4봉도 몇 개 루트가 있으나 확보물 불안."
+"notes": "3봉 상단 정상부 ×× 줄(리지/하강 확보), 1봉 오른쪽 '리지등반 시작', 아래 '공터'. ※리지등반 중 하강할 수 있도록 피톤이 설치되어 있음. 바위가 크지 않고 고도감이 적어 초심자들이 즐겨 찾음. 제1·2·3봉에서 본격 등반, 크랙의 하켄 등이 노후되어 불안하나 등반성 높은 곳도 있음. 제3봉 크랙으로 올라 슬랩을 통해 정상에 오르는 루트가 인기(볼트 양호), 우측 루트는 소나무 쪽 크랙, 좌측 루트는 계속 슬랩으로 정상. 제4봉도 몇 개 루트가 있으나 확보물 불안"
 },
 {
 "page": {
@@ -87242,7 +78507,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "전면 왼쪽 '?' 출발. 테라스까지 오른 뒤 왼쪽 기둥 크랙(A0·5.10c 표기)으로 왼쪽 봉우리 P. 피치 구분 불명."
+"notes": "테라스까지 오른 뒤 왼쪽 기둥 크랙으로 왼쪽 봉우리 P. 피치 구분 불명"
 },
 {
 "n": 2,
@@ -87277,7 +78542,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "전면. 본문: 1969년 전면 좌측의 크랙 루트를 청봉산악회가 개척. 중간에 오른쪽으로 A0 트래버스 구간이 이어짐. 난이도·피치 표기 없음.. 개척 청봉산악회 (1969년)"
+"notes": "전면. 1969년 전면 좌측의 크랙 루트를 청봉산악회가 개척. 중간에 오른쪽으로 A0 트래버스 구간이 이어짐. 개척 청봉산악회 (1969년)"
 },
 {
 "n": 3,
@@ -87341,8 +78606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.3
 ]
 ],
-"type": "multipitch",
-"notes": "전면 가운데 '?' 출발. ①(피치 끝)까지 A0, 위로 두 갈래 볼트 선이 정상 아래에서 합쳐짐. 2피치 근처 A0 표기는 귀속 불확실."
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -87403,7 +78667,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "전면 '작은동굴' 옆 '?' 출발, '5.13?' 표기. ①에서 왼쪽 선으로 정상. ①·② 표기와 설명선 해석 불확실."
+"notes": "①에서 왼쪽 선으로 정상"
 },
 {
 "n": 5,
@@ -87438,7 +78702,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "전면 오른쪽. 본문: 고르고산악회가 '기존' 바로 좌측에 개척. 난이도 표기 없음, 위쪽은 화살표로 끝남.. 개척 고르고산악회"
+"notes": "전면 오른쪽. 고르고산악회가 '기존' 바로 좌측에 개척. 개척 고르고산악회"
 },
 {
 "n": 6,
@@ -87505,7 +78769,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "전면 우측 침니. 본문: 1932년 일본인 초등으로 알려짐. 그림 설명: '볼트길로 직상 오를 수 있음', '기존 우측으로 트래버스', '기존을 올라와 좌측 펜듈럼 루트로 오를 수 있음'. ①·②를 확보점으로 보고 ② 위 A0 볼트길로 정상까지 그림(해석 불확실).. 개척 일본인 (1932년)"
+"notes": "전면 우측 침니. 1932년 일본인 초등으로 알려짐. 개척 일본인 (1932년)"
 },
 {
 "n": 7,
@@ -87575,8 +78839,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.0
 ]
 ],
-"type": "multipitch",
-"notes": "남서면 왼쪽 '?' 출발. 왼쪽 크랙 후 오른쪽 위로 대각선 진행, P 부근에서 기존·청봉 선과 합쳐 정상. 대각선 구간에 '기존' 지시 표기가 있음."
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -87623,7 +78886,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "남서면 그림에서 왼쪽 모서리로 돌아 들어오는 '기존' 트래버스(전면 '기존'의 연장으로 보임). P 부근에서 합쳐 정상.. 개척 일본인 (1932년)"
+"notes": "P 부근에서 합쳐 정상. 개척 일본인 (1932년)"
 },
 {
 "n": 9,
@@ -87661,8 +78924,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 71.5
 ]
 ],
-"type": "multipitch",
-"notes": "남서면 오른쪽 '?' 출발, A0 볼트 구간 후 화살표로 끝남."
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -87737,7 +78999,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "남서면 그림의 '청봉' 출발. 아래쪽에 오른쪽에서 들어오는 A0 트래버스(×) 표기. 크랙(빗금)을 따라 P 지나 정상. 전면 '청봉'과 같은 루트인지 불명.. 개척 청봉산악회 (1969년)"
+"notes": "크랙을 따라 P 지나 정상. 전면 '청봉'과 같은 루트인지 불명. 개척 청봉산악회 (1969년)"
 }
 ],
 "img": "topos/bk2-027.webp",
@@ -87755,7 +79017,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 도봉구 도봉산",
 "lat": 37.676,
 "lng": 127.012,
-"notes": "한 페이지에 우이암 전면·남서면 개념도 2개. 출발점 다수가 '?'(이름 미상). 정상 P에서 하강. 본문: 우이암은 높이 60m, 둘레 70m 화강암 기둥, 대부분 수직·오버행, 총 10여 개 루트, 두 피치~네 피치, 쉬운 루트부터 고난도까지, 인공·자유등반 병행 가능, 대부분 크랙과 페이스 오버행. 그림에 능선방향·보문산장 방향 표시."
+"notes": "정상 P에서 하강. 우이암은 높이 60m, 둘레 70m 화강암 기둥, 대부분 수직·오버행, 총 10여 개 루트, 두 피치~네 피치, 쉬운 루트부터 고난도까지, 인공·자유등반 병행 가능, 대부분 크랙과 페이스 오버행"
 },
 {
 "page": {
@@ -87770,7 +79032,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.9"
 ],
 "type": "sport",
-"notes": "제2암장. 왼쪽 모서리 쪽 출발 화살표. 점선이 분명하지 않고 5.9 표기도 귀속 불확실."
+"notes": "제2암장"
 },
 {
 "n": 2,
@@ -87809,7 +79071,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 3,
@@ -87848,7 +79110,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 4,
@@ -87883,7 +79145,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. 이름 첫 글자 판독 불확실."
+"notes": "제2암장"
 },
 {
 "n": 5,
@@ -87926,7 +79188,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 6,
@@ -87969,7 +79231,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 7,
@@ -88008,7 +79270,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 8,
@@ -88055,7 +79317,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 9,
@@ -88102,7 +79364,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 10,
@@ -88141,7 +79403,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. 큰 대각선 크랙을 따라 × 표시. 5.10a 표기 귀속 약간 불확실."
+"notes": "제2암장"
 },
 {
 "n": 11,
@@ -88188,7 +79450,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장."
+"notes": "제2암장"
 },
 {
 "n": 12,
@@ -88235,7 +79497,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제2암장. 근처 위쪽에 5.10b 표기도 있어 귀속 불확실."
+"notes": "제2암장"
 },
 {
 "n": 13,
@@ -88244,7 +79506,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "제2암장. 오른쪽 끝 출발. 근처에 5.10b·5.11a 표기가 있으나 속삭임/시작 중 어느 쪽인지 불분명. 선이 겹쳐 pts 생략."
+"notes": "제2암장"
 },
 {
 "n": 14,
@@ -88253,7 +79515,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "?"
 ],
 "type": "sport",
-"notes": "제2암장. 오른쪽 끝 출발(속삭임 옆). 5.10b·5.11a 중 하나로 보이나 불분명. pts 생략."
+"notes": "제2암장"
 },
 {
 "n": 15,
@@ -88288,7 +79550,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽."
+"notes": "제1암장 좌벽"
 },
 {
 "n": 16,
@@ -88345,7 +79607,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제1암장 좌벽. 소리와 출발을 같이 쓰고, 지붕 아래 ××에서 위로 한 구간 더 이어짐(연장 구간 난이도 표기 없음). ××를 확보점으로 봄."
+"notes": "제1암장 좌벽. 소리와 출발을 같이 쓰고, 지붕 아래 ××에서 위로 한 구간 더 이어짐"
 },
 {
 "n": 17,
@@ -88384,7 +79646,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽."
+"notes": "제1암장 좌벽"
 },
 {
 "n": 18,
@@ -88427,7 +79689,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽. 책 표기 '5.12c~d'."
+"notes": "제1암장 좌벽"
 },
 {
 "n": 19,
@@ -88474,7 +79736,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽."
+"notes": "제1암장 좌벽"
 },
 {
 "n": 20,
@@ -88517,7 +79779,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽."
+"notes": "제1암장 좌벽"
 },
 {
 "n": 21,
@@ -88576,7 +79838,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽."
+"notes": "제1암장 좌벽"
 },
 {
 "n": 22,
@@ -88619,7 +79881,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 좌벽. 같은 이름 '너트'가 중앙벽에도 있음."
+"notes": "제1암장 좌벽. 같은 이름 '너트'가 중앙벽에도 있음"
 },
 {
 "n": 23,
@@ -88670,7 +79932,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽."
+"notes": "제1암장 중앙벽"
 },
 {
 "n": 24,
@@ -88721,7 +79983,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽. 좌벽에도 같은 이름 '너트'가 있음."
+"notes": "제1암장 중앙벽. 좌벽에도 같은 이름 '너트'가 있음"
 },
 {
 "n": 25,
@@ -88772,7 +80034,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽."
+"notes": "제1암장 중앙벽"
 },
 {
 "n": 26,
@@ -88807,7 +80069,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽."
+"notes": "제1암장 중앙벽"
 },
 {
 "n": 27,
@@ -88850,7 +80112,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽."
+"notes": "제1암장 중앙벽"
 },
 {
 "n": 28,
@@ -88897,7 +80159,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽."
+"notes": "제1암장 중앙벽"
 },
 {
 "n": 29,
@@ -88940,7 +80202,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 중앙벽."
+"notes": "제1암장 중앙벽"
 },
 {
 "n": 30,
@@ -89013,7 +80275,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제1암장 우벽. 이름표에 '(2피치)'. 그림의 1P(××)·2P 표시는 오른쪽 보상 선 옆에 있어 이 루트의 확보점 위치는 같은 높이로 추정. 2피치 난이도 표기 없음."
+"notes": "제1암장 우벽. 이름표에 '(2피치)'"
 },
 {
 "n": 31,
@@ -89086,7 +80348,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "제1암장 우벽. 이름표에 '(2피치)'. 1P ×× 확보점, 위 끝 2P 표시. 2피치 난이도 표기 없음."
+"notes": "제1암장 우벽. 이름표에 '(2피치)'"
 },
 {
 "n": 32,
@@ -89129,7 +80391,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 우벽."
+"notes": "제1암장 우벽"
 },
 {
 "n": 33,
@@ -89168,7 +80430,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 우벽."
+"notes": "제1암장 우벽"
 },
 {
 "n": 34,
@@ -89207,7 +80469,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 우벽. 책 표기 '5.10ab'."
+"notes": "제1암장 우벽"
 },
 {
 "n": 35,
@@ -89246,7 +80508,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제1암장 우벽."
+"notes": "제1암장 우벽"
 }
 ],
 "img": "topos/bk2-028.webp",
@@ -89264,7 +80526,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 양평 소리산",
 "lat": 37.6,
 "lng": 127.63,
-"notes": "한 페이지에 제2암장(위)·제1암장(아래) 개념도. 제1암장은 좌벽·중앙벽·우벽으로 나뉘고 아래에 계곡, '내려가는 길' 표시. 왼쪽 빨간 점선 화살표는 제1암장에서 제2암장으로 가는 길. 오른쪽 '식수' 방향 표시. 대부분 싱글피치 볼트 루트(×=볼트, ××=확보점), 길이 표기 없음. 난이도 표기의 루트 귀속은 표기 위치로 판단했으며 일부 불확실(각 루트 notes)."
+"notes": ""
 },
 {
 "page": {
@@ -89309,7 +80571,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "출발부가 9월5일생 루트와 가까움. 난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"notes": "출발부가 9월5일생 루트와 가까움"
 },
 {
 "n": 2,
@@ -89351,8 +80613,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.9
 ]
 ],
-"type": "sport",
-"notes": "책 표기 '5.11c-d'. 난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 3,
@@ -89390,8 +80651,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.5
 ]
 ],
-"type": "sport",
-"notes": "책 표기 '5.11a-b'. 난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 4,
@@ -89433,8 +80693,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.2
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 5,
@@ -89472,8 +80731,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.3
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 6,
@@ -89511,8 +80769,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.0
 ]
 ],
-"type": "sport",
-"notes": "새롬이와 출발 화살표가 붙어 있음. 위쪽 바위 꼭대기에도 '잠꾸러기' 표기가 있어 종료점 해석 불확실. 난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 7,
@@ -89558,8 +80815,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.7
 ]
 ],
-"type": "sport",
-"notes": "근처 5.11c 표기가 독거미/한라에서 백두로 중 어느 쪽인지 불분명(한라에서 백두로로 기록). 난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 8,
@@ -89597,8 +80853,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.2
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 9,
@@ -89636,8 +80891,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.1
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 10,
@@ -89675,8 +80929,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.4
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 11,
@@ -89718,8 +80971,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 16.5
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 12,
@@ -89727,8 +80979,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.13?"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 13,
@@ -89736,8 +80987,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.14?"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 14,
@@ -89745,8 +80995,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.12b"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 15,
@@ -89754,8 +81003,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10c"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 16,
@@ -89763,8 +81011,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.12b"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 17,
@@ -89772,8 +81019,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10b"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 18,
@@ -89781,8 +81027,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.9"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 19,
@@ -89790,8 +81035,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10d"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 20,
@@ -89799,8 +81043,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "5.10d"
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음). 가운데 구간 선들이 촘촘하고 교차해 선 판독이 불확실하여 pts 생략."
+"type": "sport"
 },
 {
 "n": 21,
@@ -89830,8 +81073,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 22,
@@ -89865,8 +81107,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.6
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 23,
@@ -89900,8 +81141,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.4
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 24,
@@ -89939,8 +81179,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.5
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 25,
@@ -89986,8 +81225,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.8
 ]
 ],
-"type": "sport",
-"notes": "책 표기 '5.10b~c'. 난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 },
 {
 "n": 26,
@@ -90021,8 +81259,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.8
 ]
 ],
-"type": "sport",
-"notes": "난이도는 그림 표기 위치·순서로 귀속을 판단(불확실할 수 있음)."
+"type": "sport"
 }
 ],
 "img": "topos/bk2-029.webp",
@@ -90040,7 +81277,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 의왕 모락산",
 "lat": 37.38,
 "lng": 126.95,
-"notes": "그림이 페이지에 옆으로 눕혀 인쇄되어 있어 rot=90(루트가 위로 향하는 방향)으로 판독, 좌표도 이 방향 기준. 26개 루트 이름표에 난이도 표기 25개 — 루트별 귀속은 표기 위치·순서로 추정했으며 특히 가운데(엄마와 배트맨~무에서 무)는 불확실. 모두 싱글피치 볼트 루트로 보이며 길이 표기 없음. 오른쪽 '등산로 내려가는 길' 표시."
+"notes": ""
 },
 {
 "page": {
@@ -90100,7 +81337,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 120°, 오버행·크랙. 출발부 아래쪽은 오버행 모서리를 따라감.. 개척 조영주. 볼트 2개"
+"notes": "경사 120°, 오버행·크랙. 개척 조영주. 볼트 2개"
 },
 {
 "n": 2,
@@ -90142,7 +81379,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 85°, 페이스.. 개척 박태원. 볼트 1개"
+"notes": "경사 85°, 페이스. 개척 박태원. 볼트 1개"
 },
 {
 "n": 3,
@@ -90180,7 +81417,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 90°, 페이스.. 개척 정태우. 볼트 2개"
+"notes": "경사 90°, 페이스. 개척 정태우. 볼트 2개"
 },
 {
 "n": 4,
@@ -90222,7 +81459,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 80°, 크랙, 소요장비 프렌드 3호.. 개척 허유미. 볼트 2개"
+"notes": "경사 80°, 크랙, 소요장비 프렌드 3호. 개척 허유미. 볼트 2개"
 },
 {
 "n": 5,
@@ -90264,7 +81501,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 90°, 크랙.. 개척 박경환. 볼트 4개"
+"notes": "경사 90°, 크랙. 개척 박경환. 볼트 4개"
 },
 {
 "n": 6,
@@ -90306,7 +81543,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 100°, 크랙, 소요장비 프렌드 2호. 표 길이 15m(그림상 선은 짧게 보임).. 개척 차석우. 볼트 2개"
+"notes": "경사 100°, 크랙, 소요장비 프렌드 2호. 표 길이 15m. 개척 차석우. 볼트 2개"
 },
 {
 "n": 7,
@@ -90360,7 +81597,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 90°, 페이스.. 개척 조영주. 볼트 2개"
+"notes": "경사 90°, 페이스. 개척 조영주. 볼트 2개"
 },
 {
 "n": 8,
@@ -90398,7 +81635,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 80°, 페이스.. 개척 이광재. 볼트 3개"
+"notes": "경사 80°, 페이스. 개척 이광재. 볼트 3개"
 },
 {
 "n": 9,
@@ -90432,7 +81669,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 80°, 크랙. 그림에서 크랙(실선)을 따라가는 것으로 보이며 pts는 대략적. 개척자 '?'.. 볼트 3개"
+"notes": "경사 80°, 크랙. 볼트 3개"
 },
 {
 "n": 10,
@@ -90466,7 +81703,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 85°, 칸테. 그림의 점선(오른쪽 칸테)을 이 루트로 판단, 귀속 약간 불확실.. 개척 신동호. 볼트 2개"
+"notes": "경사 85°, 칸테. 개척 신동호. 볼트 2개"
 },
 {
 "n": 11,
@@ -90504,7 +81741,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 85°, 페이스. 두꺼비·오토바이 두 점선이 위에서 같은 확보점으로 모임. 출발 화살표 귀속 약간 불확실.. 개척 조영주. 볼트 3개"
+"notes": "경사 85°, 페이스. 개척 조영주. 볼트 3개"
 },
 {
 "n": 12,
@@ -90554,7 +81791,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 경사 85°, 크랙. 두꺼비·오토바이 두 점선이 위에서 같은 확보점으로 모임. 출발 화살표 귀속 약간 불확실.. 개척 신동호. 볼트 3개"
+"notes": "경사 85°, 크랙. 개척 신동호. 볼트 3개"
 }
 ],
 "img": "topos/bk2-030.webp",
@@ -90572,7 +81809,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 의왕 오봉산",
 "lat": 37.345,
 "lng": 126.97,
-"notes": "루트 개요 표(루트 이름·난이도·길이·볼트/소요장비·경사·바위 형태·개척자)와 그림을 합침. 그림 아래 길·나무의자, '의왕시청(5분거리)' 방향 표시, 왼쪽 '주변숲지대'. 그림의 난이도 표기는 표와 일치."
+"notes": ""
 },
 {
 "page": {
@@ -90621,7 +81858,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제3봉. 별도 난이도 표기 없음. 상단 지붕(5.12b 표기) 아래에서 동네방네와 합류"
+"notes": "제3봉. 상단 지붕 아래에서 동네방네와 합류"
 },
 {
 "n": 2,
@@ -90660,7 +81897,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제3봉. 상단 지붕 구간에 5.12b 표기(블루윙과 공용)"
+"notes": "제3봉"
 },
 {
 "n": 3,
@@ -90921,7 +82158,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "제3봉. 하늘길 7피치와 같은 선. 위로 하늘길 8P 표시"
+"notes": "제3봉"
 },
 {
 "n": 10,
@@ -91057,7 +82294,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "별채. 상부에서 단풍과 같은 확보점으로 모이는 것으로 보임"
+"notes": "별채"
 },
 {
 "n": 14,
@@ -91145,7 +82382,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 과천 관악산",
 "lat": 37.44,
 "lng": 126.97,
-"notes": "한 페이지에 두 개념도(위: 제3봉, 아래: 별채). 책 114쪽. 제3봉: 고물암장에서 50m, 관악산 1~6봉 기기 등산로 옆. 오른쪽 바위에 하늘길 6P 하강지점(××) 표시. 별채 개념도 오른쪽은 고물암장(본채) 아래쪽으로 기름·턱·힐·왕골·벌 출발점만 표시(루트는 본채 개념도, 다음 쪽). 블루윙 난이도 불확실."
+"notes": "제3봉: 고물암장에서 50m, 관악산 1~6봉 기기 등산로 옆"
 },
 {
 "page": {
@@ -91215,8 +82452,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.8
 ]
 ],
-"type": "sport",
-"notes": "끼와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 3,
@@ -91280,8 +82516,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.7
 ]
 ],
-"type": "sport",
-"notes": "힐과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 5,
@@ -91375,8 +82610,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 64.7
 ]
 ],
-"type": "sport",
-"notes": "5.11a 표기가 벌과 코 선 사이에 걸쳐 있어 어느 루트 것인지 불분명"
+"type": "sport"
 },
 {
 "n": 8,
@@ -91407,7 +82641,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상부에서 벌과 합류. 5.11a 표기가 벌/코 중 어느 것인지 불분명"
+"notes": "상부에서 벌과 합류"
 },
 {
 "n": 9,
@@ -91522,8 +82756,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.1
 ]
 ],
-"type": "sport",
-"notes": "손과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 12,
@@ -91591,8 +82824,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.2
 ]
 ],
-"type": "sport",
-"notes": "물길과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 14,
@@ -91656,8 +82888,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.4
 ]
 ],
-"type": "sport",
-"notes": "번개와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 16,
@@ -91721,8 +82952,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "sport",
-"notes": "식스센스·입문과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 18,
@@ -91826,7 +83056,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 과천 관악산",
 "lat": 37.44,
 "lng": 126.97,
-"notes": "책 115쪽. 개념도가 옆으로 그려져 있어 rot 90(루트 글자가 바로 보이는 방향)으로 기록, 제목은 옆으로 누움. 왼쪽 바위가 고물암장(본채), 오른쪽 바위가 고물암장(사랑채): 걸음마~실은 사랑채 쪽. 제3봉은 50m, 별채는 10m 거리. 벌/코의 난이도(5.11a 표기 위치) 불확실."
+"notes": "왼쪽 바위가 고물암장(본채), 오른쪽 바위가 고물암장(사랑채): 걸음마~실은 사랑채 쪽. 제3봉은 50m, 별채는 10m 거리"
 },
 {
 "page": {
@@ -91892,8 +83122,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.0
 ]
 ],
-"type": "sport",
-"notes": "하단은 크랙(선 없음), 중간부터 볼트 선"
+"type": "sport"
 },
 {
 "n": 3,
@@ -91931,8 +83160,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 16.1
 ]
 ],
-"type": "sport",
-"notes": "책에 '5.12?'로 표기"
+"type": "sport"
 },
 {
 "n": 4,
@@ -91941,7 +83169,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.9"
 ],
 "type": "trad",
-"notes": "그림에 루트 선이 없음(크랙 등반으로 보임). 크랙 옆 5.9 표기를 이 루트로 판단 — 확인 필요"
+"notes": "확인 필요"
 },
 {
 "n": 5,
@@ -92009,8 +83237,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.1
 ]
 ],
-"type": "multipitch",
-"notes": "이 그림에는 첫 구간만 표시. 고물암장 개념도에 '하나되어 6P' 표기가 있음"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -92040,8 +83267,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 8,
@@ -92105,8 +83331,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.2
 ]
 ],
-"type": "sport",
-"notes": "상단은 크랙을 따라가며 선이 흐림 — 끝 확보점 위치 불확실"
+"type": "sport"
 },
 {
 "n": 10,
@@ -92304,7 +83529,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 과천 관악산",
 "lat": 37.44,
 "lng": 126.98,
-"notes": "책 122쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록(제목·쪽번호는 옆으로 누움). 오른쪽 위 접근 약도: 과천시내 → 과천중학교·매표소·등산안내도 → KBS 케이블카 출발지 → 대피소 → 둘이서하나되어(책상당기기·문고오르기) → 정상 연주암·연주대. 바위 왼쪽 끝은 걸어서 갈 수 있음. 오른쪽 아래로 등산로(정상 연주암 / 과천시내 방향). 꼭대기에 주인 없는 ××(혼자서 크랙 위로 보임) 하나 있음."
+"notes": ""
 },
 {
 "page": {
@@ -92534,8 +83759,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.8
 ]
 ],
-"type": "sport",
-"notes": "상단(약 32% 위) 선이 흐려 끝 확보점 위치 불확실"
+"type": "sport"
 },
 {
 "n": 7,
@@ -92899,8 +84123,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.8
 ]
 ],
-"type": "sport",
-"notes": "중간부 선이 바위 틈과 겹쳐 경로 다소 불확실"
+"type": "sport"
 },
 {
 "n": 15,
@@ -92946,8 +84169,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.0
 ]
 ],
-"type": "sport",
-"notes": "책에 '노크랙' 표기"
+"type": "sport"
 },
 {
 "n": 16,
@@ -92997,8 +84219,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.9
 ]
 ],
-"type": "sport",
-"notes": "책에 '노크랙' 표기"
+"type": "sport"
 },
 {
 "n": 17,
@@ -93054,7 +84275,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 관악구 관악산",
 "lat": 37.45,
 "lng": 126.95,
-"notes": "책 128쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록(제목은 옆으로 누움). 바위 위쪽으로 능선 등산로(연수대 방향 / 서울대방향 내려가는 길), 왼쪽 아래로 제2암장 가는 길, 오른쪽 아래 공터. 선 없는 볼트(×)·확보점(××)이 여러 곳 있음. 위치 좌표는 대략."
+"notes": ""
 },
 {
 "page": {
@@ -93328,8 +84549,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.5
 ]
 ],
-"type": "sport",
-"notes": "선화(128쪽)에서는 '니사랑 산바우'"
+"type": "sport"
 },
 {
 "n": 9,
@@ -93367,8 +84587,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 5.4
 ]
 ],
-"type": "sport",
-"notes": "사진 위쪽 끝까지 이어지는 긴 선"
+"type": "sport"
 },
 {
 "n": 10,
@@ -93579,7 +84798,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "선 위 표기는 5.10b. 아래쪽 이름표 옆에 5.10c 상자도 있고, 선화(128쪽)에서는 5.10c — 확인 필요"
+"notes": "확인 필요"
 },
 {
 "n": 17,
@@ -93602,7 +84821,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "선화(128쪽)에서는 '환의' 5.10b로 표기 — 값이 다름. 사진에서는 선이 짧게만 보임"
+"notes": "값이 다름"
 }
 ],
 "img": "topos/bk2-035.webp",
@@ -93620,7 +84839,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 관악구 관악산",
 "lat": 37.45,
 "lng": 126.95,
-"notes": "책 129쪽. 128쪽 선화와 같은 바위의 사진 개념도. 옆으로 인쇄되어 rot 90으로 기록. 선화와 차이: 환의(5.10b)↔환희(5.11d), 얼굴 5.10c↔5.10b, '니사랑'↔'내사랑' 산바우. 사진 위 선은 일부 겹쳐 있어 좌표는 대략."
+"notes": ""
 },
 {
 "page": {
@@ -93694,8 +84913,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.5
 ]
 ],
-"type": "sport",
-"notes": "출발 화살표에 이름 없이 5.9만 표기"
+"type": "sport"
 },
 {
 "n": 3,
@@ -93983,8 +85201,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.5
 ]
 ],
-"type": "sport",
-"notes": "출발 화살표만 있고 이름·난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 11,
@@ -94040,7 +85257,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 관악구 관악산",
 "lat": 37.45,
 "lng": 126.95,
-"notes": "책 130쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록. 왼쪽으로 능선등산로 방향(제1암장 가는 길), 오른쪽 아래로 연주대 방향 돌탑이 있는 곳 계곡으로 내려가는 길. 한동작과 박쥐 사이 바닥에 나무(또는 확보용 고리) 그림."
+"notes": ""
 },
 {
 "page": {
@@ -94068,8 +85285,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.4
 ]
 ],
-"type": "sport",
-"notes": "선화(130쪽)에서는 이름 없이 5.9로 표기된 루트로 보임"
+"type": "sport"
 },
 {
 "n": 3,
@@ -94121,8 +85337,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.5
 ]
 ],
-"type": "sport",
-"notes": "아래쪽에서 당겨눌러 선과 꺾여 이어지는 부분이 있어 선 구분 불확실"
+"type": "sport"
 },
 {
 "n": 5,
@@ -94152,8 +85367,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.2
 ]
 ],
-"type": "sport",
-"notes": "선화(130쪽)에서는 5.10c"
+"type": "sport"
 },
 {
 "n": 6,
@@ -94183,8 +85397,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.0
 ]
 ],
-"type": "sport",
-"notes": "선화(130쪽)에서는 5.11a"
+"type": "sport"
 },
 {
 "n": 7,
@@ -94210,8 +85423,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.9
 ]
 ],
-"type": "sport",
-"notes": "선화(130쪽)에서는 '박쥐'"
+"type": "sport"
 },
 {
 "n": 8,
@@ -94289,8 +85501,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.8
 ]
 ],
-"type": "sport",
-"notes": "선화(130쪽)에서는 부처손A 5.12c"
+"type": "sport"
 },
 {
 "n": 11,
@@ -94316,8 +85527,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.3
 ]
 ],
-"type": "sport",
-"notes": "책에는 '(인공)'으로만 표기, 등급 미상"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-037.webp",
@@ -94335,7 +85545,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 관악구 관악산",
 "lat": 37.45,
 "lng": 126.95,
-"notes": "책 131쪽. 130쪽 선화와 같은 바위의 사진 개념도(번호 2~10, 1번 첫만남은 사진에 없음). 옆으로 인쇄되어 rot 90으로 기록. 부처손a/b 모두 번호 10으로 표기되어 b는 n=11로 둠. 선화와 난이도 차이 있음(각 루트 notes 참조)."
+"notes": ""
 },
 {
 "page": {
@@ -94383,8 +85593,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.4
 ]
 ],
-"type": "sport",
-"notes": "회색(파란) 점선으로 그려진 사선 루트: 개척 아래에서 출발해 오른쪽 위로 비스듬히 올라 자유인 확보점에서 끝남. 5.10a 표기가 선 위에 있음"
+"type": "sport"
 },
 {
 "n": 2,
@@ -94448,8 +85657,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.1
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 4,
@@ -94677,8 +85885,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.6
 ]
 ],
-"type": "sport",
-"notes": "출발 화살표 이름표가 '-5.10'으로 인쇄됨(이름인지 불분명). 선 위 표기는 5.11d. 산적과 같은 확보점"
+"type": "sport"
 },
 {
 "n": 10,
@@ -94874,8 +86081,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.1
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 16,
@@ -94977,8 +86183,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.1
 ]
 ],
-"type": "sport",
-"notes": "회색(파란) 점선. 오른쪽에서 출발해 왼쪽 위로 비스듬히 올라 짬뽕 확보점에서 끝남. 난이도 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-038.webp",
@@ -94996,7 +86201,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 광주 남한산성 검단산",
 "lat": 37.46,
 "lng": 127.18,
-"notes": "책 140쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록. '-5.10' 출발점 아래로 내려가는 길(점선 화살표). 연무관·석우 4.27은 다른 색(회색/파란) 점선으로 그려진 사선 루트."
+"notes": "'-5.10' 출발점 아래로 내려가는 길"
 },
 {
 "page": {
@@ -95076,7 +86281,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장. 반달과 출발이 같고 중간에서 갈라짐. 왼쪽 갈래(5.10c)를 교대로 판단 — 149쪽 표의 난이도와 일치"
+"notes": "후면 둘 암장. 반달과 출발이 같고 중간에서 갈라짐"
 },
 {
 "n": 3,
@@ -95115,7 +86320,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장. 교대와 출발이 같고 오른쪽 갈래(5.10a)를 반달로 판단 — 149쪽 표의 난이도와 일치"
+"notes": "후면 둘 암장"
 },
 {
 "n": 4,
@@ -95150,7 +86355,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장. 새벽과 같은 확보점"
+"notes": "후면 하나 암장"
 },
 {
 "n": 5,
@@ -95185,7 +86390,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장. 149쪽 표에는 5.10b로 표기 — 그림 값(5.10d)을 기록"
+"notes": "후면 하나 암장"
 },
 {
 "n": 6,
@@ -95224,7 +86429,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장. 출발점 옆에 확보용 볼트(×). 자일과 같은 확보점"
+"notes": "후면 하나 암장. 출발점 옆에 확보용 볼트(×)"
 },
 {
 "n": 7,
@@ -95317,7 +86522,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장. 출발 표시가 '?'로 인쇄됨 — 이름·난이도 미상. 149쪽 표에는 5.8, 13m"
+"notes": "전면 하나 암장. 이름·난이도 미상"
 },
 {
 "n": 10,
@@ -95422,7 +86627,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장. 햇살과 출발선이 같고 위에서 갈라짐. 왼쪽 갈래(5.10a)를 한샘으로 판단 — 149쪽 표의 난이도와 일치"
+"notes": "전면 하나 암장"
 },
 {
 "n": 13,
@@ -95457,7 +86662,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장. 오른쪽 갈래(5.10b)를 햇살로 판단 — 149쪽 표의 난이도와 일치"
+"notes": "전면 하나 암장"
 }
 ],
 "img": "topos/bk2-039.webp",
@@ -95475,7 +86680,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안산 수리산",
 "lat": 37.36,
 "lng": 126.88,
-"notes": "책 148쪽. 한 페이지에 세 개념도(왼쪽 위 후면 둘 암장, 오른쪽 위 후면 하나 암장, 아래 전면 하나 암장). 후면 둘 암장 꼭대기에 하강용 볼트(××), 큰 소나무. 후면 하나 암장 아래로 능선길 등산로. 전면 하나 암장 왼쪽에 공터(야영터), 공터에서 후면 둘 암장으로 가는 길(빨간 점선). 갈라지는 선(교대/반달, 한샘/햇살)의 이름 대응은 149쪽 표의 난이도로 확인."
+"notes": "후면 둘 암장 꼭대기에 하강용 볼트(××), 큰 소나무. 후면 하나 암장 아래로 능선길 등산로. 전면 하나 암장 왼쪽에 공터(야영터), 공터에서 후면 둘 암장으로 가는 길"
 },
 {
 "page": {
@@ -95493,7 +86698,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 1번. 바위형태: 완경사. 이 쪽 그림에는 선 없음(148쪽 개념도 참조). 개척자 '?'로 표기.. 볼트 3개"
+"notes": "전면 하나 암장 1번. 바위형태: 완경사. 볼트 3개"
 },
 {
 "n": 2,
@@ -95505,7 +86710,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 2번. 바위형태: 완경사. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 이정관. 볼트 3개"
+"notes": "전면 하나 암장 2번. 바위형태: 완경사. 개척 이정관. 볼트 3개"
 },
 {
 "n": 3,
@@ -95517,7 +86722,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 3번. 바위형태: 완경사. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 볼트 4개"
+"notes": "전면 하나 암장 3번. 바위형태: 완경사. 볼트 4개"
 },
 {
 "n": 4,
@@ -95529,7 +86734,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 4번. 바위형태: 완경사, 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 정연학. 볼트 4개"
+"notes": "전면 하나 암장 4번. 바위형태: 완경사, 오버행. 개척 정연학. 볼트 4개"
 },
 {
 "n": 5,
@@ -95541,7 +86746,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 5번. 바위형태: 완경사, 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 엄지훈. 볼트 3개"
+"notes": "전면 하나 암장 5번. 바위형태: 완경사, 오버행. 개척 엄지훈. 볼트 3개"
 },
 {
 "n": 6,
@@ -95591,7 +86796,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 1번. 바위형태: 오버행, 볼더. 그림의 선 배정은 출발 화살표와 난이도 표기 위치로 판단.. 개척 안종능. 볼트 2개"
+"notes": "전면 둘 암장 1번. 바위형태: 오버행, 볼더. 개척 안종능. 볼트 2개"
 },
 {
 "n": 7,
@@ -95633,7 +86838,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 2번. 바위형태: 오버행, 볼더. 그림의 선 배정은 출발 화살표와 난이도 표기 위치로 판단.. 볼트 2개"
+"notes": "전면 둘 암장 2번. 바위형태: 오버행, 볼더. 볼트 2개"
 },
 {
 "n": 8,
@@ -95683,7 +86888,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 3번. 바위형태: 오버행, 볼더. 그림의 선 배정은 출발 화살표와 난이도 표기 위치로 판단.. 개척 엄지훈. 볼트 4개"
+"notes": "전면 둘 암장 3번. 바위형태: 오버행, 볼더. 개척 엄지훈. 볼트 4개"
 },
 {
 "n": 9,
@@ -95721,7 +86926,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 4번. 바위형태: 오버행, 볼더. 그림의 선 배정은 출발 화살표와 난이도 표기 위치로 판단.. 개척 안종능. 볼트 2개"
+"notes": "전면 둘 암장 4번. 바위형태: 오버행, 볼더. 개척 안종능. 볼트 2개"
 },
 {
 "n": 10,
@@ -95733,7 +86938,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 1번. 바위형태: 페이스, 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 엄지훈. 볼트 4개"
+"notes": "후면 하나 암장 1번. 바위형태: 페이스, 오버행. 개척 엄지훈. 볼트 4개"
 },
 {
 "n": 11,
@@ -95745,7 +86950,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 2번. 바위형태: 페이스, 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조). 148쪽 개념도에는 5.10d로 표기 — 표와 다름.. 개척 안종능. 볼트 4개"
+"notes": "후면 하나 암장 2번. 바위형태: 페이스, 오버행. 개척 안종능. 볼트 4개"
 },
 {
 "n": 12,
@@ -95757,7 +86962,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 3번. 바위형태: 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 엄지훈. 볼트 5개"
+"notes": "후면 하나 암장 3번. 바위형태: 오버행. 개척 엄지훈. 볼트 5개"
 },
 {
 "n": 13,
@@ -95769,7 +86974,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 4번. 바위형태: 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 볼트 4개"
+"notes": "후면 하나 암장 4번. 바위형태: 오버행. 볼트 4개"
 },
 {
 "n": 14,
@@ -95781,7 +86986,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 5번. 바위형태: 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 안종능. 볼트 2개"
+"notes": "후면 하나 암장 5번. 바위형태: 오버행. 개척 안종능. 볼트 2개"
 },
 {
 "n": 15,
@@ -95793,7 +86998,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장 1번. 바위형태: 페이스, 오버행. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 엄지훈. 볼트 5개"
+"notes": "후면 둘 암장 1번. 바위형태: 페이스, 오버행. 개척 엄지훈. 볼트 5개"
 },
 {
 "n": 16,
@@ -95805,7 +87010,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장 2번. 바위형태: 페이스 위주. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 볼트 4개"
+"notes": "후면 둘 암장 2번. 바위형태: 페이스 위주. 볼트 4개"
 },
 {
 "n": 17,
@@ -95817,7 +87022,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장 3번. 바위형태: 페이스 위주. 이 쪽 그림에는 선 없음(148쪽 개념도 참조).. 개척 안종능. 볼트 5개"
+"notes": "후면 둘 암장 3번. 바위형태: 페이스 위주. 개척 안종능. 볼트 5개"
 }
 ],
 "img": "topos/bk2-040.webp",
@@ -95835,7 +87040,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안산 수리산",
 "lat": 37.36,
 "lng": 126.88,
-"notes": "책 149쪽. 표는 수암봉 네 암장 전체(1995~1996년 개척), 그림은 전면 둘 암장만(전면 둘은 볼더성 짧은 루트, V등급 병기). n은 표 순서대로 1~17로 다시 매김(책 번호는 암장별 1부터, notes에 기록). 접근 약도: 수인산업도로 수암동(수암파출소·안산초등학교 부근) 공영주차장(무료) → 수암봉 안내표지판 → 첫번째 약수터 → 두번째 약수터(체력단련시설) → 돌탑 → 암장까지 15분. 작은바위(약수터에서 100여m): 등산로가 아니지만 좌측으로 희미한 길이 모임 주차장에서 이곳까지 15분 거리. 능선 등산로, 볼더링바위, 너덜지대, 헬기장 표시. 전면 둘 암장 아래에 공터."
+"notes": "n은 표 순서대로 1~17로 다시 매김. 접근: 수인산업도로 수암동(수암파출소·안산초등학교 부근) 공영주차장(무료) → 수암봉 안내표지판 → 첫번째 약수터 → 두번째 약수터(체력단련시설) → 돌탑 → 암장까지 15분. 작은바위(약수터에서 100여m): 등산로가 아니지만 좌측으로 희미한 길이 모임 주차장에서 이곳까지 15분 거리. 전면 둘 암장 아래에 공터"
 },
 {
 "page": {
@@ -95949,7 +87154,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "까치포켓과 출발점이 거의 같고 V자로 갈라짐. 왼쪽 갈래(5.8)"
+"notes": "까치포켓과 출발점이 거의 같고 V자로 갈라짐"
 },
 {
 "n": 4,
@@ -95987,8 +87192,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.0
 ]
 ],
-"type": "sport",
-"notes": "오른쪽 갈래(5.10b)"
+"type": "sport"
 },
 {
 "n": 5,
@@ -96072,8 +87276,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.0
 ]
 ],
-"type": "sport",
-"notes": "5.11b 표기가 피아노의 가로 트래버스 구간과 바람의 나라 선 사이에 있어 어느 루트 것인지 다소 불확실"
+"type": "sport"
 },
 {
 "n": 7,
@@ -96111,8 +87314,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.8
 ]
 ],
-"type": "sport",
-"notes": "별도 난이도 표기 없음(근처 5.11b 표기는 피아노로 판단)"
+"type": "sport"
 },
 {
 "n": 8,
@@ -96180,7 +87382,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안산 수리산",
 "lat": 37.36,
 "lng": 126.89,
-"notes": "책 157쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록. 왼쪽 아래 내려가는 길, 아래쪽에 공터 3곳, 오른쪽 캠프2 가는 길."
+"notes": ""
 },
 {
 "page": {
@@ -96295,7 +87497,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "너구리봉. 구경꾼과 같은 확보점"
+"notes": "너구리봉"
 },
 {
 "n": 4,
@@ -96361,7 +87563,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "너구리봉. 점선 없이 톱니(크랙) 표시 선을 따라감 — 크랙 루트로 판단. 난이도 표기 없음"
+"notes": "너구리봉"
 },
 {
 "n": 6,
@@ -96434,8 +87636,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.0
 ]
 ],
-"type": "sport",
-"notes": "동분서주·어부지리와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 8,
@@ -96541,8 +87742,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.2
 ]
 ],
-"type": "sport",
-"notes": "둥지와 같은 확보점"
+"type": "sport"
 },
 {
 "n": 11,
@@ -96594,7 +87794,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안산 수리산",
 "lat": 37.36,
 "lng": 126.89,
-"notes": "책 158쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록. 왼쪽 바위는 '너구리봉', 오른쪽 아래 별도 바위에 해피엔딩~둥지. 왼쪽 아래 캠프1 가는 길."
+"notes": ""
 },
 {
 "page": {
@@ -96844,8 +88044,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.8
 ]
 ],
-"type": "sport",
-"notes": "5.11b 표기가 선 위쪽 끝에 있음"
+"type": "sport"
 },
 {
 "n": 7,
@@ -96913,8 +88112,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.2
 ]
 ],
-"type": "sport",
-"notes": "영문 표기는 책 그대로 'Gijon A'"
+"type": "sport"
 },
 {
 "n": 9,
@@ -97123,7 +88321,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "날개의 직등 출발 변형. 출발 화살표에서 날개 선 하단(5.12b 표기 옆 볼트)으로 합류 — 위는 날개와 같은 선"
+"notes": "날개의 직등 출발 변형"
 },
 {
 "n": 15,
@@ -97161,8 +88359,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.1
 ]
 ],
-"type": "sport",
-"notes": "오른쪽 끝 한 줄의 선에 5.11b·5.12a 두 표기와 '직등' 표시가 있음. 황펀치 출발 화살표는 꺾인 모양. 5.11b를 황펀치, 5.12a를 직등(직등 출발 변형)으로 판단 — 불확실"
+"type": "sport"
 },
 {
 "n": 16,
@@ -97200,8 +88397,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.1
 ]
 ],
-"type": "sport",
-"notes": "그림에 '직등'으로만 표기. 황펀치 선 하단 직등 변형으로 판단 — 불확실"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-043.webp",
@@ -97219,7 +88415,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 안산 수리산",
 "lat": 37.36,
 "lng": 126.9,
-"notes": "책 168쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록. 루트 선이 모두 오른쪽 아래→왼쪽 위로 비스듬함. 바위 왼쪽 아래 공터. 중앙 위쪽에 나무 한 그루. 출발 화살표와 선 하단을 맞춰 이름을 배정했으며 오른쪽 끝(날개 직등, 황펀치, 직등)은 배정이 불확실."
+"notes": ""
 },
 {
 "page": {
@@ -97255,8 +88451,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.5
 ]
 ],
-"type": "sport",
-"notes": "1피치(확보점 ①까지)"
+"type": "sport"
 },
 {
 "n": 2,
@@ -97550,8 +88745,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.3
 ]
 ],
-"type": "multipitch",
-"notes": "1피치는 어린왕자와 같은 출발에서 갈라지며 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 7,
@@ -97629,8 +88823,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.0
 ]
 ],
-"type": "multipitch",
-"notes": "출발부는 다른 선과 겹쳐 보이는 데부터 기록"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -97702,8 +88895,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.8
 ]
 ],
-"type": "multipitch",
-"notes": "1피치에 5.8과 A0 표기가 따로 있음"
+"type": "multipitch"
 },
 {
 "n": 9,
@@ -98048,7 +89240,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "꼭대기 바위. 오른쪽 출발 → ① → 위쪽 트래버스 → ②. 난이도 표기 없음"
+"notes": "꼭대기 바위"
 },
 {
 "n": 16,
@@ -98089,7 +89281,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "왼쪽 출발 변형으로 판단. 첫 구간에 A0 표기, 왼쪽 ①에서 ②로 이어짐 — 해석 불확실"
+"notes": "첫 A0, 왼쪽 ①에서 ②로 이어짐"
 }
 ],
 "img": "topos/bk2-044.webp",
@@ -98107,7 +89299,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 남양주 수락산",
 "lat": 37.7,
 "lng": 127.08,
-"notes": "책 장 사이 접지(쪽번호 없음)로 보이는 사진 개념도. 옆으로 인쇄되어 rot 90으로 기록. 번호 동그라미(①②③)는 피치 끝 확보점. 접근 약도: 상계동 넘어가는 고개(덕능고개)·남양주군 도로 → 상가지역(P) → 옥류폭포 → 약수터 → 도랑기도원 → 내원암장. 포천·의정부/퇴계원·태능 방향 표시. 선이 사진 위에서 서로 겹쳐 좌표는 대략."
+"notes": "접근: 상계동 넘어가는 고개(덕능고개)·남양주군 도로 → 상가지역(P) → 옥류폭포 → 약수터 → 도랑기도원 → 내원암장"
 },
 {
 "page": {
@@ -98147,8 +89339,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.4
 ]
 ],
-"type": "sport",
-"notes": "출발 화살표 위 하단은 선 없음, 첫 볼트부터 기록"
+"type": "sport"
 },
 {
 "n": 2,
@@ -98258,8 +89449,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 18.5
 ]
 ],
-"type": "sport",
-"notes": "책에 '5.12?'로 표기"
+"type": "sport"
 },
 {
 "n": 5,
@@ -98377,8 +89567,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.6
 ]
 ],
-"type": "sport",
-"notes": "책에 '5.13?'로 표기"
+"type": "sport"
 },
 {
 "n": 8,
@@ -98500,8 +89689,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.3
 ]
 ],
-"type": "sport",
-"notes": "책에 '5.13?'로 표기"
+"type": "sport"
 },
 {
 "n": 11,
@@ -98591,7 +89779,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 파주 감악산",
 "lat": 37.94,
 "lng": 126.97,
-"notes": "책 182쪽. 개념도가 옆으로 그려져 있어 rot 90으로 기록. 바위 아래로 등산로: 왼쪽은 법륜사·내려가는 길, 오른쪽은 설귀인봉(정상) 방향. 바위 꼭대기 능선에 나무 여러 그루. '?'가 붙은 난이도(5.12?, 5.13?)는 책 표기 그대로."
+"notes": "바위 아래로 등산로: 왼쪽은 법륜사·내려가는 길, 오른쪽은 설귀인봉(정상) 방향. 바위 꼭대기 능선에 나무 여러 그루"
 },
 {
 "page": {
@@ -98665,8 +89853,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.2
 ]
 ],
-"type": "sport",
-"notes": "5.9 표기가 I believe 선과 첫사랑 선 사이(I believe 선 바로 오른쪽)에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 3,
@@ -98696,8 +89883,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.6
 ]
 ],
-"type": "sport",
-"notes": "5.9 표기가 첫사랑 선과 옆 크랙 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 4,
@@ -98705,8 +89891,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport",
-"notes": "출발 화살표(크랙 쪽)만 있고 루트 선·난이도 표기 없음. 첫사랑과 출발을 묶어 표시"
+"type": "sport"
 },
 {
 "n": 5,
@@ -98936,8 +90121,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 46.7
 ]
 ],
-"type": "sport",
-"notes": "5.10a 표기가 선 왼쪽 아래와 오른쪽 위 두 곳에 있음"
+"type": "sport"
 },
 {
 "n": 11,
@@ -99031,8 +90215,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.2
 ]
 ],
-"type": "sport",
-"notes": "출발 화살표는 아래 골짜기(66,78)에 있고 그림의 점선은 벽 중간(68,69)부터 시작. 유성윤정·미달 선 배정은 화살표 방향으로 추정"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-046.webp",
@@ -99050,7 +90233,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 이천 도드람산",
 "lat": 37.23,
 "lng": 127.39,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름). 싱글피치 스포츠 루트, 길이 표기 없음. 접근: 왼쪽 효자문 철계단, 오른쪽 돼지굴 철계단으로 이어지는 길, 왼쪽 아래로 내려가는 길 표시. 볼트 수는 그림의 × 표시로만 확인 가능해 기록하지 않음."
+"notes": "접근: 왼쪽 효자문 철계단, 오른쪽 돼지굴 철계단으로 이어지는 길, 왼쪽 아래로 내려가는 길 표시"
 },
 {
 "page": {
@@ -99186,8 +90369,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.2
 ]
 ],
-"type": "sport",
-"notes": "출발 화살표가 휘어져 이 선으로 이어짐(배정 다소 불확실). 선 위쪽에 Ao 표기"
+"type": "sport"
 },
 {
 "n": 4,
@@ -99267,8 +90449,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음. 선이 행복하게 사는길 선에 합류"
+"type": "sport"
 },
 {
 "n": 6,
@@ -99356,8 +90537,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.3
 ]
 ],
-"type": "sport",
-"notes": "선 중간에 Ao 표기"
+"type": "sport"
 },
 {
 "n": 8,
@@ -99411,8 +90591,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.6
 ]
 ],
-"type": "sport",
-"notes": "빗금 친 크랙(램프)을 따라 오름"
+"type": "sport"
 },
 {
 "n": 9,
@@ -99458,8 +90637,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.5
 ]
 ],
-"type": "sport",
-"notes": "크랙을 넘은 뒤 위쪽에 Ao 표기. 위쪽 종료점은 전체 그림으로 추정"
+"type": "sport"
 },
 {
 "n": 10,
@@ -99547,8 +90725,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.1
 ]
 ],
-"type": "sport",
-"notes": "아래쪽은 빗금 친 크랙"
+"type": "sport"
 },
 {
 "n": 12,
@@ -99679,8 +90856,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.0
 ]
 ],
-"type": "sport",
-"notes": "선 옆에 Ao 표기"
+"type": "sport"
 },
 {
 "n": 15,
@@ -99722,8 +90898,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 ① 확보점 부근에서 끝남"
+"type": "sport"
 },
 {
 "n": 16,
@@ -99765,8 +90940,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.9
 ]
 ],
-"type": "sport",
-"notes": "선이 왼쪽 ① 확보점을 지나 ②까지 이어져 그려짐(29번 항목 참고)"
+"type": "sport"
 },
 {
 "n": 17,
@@ -99850,8 +91024,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.1
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음. 위쪽에서 무의자연과 합류"
+"type": "sport"
 },
 {
 "n": 19,
@@ -99961,8 +91134,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.1
 ]
 ],
-"type": "sport",
-"notes": "끝에 P 표기"
+"type": "sport"
 },
 {
 "n": 22,
@@ -100000,8 +91172,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.2
 ]
 ],
-"type": "sport",
-"notes": "끝에 P 표기"
+"type": "sport"
 },
 {
 "n": 23,
@@ -100048,7 +91219,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "위쪽은 빗금 친 크랙. 크랙 위로는 점선 없이 볼트(×)와 확보점만 이어짐 — 무욕의 연장으로 보고 포함(불확실)"
+"notes": "무욕의 연장으로 보고 포함"
 },
 {
 "n": 24,
@@ -100262,7 +91433,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "왼쪽 ① 확보점에서 ② 확보점까지의 위쪽 피치. 이름·난이도 표기 없음. 길없는 길 선과 이어져 그려짐"
+"notes": "길없는 길 선과 이어져 그려짐"
 },
 {
 "n": 30,
@@ -100292,8 +91463,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.2
 ]
 ],
-"type": "sport",
-"notes": "오른쪽 ① 확보점(한성대·옛친구·무의자연 종료점) 위 피치. 점선은 ①보다 약간 위에서 시작. 이름·난이도 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-047.webp",
@@ -100311,7 +91481,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 노원 불암산",
 "lat": 37.65,
 "lng": 127.08,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름). 루트 이름은 한글+영문 병기. 싱글피치 스포츠 루트, 길이 표기 없음. 하산길은 왼쪽 아래(학도암 방향), 오른쪽 위로 제2암장 100m. ①② 표시는 피치 확보점으로 보이나 어느 루트의 연장인지 불분명해 29·30번으로 따로 기록. Ao = A0 구간 표기. 배려·여유 끝의 P 표기 의미 불명. 원본 해상도가 낮아 왼쪽 무리(갠디~포시즌) 선 배정이 다소 불확실."
+"notes": ""
 },
 {
 "page": {
@@ -100371,8 +91541,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.5
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 2,
@@ -100410,8 +91579,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.6
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 3,
@@ -100467,8 +91635,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.5
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음. 1피치 확보점(××) 위로 ② 확보점까지 2피치"
+"type": "sport"
 },
 {
 "n": 4,
@@ -100506,8 +91673,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.4
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음. 3번과 같은 1피치 확보점에서 끝남(위로 3번 2피치와 이어짐)"
+"type": "sport"
 },
 {
 "n": 5,
@@ -100561,8 +91727,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.4
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 6,
@@ -100612,8 +91777,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음. 아래쪽 선이 5·7번과 겹쳐 경로 다소 불확실"
+"type": "sport"
 },
 {
 "n": 7,
@@ -100675,8 +91839,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.2
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음. 끝에 P 표기"
+"type": "sport"
 },
 {
 "n": 8,
@@ -100718,8 +91881,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.5
 ]
 ],
-"type": "sport",
-"notes": "이름·난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 9,
@@ -100761,8 +91923,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.7
 ]
 ],
-"type": "trad",
-"notes": "끝에 P 표기"
+"type": "trad"
 },
 {
 "n": 10,
@@ -100839,7 +92000,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "약 130도 오버행. 끝에 P 표기"
+"notes": "약 130도 오버행"
 }
 ],
 "img": "topos/bk2-048.webp",
@@ -100857,7 +92018,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "서울 노원 불암산",
 "lat": 37.65,
 "lng": 127.08,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름). 1~8번 볼트 루트는 그림에 이름·난이도 표기가 없음. 오른쪽 쌍크랙A·B, 코너크랙은 A1 인공등반(약 130도 오버행 구간). 길이 표기 없음. P 표기 의미 불명."
+"notes": "오른쪽 쌍크랙A·B, 코너크랙은 A1 인공등반(약 130도 오버행 구간)"
 },
 {
 "page": {
@@ -101144,7 +92305,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 용인 조비산",
 "lat": 37.15,
 "lng": 127.37,
-"notes": "사진 개념도. 색깔 선과 원(볼트) 표시, 이름(난이도)만 표기 — 길이·볼트 수 표기 없음. 루트 이름(조비산부엉이·조비산고라니)으로 보아 조비산 암장으로 판단. 번호는 출발점이 아닌 꼭대기 기준 왼쪽→오른쪽."
+"notes": ""
 },
 {
 "page": {
@@ -101449,7 +92610,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 용인 조비산",
 "lat": 37.15,
 "lng": 127.37,
-"notes": "사진 개념도(쪽 아래 \"서울·경기 / 용인 조비산\"). 색깔 선과 원(볼트) 표시, 이름(난이도)만 표기 — 길이·볼트 수 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -101513,8 +92674,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 9.6
 ]
 ],
-"type": "sport",
-"notes": "사진 표지는 흐리나 217쪽 본문에 \"벽우길(5.10b)\"로 표기되어 그에 따름"
+"type": "sport"
 },
 {
 "n": 2,
@@ -101656,8 +92816,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.2
 ]
 ],
-"type": "sport",
-"notes": "중간(약 y 27~62)에 왼쪽으로 도는 가는 변형 선이 하나 더 있음 — 두 갈래라 5.10a/c로 표기된 것으로 보임. 217쪽 본문 표기는 5.10a-c"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-051.webp",
@@ -101675,7 +92834,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 용인 조비산",
 "lat": 37.15,
 "lng": 127.37,
-"notes": "사진 개념도. 앞뒤 쪽(조비산 동굴 우벽 등)과 같은 형식이라 조비산 좌벽으로 판단. 길이·볼트 수 표기 없음. 217쪽 본문: 동굴 좌측 20여m, 1983년 개척 후 볼트 보강, 길이 약 12m, 약간 오버행이나 홀드가 커서 비교적 쉬운 초보자 루트."
+"notes": ""
 },
 {
 "page": {
@@ -101861,8 +93020,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 58.9
 ]
 ],
-"type": "sport",
-"notes": "윗사진 표지는 \"5.14?\"처럼 보임(마지막 글자 불분명)"
+"type": "sport"
 },
 {
 "n": 5,
@@ -102112,7 +93270,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "윗사진(조비산 암장 개념도)에 표시. 책 표기 \"인연(5.9) 2p\" — 전체 5.9, 2피치(피치별 난이도·길이 표기 없음)"
+"notes": "전체 5.9, 2피치"
 },
 {
 "n": 10,
@@ -102169,7 +93327,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "윗사진에 표시. 책 표기 \"걸어서 하늘끝까지(5.9) 2p\" — 전체 5.9, 2피치. 인연과 같은 꼭대기 확보점에서 끝남"
+"notes": "전체 5.9, 2피치"
 }
 ],
 "img": "topos/bk2-052.webp",
@@ -102187,7 +93345,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 용인 조비산",
 "lat": 37.15,
 "lng": 127.37,
-"notes": "위아래 사진 두 장: 위는 조비산 암장 전체(조비산 암장 개념도), 아래는 동굴 개념도. 1~8번은 아래 동굴 사진 기준 좌표. 위 전체 사진에는 이 밖에 진달래(5.10b/c)·진달래3(5.11d)·진달래2(5.11a)·스노우라인(5.10c)·무심(5.12b)·무심2(5.12a)·스네이크(5.10b, \"트래드등반코스\"로 보이는 부기)·조비산부엉이(5.13a)·조비산고라니(5.11b)도 표시됨(49~51쪽에 상세). 위 사진에 \"무지개 티롤리안(25m)\" 가로 줄(약 x33→65, y13~14)도 표시. 암장문의 연락처(개인 전화번호 2개) 표기 있음 — 여기엔 옮기지 않음. 길이·볼트 수 표기 없음."
+"notes": "위아래 사진 두 장: 위는 조비산 암장 전체(조비산 암장 개념도), 아래는 동굴 개념도. 여기엔 옮기지 않음"
 },
 {
 "page": {
@@ -102474,8 +93632,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.4
 ]
 ],
-"type": "sport",
-"notes": "미상3과 출발이 같고, 회색 띠(오버행) 아래를 왼쪽 위로 사선 트래버스해 벼락치기와 같은 종료점"
+"type": "sport"
 },
 {
 "n": 9,
@@ -102633,7 +93790,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 용인 조비산",
 "lat": 37.15,
 "lng": 127.37,
-"notes": "선화 개념도(동굴 오른쪽 벽으로 보임: 왼쪽은 동굴 가는 길, 오른쪽은 조천암 가는 길). 난이도는 책에 11A 식으로 표기. 본문: 대부분 페이스·오버행의 10~15m 한 피치 루트. 동굴 좌측 20여m에 벽우길(5.10b)·첫나들이(5.11a)·쌍룡1(5.10d)·쌍룡2(5.10a-c) 초보자 루트(1983년 개척, 볼트 보강, 길이 약 12m). 장비: 로프 60m 1동, 퀵드로 10개. 식수 지참, 취사·야영 금지. 찾아가는 길: 경기 용인시 처인구 백암면 석천리 384-3(내비). 중부고속도로 일죽IC→38번 국도→삼죽→325번 도로, 또는 영동고속도로 양지IC→325번 국도→백암면→한택식물원 지나 \"조비산가든\" 이정표. 조비산가든 주차장(약 20대)에서 나무계단→김해 김씨 묘지→묘지 우측 약 5분→넓은 등산로에서 좌측 10여분, 주차장에서 암장까지 약 15분."
+"notes": "대부분 페이스·오버행의 10~15m 한 피치 루트. 동굴 좌측 20여m에 벽우길(5.10b)·첫나들이(5.11a)·쌍룡1(5.10d)·쌍룡2(5.10a-c) 초보자 루트(1983년 개척, 볼트 보강, 길이 약 12m). 장비: 로프 60m 1동, 퀵드로 10개. 식수 지참, 취사·야영 금지. 찾아가는 길: 경기 용인시 처인구 백암면 석천리 384-3(내비). 중부고속도로 일죽IC→38번 국도→삼죽→325번 도로, 또는 영동고속도로 양지IC→325번 국도→백암면→한택식물원 지나 \"조비산가든\" 이정표. 조비산가든 주차장(약 20대)에서 나무계단→김해 김씨 묘지→묘지 우측 약 5분→넓은 등산로에서 좌측 10여분, 주차장에서 암장까지 약 15분"
 },
 {
 "page": {
@@ -102941,7 +94098,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "선 위쪽(종료점 6·7 사이)에 5.10a 표기가 하나 더 있음 — 어느 루트 것인지 불분명. 볼트 6개"
+"notes": "볼트 6개"
 },
 {
 "n": 7,
@@ -103221,7 +94378,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 여주",
 "lat": 37.3,
 "lng": 127.6,
-"notes": "위는 바위 사진(같은 루트 표시), 아래는 선화 개념도 — 좌표는 아래 선화 기준. 종료점에 1~12 번호가 있어 루트 번호로 사용. 볼트 수(bolts)는 그림의 × 개수를 센 것(확보점 제외). 길이 표기 없음. 위치 좌표는 여주 일대 대략값."
+"notes": "종료점에 1~12 번호가 있어 루트 번호로 사용"
 },
 {
 "page": {
@@ -103281,8 +94438,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.6
 ]
 ],
-"type": "sport",
-"notes": "5.10c 표기가 선 위쪽 옆에 있음"
+"type": "sport"
 },
 {
 "n": 2,
@@ -103328,8 +94484,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.1
 ]
 ],
-"type": "sport",
-"notes": "5.9 표기가 양봉과 곰탱이 선 사이에 있어 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 3,
@@ -103375,8 +94530,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.5
 ]
 ],
-"type": "sport",
-"notes": "5.10a 표기가 곰탱이와 뽀미 선에 걸쳐 있어 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 4,
@@ -103721,7 +94875,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "난이도 표기 없음. 짧은 루트(아래 종료점)"
+"notes": "짧은 루트(아래 종료점)"
 },
 {
 "n": 12,
@@ -103756,7 +94910,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "난이도 표기 없음. 짧은 루트(아래 종료점)"
+"notes": "짧은 루트(아래 종료점)"
 },
 {
 "n": 13,
@@ -103814,8 +94968,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 69.7
 ]
 ],
-"type": "sport",
-"notes": "책에 \"FM3/FM4\"로 한 출발을 함께 표기, 위에서 두 갈래로 나뉨 — 어느 갈래가 FM3인지 표기 없음. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 14,
@@ -103874,7 +95027,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "13번과 출발 공유. 난이도 표기 없음"
+"notes": "13번과 출발 공유"
 },
 {
 "n": 15,
@@ -103928,8 +95081,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 70.9
 ]
 ],
-"type": "sport",
-"notes": "선화 아래쪽에 \"FM3\" 표기가 하나 더 있음(이 루트 출발 부근) — 의미 불분명"
+"type": "sport"
 },
 {
 "n": 16,
@@ -104033,8 +95185,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 71.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-055.webp",
@@ -104052,7 +95203,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 여주",
 "lat": 37.3,
 "lng": 127.6,
-"notes": "위는 바위 사진(종료점에 1~17 번호), 아래는 선화 개념도 — 좌표는 아래 선화 기준, 번호는 사진의 종료점 번호. FM1~FM5는 난이도 표기 없음. 길이·볼트 수 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -104146,8 +95297,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.4
 ]
 ],
-"type": "multipitch",
-"notes": "피치 설명: 1P 5.10a 페이스, 2P 5.10b 페이스, 2P 확보점에서 왼쪽으로 15m 걸어서 이동(걷는 구간) 후 3P \"A0 오버\", 4P 5.9 페이스"
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -104228,7 +95378,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "모두 페이스. 2P 부근에 \"오버 페이스\" 표기가 있음(선비 2P 또는 봄내 2P의 오버행 구간으로 보임)"
+"notes": "모두 페이스"
 },
 {
 "n": 3,
@@ -104313,7 +95463,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 5.10a 페이스, 2P 5.10a 페이스(표기 위치로 판단, 다소 불확실), 3P 5.9 페이스, 4P 5.9 페이스·크랙"
+"notes": "1P 5.10a 페이스, 2P 5.10a 페이스, 3P 5.9 페이스, 4P 5.9 페이스·크랙"
 },
 {
 "n": 4,
@@ -104396,7 +95546,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 5.11a 페이스·크랙, 2P 5.10b 페이스, 3P 5.9 페이스·크랙. 1P에 붉은 점(●) 표시 2곳"
+"notes": "1P 5.11a 페이스·크랙, 2P 5.10b 페이스, 3P 5.9 페이스·크랙"
 },
 {
 "n": 5,
@@ -104573,8 +95723,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.7
 ]
 ],
-"type": "multipitch",
-"notes": "1P 5.10b 페이스(오른쪽 아래에서 사선), 2P 5.9 페이스, 3P 5.10b 페이스, 4P 5.10a 페이스"
+"type": "multipitch"
 }
 ],
 "img": "topos/bk2-056.webp",
@@ -104592,7 +95741,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 여주",
 "lat": 37.3,
 "lng": 127.6,
-"notes": "위는 바위 사진(같은 루트·확보점 표시), 아래는 선화 개념도 — 좌표는 아래 선화 기준. 3~4피치 멀티 루트 6개. 피치 길이 표기 없음. 천국의 계단은 2P 뒤 15m 걷는 구간이 있음."
+"notes": "3~4피치 멀티 루트 6개. 천국의 계단은 2P 뒤 15m 걷는 구간이 있음"
 },
 {
 "page": {
@@ -104876,8 +96025,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 23.0
 ]
 ],
-"type": "sport",
-"notes": "책 표기 \"5.12?\" (난이도 미확정). 장승과 같은 종료점으로 보임"
+"type": "sport"
 },
 {
 "n": 8,
@@ -104911,8 +96059,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.7
 ]
 ],
-"type": "sport",
-"notes": "책 표기 \"5.12?\" (난이도 미확정)"
+"type": "sport"
 },
 {
 "n": 9,
@@ -104988,8 +96135,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 29.8
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 11,
@@ -105095,8 +96241,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.1
 ]
 ],
-"type": "sport",
-"notes": "위쪽에서 향수에 합류해 같은 종료점"
+"type": "sport"
 },
 {
 "n": 14,
@@ -105180,8 +96325,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.2
 ]
 ],
-"type": "sport",
-"notes": "위쪽에서 왼쪽으로 길게 트래버스해 책장과 같은 종료점"
+"type": "sport"
 },
 {
 "n": 16,
@@ -105283,8 +96427,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.2
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 19,
@@ -105326,8 +96469,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 47.2
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음. 선이 주막 선에서 갈라져 오버행(회색) 아래를 돌아 오른쪽으로 올라 주막과 같은 종료점 — 출발 위치 다소 불분명"
+"type": "sport"
 },
 {
 "n": 20,
@@ -105358,7 +96500,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "난이도 표기 없음. 오른쪽 따로 떨어진 바위"
+"notes": "오른쪽 따로 떨어진 바위"
 }
 ],
 "img": "topos/bk2-057.webp",
@@ -105376,7 +96518,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 가평 운악산",
 "lat": 37.87,
 "lng": 127.33,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름). 루트마다 색이 다른 점선. 왼쪽 아래 정자·샘터, 오른쪽으로 내려가는 길과 신선대 암장 방향 표시. 길이·볼트 수 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -105420,8 +96562,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.3
 ]
 ],
-"type": "sport",
-"notes": "이름 표지 없이 화살표만 있음. 선이 고리 모양으로 갈라졌다 합쳐짐"
+"type": "sport"
 },
 {
 "n": 2,
@@ -105455,8 +96596,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.5
 ]
 ],
-"type": "sport",
-"notes": "이무기 표지에서 화살표가 두 개 나옴(이 선과 3번 선). 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 3,
@@ -105490,8 +96630,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.9
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 4,
@@ -105525,8 +96664,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.8
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음. 왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 5,
@@ -105560,8 +96698,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 60.6
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 6,
@@ -105595,8 +96732,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 60.8
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 7,
@@ -105630,8 +96766,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.3
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 8,
@@ -105665,8 +96800,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.6
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 9,
@@ -105700,8 +96834,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.2
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 10,
@@ -105735,8 +96868,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 62.6
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 11,
@@ -105774,8 +96906,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 61.0
 ]
 ],
-"type": "sport",
-"notes": "왼쪽 무리는 선이 촘촘하고 난이도 표기가 선 사이에 있어 배정이 다소 불확실"
+"type": "sport"
 },
 {
 "n": 12,
@@ -105805,8 +96936,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.2
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 13,
@@ -105904,8 +97034,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.8
 ]
 ],
-"type": "sport",
-"notes": "5.10c 표기가 아가미·피아노 선 사이에 있음"
+"type": "sport"
 },
 {
 "n": 16,
@@ -105944,7 +97073,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오른쪽에서 왼쪽으로 트래버스해 아가미에 합류. 난이도 표기 없음(5.10c일 수도 있음)"
+"notes": "오른쪽에서 왼쪽으로 트래버스해 아가미에 합류"
 },
 {
 "n": 17,
@@ -105993,7 +97122,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "①·② 확보점 표시 — 2피치. 2P 난이도 표기 없음"
+"notes": "2피치"
 },
 {
 "n": 18,
@@ -106113,7 +97242,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "청설모 선에 합류. 난이도 표기 없음"
+"notes": "청설모 선에 합류"
 },
 {
 "n": 21,
@@ -106155,8 +97284,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.4
 ]
 ],
-"type": "sport",
-"notes": "고행B와 위쪽 공유. 5.11c 표기는 공유 구간 옆"
+"type": "sport"
 },
 {
 "n": 22,
@@ -106202,8 +97330,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.4
 ]
 ],
-"type": "sport",
-"notes": "고행A와 위쪽 공유"
+"type": "sport"
 },
 {
 "n": 23,
@@ -106237,8 +97364,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.8
 ]
 ],
-"type": "sport",
-"notes": "5.11c 표기가 땡초 선 왼쪽 아래에 있어 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 24,
@@ -106268,8 +97394,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.6
 ]
 ],
-"type": "sport",
-"notes": "5.11b 표기가 땡초·코너크랙 사이에 있어 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 25,
@@ -106385,8 +97510,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.6
 ]
 ],
-"type": "multipitch",
-"notes": "① → 2P → 3P 확보점 표시. 난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 28,
@@ -106440,8 +97564,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.5
 ]
 ],
-"type": "multipitch",
-"notes": "책 표기 \"신선대B(런상볼트12개)\". ①과 꼭대기 ③ 표시만 있어 두 번째 확보점 위치(54.7,20.4)는 추정. 난이도 표기 없음. 볼트 12개"
+"type": "multipitch"
 },
 {
 "n": 29,
@@ -106471,8 +97594,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.6
 ]
 ],
-"type": "sport",
-"notes": "왼쪽에서 화살표로 진입(레지에서 출발하는 짧은 루트). 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 30,
@@ -106503,7 +97625,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "레지에서 출발하는 짧은 루트. 선 옆 \"(?)\" 표기"
+"notes": "레지에서 출발하는 짧은 루트"
 },
 {
 "n": 31,
@@ -106534,7 +97656,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "레지에서 출발하는 짧은 루트. 난이도 표기 없음"
+"notes": "레지에서 출발하는 짧은 루트"
 },
 {
 "n": 32,
@@ -106568,8 +97690,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 33,
@@ -106603,8 +97724,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.3
 ]
 ],
-"type": "sport",
-"notes": "꼭대기 옆에 ① 표시. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 34,
@@ -106638,8 +97758,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.7
 ]
 ],
-"type": "sport",
-"notes": "꼭대기 옆에 ② 표시 — 2피치로 보이나 중간 확보점 위치 불분명해 1피치로 기록. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 35,
@@ -106692,7 +97811,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "①②③ 확보점 표시 — 4피치. 난이도 표기 없음"
+"notes": "4피치"
 },
 {
 "n": 36,
@@ -106718,8 +97837,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 59.0
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 37,
@@ -106766,7 +97884,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P 45m(①까지), 2P 35m(②까지). ② 위로 화살표가 더 이어짐. 난이도 표기 없음"
+"notes": "1P 45m(①까지), 2P 35m(②까지)"
 },
 {
 "n": 38,
@@ -106792,8 +97910,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 39,
@@ -106819,8 +97936,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 40,
@@ -106846,8 +97962,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 54.5
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 41,
@@ -106873,8 +97988,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.8
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"?\"로 표기됨. 난이도 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-058.webp",
@@ -106892,7 +98006,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 가평 운악산",
 "lat": 37.87,
 "lng": 127.33,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름). 루트가 41개로 많고 선이 겹쳐 좌표·난이도 배정이 군데군데 불확실(각 루트 notes 참고). 길이는 개나고동(45m+35m)만 표기. 볼트 수 표기는 신선대B(12개)만 있어 그 루트 notes에 둠. 오른쪽 바위(기존~\"?\")는 대부분 난이도 표기 없음."
+"notes": ""
 },
 {
 "page": {
@@ -106932,8 +98046,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.4
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 2,
@@ -106967,8 +98080,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.8
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 3,
@@ -107002,8 +98114,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 28.8
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 4,
@@ -107041,8 +98152,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.5
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 점선은 중간까지, 위로는 볼트(×)만 이어짐"
+"type": "sport"
 },
 {
 "n": 5,
@@ -107088,8 +98198,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.9
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 위쪽은 점선 없이 볼트(×)가 왼쪽 위로 이어짐 — 종료점 추정"
+"type": "sport"
 },
 {
 "n": 6,
@@ -107135,8 +98244,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 21.2
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 위쪽은 볼트(×)만 이어짐"
+"type": "sport"
 },
 {
 "n": 7,
@@ -107178,8 +98286,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.6
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 위쪽은 볼트(×)만 이어짐"
+"type": "sport"
 },
 {
 "n": 8,
@@ -107226,7 +98333,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 출발 화살표 2개(두 출발이 합쳐짐). 책 표기 \"5.14?\" — 미확정. 위쪽 종료점 불분명"
+"notes": "미확정"
 },
 {
 "n": 9,
@@ -107272,8 +98379,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 17.3
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 위쪽 종료점 추정"
+"type": "sport"
 },
 {
 "n": 10,
@@ -107315,8 +98421,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 22.7
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 11,
@@ -107362,8 +98467,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.5
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 12,
@@ -107405,8 +98509,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.7
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 13,
@@ -107448,8 +98551,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 27.8
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 14,
@@ -107529,8 +98631,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.4
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 16,
@@ -107573,7 +98674,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 위에서 왼쪽으로 트래버스해 종료"
+"notes": "위에서 왼쪽으로 트래버스해 종료"
 },
 {
 "n": 17,
@@ -107611,8 +98712,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.1
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨. 5.10a 표기 위치로 배정(다소 불확실)"
+"type": "sport"
 },
 {
 "n": 18,
@@ -107654,8 +98754,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.3
 ]
 ],
-"type": "sport",
-"notes": "5.11b 표기 위치로 배정(다소 불확실)"
+"type": "sport"
 },
 {
 "n": 19,
@@ -107693,8 +98792,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.7
 ]
 ],
-"type": "sport",
-"notes": "5.10d 표기 위치로 배정(다소 불확실)"
+"type": "sport"
 },
 {
 "n": 20,
@@ -107736,8 +98834,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.4
 ]
 ],
-"type": "sport",
-"notes": "5.10a 표기 위치로 배정(다소 불확실)"
+"type": "sport"
 },
 {
 "n": 21,
@@ -107779,8 +98876,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.7
 ]
 ],
-"type": "sport",
-"notes": "5.11b 표기 위치로 배정(다소 불확실). 카시오페이아와 선이 교차"
+"type": "sport"
 },
 {
 "n": 22,
@@ -107814,8 +98910,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.4
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 },
 {
 "n": 23,
@@ -107841,8 +98936,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 44.4
 ]
 ],
-"type": "sport",
-"notes": "이름이 \"(?)\"로 표기됨"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-059.webp",
@@ -107860,7 +98954,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "경기 오산 독산성",
 "lat": 37.19,
 "lng": 127.04,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름; 제목만 rot 180 방향). 이름이 \"(?)\"로 표기된 루트가 대부분이고 난이도 표기는 몇 개뿐. 위쪽 바위 윗부분(약 x37~49, y16~22)에는 점선 없이 볼트(×)·확보점만 있는 짧은 줄이 여럿 있어 따로 기록하지 않음. 길이·볼트 수 표기 없음. 아래에 위치도(1번 국도, 343·84번 지방도, 산림욕장, 독산성, \"제이월(세마대주차장)\") 있음. 오른쪽 위에 주차장 방향 표시."
+"notes": ""
 },
 {
 "page": {
@@ -108013,8 +99107,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.0
 ]
 ],
-"type": "multipitch",
-"notes": "4피치(3P 위 크랙~4P)는 그림상 이어지는 것으로 판독, 불확실"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -108137,7 +99230,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 옆에 5.10c·5.11b 두 표기가 있어 우정/금석 중 어느 쪽인지 불확실. 2P부터 금석과 합류"
+"notes": "2P부터 금석과 합류"
 },
 {
 "n": 6,
@@ -108202,7 +99295,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 5.10c 또는 5.11b(표기 위치 모호)"
+"notes": "1피치 5.10c 또는 5.11b"
 },
 {
 "n": 7,
@@ -108316,7 +99409,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치 크랙(5.8). 1P 위치와 2피치 진행선은 그림상 불명확(5.9 표기 위치로 추정)"
+"notes": "1피치 크랙(5.8)"
 },
 {
 "n": 9,
@@ -108420,8 +99513,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 49.8
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '(?)'로 표기됨. 상단에서 C6 쪽으로 합류"
+"type": "sport"
 },
 {
 "n": 12,
@@ -108514,8 +99606,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.0
 ]
 ],
-"type": "sport",
-"notes": "1P 옆에 하강 화살표"
+"type": "sport"
 },
 {
 "n": 14,
@@ -108586,7 +99677,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1P·3P는 ×× 위치로 추정(표기 없음). 4피치 A0 볼트 사다리 위에서 우측 직상 5.10c 변형(5.10c 표기 2곳). 4P~5P 크랙"
+"notes": "4피치 A0 볼트 사다리 위에서 우측 직상 5.10c 변형. 4P~5P 크랙"
 },
 {
 "n": 15,
@@ -108750,7 +99841,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "그림의 '시작' 표시를 이름으로 사용(이름 불확실). 인공(Ao) 볼트 사다리, 중간에 동판"
+"notes": "인공(Ao) 볼트 사다리, 중간에 동판"
 },
 {
 "n": 18,
@@ -108927,7 +100018,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "삽도 바위. 하단 테라스를 따라 좌측 트래버스(주황 점선)하는 것으로 보이나 이후 진행선 불명"
+"notes": "삽도 바위"
 },
 {
 "n": 22,
@@ -108974,7 +100065,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "삽도 바위. 상단 진행선 불명확"
+"notes": "삽도 바위"
 }
 ],
 "img": "topos/bk2-060.webp",
@@ -108992,7 +100083,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "충북 괴산 조령산",
 "lat": 36.79,
 "lng": 128.06,
-"notes": "조령산휴게소(신풍리)·절골표지판에서 기도원·기수련원 지나 상암사방향 표지판(짚차 주차 가능), 중암 거쳐 야영장 옆 신선암. 승용차 주차는 기도원 부근. 바위 주변 전체 숲지대, 하단부에서 기초 연습 가능. 우측 삽도는 신선암에서 우측으로 조금 돌아가면 있는 바위(KB1~3, 상투). 루트별 피치 난이도 표기 위치가 모호한 곳이 많아 확실하지 않은 것은 ?로 둠."
+"notes": "조령산휴게소(신풍리)·절골표지판에서 기도원·기수련원 지나 상암사방향 표지판(짚차 주차 가능), 중암 거쳐 야영장 옆 신선암. 승용차 주차는 기도원 부근. 바위 주변 전체 숲지대, 하단부에서 기초 연습 가능. 우측 삽도는 신선암에서 우측으로 조금 돌아가면 있는 바위(KB1~3, 상투)"
 },
 {
 "page": {
@@ -109206,8 +100297,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.2
 ]
 ],
-"type": "sport",
-"notes": "중간에 푸른하늘과 선이 교차해 경로 일부 불확실"
+"type": "sport"
 },
 {
 "n": 5,
@@ -109277,8 +100367,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 66.3
 ]
 ],
-"type": "sport",
-"notes": "5.11b 표기(좌측 세로 구간)를 이 루트로 판독. 좌측 끝에서 쌍무지개·뭉게구름 선과 합쳐져 경로 불확실"
+"type": "sport"
 },
 {
 "n": 6,
@@ -109336,8 +100425,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 55.2
 ]
 ],
-"type": "sport",
-"notes": "좌측 종료점 불확실"
+"type": "sport"
 },
 {
 "n": 7,
@@ -109383,8 +100471,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.2
 ]
 ],
-"type": "sport",
-"notes": "좌측에서 다른 선과 합류, 종료점 불확실"
+"type": "sport"
 },
 {
 "n": 8,
@@ -109482,8 +100569,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 71.5
 ]
 ],
-"type": "multipitch",
-"notes": "×× 이후 좌측 아래 ××까지 이어지는 선을 2피치로 판독(불확실)"
+"type": "multipitch"
 },
 {
 "n": 10,
@@ -109629,8 +100715,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 80.1
 ]
 ],
-"type": "sport",
-"notes": "끝부분에 하강 방향 화살표"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-061.webp",
@@ -109648,7 +100733,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "",
 "lat": null,
 "lng": null,
-"notes": "그림이 옆으로 그려져 있어 루트가 오른쪽 화살표(출발)에서 왼쪽 ××(종료)로 진행. 책 46쪽, 위치 표기 없음(책 순서상 충청 지역 구간으로 추정, 지역·위치 불확실). 좌측 끝에서 여러 선이 합쳐져 일부 루트의 종료점 불확실."
+"notes": ""
 },
 {
 "page": {
@@ -109711,7 +100796,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "표: 36m, 오버행·페이스, 난이도 미등. 2피치 난이도는 그림에 표기 없음. 개척 문선태. 볼트 7개"
+"notes": "36m, 오버행·페이스, 난이도 미등. 개척 문선태. 볼트 7개"
 },
 {
 "n": 2,
@@ -109761,7 +100846,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표: 오버행·페이스. 그림 끝에 1P 표기. 개척 문선태. 볼트 11개"
+"notes": "오버행·페이스. 개척 문선태. 볼트 11개"
 },
 {
 "n": 3,
@@ -109811,7 +100896,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 난이도 5.12c, 오버행·페이스·크랙. 그림 끝에 2P 표기가 있으나 1P 위치는 그려져 있지 않음. 개척 유재일, 유의선(1980). 볼트 9개"
+"notes": "표 난이도 5.12c, 오버행·페이스·크랙. 개척 유재일, 유의선(1980). 볼트 9개"
 },
 {
 "n": 4,
@@ -109853,7 +100938,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 난이도 5.10d(그림 5.11a). 크랙·오버행. 아래로 내려가는 길. 개척 신상만, 이기열(1990). 볼트 6개"
+"notes": "책의 표와 그림 난이도가 다름 (표 5.10d, 그림 5.11a). 크랙·오버행. 아래로 내려가는 길. 개척 신상만, 이기열(1990). 볼트 6개"
 },
 {
 "n": 5,
@@ -109952,7 +101037,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "표: 38m, 페이스. 2P에서 우측으로 기존길과 연결되는 점선. 개척 대전 자일클럽(1972). 볼트 6개"
+"notes": "38m, 페이스. 개척 대전 자일클럽(1972). 볼트 6개"
 },
 {
 "n": 7,
@@ -110019,7 +101104,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "표: 77m, 5.11b, 페이스·슬랩. 피치 구분은 ×× 위치로 추정(1P·2P 표기 없음), 상단은 조공·선불슬랩과 같은 ××에서 끝남. 개척 대전 자일클럽(1972). 볼트 5개"
+"notes": "77m, 5.11b, 페이스·슬랩. 개척 대전 자일클럽(1972). 볼트 5개"
 },
 {
 "n": 8,
@@ -110100,7 +101185,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표에 '센스민트'가 없고 대신 9번 '선불슬랩'(16m, 볼트 6, 5.11d, 이기열 1992)이 있어 이 루트일 가능성 있음(불확실)"
+"notes": "표에 '센스민트'가 없고 대신 9번 '선불슬랩'(16m, 볼트 6, 5.11d, 이기열 1992)이 있어 이 루트일 가능성 있음"
 },
 {
 "n": 10,
@@ -110162,7 +101247,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스·슬랩. 상부는 선불슬랩(5.8)과 같은 선. 피치 구분 표기 없음. 개척 조폐공사산악회(1980). 볼트 5개"
+"notes": "페이스·슬랩. 개척 조폐공사산악회(1980). 볼트 5개"
 },
 {
 "n": 11,
@@ -110250,7 +101335,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스·슬랩. 중단 테라스에서 출발, 조공 상부와 같은 선. 개척 대전 자일클럽(1972). 볼트 5개"
+"notes": "페이스·슬랩. 개척 대전 자일클럽(1972). 볼트 5개"
 }
 ],
 "img": "topos/bk2-062.webp",
@@ -110268,7 +101353,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "충남 계룡산",
 "lat": 36.34,
 "lng": 127.21,
-"notes": "표(선불암 루트 개요)와 그림을 합침. 표에 선불슬랩이 두 번(9번 16m 5.11d 이기열 1992 / 12번 35m 5.8 대전 자일클럽 1972) 나오고 그림의 센스민트는 표에 없음. OK는 표 5.10d·그림 5.11a, CAC는 표 5.12c·그림 5.12. 하강은 OK 아래 '내려가는 길'."
+"notes": "책의 표와 그림 난이도가 다름 (표 5.10d, 그림 5.11a). 하강은 OK 아래 '내려가는 길'"
 },
 {
 "page": {
@@ -110350,7 +101435,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "프렌드, 퀵드로우. 크랙 위주. 왼쪽 아래 기존A·B·C 공동 출발점에서 오른쪽 위로 사선 진행.. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
+"notes": "프렌드, 퀵드로우. 크랙 위주. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
 },
 {
 "n": 2,
@@ -110430,7 +101515,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "프렌드, 퀵드로우. 크랙 위주. 기존 A와 중간 갈림점까지 같이 가다 왼쪽 크랙으로 올라 나무(나무하강) 지점.. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
+"notes": "프렌드, 퀵드로우. 크랙 위주. 기존 A와 중간 갈림점까지 같이 가다 왼쪽 크랙으로 올라 나무(나무하강) 지점. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
 },
 {
 "n": 3,
@@ -110450,7 +101535,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "프렌드, 퀵드로우. 크랙 위주. 출발점은 기존 A·B와 같으나 그림에서 선이 구분되지 않아 pts 생략.. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
+"notes": "프렌드, 퀵드로우. 크랙 위주. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
 },
 {
 "n": 4,
@@ -110470,7 +101555,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "프렌드, 퀵드로우. 크랙 위주. 출발점은 허리와 같음(아래 가운데). 허리 갈림 이후 선을 확정할 수 없어 pts 생략(가운데 크랙을 따라 기존 A·B 갈림점으로 이어지는 점선이 보임).. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
+"notes": "프렌드, 퀵드로우. 크랙 위주. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
 },
 {
 "n": 5,
@@ -110542,7 +101627,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "프렌드, 퀵드로우. 크랙, 침니.. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
+"notes": "프렌드, 퀵드로우. 크랙, 침니. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
 },
 {
 "n": 6,
@@ -110610,7 +101695,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "프렌드, 퀵드로우. 크랙, 침니.. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
+"notes": "프렌드, 퀵드로우. 크랙, 침니. 개척 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외(1970년대)"
 }
 ],
 "img": "topos/bk2-076.webp",
@@ -110628,7 +101713,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전남 영암 월출산",
 "lat": 34.77,
 "lng": 126.71,
-"notes": "표에는 난이도가 없고 피치별 길이만 있음(난이도 '?'). 모든 루트 3피치, 소요장비 프렌드·퀵드로우. 개척: 1970년대 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외. 그림에 확보점 표시가 없어 pts의 확보점 위치는 피치 길이 비율로 추정한 것임. 하강: 기존 B 위쪽 나무에서 나무하강, 왼쪽에 P(피톤) 하강 표시. 책 110쪽."
+"notes": "표에는 난이도가 없고 피치별 길이만 있음. 모든 루트 3피치, 소요장비 프렌드·퀵드로우. 개척: 1970년대 바자울산악회 범재수, 하윤식, 오세근, 문영길, 이동규 외"
 },
 {
 "page": {
@@ -110690,8 +101775,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.0
 ]
 ],
-"type": "multipitch",
-"notes": "아래쪽 돌출 바위(능선) 끝에서 출발, 중간 ××(확보점)까지 1피치(난이도 표기 없음), 이어 5.12a로 상단 ××까지."
+"type": "multipitch"
 },
 {
 "n": 2,
@@ -110737,8 +101821,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.0
 ]
 ],
-"type": "sport",
-"notes": "출발점에 ×× 표시"
+"type": "sport"
 },
 {
 "n": 3,
@@ -110830,8 +101913,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.8
 ]
 ],
-"type": "sport",
-"notes": "5.9 표기가 공전 선과 의대 1피치 선 사이에 있어 배정 불확실"
+"type": "sport"
 },
 {
 "n": 5,
@@ -110887,8 +101969,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.9
 ]
 ],
-"type": "multipitch",
-"notes": "공전과 같은 곳에서 출발해 오른쪽 위 ××까지 1피치, 이어 크랙(5.9)으로 정상. 1피치 난이도는 왼쪽 5.9 표기일 수도 있음(불확실)."
+"type": "multipitch"
 },
 {
 "n": 6,
@@ -110934,8 +102015,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.3
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 7,
@@ -111003,8 +102083,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.3
 ]
 ],
-"type": "multipitch",
-"notes": "5.10b로 ××(오버행 아래)까지, 그 위로 정상 '하강' 표시 지점까지 점선이 이어짐(2피치 난이도 표기 없음)"
+"type": "multipitch"
 },
 {
 "n": 8,
@@ -111226,7 +102305,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중단 테라스 위에서 출발하는 10m 루트. 난이도 표기 없음"
+"notes": "중단 테라스 위에서 출발하는 10m 루트"
 },
 {
 "n": 13,
@@ -111257,7 +102336,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중단 테라스 위에서 출발. 난이도 표기 없음(오른쪽 5.10a 표기가 시라소니 것일 가능성도 있음)"
+"notes": "중단 테라스 위에서 출발"
 },
 {
 "n": 14,
@@ -111311,8 +102390,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.1
 ]
 ],
-"type": "sport",
-"notes": "5.10a 표기 배정 다소 불확실"
+"type": "sport"
 },
 {
 "n": 15,
@@ -111385,7 +102463,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "광주 무등산",
 "lat": 35.13,
 "lng": 126.96,
-"notes": "그림은 페이지에 옆으로 인쇄됨(rot 90에서 바름). 책 117쪽. 루트 표·길이·개척자 정보 없음. 바위 위쪽은 능선 등산로, 오른쪽 '약사암→' 방향, 왼쪽은 바위벽. 아래 '하강을 하여 등반이 시작됨'(위 능선에서 하강해 출발점에 접근). 정상부 '하강' 표시(오버2 상단)와 P(피톤) 2곳. 볼트(×) 수는 기록하지 않음. 다이랙트·신검10m·시라소니는 난이도 표기를 찾지 못함."
+"notes": "아래 '하강을 하여 등반이 시작됨'(위 능선에서 하강해 출발점에 접근)"
 },
 {
 "page": {
@@ -111433,7 +102511,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 130도. 회장 루트 중간(청개구리 표기 지점)에서 출발. 개척 최병환, 박만열(1995). 볼트 3개"
+"notes": "평균 경사 130도. 회장 루트 중간에서 출발. 개척 최병환, 박만열(1995). 볼트 3개"
 },
 {
 "n": 2,
@@ -111491,7 +102569,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 88도. 개척자 칸 비어 있음(개척년도 1995). 개척 (1995). 볼트 2개"
+"notes": "평균 경사 88도. 개척 (1995). 볼트 2개"
 },
 {
 "n": 3,
@@ -111637,7 +102715,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 80도. 그림 5.7, 표 5.8. 볼트 1개"
+"notes": "평균 경사 80도. 책의 표와 그림 난이도가 다름 (그림 5.7, 표 5.8). 볼트 1개"
 },
 {
 "n": 6,
@@ -111687,7 +102765,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 80도. 표에는 난이도 없음, 그림 5.8. 상단 P(피톤). 볼트 2개"
+"notes": "평균 경사 80도. 상단 P(피톤). 볼트 2개"
 },
 {
 "n": 7,
@@ -111729,7 +102807,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 88도. 그림 5.10b, 표 5.10d. 이별하기 싫어요와 같은 꼭대기 지점에서 끝남. 개척 김호근(1995). 볼트 6개"
+"notes": "평균 경사 88도. 책의 표와 그림 난이도가 다름 (그림 5.10b, 표 5.10d). 이별하기 싫어요와 같은 꼭대기 지점에서 끝남. 개척 김호근(1995). 볼트 6개"
 },
 {
 "n": 8,
@@ -111829,7 +102907,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 85도. 개척자 칸 비어 있음(개척년도 1995). 개척 (1995). 볼트 7개"
+"notes": "평균 경사 85도. 개척 (1995). 볼트 7개"
 }
 ],
 "img": "topos/bk2-078.webp",
@@ -111847,7 +102925,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "광주 무등산",
 "lat": 35.13,
 "lng": 126.97,
-"notes": "책 120쪽. 싱글피치 스포츠 루트 9개(표: 난이도·길이·볼트·평균경사·개척년도·개척자). 왼쪽 위 '새인봉' 방향 화살표, 왼쪽 아래 '←내려가는 길'. 상단 P(피톤) 표시 4곳. 그림과 표 차이: 기존1(그림 5.7/표 5.8), 기존2(그림 5.8/표 공란), 경희(그림 5.10b/표 5.10d)."
+"notes": "싱글피치 스포츠 루트 9개(표: 난이도·길이·볼트·평균경사·개척년도·개척자). 책의 표와 그림 난이도가 다름 (그림 5.7/, 표 5.8)"
 },
 {
 "page": {
@@ -112174,7 +103252,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동면벽 우벽. 5.12c 표기 2개 중 왼쪽 것. 돌쇠의 사랑이야기와 출발점이 거의 같아 선 배정 다소 불확실"
+"notes": "동면벽 우벽"
 },
 {
 "n": 8,
@@ -112229,7 +103307,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "동면벽 우벽. 5.12c 표기 2개 중 오른쪽(가운데) 것"
+"notes": "동면벽 우벽"
 },
 {
 "n": 9,
@@ -112386,7 +103464,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "서면벽 좌벽. 책 표기 '5.12A' 그대로"
+"notes": "서면벽 좌벽"
 },
 {
 "n": 12,
@@ -112437,7 +103515,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "서면벽 좌벽. 책 표기 '5.11A' 그대로"
+"notes": "서면벽 좌벽"
 },
 {
 "n": 13,
@@ -112598,7 +103676,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 5.13+ / 5.13? 두 표기가 이 선과 생강꽃 필 무렵 선 사이에 몰려 있어 배정 불확실('+'가 볼트 ×일 가능성도 있음). 생강꽃 필 무렵과 같은 ××에서 끝남"
+"notes": "북면벽 좌벽. 생강꽃 필 무렵과 같은 ××에서 끝남"
 },
 {
 "n": 16,
@@ -112649,7 +103727,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 난이도 배정 불확실(그대를 내 품 안에 참조)"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 17,
@@ -112696,7 +103774,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 선이 촘촘해 pts 근사"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 18,
@@ -112743,7 +103821,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 선이 촘촘해 pts 근사"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 19,
@@ -112790,7 +103868,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 선이 촘촘해 pts 근사"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 20,
@@ -112888,7 +103966,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 5.13? 표기 배정 다소 불확실"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 22,
@@ -112939,7 +104017,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 책 표기 '5.12C' 그대로. 아래쪽 선 판독 불확실"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 23,
@@ -113041,7 +104119,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 5.12A 표기는 위쪽 선에 있음. 아래 출발 선과의 연결 다소 불확실"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 25,
@@ -113072,7 +104150,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 난이도 표기 없음. 짧은 선(위쪽 연결 불분명)"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 26,
@@ -113103,7 +104181,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 난이도 표기 없음. 짧은 선"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 27,
@@ -113130,7 +104208,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 좌벽. 난이도 표기 없음. 짧은 선"
+"notes": "북면벽 좌벽"
 },
 {
 "n": 28,
@@ -113181,7 +104259,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "북면벽 우벽. 출발 화살표에 이름 표기 없음"
+"notes": "북면벽 우벽"
 },
 {
 "n": 29,
@@ -113423,7 +104501,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "광주 무등산",
 "lat": 35.13,
 "lng": 126.98,
-"notes": "책 127쪽. 한 페이지에 동면벽(좌벽·우벽, 위), 서면벽(좌벽·중앙벽·우벽, 가운데), 북면벽(좌벽·우벽, 아래) 개념도. 각 루트 notes 첫머리에 벽 이름. 싱글피치 스포츠 루트, 길이·개척자 정보 없음. 난이도 표기는 책 그대로(5.12A, 5.12C, 5.11A, 5.13?, 5.13+ 등 대문자·물음표 포함). 서면벽 중앙벽 왼쪽 모서리에 이름 없는 점선(××까지) 하나 더 있으나 출발 표시가 없어 생략. 북면벽 좌벽은 선이 매우 촘촘해 일부 루트의 선·난이도 배정이 불확실(각 루트 notes 참조)."
+"notes": ""
 },
 {
 "page": {
@@ -113701,8 +104779,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.8
 ]
 ],
-"type": "sport",
-"notes": "그림에 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 9,
@@ -113804,8 +104881,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 45.6
 ]
 ],
-"type": "sport",
-"notes": "그림에 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 12,
@@ -113993,7 +105069,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전북 임실 관촌면 학암리",
 "lat": 35.67,
 "lng": 127.27,
-"notes": "책 226쪽. 페이지 전체가 가로(90°)로 배치됨. 관촌역에서 시루바위까지 차량으로 15분 거리(약도: 학암리·농협창고·식품점 근처 주차). 1년에 한두 번씩 강물에 암장이 잠길 수 있음. 전체적으로 오버행. 루트 번호는 책에 없어 왼쪽부터 매김. 수중전·빼빼로는 난이도 표기가 없음(5.12c-d 표기는 물빼 선 위에 있음)."
+"notes": "관촌역에서 시루바위까지 차량으로 15분 거리(약도: 학암리·농협창고·식품점 근처 주차). 1년에 한두 번씩 강물에 암장이 잠길 수 있음. 전체적으로 오버행"
 },
 {
 "page": {
@@ -114033,8 +105109,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.4
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 2,
@@ -114068,8 +105143,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.3
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨. 난이도 표기 없음"
+"type": "sport"
 },
 {
 "n": 3,
@@ -114117,8 +105191,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 19.1
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음"
+"type": "multipitch"
 },
 {
 "n": 4,
@@ -114176,8 +105249,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 11.6
 ]
 ],
-"type": "multipitch",
-"notes": "난이도 표기 없음. 2P 확보점 옆에 '↓하강' 표시"
+"type": "multipitch"
 },
 {
 "n": 5,
@@ -114211,8 +105283,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 32.4
 ]
 ],
-"type": "sport",
-"notes": "난이도 표기 없음"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-093.webp",
@@ -114230,7 +105301,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전북 임실 관촌면 학암리",
 "lat": 35.68,
 "lng": 127.26,
-"notes": "책 228쪽. 그림에 난이도 표기 없음. 도로에서 약 200m(등산로 없음), 약 10분 거리(도로변에서 잘 보임; 약도: 주유소·상사모텔·한국가든 근처). 본문: 70~80도 경사, 암질 단단하고 검은색, 퀵드로우 13개와 로프 2동 정도 필요, 자유등반보다 기존 루트 등반 성격이 짙음. 하모니 2P 옆 '하강' 표시. 페이지 아래는 신리 암장 소개글 시작(다음 쪽 개념도)."
+"notes": "도로에서 약 200m(등산로 없음), 약 10분 거리. 70~80도 경사, 암질 단단하고 검은색, 퀵드로우 13개와 로프 2동 정도 필요, 자유등반보다 기존 루트 등반 성격이 짙음"
 },
 {
 "page": {
@@ -114380,7 +105451,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 그림에는 '볼트길A', 표에는 '볼트 A'. 개척 김창석, 유길만, 정은상. 볼트 5개"
+"notes": "바위 형태: 페이스. 개척 김창석, 유길만, 정은상. 볼트 5개"
 },
 {
 "n": 5,
@@ -114419,7 +105490,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 그림에는 '볼트길B', 표에는 '볼트 B'. 볼트 7개"
+"notes": "바위 형태: 페이스. 볼트 7개"
 },
 {
 "n": 6,
@@ -114513,7 +105584,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 크랙. 크랙A와 같은 곳에서 출발해 중간(B 표시)에서 오른쪽으로 갈라짐. 볼트 7개"
+"notes": "바위 형태: 크랙. 크랙A와 같은 곳에서 출발해 중간에서 오른쪽으로 갈라짐. 볼트 7개"
 },
 {
 "n": 8,
@@ -114660,7 +105731,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전북 임실 신평면 신리",
 "lat": 35.71,
 "lng": 127.23,
-"notes": "책 230쪽. 표 '신리 암장 루트 개요'와 그림의 난이도 일치. 도로에서 1분 거리, 고가도로 아래(약도: 신리 마을·고가도로 옆 주차). 전주 시내에서 20분 거리, 1990년 전후 개척. 크랙A·B도 표에 볼트 수(5·7개)가 있어 sport 로 분류(바위 형태 크랙). 위치 좌표는 대략."
+"notes": "도로에서 1분 거리, 고가도로 아래(약도: 신리 마을·고가도로 옆 주차). 전주 시내에서 20분 거리, 1990년 전후 개척. 크랙A·B도 표에 볼트 수(5·7개)가 있어 sport 로 분류(바위 형태 크랙)"
 },
 {
 "page": {
@@ -114852,8 +105923,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 35.5
 ]
 ],
-"type": "sport",
-"notes": "선 끝이 확보점 없이 위쪽 화살표로 끝남(아웃사이더 상단 쪽으로 이어지는 것으로 보임)"
+"type": "sport"
 },
 {
 "n": 6,
@@ -114895,8 +105965,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 20.8
 ]
 ],
-"type": "sport",
-"notes": "꼭대기 확보점 옆에 '와이어' 표기"
+"type": "sport"
 },
 {
 "n": 7,
@@ -115308,8 +106377,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.5
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨"
+"type": "sport"
 },
 {
 "n": 17,
@@ -115339,8 +106407,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.5
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-095.webp",
@@ -115358,7 +106425,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전북 전주 근교",
 "lat": null,
 "lng": null,
-"notes": "책 240쪽. 페이지 전체가 가로(90°)로 배치됨. 왼쪽(90cc~옛날옛적에 부근)은 동면, 오른쪽(라스트 이후)은 북면 표기, 가운데 회색 면은 오버행 구간으로 보임. 루트 번호는 책에 없어 왼쪽부터 매김. 맨 오른쪽 끝에 서면 방향 화살표와 확보점(××)만 있고 선은 없음. 5.14? 는 책 표기 그대로(미확정 난이도)."
+"notes": ""
 },
 {
 "page": {
@@ -115399,7 +106466,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "서면. 그림에 이름 없음(옆 '?' 표기). 난이도 표기 없음. 다음 루트와 같은 확보점"
+"notes": "서면"
 },
 {
 "n": 2,
@@ -115430,7 +106497,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "서면. 그림에 이름이 '?'로 표기됨. 난이도 표기 없음"
+"notes": "서면"
 },
 {
 "n": 3,
@@ -115560,8 +106627,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.4
 ]
 ],
-"type": "sport",
-"notes": "위쪽에서 화살표로 하훈출리2 선에 합류해 같은 확보점으로"
+"type": "sport"
 },
 {
 "n": 6,
@@ -115657,8 +106723,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.0
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨"
+"type": "sport"
 },
 {
 "n": 8,
@@ -115700,8 +106765,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 52.3
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨"
+"type": "sport"
 },
 {
 "n": 9,
@@ -115755,8 +106819,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.6
 ]
 ],
-"type": "sport",
-"notes": "회색 오버행 면의 위쪽 경계(턱)를 따라 대각선으로 오르는 선. 꼭대기 확보점 표시는 보이지 않음"
+"type": "sport"
 },
 {
 "n": 10,
@@ -115806,8 +106869,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.8
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨"
+"type": "sport"
 },
 {
 "n": 11,
@@ -115941,8 +107003,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.0
 ]
 ],
-"type": "sport",
-"notes": "그림에 이름이 '?'로 표기됨. 난이도 표기 없음. 위쪽에서 상태1과 합류(같은 확보점)"
+"type": "sport"
 },
 {
 "n": 14,
@@ -116030,8 +107091,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 36.4
 ]
 ],
-"type": "sport",
-"notes": "위쪽에서 화살표로 은하수를 보던 날 선에 합류(같은 확보점)"
+"type": "sport"
 },
 {
 "n": 16,
@@ -116177,8 +107237,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.1
 ]
 ],
-"type": "sport",
-"notes": "위쪽에서 화살표로 삼천의 혼1 선에 합류(같은 확보점)"
+"type": "sport"
 }
 ],
 "img": "topos/bk2-096.webp",
@@ -116196,6 +107255,6 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전북 전주 근교",
 "lat": null,
 "lng": null,
-"notes": "책 241쪽. 페이지 전체가 가로(90°)로 배치됨. 맨 왼쪽 두 선은 서면, 나머지는 남면('남면 완경사' 표기; 왼쪽 아래 회색 면은 오버행). 루트 번호는 책에 없어 왼쪽부터 매김. 오른쪽 끝 너머 동면 방향 표시, 아래쪽에 '내려가는길' 표시. 여러 선이 화살표로 이웃 선에 합류하며 선들이 촘촘해 하훈출리1·2, '?' 선들의 대응은 출발 화살표 위치 기준으로 판독(일부 불확실). 5.14? 는 책 표기 그대로."
+"notes": ""
 }
 ]

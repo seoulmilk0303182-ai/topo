@@ -186,17 +186,17 @@ const jeokbyeok: Route[] = [
   { ...mp(4, '에코', [['5.11c'], ['A0/A1'], ['A2'], ['A1']], undefined, {
     prefix: 'j', sources: ['cc89', 'pk2019'],
     notes: '1피치 5.11c — 볼트 5개 + 쌍볼트·썩은 하켄 포함 퀵드로 7개 (2019). 위쪽은 인공(A0~A2) 구간',
-    check: single('개념도 판독 — 2피치 이후 인공 등급은 그림에서 읽은 값'),
+    check: single('2피치 이후 인공 등급은 그림에서 읽은 값'),
   }), grade: '5.11c' },
   { ...mp(3, '독주', [['?'], ['?'], ['A1'], ['?']], undefined, {
     prefix: 'j', sources: ['cc89'],
     notes: '에코 왼쪽. 개념도에 피치별 등급이 거의 없음 — 인공 구간 포함',
-    check: single('개념도 판독'),
+    check: single(),
   }), grade: 'A1' },
   { ...mp(1, '교대', [['5.12b'], ['A0'], ['?']], undefined, {
     prefix: 'j', sources: ['cc89'],
     notes: '적벽 왼쪽. 1피치 5.12b (개념도). 하강 볼트가 루트 옆에 있음',
-    check: single('개념도 판독'),
+    check: single(),
   }), grade: '5.12b' },
 ]
 
@@ -236,7 +236,7 @@ export const janggunJeokbyeok: Crag = {
   ],
   sectors: [
     { id: 'janggun', name: '장군봉 전면벽', description: '기존길(가운데)과 양옆의 나의 소중한 사랑·장군97', topo: tall(janggun, 300, 0.25, 0.75), routes: janggun },
-    { id: 'jeok', name: '적벽', description: '왼쪽부터 교대·크로니·독주·에코, 오른쪽 끝 자유2836. 그림 개념도 판독 — 인공 구간 많음', topo: tall([...jeokbyeok].sort((a, b) => a.number - b.number), 110, 0.1, 0.9), routes: jeokbyeok },
+    { id: 'jeok', name: '적벽', description: '왼쪽부터 교대·크로니·독주·에코, 오른쪽 끝 자유2836. 그림 인공 구간 많음', topo: tall([...jeokbyeok].sort((a, b) => a.number - b.number), 110, 0.1, 0.9), routes: jeokbyeok },
   ],
 }
 

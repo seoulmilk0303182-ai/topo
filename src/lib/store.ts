@@ -1,3 +1,4 @@
+import { splitCapital } from './groups'
 import { useSyncExternalStore } from 'react'
 import { crags as builtIn } from '../data/crags'
 import type { Crag } from '../types'
@@ -66,5 +67,5 @@ export function isUserCrag(id: string) {
 /** 기본 데이터 + 내 개념도 */
 export function useAllCrags(): Crag[] {
   const user = useUserCrags()
-  return [...builtIn, ...user]
+  return [...builtIn, ...splitCapital(user)]
 }

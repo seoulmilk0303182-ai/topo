@@ -34,13 +34,13 @@ export const BOOK_SRC = (vol: 1 | 2, page: number, orig: number | undefined, tit
   date: orig ? `원본 ${orig}쪽` : undefined,
   permission: 'reference',
   accessedAt: '2026-12-02',
-  note: `${vol}권 PDF ${page}쪽. 개념도에 적힌 루트명·피치별 난이도와 선 위치를 판독`,
+  note: `${vol}권 ${page}쪽`,
 })
 
 const norm = (s: string) => s.replace(/[\s·()（）'"\-~.,/]/g, '').replace(/길$/, '').toLowerCase()
 
 function compare(br: Route, old: Route | undefined, srcId: string): RouteCheck {
-  if (!old) return { status: 'single', note: '「한국의 암벽」만 — 다른 자료와 대조 전' }
+  if (!old) return { status: 'single', note: '「한국의 암벽」 단독 자료' }
   const variants: NonNullable<RouteCheck['variants']> = []
   const op = old.pitches?.map((p) => p.grade) ?? [old.grade]
   const np = br.pitches?.map((p) => p.grade) ?? [br.grade]
@@ -100,8 +100,7 @@ export function bookSector(pg: BookPage, existing: Route[] = [], prefix = `b${pg
   return {
     sector: {
       id: `book${pg.vol}-${pg.page}`,
-      name: `${pg.title} (「한국의 암벽」 ${pg.vol}권)`,
-      description: '번호·선은 책 개념도 순서. 기존 자료와 이름이 같은 루트는 피치별 난이도를 자동 비교',
+      name: pg.title,
       topo: toTopo(pg, routes, pg.routes),
       routes,
     },

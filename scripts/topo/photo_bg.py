@@ -89,6 +89,41 @@ if rock_mode:
     print(dst, w, h, round(w / h, 4))
     sys.exit(0)
 
+if '--sketch' in sys.argv:
+    # 사진 → 일러스트풍: 평평한 명암 면 몇 단계 + 또렷한 윤곽선만 (뿌연 사진 질감 제거)
+    sm = cv2.pyrMeanShiftFiltering(clean, 12, 28)
+    g = cv2.cvtColor(sm, cv2.COLOR_BGR2GRAY)
+    g = cv2.medianBlur(g, max(5, int(max(w, h) / 160) | 1))
+    g = cv2.bilateralFilter(g, 9, 30, 9)
+    # 명암 4단계 (분위수 기준)
+    gb = cv2.GaussianBlur(g, (0, 0), max(w, h) / 300)
+    qs = np.percentile(gb, [28, 62, 88])
+    lv = np.digitize(gb, qs).astype(np.uint8)     # 0(어두움)~3(밝음: 하늘·밝은 면)
+    k = max(7, int(max(w, h) / 80) | 1)
+    lv = cv2.medianBlur(lv, k)
+    pal = np.array([[200, 208, 214], [217, 224, 229], [231, 236, 239], [246, 248, 249]], np.uint8)  # BGR
+    out = pal[lv]
+    # 윤곽선: 면 경계 + 강한 에지
+    med = float(np.median(g))
+    e = cv2.Canny(g, int(max(10, 0.5 * med)), int(min(255, 1.1 * med)))
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(e, connectivity=8)
+    keep = np.zeros_like(e)
+    minlen = 0.045 * max(w, h)
+    for i in range(1, n):
+        x, y, bw, bh, area = stats[i]
+        if max(bw, bh) >= minlen:
+            keep[lab == i] = 255
+    # 면 경계(명암 단계가 바뀌는 곳)도 옅은 선으로
+    bd = cv2.morphologyEx(lv, cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8))
+    keep = np.maximum(keep, (bd > 0).astype(np.uint8) * 80)
+    line = cv2.GaussianBlur(keep, (0, 0), 0.7).astype(np.float32) / 255.0
+    ink = np.array([128, 140, 150], np.float32)
+    o = out.astype(np.float32)
+    o = o * (1 - 0.85 * line[:, :, None]) + ink[None, None, :] * (0.85 * line[:, :, None])
+    cv2.imwrite(dst, o.astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 80])
+    print(dst, w, h, round(w / h, 4))
+    sys.exit(0)
+
 # 2) 사진: 그려진 선을 지운 실제 사진을 흑백으로 옅게 (위에 그릴 루트 선이 잘 보이도록 명암 폭을 크게 줄임)
 gray = cv2.cvtColor(clean, cv2.COLOR_BGR2GRAY)
 mk = max(5, int(max(w, h) / 55) | 1)

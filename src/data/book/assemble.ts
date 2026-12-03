@@ -75,7 +75,7 @@ export function applyBook(base: Crag[]): Crag[] {
           address: e.area || region,
           location: { lat, lng, approximate: true },
           styles: [],
-          description: `「한국의 암벽」 개념도 모음에서 옮긴 암장.${e.notes ? ' ' + e.notes : ''}`,
+          description: '',
           sectors: [],
           sources: [],
           updatedAt: '2026-12-02',
@@ -85,7 +85,7 @@ export function applyBook(base: Crag[]): Crag[] {
     }
     const old = target.sectors.flatMap((s) => s.routes)
     const { sector, source } = bookSector({ ...e.page, title: (e.page.title || e.crag).replace(/\s*개념도\s*/g, ' ').trim() }, old)
-    if (e.notes && !sector.description?.includes(e.notes)) sector.description = `${e.notes} · ${sector.description}`
+    if (e.notes && !sector.description?.includes(e.notes)) sector.description = sector.description ? `${e.notes} · ${sector.description}` : e.notes
     target.sectors.push(sector)
     if (!target.sources.some((s) => s.id === source.id)) target.sources.push(source)
     const types = new Set<RouteType>(target.styles)
