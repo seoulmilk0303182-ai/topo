@@ -41,6 +41,9 @@ const REGIONS = ['서울·경기', '강원', '충청', '전라', '경상', '제�
 const CENTER: Record<string, [number, number]> = {
   '서울·경기': [37.5, 127.0], 강원: [37.8, 128.2], 충청: [36.6, 127.5], 전라: [35.3, 127.0], 경상: [35.8, 128.6], 제주: [33.4, 126.55],
 }
+// 책에 좌표가 없을 때 쓰는 지명별 대략 좌표
+const PLACE: [string, [number, number]][] = [['무척산', [35.336, 128.925]]]
+const placeOf = (e: BookEntry) => PLACE.find(([k]) => [e.crag, e.area, e.page.title].some((x) => x?.includes(k)))?.[1]
 const regionOf = (r: string) => REGIONS.find((x) => r.includes(x.slice(0, 2))) ?? (r.includes('서울') || r.includes('경기') ? '서울·경기' : '강원')
 
 function matchExisting(e: BookEntry, base: Crag[]): Crag | undefined {
@@ -64,7 +67,7 @@ export function applyBook(base: Crag[]): Crag[] {
       target = fresh.get(key)
       if (!target) {
         const region = regionOf(e.region || e.area)
-        const [lat, lng] = e.lat && e.lng ? [e.lat, e.lng] : CENTER[region]
+        const [lat, lng] = e.lat && e.lng ? [e.lat, e.lng] : placeOf(e) ?? CENTER[region]
         target = {
           id: 'bk-' + (fresh.size + 1),
           name: e.crag || e.page.title,
