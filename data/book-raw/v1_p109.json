@@ -1,0 +1,355 @@
+{
+ "vol": 1,
+ "page": 109,
+ "rot": 180,
+ "kind": "topo",
+ "title": "북한산 인수봉 등반루트 서면, 남면 (전체 개념도, 펼침면 오른쪽)",
+ "region": "서울·경기",
+ "area": "서울 강북구 북한산",
+ "crag": "인수봉",
+ "sector": "서면·남면",
+ "lat": 37.662,
+ "lng": 126.99,
+ "latlng_confident": true,
+ "bg": {
+  "mode": "rock",
+  "crop": [
+   2,
+   8,
+   100,
+   98
+  ]
+ },
+ "routes": [
+  {
+   "n": 1,
+   "name": "검악A",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 2,
+   "name": "블루마운틴",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 3,
+   "name": "빌라",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "6번 확보점은 108쪽(펼침면 왼쪽) 위쪽.",
+   "pts": []
+  },
+  {
+   "n": 4,
+   "name": "써미트A",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 5,
+   "name": "나그네",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 6,
+   "name": "써미트B",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 7,
+   "name": "거룡",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "이 그림에서 1~6번 확보점 확인. 왼쪽 위 끝 '거룡' 표지 옆 번호는 7로 보이나 작아서 불확실.",
+   "pts": []
+  },
+  {
+   "n": 8,
+   "name": "마이러브린다",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 9,
+   "name": "미련",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 10,
+   "name": "우리들의 만남",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 11,
+   "name": "대우사랑",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 12,
+   "name": "하늘",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "7번 확보점은 왼쪽 위 끝(정상부).",
+   "pts": []
+  },
+  {
+   "n": 13,
+   "name": "학교A",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 14,
+   "name": "학교B",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 15,
+   "name": "꾸러기들의 합창",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  }
+ ],
+ "notes": "사진 위에 그린 인수봉 서면·남면 전체 등반루트 그림(108쪽과 펼침면, 오른쪽 위에 제목과 범례: 슬랩·페이스, 크랙, 좌향/우향크랙, 침니, 펜듈럼, 피치확보지점, 볼트, 쌍볼트, 하강용 피톤, 밴드, 오버행, 등반방향, 난이도). 루트가 촘촘하고 선이 겹쳐 피치 수만 확보점 번호로 세고, 피치별 난이도는 '?'(상세 개념도 쪽 참고), pts는 생략. 피치 수는 상세 개념도와 다를 수 있음. '십자크랙' 지형 표기. 왼쪽 위 끝 파란 3번 확보점('코…' 표지, 잘림)은 판독 불가. 오른쪽 '여정' 방향 화살표."
+}

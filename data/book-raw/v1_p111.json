@@ -1,0 +1,565 @@
+{
+ "vol": 1,
+ "page": 111,
+ "rot": 180,
+ "kind": "topo",
+ "title": "북한산 인수봉 등반루트2 동면 (전체 개념도, 펼침면 오른쪽)",
+ "region": "서울·경기",
+ "area": "서울 강북구 북한산",
+ "crag": "인수봉",
+ "lat": 37.662,
+ "lng": 126.99,
+ "latlng_confident": true,
+ "sector": "동면",
+ "bg": {
+  "mode": "rock",
+  "crop": [
+   2,
+   7,
+   72,
+   75
+  ]
+ },
+ "routes": [
+  {
+   "n": 1,
+   "name": "영",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "이 그림에서 2번 확보점 위로 계속되는지 불분명.",
+   "pts": []
+  },
+  {
+   "n": 2,
+   "name": "민남",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 3,
+   "name": "인수A",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "A변형 표기.",
+   "pts": []
+  },
+  {
+   "n": 4,
+   "name": "궁형",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 5,
+   "name": "인덕",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 6,
+   "name": "의대",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 7,
+   "name": "양지",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 8,
+   "name": "모설",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 9,
+   "name": "취나드B",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 10,
+   "name": "비원",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 11,
+   "name": "은정",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 12,
+   "name": "심우",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 13,
+   "name": "벗",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 14,
+   "name": "교대",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 15,
+   "name": "우정C",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "아래 1번에서 오른쪽 위로 4번 확보점(우정C 표지)까지.",
+   "pts": []
+  },
+  {
+   "n": 16,
+   "name": "취나드A",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "",
+   "pts": []
+  },
+  {
+   "n": 17,
+   "name": "귀바위천장",
+   "type": "multipitch",
+   "p": [
+    [
+     "?",
+     null
+    ],
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "취나드A 5번 확보점에서 귀바위 천장 아래 A0 트래버스.",
+   "pts": []
+  },
+  {
+   "n": 18,
+   "name": "고독의 길",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "피치 수 불명(확보점 번호 판독 안 됨).",
+   "pts": []
+  },
+  {
+   "n": 19,
+   "name": "구조대",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "피치 수 불명(확보점 번호 판독 안 됨).",
+   "pts": []
+  },
+  {
+   "n": 20,
+   "name": "준슬랩",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "피치 수 불명(확보점 번호 판독 안 됨).",
+   "pts": []
+  },
+  {
+   "n": 21,
+   "name": "대슬랩1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "표지 'Big slap 1'(왼쪽 아래). 피치 수 불명(확보점 번호 판독 안 됨).",
+   "pts": []
+  }
+ ],
+ "notes": "사진 위에 그린 인수봉 동면 전체 등반루트 그림(110쪽과 펼침면). 오른쪽 위에 제목과 범례(슬랩·페이스, 크랙, 좌향/우향크랙, 침니, 펜듈럼, 피치확보지점, 볼트, 쌍볼트, 하강용 피톤, 밴드, 오버행, 등반방향, 난이도). 루트가 촘촘해 피치 수만 확보점 번호로 셈(105~107·112~114쪽 상세와 대조), 피치별 난이도 '?'(상세 개념도 참고). pts 생략. 지형: 영자크랙, '10m하강', 귀바위, 하강지점(P 피톤·쌍볼트, 왼쪽). 왼쪽 끝 '…myeong'(여명) 표지는 잘림. 루트 번호는 책에 없어 왼쪽부터 매김."
+}
