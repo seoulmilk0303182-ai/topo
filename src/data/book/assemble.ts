@@ -17,6 +17,7 @@ const ALIAS: Record<string, string> = {
   강촌유선대: 'gangchon-yuseondae',
   유선대암장: 'gangchon-yuseondae',
   울산바위: 'ulsanbawi',
+  울산암: 'ulsanbawi',
   미륵장군봉: 'mireukjanggun',
   장군봉: 'seorak-janggun-jeokbyeok',
   적벽: 'seorak-janggun-jeokbyeok',
