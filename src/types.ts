@@ -114,6 +114,8 @@ export interface Crag {
   name: string
   /** 광역 지역 (예: "서울·경기") */
   region: string
+  /** 묶음 이름 (예: "설악산"). 없으면 이름·주소에서 자동으로 정한다 */
+  group?: string
   address: string
   location: { lat: number; lng: number; approximate?: boolean }
   rockType?: string

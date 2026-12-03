@@ -1,44 +1,38 @@
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { gradeColor, gradeValue, ROUTE_TYPE_LABEL } from '../lib/grades'
+import CragCard from '../components/CragCard'
+import { REGION_ORDER, groupsOf, regionPath, routeCount } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
-import type { Crag, RouteType } from '../types'
 
 const CragMap = lazy(() => import('../components/CragMap'))
 
-function routeCount(c: Crag) {
-  return c.sectors.reduce((n, s) => n + s.routes.length, 0)
-}
-
-function gradeRange(c: Crag): [string, string] | null {
-  const rs = c.sectors.flatMap((s) => s.routes).filter((r) => gradeValue(r.grade) !== null)
-  if (rs.length === 0) return null
-  rs.sort((a, b) => gradeValue(a.grade)! - gradeValue(b.grade)!)
-  return [rs[0].grade, rs[rs.length - 1].grade]
-}
-
 export default function HomePage() {
-  const crags = useAllCrags()
+  const all = useAllCrags()
+  const crags = all.filter((c) => !c.demo)
   const userIds = new Set(useUserCrags().map((c) => c.id))
   const [q, setQ] = useState('')
-  const [region, setRegion] = useState('전체')
-  const [style, setStyle] = useState<RouteType | '전체'>('전체')
   const [view, setView] = useState<'list' | 'map'>('list')
 
-  const regions = useMemo(() => ['전체', ...new Set(crags.filter((c) => !c.demo).map((c) => c.region))], [crags])
+  const regions = useMemo(() => {
+    const names = [...new Set(crags.map((c) => c.region))]
+    names.sort((a, b) => (REGION_ORDER.indexOf(a) + 99) % 99 - (REGION_ORDER.indexOf(b) + 99) % 99)
+    return names.map((r) => {
+      const cs = crags.filter((c) => c.region === r)
+      const groups = groupsOf(cs, r)
+      return { name: r, crags: cs.length, routes: cs.reduce((n, c) => n + routeCount(c), 0), top: groups.slice(0, 4).map((g) => g.name) }
+    })
+  }, [crags])
 
-  const totalRoutes = crags.filter((c) => !c.demo).reduce((n, c) => n + routeCount(c), 0)
-  const filtered = [...crags].sort((a, b) => Number(!!a.demo) - Number(!!b.demo)).filter((c) => {
-    if (region !== '전체' && c.region !== region) return false
-    if (style !== '전체' && !c.styles.includes(style)) return false
-    if (q) {
-      const hay = [c.name, c.address, c.region, ...c.sectors.flatMap((s) => [s.name, ...s.routes.map((r) => r.name)])]
-        .join(' ')
-        .toLowerCase()
-      if (!hay.includes(q.toLowerCase())) return false
-    }
-    return true
-  })
+  const totalRoutes = crags.reduce((n, c) => n + routeCount(c), 0)
+  const query = q.trim().toLowerCase()
+  const hits = query
+    ? all.filter((c) =>
+        [c.name, c.address, c.region, c.group ?? '', ...c.sectors.flatMap((s) => [s.name, ...s.routes.map((r) => r.name)])]
+          .join(' ')
+          .toLowerCase()
+          .includes(query),
+      )
+    : []
 
   return (
     <div className="page">
@@ -46,90 +40,64 @@ export default function HomePage() {
         <h1>한국 야외 암장 개념도</h1>
         <p>흩어진 개념도를 한 가지 보기 쉬운 형식으로. 루트를 누르면 바로 위치가 보입니다.</p>
         <p className="stats">
-          암장 <b>{crags.filter((c) => !c.demo).length}</b>곳 · 루트 <b>{totalRoutes}</b>개 · 여러 자료 교차 확인
+          암장 <b>{crags.length}</b>곳 · 루트 <b>{totalRoutes}</b>개 · 여러 자료 교차 확인
         </p>
         <input
           className="search"
           type="search"
-          placeholder="암장, 지역, 루트 이름 검색"
+          placeholder="암장, 산, 루트 이름으로 바로 찾기"
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />
-        <div className="filters">
-          <div className="chips" role="group" aria-label="지역">
-            {regions.map((r) => (
-              <button key={r} className={r === region ? 'chip on' : 'chip'} onClick={() => setRegion(r)}>
-                {r}
-              </button>
-            ))}
+        {!query && (
+          <div className="seg">
+            <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>
+              지역
+            </button>
+            <button className={view === 'map' ? 'on' : ''} onClick={() => setView('map')}>
+              지도
+            </button>
           </div>
-          <div className="chips" role="group" aria-label="등반 형태">
-            {(['전체', 'sport', 'trad', 'multipitch'] as const).map((s) => (
-              <button key={s} className={s === style ? 'chip on' : 'chip'} onClick={() => setStyle(s)}>
-                {s === '전체' ? '모든 형태' : ROUTE_TYPE_LABEL[s]}
-              </button>
-            ))}
-          </div>
-        </div>
-        <div className="seg">
-          <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>
-            목록
-          </button>
-          <button className={view === 'map' ? 'on' : ''} onClick={() => setView('map')}>
-            지도
-          </button>
-        </div>
+        )}
       </section>
 
-      {view === 'map' ? (
+      {query ? (
+        <>
+          <h2 className="list-title">검색 결과 {hits.length}곳</h2>
+          <ul className="crag-grid">
+            {hits.map((c) => (
+              <CragCard key={c.id} c={c} mine={userIds.has(c.id)} showRegion />
+            ))}
+            {hits.length === 0 && <p className="muted">찾는 암장·루트가 없습니다.</p>}
+          </ul>
+        </>
+      ) : view === 'map' ? (
         <Suspense fallback={<div className="map muted">지도 불러오는 중…</div>}>
-          <CragMap crags={filtered} />
+          <CragMap crags={crags} />
         </Suspense>
       ) : (
-        <ul className="crag-grid">
-          {filtered.map((c) => {
-            const n = routeCount(c)
-            const range = gradeRange(c)
-            return (
-              <li key={c.id}>
-                <Link to={`/crag/${c.id}`} className="crag-card">
-                  <div className="crag-card-top">
-                    <span className="region">{c.region}</span>
-                    {c.demo && <span className="tag demo">예시</span>}
-                    {userIds.has(c.id) && <span className="tag mine">내 개념도</span>}
-                  </div>
-                  <h2>{c.name}</h2>
-                  <p className="addr">{c.address}</p>
-                  <div className="crag-card-meta">
-                    {c.rockType && <span>{c.rockType}</span>}
-                    {c.styles.map((s) => (
-                      <span key={s}>{ROUTE_TYPE_LABEL[s]}</span>
-                    ))}
-                  </div>
-                  <div className="crag-card-foot">
-                    {n > 0 ? (
-                      <>
-                        <span>루트 {n}개</span>
-                        {range &&
-                          (range[0] === range[1] ? (
-                            <b style={{ color: gradeColor(range[0]) }}>{range[0]}</b>
-                          ) : (
-                            <span>
-                              <b style={{ color: gradeColor(range[0]) }}>{range[0]}</b> ~{' '}
-                              <b style={{ color: gradeColor(range[1]) }}>{range[1]}</b>
-                            </span>
-                          ))}
-                      </>
-                    ) : (
-                      <span className="muted">개념도 준비 중</span>
-                    )}
-                  </div>
-                </Link>
-              </li>
-            )
-          })}
-          {filtered.length === 0 && <p className="muted">조건에 맞는 암장이 없습니다.</p>}
+        <ul className="region-grid">
+          {regions.map((r) => (
+            <li key={r.name}>
+              <Link to={regionPath(r.name)} className="region-card">
+                <h2>{r.name}</h2>
+                <p className="region-count">
+                  암장 {r.crags}곳 · 루트 {r.routes}개
+                </p>
+                <p className="region-top">{r.top.join(' · ')}</p>
+              </Link>
+            </li>
+          ))}
         </ul>
+      )}
+      {all.some((c) => c.demo) && !query && view === 'list' && (
+        <p className="muted small demo-link">
+          예시 데이터: {all.filter((c) => c.demo).map((c) => (
+            <Link key={c.id} to={`/crag/${c.id}`}>
+              {c.name}
+            </Link>
+          ))}
+        </p>
       )}
     </div>
   )

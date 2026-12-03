@@ -250,3 +250,38 @@ input[type='checkbox'] { padding: 0; }
 @media (min-width: 860px) { .fold-btn { display: none; } }
 
 .crag-page.no-secnav { --secnav: 0px; }
+
+/* ── 지역 → 묶음 → 암장 탐색 ── */
+.region-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.region-card { display: block; padding: 18px 18px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+.region-card:hover, .group-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+.region-card h2 { margin: 0 0 4px; font-size: 1.45rem; }
+.region-count { margin: 0 0 8px; font-size: 0.9rem; font-weight: 700; color: var(--accent); }
+.region-top { margin: 0; font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+.group-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.group-card { display: flex; flex-direction: column; height: 100%; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+.group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.group-head h2 { margin: 0; font-size: 1.15rem; }
+.group-n { font-size: 0.8rem; font-weight: 700; color: #fff; background: var(--ink); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+.group-sub { margin: 6px 0 10px; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+.group-foot { margin-top: auto; display: flex; justify-content: space-between; font-size: 0.86rem; border-top: 1px solid var(--line); padding-top: 8px; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.9rem; margin: 4px 0 8px; }
+.crumbs a { color: var(--accent); text-decoration: none; }
+.crumbs span { color: var(--muted); }
+.list-h1 { margin: 4px 0 2px; font-size: 1.6rem; }
+.list-title { font-size: 1.05rem; margin: 0 0 10px; }
+.demo-link { margin-top: 18px; }
+.demo-link a { margin-left: 6px; }
+@media (max-width: 640px) {
+  .region-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .region-card { padding: 12px; }
+  .region-card h2 { font-size: 1.2rem; }
+  .region-count { font-size: 0.8rem; margin-bottom: 4px; }
+  .region-top { font-size: 0.78rem; }
+  .group-grid { gap: 6px; }
+  .group-card { padding: 10px 12px; }
+  .group-head h2 { font-size: 1.02rem; }
+  .group-sub { margin: 3px 0 6px; font-size: 0.78rem; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .group-foot { padding-top: 6px; font-size: 0.8rem; }
+  .list-h1 { font-size: 1.35rem; }
+}

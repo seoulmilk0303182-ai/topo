@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { Crumbs } from './RegionPage'
+import { cragGroup } from '../lib/groups'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
@@ -65,12 +67,15 @@ export default function CragPage() {
 
   return (
     <div className={'page crag-page' + (crag.sectors.length > 1 ? '' : ' no-secnav')}>
-      <Link to="/" className="back">
-        ← 암장 목록
-      </Link>
+      {crag.demo ? (
+        <Link to="/" className="back">
+          ← 처음으로
+        </Link>
+      ) : (
+        <Crumbs region={crag.region} group={cragGroup(crag)} crag={crag.name} />
+      )}
       <header className="crag-head">
         <div className="crag-card-top">
-          <span className="region">{crag.region}</span>
           {crag.demo && <span className="tag demo">예시 데이터</span>}
           {isMine && <span className="tag mine">내 개념도</span>}
         </div>
