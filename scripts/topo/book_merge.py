@@ -191,3 +191,9 @@ ts += 'export interface BookEntry { page: BookPage; crag: string; sector: string
 ts += 'export const BOOK_ENTRIES: BookEntry[] = ' + json.dumps(out, ensure_ascii=False, indent=0) + '\n'
 open(f'{ROOT}/src/data/book/generated.ts', 'w').write(ts)
 print('pages with routes:', len(out), 'routes:', sum(len(e['page']['routes']) for e in out))
+
+# 손으로 다시 그린 배경(data/redraw/bk{v}-{ppp}.svg)이 있으면 사진에서 만든 배경 대신 쓴다
+for svg in sorted(glob.glob(f'{ROOT}/data/redraw/bk*.svg')):
+    m = re.match(r'bk(\d)-(\d{3})\.svg$', os.path.basename(svg))
+    if m:
+        subprocess.run(['python3', '-I', f'{ROOT}/scripts/topo/redraw.py', 'install', m.group(1), str(int(m.group(2))), svg], check=False)

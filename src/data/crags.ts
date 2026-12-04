@@ -16,6 +16,7 @@ import { daedunYongmun, hanagaeHaebyeok, jakseongsan, jeoseungbong, jinneolHaeby
 import { janggunJeokbyeok, mireukjanggun, seorakRidges, ulsanbawi } from './seorak'
 import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 import { yeongyeong } from './yeongyeong'
+import { webCrags } from './webCrags'
 
 /**
  * 암장 데이터.
@@ -118,6 +119,7 @@ const base: Crag[] = [
   sokbawi,
   tugubawi,
   halmaebawi,
+  ...webCrags,
 ]
 
 export const crags: Crag[] = splitCapital(applyBook(base))
