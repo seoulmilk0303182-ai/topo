@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import CragCard from '../components/CragCard'
 import { REGION_ORDER, groupsOf, regionPath, routeCount } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
-import { useFavs, useRecent } from '../lib/recent'
 import type { Crag } from '../types'
 
 /** 루트 이름으로 걸린 경우 어떤 루트인지 알려준다 */
@@ -14,24 +13,6 @@ function routeHint(c: Crag, query: string) {
   return '찾은 루트·벽: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ` 외 ${names.length - 3}` : '')
 }
 
-function QuickList({ title, ids, crags }: { title: string; ids: string[]; crags: Crag[] }) {
-  const list = ids.map((id) => crags.find((c) => c.id === id)).filter((c): c is Crag => !!c)
-  if (!list.length) return null
-  return (
-    <div className="quick">
-      <h3>{title}</h3>
-      <div className="quick-chips">
-        {list.map((c) => (
-          <Link key={c.id} to={`/crag/${c.id}`}>
-            {c.name}
-            <small>{c.region}</small>
-          </Link>
-        ))}
-      </div>
-    </div>
-  )
-}
-
 const CragMap = lazy(() => import('../components/CragMap'))
 
 export default function HomePage() {
@@ -40,8 +21,6 @@ export default function HomePage() {
   const userIds = new Set(useUserCrags().map((c) => c.id))
   const [q, setQ] = useState('')
   const [view, setView] = useState<'list' | 'map'>('list')
-  const favs = useFavs()
-  const recent = useRecent()
 
   const regions = useMemo(() => {
     const names = [...new Set(crags.map((c) => c.region))]
@@ -90,13 +69,6 @@ export default function HomePage() {
           </div>
         )}
       </section>
-
-      {!query && (
-        <>
-          <QuickList title="★ 즐겨찾기" ids={favs} crags={crags} />
-          <QuickList title="최근 본 암장" ids={recent.filter((id) => !favs.includes(id))} crags={crags} />
-        </>
-      )}
 
       {query ? (
         <>

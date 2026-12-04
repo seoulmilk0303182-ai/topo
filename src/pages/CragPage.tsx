@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { markVisited, toggleFav, useFavs } from '../lib/recent'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
@@ -47,10 +46,6 @@ export default function CragPage() {
   const [bands, setBands] = useState<Set<string>>(new Set())
   const [kind, setKind] = useState<'all' | 'single' | 'multi'>('all')
   const [more, setMore] = useState(false)
-  const fav = useFavs().includes(id ?? '')
-  useEffect(() => {
-    if (crag && !crag.demo) markVisited(crag.id)
-  }, [crag])
   const matches = useMemo(
     () => (r: Route) => {
       if (bands.size && !bands.has(gradeBand(r.grade).key)) return false
@@ -88,15 +83,7 @@ export default function CragPage() {
           {crag.demo && <span className="tag demo">예시 데이터</span>}
           {isMine && <span className="tag mine">내 개념도</span>}
         </div>
-        <div className="title-row">
-          <h1>{crag.name}</h1>
-          {!crag.demo && (
-            <button className={'fav-btn' + (fav ? ' on' : '')} onClick={() => toggleFav(crag.id)} aria-pressed={fav} title={fav ? '즐겨찾기 해제' : '즐겨찾기'}>
-              {fav ? '★' : '☆'}
-              <span>{fav ? '즐겨찾기됨' : '즐겨찾기'}</span>
-            </button>
-          )}
-        </div>
+        <h1>{crag.name}</h1>
         <p className="addr">{crag.address}</p>
         <div className={'crag-intro' + (more || !longIntro(crag) ? '' : ' clamped')}>
         {crag.description && <p className="desc">{crag.description}</p>}

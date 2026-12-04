@@ -294,17 +294,7 @@ input[type='checkbox'] { padding: 0; }
 .group-place { margin: 2px 0 0; font-size: 0.78rem; color: #78716c; }
 .schematic-note { margin: 0 0 4px; font-size: 0.74rem; color: #78716c; }
 
-/* 즐겨찾기 · 최근 본 암장 */
-.title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.fav-btn { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line, #e7e5e4); background: #fff; border-radius: 999px; padding: 4px 12px 4px 10px; font-size: 0.85rem; color: #78716c; cursor: pointer; }
-.fav-btn:first-letter { font-size: 1.1rem; }
-.fav-btn.on { color: #b45309; border-color: #fcd34d; background: #fffbeb; }
-.quick { margin: 4px 0 18px; }
-.quick h3 { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
-.quick-chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
-.quick-chips a { flex: none; display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line, #e7e5e4); color: inherit; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
-.quick-chips a small { color: var(--muted); font-weight: 400; font-size: 0.75rem; }
-.quick-chips a:hover { border-color: #f97316; }
+/* 검색: 루트 이름으로 걸린 경우 */
 .hit-hint { margin: -2px 0 6px; font-size: 0.82rem; color: #c2410c; }
 
 /* 루트 공유 */
