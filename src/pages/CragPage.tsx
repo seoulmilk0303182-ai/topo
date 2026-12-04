@@ -39,6 +39,10 @@ function CheckLegend() {
 const longIntro = (c: { description?: string; approach?: string; parking?: string; rockType?: string }) =>
   [c.description, c.approach, c.parking, c.rockType].join('').length > 160
 
+function headerBottom() {
+  return (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
+}
+
 export default function CragPage() {
   const { id } = useParams()
   const crag = useAllCrags().find((c) => c.id === id)
@@ -309,18 +313,27 @@ function SectorBlock({
       const el = document.getElementById(`route-${wanted}`)
       if (!el) return
       el.scrollIntoView({ block: 'start' })
-      // 모바일은 개념도가 위에 고정되니 그 아래로, 데스크톱은 상단바 아래로 맞춘다
       requestAnimationFrame(() => {
-        const stacked = window.matchMedia('(max-width: 859px)').matches
-        const header = (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
-        const below = stacked && topoRef.current ? topoRef.current.getBoundingClientRect().bottom : header
-        window.scrollBy(0, el.getBoundingClientRect().top - below - 8)
+        if (window.matchMedia('(max-width: 859px)').matches) placeStacked(el, false, 'auto')
+        else window.scrollBy(0, el.getBoundingClientRect().top - headerBottom() - 8)
       })
     }, 300)
     return () => clearTimeout(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wanted])
   const topoRef = useRef<HTMLDivElement>(null)
+  // 모바일: 루트를 펼치면 개념도 고정을 풀어(.unstick) 설명을 읽을 때 화면을 가리지 않게 한다.
+  // 펼친 직후엔 개념도와 행이 한 화면에 들어오면 개념도부터 보이게, 아니면 행을 위로 맞춘다
+  function placeStacked(el: HTMLElement, viaTopo: boolean, behavior: ScrollBehavior) {
+    const header = headerBottom()
+    const r = el.getBoundingClientRect()
+    const t = topoRef.current?.getBoundingClientRect()
+    if (t && r.top - t.top < window.innerHeight * 0.62 - header) {
+      if (t.top < header - 2 || r.top > window.innerHeight - 120) window.scrollBy({ top: t.top - header, behavior })
+    } else if (r.top < header + 4 || r.top > window.innerHeight - 120 || !viaTopo) {
+      window.scrollBy({ top: r.top - header - 8, behavior })
+    }
+  }
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   const shown = routes.filter(matches)
   const dimmed = new Set(routes.filter((r) => !matches(r)).map((r) => r.id))
@@ -339,12 +352,9 @@ function SectorBlock({
     const stacked = window.matchMedia('(max-width: 859px)').matches
     requestAnimationFrame(() => {
       const r = el.getBoundingClientRect()
-      const header = (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
-      if (stacked) {
-        // 개념도가 위에 고정 → 그 아래로 행을 맞춤 (가려진 경우에만)
-        const topoBottom = topoRef.current ? topoRef.current.getBoundingClientRect().bottom : header
-        if (r.top < topoBottom + 4 || (viaTopo && r.top > window.innerHeight - 80)) window.scrollBy({ top: r.top - topoBottom - 8, behavior: 'smooth' })
-      } else if (r.top < header + 4 || r.top > window.innerHeight - 60) {
+      const header = headerBottom()
+      if (stacked) placeStacked(el, viaTopo, 'smooth')
+      else if (r.top < header + 4 || r.top > window.innerHeight - 60) {
         // 데스크톱: 행이 화면 밖일 때만 최소한으로 스크롤 (누른 행은 그대로)
         window.scrollBy({ top: r.top < header + 4 ? r.top - header - 8 : r.top - window.innerHeight * 0.4, behavior: 'smooth' })
       }
@@ -360,7 +370,7 @@ function SectorBlock({
       {sector.description && <p className="sector-desc">{sector.description}</p>}
       <div className={'sector-body' + (hasTopo ? '' : ' no-topo')}>
         {hasTopo && (
-          <div className={'sector-topo' + (folded ? ' folded' : '')} ref={topoRef}>
+          <div className={'sector-topo' + (folded ? ' folded' : '') + (selected ? ' unstick' : '')} ref={topoRef}>
             <button className="fold-btn" onClick={() => setFolded(!folded)} aria-expanded={!folded}>
               {folded ? '▼ 개념도 펼치기' : '▲ 접기'}
             </button>

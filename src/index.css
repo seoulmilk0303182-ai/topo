@@ -319,3 +319,5 @@ input[type='checkbox'] { padding: 0; }
 .alt-topo { margin: 12px 0 0; }
 .alt-topo figcaption { font-size: 0.84rem; margin-bottom: 6px; }
 .alt-topo .topo { max-width: min(100%, calc(48vh * var(--a, 1))) !important; margin: 0; }
+/* 모바일: 루트를 펼쳐 설명을 읽는 동안엔 개념도가 따라 내려오지 않게 */
+@media (max-width: 859px) { .sector-topo.unstick { position: static; } }
