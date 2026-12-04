@@ -73,6 +73,12 @@ export function fillFromResearch(crags: Crag[]): Crag[] {
             const ps = r.pitches.map((p, i) => (unknown(p.grade) && !unknown(fr.pitches![i]) ? { ...p, grade: fr.pitches![i] } : p))
             next = { ...next, pitches: ps, grade: unknown(next.grade) ? hardestPitch(ps.map((p) => p.grade)) : next.grade }
           }
+          // 피치 수가 달라도, 우리 쪽 피치 난이도를 하나도 모르면 출처의 피치 구성을 그대로 쓴다
+          const allUnknown = !r.pitches || r.pitches.every((p) => unknown(p.grade))
+          if (fr.pitches && fr.pitches.length > 1 && fr.pitches.length !== (r.pitches?.length ?? 1) && allUnknown && unknown(r.grade)) {
+            const ps = fr.pitches.map((g) => ({ grade: g }))
+            next = { ...next, pitches: ps, type: next.type === 'sport' ? 'multipitch' : next.type, grade: hardestPitch(ps.map((p) => p.grade)), lengthM: next.lengthM, notes: [next.notes, `피치 구성은 출처 기준(${fr.pitches.length}피치)`].filter(Boolean).join(' · ') }
+          }
           if (unknown(next.grade) && fr.grade && !unknown(fr.grade)) next = { ...next, grade: fr.grade }
           if (next === r) return r
           fr.src.forEach((x) => used.add(x))
