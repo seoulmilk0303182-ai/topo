@@ -111,31 +111,80 @@ for d in pages:
     for i, rr in enumerate(routes):
         while rr['n'] in seen: rr['n'] += 100
         seen.add(rr['n'])
-    entry = {'page': {'vol': v, 'page': p, 'title': clean_title(d.get('title') or d.get('crag') or f'{v}권 {p}쪽'), 'routes': routes},
-             'crag': (d.get('crag') or d.get('title') or '').strip(), 'sector': d.get('sector') or '',
-             'region': d.get('region') or '', 'area': d.get('area') or '', 'lat': num(d.get('lat')), 'lng': num(d.get('lng')),
-             'notes': clean_note(d.get('notes') or '')}
+    title = clean_title(d.get('title') or d.get('crag') or f'{v}권 {p}쪽')
+    base = {'crag': (d.get('crag') or d.get('title') or '').strip(), 'sector': d.get('sector') or '',
+            'region': d.get('region') or '', 'area': d.get('area') or '', 'lat': num(d.get('lat')), 'lng': num(d.get('lng')),
+            'notes': clean_note(d.get('notes') or '')}
     bg = d.get('bg') or {}
-    if allpts and bg.get('crop'):
-        c = [num(x) for x in bg['crop']]
-        xs = [q[0] for q in allpts]; ys = [q[1] for q in allpts]
-        c = [max(0, min(c[0], min(xs) - 3)), max(0, min(c[1], min(ys) - 3)), min(100, max(c[2], max(xs) + 3)), min(100, max(c[3], max(ys) + 3))]
-        src = f'{BOOK}/v{v}/p{p:03d}.jpeg'
-        tmp = f'{BOOK}/rot_v{v}_{p:03d}.png'
-        Image.open(src).convert('RGB').rotate(rot, expand=True).save(tmp)
-        name = f'bk{v}-{p:03d}.webp'
-        mode = bg.get('mode', 'line')
-        args = ['python3', '-I', f'{ROOT}/scripts/topo/photo_bg.py', tmp, f'{ROOT}/public/topos/{name}'] + [str(x / 100) for x in c]
-        if mode == 'line': args.append('--line')
-        elif mode == 'rock': args.append('--rock')
-        else: args.append('--sketch')
-        r = subprocess.run(args, capture_output=True, text=True)
-        try:
-            aspect = float(r.stdout.strip().split()[-1])
-            entry['page'].update({'img': f'topos/{name}', 'aspect': aspect, 'crop': [round(x, 1) for x in c]})
-        except Exception:
-            print('bg fail', name, r.stderr[-200:])
-    out.append(entry)
+
+    # 한 쪽에 방향이 다른 벽이 함께 그려진 경우: 다른 방향으로 오르는 루트 묶음을 따로 떼어 바로 세운다
+    def turn_of(r):
+        q = r.get('pts')
+        if not q: return 0
+        dx, dy = q[-1][0] - q[0][0], q[-1][1] - q[0][1]
+        if dx > 0 and dx > 1.5 * abs(dy): return 90      # 오른쪽으로 오름 → 반시계 90°
+        if dx < 0 and -dx > 1.5 * abs(dy): return -90    # 왼쪽으로 오름 → 시계 90°
+        if dy > 0 and dy > 1.5 * abs(dx): return 180     # 아래로 오름 → 180°
+        return 0
+    groups = {}
+    for rr in routes: groups.setdefault(turn_of(rr), []).append(rr)
+    parts = [(t, g) for t, g in groups.items() if t and len(g) >= 3]
+    moved = {id(rr) for _, g in parts for rr in g}
+    main = [rr for rr in routes if id(rr) not in moved]
+    if parts and len(main) < 3:   # 거의 모든 루트가 한 방향이면 쪽 전체를 돌린다
+        t0, g0 = max(parts, key=lambda x: len(x[1])); parts = [x for x in parts if x[0] != t0]
+        moved = {id(rr) for _, g in parts for rr in g}; main = [rr for rr in routes if id(rr) not in moved]
+        main_turn = t0
+    else:
+        main_turn = 0
+
+    def tf(t, x, y):
+        if t == 90: return y, 100 - x
+        if t == -90: return 100 - y, x
+        if t == 180: return 100 - x, 100 - y
+        return x, y
+
+    def build(rs, t, crop, suffix, imgsuf):
+        rs = [dict(rr) for rr in rs]
+        pts_all = [q for rr in rs for q in rr.get('pts', [])]
+        if crop is None and pts_all:
+            xs = [q[0] for q in pts_all]; ys = [q[1] for q in pts_all]
+            crop = [min(xs) - 6, min(ys) - 6, max(xs) + 6, max(ys) + 6]
+        if crop and pts_all:
+            xs = [q[0] for q in pts_all]; ys = [q[1] for q in pts_all]
+            crop = [max(0, min(crop[0], min(xs) - 3)), max(0, min(crop[1], min(ys) - 3)), min(100, max(crop[2], max(xs) + 3)), min(100, max(crop[3], max(ys) + 3))]
+        if t:
+            for rr in rs:
+                if 'pts' in rr: rr['pts'] = [[round(a, 1), round(b, 1)] + q[2:] for q in rr['pts'] for a, b in [tf(t, q[0], q[1])]]
+            if crop:
+                (a0, b0), (a1, b1) = tf(t, crop[0], crop[1]), tf(t, crop[2], crop[3])
+                crop = [min(a0, a1), min(b0, b1), max(a0, a1), max(b0, b1)]
+        entry = dict(base, page={'vol': v, 'page': p, 'title': title + suffix, 'routes': rs})
+        if suffix: entry['notes'] = ''
+        if pts_all and crop:
+            src = f'{BOOK}/v{v}/p{p:03d}.jpeg'
+            tmp = f'{BOOK}/rot_v{v}_{p:03d}{imgsuf}.png'
+            Image.open(src).convert('RGB').rotate(rot + t, expand=True).save(tmp)
+            name = f'bk{v}-{p:03d}{imgsuf}.webp'
+            mode = bg.get('mode', 'line')
+            args = ['python3', '-I', f'{ROOT}/scripts/topo/photo_bg.py', tmp, f'{ROOT}/public/topos/{name}'] + [str(x / 100) for x in crop]
+            if mode == 'line': args.append('--line')
+            elif mode == 'rock': args.append('--rock')
+            else: args.append('--sketch')
+            r = subprocess.run(args, capture_output=True, text=True)
+            try:
+                aspect = float(r.stdout.strip().split()[-1])
+                entry['page'].update({'img': f'topos/{name}', 'aspect': aspect, 'crop': [round(x, 1) for x in crop]})
+            except Exception:
+                print('bg fail', name, r.stderr[-200:])
+        out.append(entry)
+
+    crop0 = [num(x) for x in bg['crop']] if bg.get('crop') else None
+    build(main, main_turn, crop0 if not main_turn or not parts else None, '', '')
+    for k, (t, g) in enumerate(sorted(parts, key=lambda x: min(rr['n'] for rr in x[1]))):
+        ns = sorted(rr['n'] for rr in g)
+        print('split', f'v{v}_p{p:03d}', 'turn', t, 'routes', ns)
+        build(g, t, None, f' ({ns[0]}~{ns[-1]}번)', 'abc'[k])
 
 ts = '// 자동 생성: scripts/topo/book_merge.py — 「한국의 암벽」 개념도 모음 판독 결과\nimport type { BookPage } from \'./bookHelpers\'\n\n'
 ts += 'export interface BookEntry { page: BookPage; crag: string; sector: string; region: string; area: string; lat: number | null; lng: number | null; notes: string }\n'
