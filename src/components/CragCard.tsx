@@ -20,7 +20,7 @@ export function GradeRange({ range }: { range: [string, string] | null }) {
   )
 }
 
-export default function CragCard({ c, mine, showRegion }: { c: Crag; mine?: boolean; showRegion?: boolean }) {
+export default function CragCard({ c, mine, showRegion, hint }: { c: Crag; mine?: boolean; showRegion?: boolean; hint?: string }) {
   const n = routeCount(c)
   return (
     <li>
@@ -32,6 +32,7 @@ export default function CragCard({ c, mine, showRegion }: { c: Crag; mine?: bool
         </div>
         <h2>{c.name}</h2>
         <p className="addr">{c.address}</p>
+        {hint && <p className="hit-hint">{hint}</p>}
         <div className="crag-card-meta">
           {c.rockType && <span>{c.rockType}</span>}
           {c.styles.map((s) => (

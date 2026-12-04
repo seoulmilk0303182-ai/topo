@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
-import { Link, useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { markVisited, toggleFav, useFavs } from '../lib/recent'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
@@ -35,6 +36,9 @@ function CheckLegend() {
   )
 }
 
+const longIntro = (c: { description?: string; approach?: string; parking?: string; rockType?: string }) =>
+  [c.description, c.approach, c.parking, c.rockType].join('').length > 160
+
 export default function CragPage() {
   const { id } = useParams()
   const crag = useAllCrags().find((c) => c.id === id)
@@ -42,6 +46,11 @@ export default function CragPage() {
   const navigate = useNavigate()
   const [bands, setBands] = useState<Set<string>>(new Set())
   const [kind, setKind] = useState<'all' | 'single' | 'multi'>('all')
+  const [more, setMore] = useState(false)
+  const fav = useFavs().includes(id ?? '')
+  useEffect(() => {
+    if (crag && !crag.demo) markVisited(crag.id)
+  }, [crag])
   const matches = useMemo(
     () => (r: Route) => {
       if (bands.size && !bands.has(gradeBand(r.grade).key)) return false
@@ -79,9 +88,18 @@ export default function CragPage() {
           {crag.demo && <span className="tag demo">예시 데이터</span>}
           {isMine && <span className="tag mine">내 개념도</span>}
         </div>
-        <h1>{crag.name}</h1>
+        <div className="title-row">
+          <h1>{crag.name}</h1>
+          {!crag.demo && (
+            <button className={'fav-btn' + (fav ? ' on' : '')} onClick={() => toggleFav(crag.id)} aria-pressed={fav} title={fav ? '즐겨찾기 해제' : '즐겨찾기'}>
+              {fav ? '★' : '☆'}
+              <span>{fav ? '즐겨찾기됨' : '즐겨찾기'}</span>
+            </button>
+          )}
+        </div>
         <p className="addr">{crag.address}</p>
-        <p>{crag.description}</p>
+        <div className={'crag-intro' + (more || !longIntro(crag) ? '' : ' clamped')}>
+        {crag.description && <p className="desc">{crag.description}</p>}
         <dl className="facts">
           {crag.rockType && (
             <>
@@ -113,6 +131,12 @@ export default function CragPage() {
             {crag.location.approximate && <small className="muted"> (대략 위치 · 현장 확인 필요)</small>}
           </dd>
         </dl>
+        </div>
+        {longIntro(crag) && (
+          <button className="more-btn" onClick={() => setMore(!more)} aria-expanded={more}>
+            {more ? '접기 ▴' : '설명 더보기 ▾'}
+          </button>
+        )}
         {crag.cautions && crag.cautions.length > 0 && (
           <ul className="cautions">
             {crag.cautions.map((c) => (
@@ -251,8 +275,40 @@ function priorRoutes(sectors: Sector[], i: number) {
 }
 
 function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean; prior: Map<string, string> }) {
-  const [selected, setSelected] = useState<string | null>(null)
+  // 펼친 루트는 주소(?r=)에 남겨 링크로 공유할 수 있게
+  const [params, setParams] = useSearchParams()
+  const inSector = (rid: string | null) => !!rid && sector.routes.some((x) => x.id === rid)
+  const [selected, setSel] = useState<string | null>(() => (inSector(params.get('r')) ? params.get('r') : null))
+  const setSelected = (rid: string | null) => {
+    setSel(rid)
+    setParams(
+      (p) => {
+        if (rid) p.set('r', rid)
+        else if (inSector(p.get('r'))) p.delete('r')
+        return p
+      },
+      { replace: true },
+    )
+  }
   const [folded, setFolded] = useState(false)
+  // 링크로 들어온 경우 그 루트까지 스크롤
+  useEffect(() => {
+    if (!selected) return
+    const t = setTimeout(() => {
+      const el = document.getElementById(`route-${selected}`)
+      if (!el) return
+      el.scrollIntoView({ block: 'start' })
+      // 모바일은 개념도가 위에 고정되니 그 아래로, 데스크톱은 상단바 아래로 맞춘다
+      requestAnimationFrame(() => {
+        const stacked = window.matchMedia('(max-width: 859px)').matches
+        const header = (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
+        const below = stacked && topoRef.current ? topoRef.current.getBoundingClientRect().bottom : header
+        window.scrollBy(0, el.getBoundingClientRect().top - below - 8)
+      })
+    }, 300)
+    return () => clearTimeout(t)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
   const topoRef = useRef<HTMLDivElement>(null)
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   const shown = routes.filter(matches)

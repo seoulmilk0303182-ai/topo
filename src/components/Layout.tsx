@@ -1,8 +1,20 @@
-import { NavLink, Outlet } from 'react-router-dom'
+import { useEffect } from 'react'
+import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
+
+/** 링크로 다른 화면에 가면 맨 위부터 (뒤로 가기는 브라우저가 위치 복원) */
+function ScrollTop() {
+  const { pathname } = useLocation()
+  const nav = useNavigationType()
+  useEffect(() => {
+    if (nav !== 'POP') window.scrollTo(0, 0)
+  }, [pathname, nav])
+  return null
+}
 
 export default function Layout() {
   return (
     <div className="app">
+      <ScrollTop />
       <header className="topbar">
         <NavLink to="/" className="brand">
           <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden>

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { conflictNote, numLabel, splitPitchNotes } from '../lib/routeHelpers'
 import { routeKey } from '../lib/groups'
 import { useCommentCounts } from '../lib/comments'
@@ -20,6 +21,31 @@ const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> =
   confirmed: { icon: '✓', label: '교차 확인', cls: 'ok' },
   conflict: { icon: '!', label: '자료마다 다름', cls: 'warn' },
   single: { icon: '1', label: '출처 1곳', cls: 'single' },
+}
+
+/** 지금 주소(펼친 루트 ?r= 포함)를 공유하거나 복사 */
+function ShareButton({ title }: { title: string }) {
+  const [done, setDone] = useState(false)
+  return (
+    <button
+      className="share-btn"
+      onClick={async () => {
+        const url = location.href
+        try {
+          if (navigator.share && matchMedia('(pointer: coarse)').matches) await navigator.share({ title, url })
+          else {
+            await navigator.clipboard.writeText(url)
+            setDone(true)
+            setTimeout(() => setDone(false), 1500)
+          }
+        } catch {
+          /* 공유 취소 */
+        }
+      }}
+    >
+      {done ? '✓ 링크 복사됨' : '🔗 루트 링크'}
+    </button>
+  )
 }
 
 export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior }: Props) {
@@ -163,7 +189,10 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                     ))}
                   </div>
                 )}
-                {r.sources && r.sources.length > 0 && <p className="muted small">출처 {r.sources.map(ref)}</p>}
+                <div className="detail-foot">
+                  {r.sources && r.sources.length > 0 && <span className="muted small">출처 {r.sources.map(ref)}</span>}
+                  <ShareButton title={`${r.name} ${r.grade}`} />
+                </div>
                 <RouteComments crag={crag} route={r.id} />
               </div>
             )}
