@@ -32,6 +32,8 @@ interface WebCrag {
   sources: { id: string; kind: Source['kind']; title: string; url: string; author: string; date: string; what: string }[]
   topos: { sector: string; img: string; aspect: number; crop: [number, number, number, number] }[]
   routes: WebRoute[]
+  /** 이미 있는 암장의 한 섹터로 넣을 때 그 암장 id (예: 간현암 여심바위) */
+  mergeInto?: string
 }
 
 const files = import.meta.glob<WebCrag>('./web/*.json', { eager: true, import: 'default' })
@@ -55,7 +57,7 @@ function toRoute(c: WebCrag, r: WebRoute): Route {
     lengthM: multi ? pitches.reduce((s, p) => s + (p.lengthM ?? 0), 0) || undefined : pitches[0]?.lengthM,
     pitches: multi ? pitches : undefined,
     notes: r.notes || undefined,
-    sources: r.src,
+    sources: r.src?.map((x) => `${c.id}:${x}`),
     check: check(r),
   }
 }
@@ -91,9 +93,25 @@ function toCrag(c: WebCrag): Crag {
     description: c.notes ?? '',
     approach: [c.approach, c.descent && `하강: ${c.descent}`, c.gear && `장비: ${c.gear}`].filter(Boolean).join('\n'),
     updatedAt: '2026-12-04',
-    sources: c.sources.map((s) => ({ id: s.id, kind: s.kind, title: s.title, url: s.url, author: s.author, date: s.date, permission: 'reference', accessedAt: '2026-12-04', note: s.what })),
+    sources: c.sources.map((s) => ({ id: `${c.id}:${s.id}`, kind: s.kind, title: s.title, url: s.url, author: s.author, date: s.date, permission: 'reference', accessedAt: '2026-12-04', note: s.what })),
     sectors,
   }
 }
 
-export const webCrags: Crag[] = Object.values(files).map(toCrag)
+const all = Object.values(files)
+export const webCrags: Crag[] = all.filter((c) => !c.mergeInto).map(toCrag)
+
+/** mergeInto 가 있는 조사 결과를 기존 암장의 섹터로 붙인다 */
+export function mergeWebSectors(crags: Crag[]): Crag[] {
+  const extra = all.filter((c) => c.mergeInto)
+  return crags.map((t) => {
+    const mine = extra.filter((c) => c.mergeInto === t.id)
+    if (!mine.length) return t
+    const parts = mine.map(toCrag)
+    return {
+      ...t,
+      sectors: [...t.sectors, ...parts.flatMap((p) => p.sectors)],
+      sources: [...t.sources, ...parts.flatMap((p) => p.sources)],
+    }
+  })
+}
