@@ -1,4 +1,4 @@
-import { numLabel } from '../lib/routeHelpers'
+import { conflictNote, numLabel, splitPitchNotes } from '../lib/routeHelpers'
 import { useCommentCounts } from '../lib/comments'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
 import RouteComments from './RouteComments'
@@ -59,6 +59,10 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
           r.bolts ? `볼트 ${r.bolts}` : null,
         ].filter(Boolean)
         const chk = r.check ? CHECK[r.check.status] : null
+        const showPitches = np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM)
+        const pn = splitPitchNotes(showPitches ? r.notes : undefined, np)
+        const notes = showPitches ? pn.general : r.notes
+        const cNote = r.check?.status === 'conflict' ? conflictNote(r.check.note) : ''
         return (
           <li key={r.id} id={`route-${r.id}`}>
             <button className={'route-row' + (active ? ' active' : '')} onClick={() => onSelect?.(active ? null : r.id)} aria-pressed={active} aria-expanded={active}>
@@ -92,7 +96,7 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
             </button>
             {active && (
               <div className="route-detail">
-                {np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM) && (
+                {showPitches && (
                   <table className="pitch-table">
                     <thead>
                       <tr>
@@ -103,28 +107,38 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                       </tr>
                     </thead>
                     <tbody>
-                      {r.pitches!.map((p, i) => (
-                        <tr key={i}>
-                          <td>{i + 1}P</td>
-                          <td style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade), fontWeight: 700 }}>{p.grade === '?' ? '-' : p.grade}</td>
-                          <td>{p.lengthM ? `${p.lengthM}m` : '-'}</td>
-                          <td>{[p.bolts ? `${p.bolts}개` : null, p.gear].filter(Boolean).join(' + ') || '-'}</td>
-                        </tr>
-                      ))}
+                      {r.pitches!.map((p, i) => {
+                        const b = p.bolts ?? pn.bolts[i]
+                        const note = [p.notes, pn.byPitch[i]].filter(Boolean).join('. ')
+                        return [
+                          <tr key={i} className={note ? 'has-note' : undefined}>
+                            <td>{i + 1}P</td>
+                            <td style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade), fontWeight: 700 }}>{p.grade === '?' ? '-' : p.grade}</td>
+                            <td>{p.lengthM ? `${p.lengthM}m` : '-'}</td>
+                            <td>{[b ? `${b}개` : null, p.gear].filter(Boolean).join(' + ') || '-'}</td>
+                          </tr>,
+                          note ? (
+                            <tr key={`${i}n`} className="pitch-note">
+                              <td />
+                              <td colSpan={3}>{note}</td>
+                            </tr>
+                          ) : null,
+                        ]
+                      })}
                     </tbody>
                   </table>
                 )}
-                {(r.firstAscent || r.notes) && (
+                {(r.firstAscent || notes) && (
                   <p>
                     {r.firstAscent && <>개척: {r.firstAscent}</>}
-                    {r.firstAscent && r.notes && <br />}
-                    {r.notes}
+                    {r.firstAscent && notes && <br />}
+                    {notes}
                   </p>
                 )}
-                {r.check && (
-                  <div className={`check-box chk-${CHECK[r.check.status].cls}`}>
-                    <b>{CHECK[r.check.status].label}</b>
-                    {r.check.note && <span> — {r.check.note}</span>}
+                {r.check?.status === 'conflict' && (
+                  <div className="check-box chk-warn">
+                    <b>{CHECK.conflict.label}</b>
+                    {cNote && <span> — {cNote}</span>}
                     {r.check.variants?.map((v) => (
                       <div key={v.label} className="variant">
                         <span className="muted">{v.label}</span>

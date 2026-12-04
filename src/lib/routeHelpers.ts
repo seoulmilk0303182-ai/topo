@@ -102,3 +102,53 @@ export function autoLines(routes: Route[], o: AutoLayout): TopoLine[] {
 
 /** 3.5 → '3-1' (안내판의 끼움 번호) */
 export const numLabel = (n: number) => (Number.isInteger(n) ? String(n) : `${Math.floor(n)}-1`)
+
+const PITCH_HEAD = /^(\d{1,2})\s*(?:P|피치)(?:\s*[~\-]\s*(\d{1,2})\s*(?:P|피치)?)?\s*(?:[:：]\s*|(?:는|은)\s+)?/
+
+/**
+ * 멀티피치 루트 설명을 피치별로 나눈다.
+ *   "볼트 수 1P 5 / 2P 6 (안내판). 1P 크럭스 3번 볼트. 2P …" → bolts[0]=5, byPitch[0]='크럭스 3번 볼트', …
+ * 'NP'로 시작하는 문장만 그 피치로 보내고, 나머지는 general 에 남긴다.
+ */
+export function splitPitchNotes(notes: string | undefined, np: number) {
+  const byPitch: string[] = Array(np).fill('')
+  const bolts: (number | undefined)[] = Array(np).fill(undefined)
+  if (!notes || np < 2) return { general: notes ?? '', byPitch, bolts }
+  let text = notes.replace(/볼트\s*수?\s*[:：]?\s*((?:\d{1,2}\s*P\s*\d{1,2}\s*\/?\s*)+)(?:\([^)]*\))?\s*\.?/, (_, list: string) => {
+    for (const m of list.matchAll(/(\d{1,2})\s*P\s*(\d{1,2})/g)) {
+      const i = +m[1] - 1
+      if (i >= 0 && i < np) bolts[i] = +m[2]
+    }
+    return ' '
+  })
+  // "볼트(쌍볼트 제외) 4/4/2/6/2/4/4/2" 처럼 피치 순서대로 적은 것
+  text = text.replace(/볼트(?:\s*수)?\s*(?:\([^)]*\))?\s*[:：]?\s*(\d{1,2}(?:\s*\/\s*\d{1,2})+)\s*\.?/, (all, list: string) => {
+    const ns = list.split('/').map((x) => +x.trim())
+    if (ns.length !== np) return all
+    ns.forEach((n, i) => (bolts[i] ??= n))
+    return ' '
+  })
+  text = text.trim()
+  const general: string[] = []
+  for (const s of text.split(/(?<=[.。])\s+(?=\S)/)) {
+    const m = s.match(PITCH_HEAD)
+    const i = m ? +m[1] - 1 : -1
+    if (m && i >= 0 && i < np) {
+      const rest = s.slice(m[0].length)
+      // "5P→6P 사이 …" 처럼 피치 번호가 문장의 일부면 문장 그대로 둔다
+      const body = /^[→~\-]/.test(rest) ? s.replace(/\.$/, '') : (m[2] ? `(~${m[2]}P) ` : '') + rest.replace(/\.$/, '')
+      byPitch[i] = byPitch[i] ? `${byPitch[i]}. ${body}` : body
+    } else if (s.trim()) general.push(s.trim())
+  }
+  return { general: general.join(' '), byPitch, bolts }
+}
+
+/** 교차 확인 메모에서 '일치' 이야기는 빼고 다른 점만 짧게 남긴다 */
+export function conflictNote(note: string | undefined) {
+  if (!note) return ''
+  return note
+    .split(/(?<=[.;])\s+|\s+—\s+/)
+    .map((s) => s.trim().replace(/;$/, '').replace(/\.$/, '').replace(/^불일치\s*[:：]\s*/, ''))
+    .filter((s) => s && (!/일치|동일|같음/.test(s) || /불일치/.test(s)) && !/^최고 난이도/.test(s))
+    .join('. ')
+}

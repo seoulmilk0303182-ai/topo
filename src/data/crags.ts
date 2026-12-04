@@ -1,7 +1,7 @@
 import type { Crag } from '../types'
 import { withBook } from './book/bookHelpers'
 import { applyBook } from './book/assemble'
-import { splitCapital } from '../lib/groups'
+import { assignGroups, splitCapital } from '../lib/groups'
 import { P002_JEOKBYEOK, P004_JANGGUN } from './book/v1_seorak'
 import { ganhyeon } from './ganhyeon'
 import { yonghwasan } from './yonghwasan'
@@ -122,7 +122,7 @@ const base: Crag[] = [
   ...webCrags,
 ]
 
-export const crags: Crag[] = splitCapital(applyBook(base))
+export const crags: Crag[] = splitCapital(assignGroups(applyBook(base)))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

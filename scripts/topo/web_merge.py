@@ -20,10 +20,16 @@ for k, t in enumerate(topos):
     args.append('--line' if t.get('mode', 'line') == 'line' else '--sketch')
     r = subprocess.run(args, capture_output=True, text=True)
     aspect = float(r.stdout.strip().split()[-1])
-    out_topos.append({'sector': t.get('sector') or '', 'img': f'topos/{name}', 'aspect': aspect, 'crop': [x0, y0, x1, y1]})
+    out_topos.append({'sector': t.get('sector') or '', 'img': f'topos/{name}', 'aspect': aspect, 'crop': [x0, y0, x1, y1], 'src': os.path.abspath(t['image'])})
     print(name, aspect)
 res = {k: v for k, v in d.items() if k not in ('topo', 'topos')}
 res.update({'id': cid, 'region': region, 'topos': out_topos})
 os.makedirs(f'{ROOT}/src/data/web', exist_ok=True)
 json.dump(res, open(f'{ROOT}/src/data/web/{cid}.json', 'w'), ensure_ascii=False, indent=1)
 print('wrote', f'src/data/web/{cid}.json', len(res['routes']), 'routes')
+
+# 손으로 다시 그린 배경(data/redraw/web-<id>-<k>.svg)이 있으면 다시 얹는다
+for k in range(len(out_topos)):
+    svg = f'{ROOT}/data/redraw/web-{cid}-{k}.svg'
+    if os.path.exists(svg):
+        subprocess.run(['python3', '-I', f'{ROOT}/scripts/topo/redraw.py', 'install', 'web', f'{cid}:{k}', svg], check=False)

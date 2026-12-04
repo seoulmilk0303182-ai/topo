@@ -24,6 +24,20 @@ const KEYWORD_GROUP: [RegExp, string][] = [
   [/광령|무수천|제주시/, '제주시'],
 ]
 
+/**
+ * 위치로 묶는 곳: 산 이름이 달라도 한 동네(같은 주차·같은 접근)라 함께 찾는 암장.
+ * 이름·주소보다 먼저 본다.
+ */
+const AREA_GROUP: [RegExp, string][] = [
+  [/드름산|의암/, '드름산'], // 춘클릿지·의암리지·인어바위·의암암장 — 의암호변 같은 들머리
+  [/매월대|복계산/, '복계산'], // 매월대 암장·덕구바위
+  [/거제/, '거제'], // 거제 계룡산·애바위·옥명 해벽
+  [/마산/, '마산'], // 팔용산·애기봉
+  [/경남 밀양/, '밀양'], // 얼음골 백운산·천황산, 부엉새 바위
+  [/제천/, '제천'], // 작성산·저승봉 (청풍호)
+  [/강원 원주/, '원주'], // 간현·부론·소초·흥업(백운산 상바위)
+]
+
 const MOUNTAIN_RE = /([가-힣]{1,4}산)(?![가-힣])/g
 
 function mountainIn(text: string): string | undefined {
@@ -36,6 +50,8 @@ function mountainIn(text: string): string | undefined {
 /** 암장을 묶을 이름 (예: 설악산·북한산·삼성산). 묶을 곳이 없으면 암장 이름 자체 */
 export function cragGroup(c: Crag): string {
   if (c.group) return c.group
+  const text0 = `${c.name} ${c.address}`
+  for (const [re, g] of AREA_GROUP) if (re.test(text0)) return g
   // 이름에 산 이름이 있으면 그것이 가장 확실하다 (예: "천태산 숨은벽" → 천태산)
   const own = mountainIn(c.name)
   if (own) return own
@@ -53,6 +69,42 @@ function cityOf(c: Crag): string | undefined {
   if (!w) return undefined
   const short = w.replace(/(시|군)$/, '')
   return short.length >= 2 ? short : w
+}
+
+const km = (a: Crag, b: Crag) => {
+  const dy = (a.location.lat - b.location.lat) * 111
+  const dx = (a.location.lng - b.location.lng) * 111 * Math.cos((a.location.lat * Math.PI) / 180)
+  return Math.hypot(dx, dy)
+}
+
+/**
+ * 묶음을 정해 c.group 에 적는다. 산 이름도 지명 규칙도 없어 시·군이나 자기 이름으로 떨어진 암장은
+ * 3km 안에 다른 묶음의 암장이 있으면 그 묶음에 넣는다 (같은 들머리를 쓰는 이웃 암장).
+ */
+export function assignGroups(crags: Crag[]): Crag[] {
+  const named = crags.map((c) => {
+    if (c.group) return { c, g: c.group, weak: false }
+    const g = cragGroup(c)
+    // 시·군 이름이나 자기 이름으로 떨어진 경우만 '약한' 묶음
+    return { c, g, weak: g === c.name || g === cityOf(c) }
+  })
+  // 지역 기본 좌표처럼 여러 묶음이 같은 점을 쓰면 위치를 믿지 않는다
+  const spot = new Map<string, Set<string>>()
+  for (const { c, g } of named) {
+    const k = `${c.location.lat},${c.location.lng}`
+    spot.set(k, (spot.get(k) ?? new Set()).add(g))
+  }
+  const trusted = (c: Crag) => spot.get(`${c.location.lat},${c.location.lng}`)!.size === 1
+  return named.map(({ c, g, weak }) => {
+    if (weak && trusted(c)) {
+      const near = named
+        .filter((o) => o.c !== c && o.g !== g && !o.weak && o.c.region === c.region && trusted(o.c))
+        .map((o) => ({ g: o.g, d: km(c, o.c) }))
+        .sort((a, b) => a.d - b.d)[0]
+      if (near && near.d <= 3) g = near.g
+    }
+    return { ...c, group: g }
+  })
 }
 
 export function routeCount(c: Crag) {
@@ -83,8 +135,11 @@ export function groupsOf(crags: Crag[], region: string): CragGroup[] {
 
 /** 묶음 안에서 보여 줄 짧은 이름 (예: 묶음 "삼성산"의 "삼성산 병풍암" → "병풍암") */
 export function shortName(name: string, group: string) {
-  if (!name.startsWith(group)) return name
-  const rest = name.slice(group.length).replace(/^[\s·,\-]+/, '').trim()
+  // "춘천 드름산 춘클릿지"처럼 앞에 시·군 이름이 하나 더 붙은 것도 뗀다
+  const i = name.indexOf(' ' + group + ' ')
+  const at = name.startsWith(group) ? 0 : i > 0 && !name.slice(0, i).includes(' ') ? i + 1 : -1
+  if (at < 0) return name
+  const rest = name.slice(at + group.length).replace(/^[\s·,\-]+/, '').trim()
   return rest && !rest.startsWith('(') ? rest : name
 }
 

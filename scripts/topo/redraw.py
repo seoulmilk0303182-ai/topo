@@ -11,6 +11,13 @@
   python3 -I scripts/topo/redraw.py install <vol> <page> <drawing.svg>
       → public/topos/bk{v}-{ppp}.webp 를 렌더링한 그림으로 바꾼다 (crop·aspect 그대로라 루트 선 좌표는 바뀌지 않음)
 
+인터넷 조사 암장(src/data/web/<id>.json)은 vol 대신 'web', page 대신 '<id>:<k>' (k = topos 순번, 0부터):
+  python3 -I scripts/topo/redraw.py prep web chuncheon-ineo:0 <outdir>
+  python3 -I scripts/topo/redraw.py check web chuncheon-ineo:0 <outdir> <drawing.svg>
+  python3 -I scripts/topo/redraw.py install web chuncheon-ineo:0 <drawing.svg>
+  원본 이미지는 src/data/web/<id>.json 의 topos[k].src (조사 때 받은 이미지 경로) 를 쓴다.
+  install 결과는 그 topo 의 img (public/topos/web-*.webp) 를 덮어쓴다.
+
 SVG 는 viewBox="0 0 W H" (info.json 의 W, H) 로 그린다.
 """
 import json, os, subprocess, sys
@@ -47,6 +54,24 @@ def base(v, p):
     return im, h, lines
 
 
+def web_base(key):
+    cid, k = key.split(':'); k = int(k)
+    d = json.load(open(f'{ROOT}/src/data/web/{cid}.json'))
+    t = d['topos'][k]
+    im = Image.open(t['src']).convert('RGB')
+    x0, y0, x1, y1 = t['crop']
+    iw, ih = im.size
+    im = im.crop((int(x0 / 100 * iw), int(y0 / 100 * ih), int(x1 / 100 * iw), int(y1 / 100 * ih)))
+    h = round(W * im.size[1] / im.size[0])
+    im = im.resize((W, h), Image.LANCZOS)
+    lines = []
+    for r in d['routes']:
+        if (r.get('topo') or 0) != k: continue
+        pts = [[round((q[0] - x0) / (x1 - x0) * W, 1), round((q[1] - y0) / (y1 - y0) * h, 1)] for q in r.get('pts') or []]
+        if pts: lines.append({'n': r['n'], 'name': r['name'], 'pts': pts})
+    return im, h, lines, f"{ROOT}/public/{t['img']}"
+
+
 def render(svg, w, h, out):
     js = f"""
 const {{ chromium }} = require('playwright');
@@ -65,7 +90,17 @@ const {{ chromium }} = require('playwright');
 
 
 def main():
-    cmd, v, p = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+    cmd = sys.argv[1]
+    if sys.argv[2] == 'web':
+        key = sys.argv[3]
+        im, h, lines, dest = web_base(key)
+        global base
+        base = lambda v, p: (im, h, lines)
+        v, p = 0, 0
+    else:
+        v, p = int(sys.argv[2]), int(sys.argv[3])
+        dest = f'{ROOT}/public/topos/bk{v}-{p:03d}.webp'
+
     if cmd == 'prep':
         out = sys.argv[4]; os.makedirs(out, exist_ok=True)
         im, h, lines = base(v, p)
@@ -95,8 +130,8 @@ def main():
         im, h, _ = base(v, p)
         tmp = f'{BOOK}/redraw_{v}_{p}.png'
         render(svg, W, h, tmp)
-        Image.open(tmp).convert('RGB').save(f'{ROOT}/public/topos/bk{v}-{p:03d}.webp', quality=88)
-        print('installed', f'bk{v}-{p:03d}.webp')
+        Image.open(tmp).convert('RGB').save(dest, quality=88)
+        print('installed', os.path.basename(dest))
 
 
 main()

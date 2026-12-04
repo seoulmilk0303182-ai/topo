@@ -43,7 +43,18 @@ const CENTER: Record<string, [number, number]> = {
   '서울·경기': [37.5, 127.0], 강원: [37.8, 128.2], 충청: [36.6, 127.5], 전라: [35.3, 127.0], 경상: [35.8, 128.6], 제주: [33.4, 126.55],
 }
 // 책에 좌표가 없을 때 쓰는 지명별 대략 좌표
-const PLACE: [string, [number, number]][] = [['무척산', [35.336, 128.925]]]
+const PLACE: [string, [number, number]][] = [
+  ['무척산', [35.336, 128.925]],
+  ['설악산 일대', [38.16, 128.46]],
+  ['대답바위', [37.34, 127.92]],
+  ['애기봉', [35.17, 128.52]],
+  ['선창', [37.53, 130.86]],
+  ['삼선암', [37.54, 130.87]],
+  ['거제도 애바위', [34.88, 128.62]],
+  ['고래바위', [34.84, 128.42]],
+  ['신선바위', [34.84, 128.42]],
+  ['나이스뵌트', [37.65, 126.98]],
+]
 const placeOf = (e: BookEntry) => PLACE.find(([k]) => [e.crag, e.area, e.page.title].some((x) => x?.includes(k)))?.[1]
 const regionOf = (r: string) => REGIONS.find((x) => r.includes(x.slice(0, 2))) ?? (r.includes('서울') || r.includes('경기') ? '서울·경기' : '강원')
 
@@ -76,7 +87,8 @@ export function applyBook(base: Crag[]): Crag[] {
     const e = raw
     let target = matchExisting(e, out)
     if (!target) {
-      const key = regionOf(e.region || e.area) + '|' + N(cragName(e))
+      // '수리산 수암봉'처럼 책이 이미 산 이름까지 붙인 이름은 그대로 묶는다 (제목에 붙은 '안산' 같은 도시 이름 무시)
+      const key = regionOf(e.region || e.area) + '|' + N(/\s/.test(e.crag || '') ? e.crag : cragName(e))
       target = fresh.get(key)
       if (!target) {
         const region = regionOf(e.region || e.area)

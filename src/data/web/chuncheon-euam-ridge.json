@@ -197,7 +197,7 @@
     "e",
     "f"
    ],
-   "agree": "개척자 표(a)·사진 개념도(b/c)·b 본문·d 본문 모두 10a/10b/5.9/10c/5.9/10b/5.9/5.9로 일치(c는 1·2·4P 확인). 불일치: e는 2P 5.9, 5P 5.10a, 7~8P 5.8~5.9로 기재(AI 문구 포함 글); f 스니펫은 6P 5.10a. 길이: 1P 26m(a,b) vs 25m(d); 8P 30m(a) vs 20m(b)."
+   "agree": "불일치: 일부 글은 2P 5.9, 5P 5.10a, 6P 5.10a, 7~8P 5.8~5.9. 길이 1P 26m / 25m, 8P 30m / 20m"
   }
  ],
  "id": "chuncheon-euam-ridge",
@@ -212,7 +212,8 @@
     12,
     95,
     78
-   ]
+   ],
+   "src": "/tmp/claude-0/-home-user/825d15a1-9258-529a-8592-45da5ad0f0e0/scratchpad/research/chunkeul/kjpyo_224033367585/img00.jpg"
   }
  ]
 }
