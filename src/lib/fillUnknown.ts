@@ -78,10 +78,12 @@ export function fillFromResearch(crags: Crag[]): Crag[] {
           fr.src.forEach((x) => used.add(x))
           const ids = fr.src.map((x) => `${tag}-${x}`)
           const conflict = !!fr.agree && /불일치|다름|다르/.test(fr.agree)
+          // 메모 속 출처 기호(f1 …)를 글쓴이 이름으로
+          const note = fr.agree?.replace(/\b(f\d+)\b/g, (m) => f.sources.find((x) => x.id === m)?.author || '자료')
           return {
             ...next,
             sources: [...new Set([...(r.sources ?? []), ...ids])],
-            check: conflict ? { ...r.check, status: 'conflict' as const, note: fr.agree } : r.check,
+            check: conflict ? { ...r.check, status: 'conflict' as const, note } : r.check,
           }
         }),
       }))
