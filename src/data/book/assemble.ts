@@ -60,12 +60,17 @@ const regionOf = (r: string) => REGIONS.find((x) => r.includes(x.slice(0, 2))) ?
 
 function matchExisting(e: BookEntry, base: Crag[]): Crag | undefined {
   const keys = [e.crag, e.page.title, e.area].filter(Boolean)
+  const region = regionOf(e.region || e.area)
   for (const k of keys) {
     const n = N(k)
-    for (const [a, id] of Object.entries(ALIAS)) if (n.includes(a)) return base.find((c) => c.id === id)
+    for (const [a, id] of Object.entries(ALIAS)) {
+      if (!n.includes(a)) continue
+      // 다른 지역의 같은 이름(예: 서울 안산의 '투구바위' ↔ 선운산 투구바위)은 건너뛴다
+      const hit = base.find((c) => c.id === id)
+      if (hit && hit.region === region) return hit
+    }
   }
   const n = N(e.crag)
-  const region = regionOf(e.region || e.area)
   if (n.length >= 2)
     return base.find(
       (c) => c.region === region && (N(c.name) === n || N(c.name).includes(n) || (n.includes(N(c.name)) && N(c.name).length >= 3)),
@@ -74,6 +79,7 @@ function matchExisting(e: BookEntry, base: Crag[]): Crag | undefined {
 
 /** 새 암장 이름: '병풍암'처럼 흔한 이름은 제목의 산 이름을 붙인다 (예: "북한산 병풍암 개념도" → "북한산 병풍암") */
 function cragName(e: BookEntry) {
+  if (e.crag === '안산' && /서대문/.test(e.area || '')) return '서대문 안산'
   const crag = e.crag || e.page.title
   const title = (e.page.title || '').replace(/\s*개념도.*$/, '')
   const i = title.indexOf(crag)
@@ -83,6 +89,9 @@ function cragName(e: BookEntry) {
 export function applyBook(base: Crag[]): Crag[] {
   const out = base.map((c) => ({ ...c, sectors: [...c.sectors], sources: [...c.sources] }))
   const fresh = new Map<string, Crag>()
+  // 나중에 갈라낸 암장은 고정 id — 기존 bk-N 번호(링크·댓글)가 밀리지 않게
+  const PINNED: Record<string, string> = { 서대문안산: 'bk-seodaemun-ansan' }
+  let seq = 0
   for (const raw of BOOK_ENTRIES) {
     const e = raw
     let target = matchExisting(e, out)
@@ -94,7 +103,7 @@ export function applyBook(base: Crag[]): Crag[] {
         const region = regionOf(e.region || e.area)
         const [lat, lng] = e.lat && e.lng ? [e.lat, e.lng] : placeOf(e) ?? CENTER[region]
         target = {
-          id: 'bk-' + (fresh.size + 1),
+          id: PINNED[key.split('|')[1]] ?? 'bk-' + ++seq,
           name: cragName(e),
           region,
           address: e.area || region,
