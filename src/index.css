@@ -313,5 +313,9 @@ input[type='checkbox'] { padding: 0; }
   .more-btn { display: inline-block; border: none; background: none; color: #c2410c; font-weight: 600; padding: 0 0 8px; cursor: pointer; font-size: 0.9rem; }
 }
 
-.dup-tag.jump { cursor: pointer; color: #c2410c; background: #fff7ed; border-color: #fed7aa; }
-.dup-tag.jump:hover { text-decoration: underline; }
+.dup-tag.more { color: #9a3412; background: #fff7ed; }
+.alt-topos { margin: 8px 0 4px; }
+.alt-btn { border: 1px solid #fed7aa; background: #fff7ed; color: #9a3412; border-radius: 999px; padding: 5px 12px; font-size: 0.84rem; font-weight: 600; cursor: pointer; }
+.alt-topo { margin: 12px 0 0; }
+.alt-topo figcaption { font-size: 0.84rem; margin-bottom: 6px; }
+.alt-topo .topo { max-width: min(100%, calc(48vh * var(--a, 1))) !important; margin: 0; }

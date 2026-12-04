@@ -4,6 +4,8 @@ import { routeKey } from '../lib/groups'
 import { useCommentCounts } from '../lib/comments'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
 import RouteComments from './RouteComments'
+import TopoView from './TopoView'
+import type { AltView } from '../lib/dedupe'
 import type { CheckStatus, Route, Source } from '../types'
 
 interface Props {
@@ -15,15 +17,48 @@ interface Props {
   sources?: Source[]
   /** 앞 개념도에 이미 나온 루트 (이름 키 → 그 난이도) */
   prior?: Map<string, string>
-  /** 같은 이름 루트 중 정보가 가장 많은 것 */
-  best?: Map<string, { id: string; score: number; sector: string }>
-  onJump?: (routeId: string) => void
+  /** 같은 루트가 나오는 다른 개념도 */
+  alts?: Map<string, AltView[]>
 }
 
 const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> = {
   confirmed: { icon: '✓', label: '교차 확인', cls: 'ok' },
   conflict: { icon: '!', label: '자료마다 다름', cls: 'warn' },
   single: { icon: '1', label: '출처 1곳', cls: 'single' },
+}
+
+/** 같은 루트가 그려진 다른 개념도 (책·블로그·안내판) — 버튼을 눌러 펼친다 */
+function AltTopos({ alts }: { alts: AltView[] }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <div className="alt-topos">
+      <button className="alt-btn" onClick={() => setOpen(!open)} aria-expanded={open}>
+        {open ? '▲ 다른 개념도 접기' : `▼ 다른 개념도 ${alts.length}개 보기`}
+      </button>
+      {open &&
+        alts.map(({ sector, route }) => {
+          const drawn = sector.topo?.lines.some((l) => l.routeId === route.id)
+          const ps = route.pitches?.filter((p) => p.grade !== '?') ?? []
+          return (
+            <figure key={route.id} className="alt-topo">
+              <figcaption>
+                <b>{sector.name}</b>
+                <span className="muted">
+                  {' '}
+                  · 이 개념도 기준 {route.grade}
+                  {ps.length > 1 && ` (${route.pitches!.map((p) => p.grade).join(' / ')})`}
+                </span>
+              </figcaption>
+              {drawn ? (
+                <TopoView topo={sector.topo!} routes={sector.routes} selectedId={route.id} />
+              ) : (
+                <p className="muted small">이 개념도에는 선이 그려져 있지 않습니다.</p>
+              )}
+            </figure>
+          )
+        })}
+    </div>
+  )
 }
 
 /** 지금 주소(펼친 루트 ?r= 포함)를 공유하거나 복사 */
@@ -51,7 +86,7 @@ function ShareButton({ title }: { title: string }) {
   )
 }
 
-export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior, best, onJump }: Props) {
+export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior, alts }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
@@ -92,9 +127,7 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
         ].filter(Boolean)
         const k = routeKey(r.name)
         const before = k ? prior?.get(k) : undefined
-        const better = k ? best?.get(k) : undefined
-        const ownScore = (r.pitches?.filter((p) => p.grade !== '?').length ?? 0) * 10
-        const jump = better && better.id !== r.id && better.score >= ownScore + 10 ? better : undefined
+        const more = alts?.get(r.id) ?? []
         const chk = r.check ? CHECK[r.check.status] : null
         const showPitches = np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM)
         const pn = splitPitchNotes(showPitches ? r.notes : undefined, np)
@@ -118,29 +151,9 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                 </strong>
                 <small>
                   {meta.join(' · ')}
-                  {jump ? (
-                    <span
-                      className="dup-tag jump"
-                      role="link"
-                      tabIndex={0}
-                      title={jump.sector}
-                      onClick={(e) => {
-                        e.stopPropagation()
-                        onJump?.(jump.id)
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter') {
-                          e.stopPropagation()
-                          onJump?.(jump.id)
-                        }
-                      }}
-                    >
-                      피치별 자세히 →
-                    </span>
-                  ) : (
-                    before !== undefined && (
-                      <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>
-                    )
+                  {more.length > 0 && <span className="dup-tag more">개념도 +{more.length}</span>}
+                  {before !== undefined && (
+                    <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>
                   )}
                 </small>
                 {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (
@@ -216,6 +229,7 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                     ))}
                   </div>
                 )}
+                {more.length > 0 && <AltTopos alts={more} />}
                 <div className="detail-foot">
                   {r.sources && r.sources.length > 0 && <span className="muted small">출처 {r.sources.map(ref)}</span>}
                   <ShareButton title={`${r.name} ${r.grade}`} />

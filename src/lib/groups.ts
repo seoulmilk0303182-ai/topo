@@ -111,7 +111,8 @@ export function assignGroups(crags: Crag[]): Crag[] {
 
 /** 같은 루트인지 볼 때 쓰는 이름 키 (괄호·공백 무시). 이름 모르는 루트는 null */
 export function routeKey(name: string) {
-  const k = name.replace(/\(.*?\)|[\s·.\-]/g, '')
+  // '의대길'·'의대', '고독의 길'·'고독길'·'고독' 처럼 끝의 '길'은 떼고 비교
+  const k = name.replace(/\(.*?\)|[\s·.\-]/g, '').replace(/(?<=.)의?길$/, '')
   return !k || k.startsWith('?') || k === '미상' ? null : k
 }
 

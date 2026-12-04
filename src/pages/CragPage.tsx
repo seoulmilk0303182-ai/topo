@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
+import { dedupeSectors, type AltView } from '../lib/dedupe'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
@@ -65,6 +66,9 @@ export default function CragPage() {
       </div>
     )
   }
+
+  // 여러 개념도에 겹친 루트는 한 번만 (나머지는 '다른 개념도'로)
+  const { sectors: viewSectors, dupOf, alts } = dedupeSectors(crag.sectors)
 
   const mapUrl = `https://map.naver.com/p/search/${encodeURIComponent(crag.name)}`
   const osmUrl = `https://www.openstreetmap.org/?mlat=${crag.location.lat}&mlon=${crag.location.lng}#map=15/${crag.location.lat}/${crag.location.lng}`
@@ -161,9 +165,9 @@ export default function CragPage() {
         </section>
       ) : (
         <>
-          {crag.sectors.length > 1 && (
+          {viewSectors.length > 1 && (
             <nav className="sector-nav" aria-label="섹터 바로가기">
-              {crag.sectors.map((s) => (
+              {viewSectors.map((s) => (
                 <a key={s.id} href={`#sector-${s.id}`} onClick={(e) => {
                   e.preventDefault()
                   document.getElementById(`sector-${s.id}`)?.scrollIntoView({ behavior: 'smooth' })
@@ -213,12 +217,9 @@ export default function CragPage() {
             <GradeLegend />
             <CheckLegend />
           </details>
-          {(() => {
-            const best = bestRoutes(crag.sectors)
-            return crag.sectors.map((s, i) => (
-            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(crag.sectors, i)} best={best} />
-            ))
-          })()}
+          {viewSectors.map((s, i) => (
+            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} />
+          ))}
         </>
       )}
 
@@ -254,20 +255,6 @@ export default function CragPage() {
 }
 
 /** 앞 섹터(다른 개념도)에 이미 나온 루트: 이름 키 → 그때의 난이도 */
-/** 같은 이름 루트 중 정보가 가장 많은 것 (피치 난이도 수 → 개념도 선 유무) */
-function bestRoutes(sectors: Sector[]) {
-  const m = new Map<string, { id: string; score: number; sector: string }>()
-  for (const s of sectors)
-    for (const r of s.routes) {
-      const k = routeKey(r.name)
-      if (!k) continue
-      const score = (r.pitches?.filter((p) => p.grade !== '?').length ?? 0) * 10 + (s.topo?.lines.some((l) => l.routeId === r.id) ? 5 : 0) + (r.notes ? 1 : 0)
-      const cur = m.get(k)
-      if (!cur || score > cur.score) m.set(k, { id: r.id, score, sector: s.name })
-    }
-  return m
-}
-
 function priorRoutes(sectors: Sector[], i: number) {
   const m = new Map<string, string>()
   for (const s of sectors.slice(0, i))
@@ -278,7 +265,23 @@ function priorRoutes(sectors: Sector[], i: number) {
   return m
 }
 
-function SectorBlock({ crag, sector, sources, matches, prior, best }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean; prior: Map<string, string>; best: Map<string, { id: string; score: number; sector: string }> }) {
+function SectorBlock({
+  crag,
+  sector,
+  sources,
+  matches,
+  prior,
+  alts,
+  dupOf,
+}: {
+  crag: string
+  sector: Sector
+  sources: Source[]
+  matches: (r: Route) => boolean
+  prior: Map<string, string>
+  alts: Map<string, AltView[]>
+  dupOf: Map<string, string>
+}) {
   // 펼친 루트는 주소(?r=)에 남겨 링크로 공유할 수 있게
   const [params, setParams] = useSearchParams()
   const inSector = (rid: string | null) => !!rid && sector.routes.some((x) => x.id === rid)
@@ -296,7 +299,8 @@ function SectorBlock({ crag, sector, sources, matches, prior, best }: { crag: st
   }
   const [folded, setFolded] = useState(false)
   // 링크로 들어오거나 다른 개념도의 '자세한 개념도' 표시를 누르면(?r= 이 바뀜) 그 루트를 펼치고 스크롤
-  const wanted = params.get('r')
+  // 예전 링크가 목록에서 빠진 중복 루트를 가리키면 대표 루트로
+  const wanted = params.get('r') && (dupOf.get(params.get('r')!) ?? params.get('r'))
   useEffect(() => {
     if (!wanted || !inSector(wanted)) return
     setSel(wanted)
@@ -320,7 +324,7 @@ function SectorBlock({ crag, sector, sources, matches, prior, best }: { crag: st
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   const shown = routes.filter(matches)
   const dimmed = new Set(routes.filter((r) => !matches(r)).map((r) => r.id))
-  const hasTopo = !!sector.topo && sector.topo.lines.length > 0
+  const hasTopo = !!sector.topo && sector.topo.lines.some((l) => sector.routes.some((r) => r.id === l.routeId))
   // 그림 없이 번호 순서대로 늘어놓은 선 — 실제 위치가 아님을 알린다
   const schematic = hasTopo && !sector.topo!.image
 
@@ -381,8 +385,7 @@ function SectorBlock({ crag, sector, sources, matches, prior, best }: { crag: st
             onSelect={setSelected}
             sources={sources}
             prior={prior}
-            best={best}
-            onJump={(rid) => setParams((p) => (p.set('r', rid), p))}
+            alts={alts}
           />
         </div>
       </div>
