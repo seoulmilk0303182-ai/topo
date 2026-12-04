@@ -257,7 +257,8 @@ function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; 
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   const shown = routes.filter(matches)
   const dimmed = new Set(routes.filter((r) => !matches(r)).map((r) => r.id))
-  const hasTopo = !!sector.topo && sector.topo.lines.length > 0
+  // 그림 없이 순서대로만 늘어놓은 선은 실제 위치가 아니라서 보여 주지 않는다 (목록만)
+  const hasTopo = !!sector.topo?.image && sector.topo.lines.length > 0
 
   // 선택한 루트가 화면에 보이게. 모바일(개념도가 목록 위에 고정)과 데스크톱(옆에 고정)을 나눠 처리
   const fromTopo = useRef(false)
