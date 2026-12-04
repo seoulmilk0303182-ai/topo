@@ -66,7 +66,9 @@ def web_base(key):
     im = im.resize((W, h), Image.LANCZOS)
     lines = []
     for r in d['routes']:
-        if (r.get('topo') or 0) != k: continue
+        rt = r.get('topo') or 0
+        if isinstance(rt, str): rt = next((i for i, x in enumerate(d['topos']) if x['sector'] == rt), 0)
+        if rt != k: continue
         pts = [[round((q[0] - x0) / (x1 - x0) * W, 1), round((q[1] - y0) / (y1 - y0) * h, 1)] for q in r.get('pts') or []]
         if pts: lines.append({'n': r['n'], 'name': r['name'], 'pts': pts})
     return im, h, lines, f"{ROOT}/public/{t['img']}"

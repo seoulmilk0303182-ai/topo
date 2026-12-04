@@ -15,7 +15,8 @@ interface WebRoute {
   notes?: string
   src?: string[]
   agree?: string
-  topo?: number
+  /** topos 순번 또는 섹터 이름 */
+  topo?: number | string
 }
 interface WebCrag {
   id: string
@@ -65,7 +66,8 @@ function toRoute(c: WebCrag, r: WebRoute): Route {
 function toCrag(c: WebCrag): Crag {
   const routes = c.routes.map((r) => toRoute(c, r))
   const sectors: Sector[] = (c.topos.length ? c.topos : [{ sector: '', img: '', aspect: 1, crop: [0, 0, 100, 100] as [number, number, number, number] }]).map((t, k) => {
-    const idx = c.routes.map((r, i) => ((r.topo ?? 0) === k ? i : -1)).filter((i) => i >= 0)
+    const ti = (r: WebRoute) => (typeof r.topo === 'string' ? Math.max(0, c.topos.findIndex((x) => x.sector === r.topo)) : (r.topo ?? 0))
+    const idx = c.routes.map((r, i) => (ti(r) === k ? i : -1)).filter((i) => i >= 0)
     const [x0, y0, x1, y1] = t.crop
     const lines: TopoLine[] = []
     for (const i of idx) {
