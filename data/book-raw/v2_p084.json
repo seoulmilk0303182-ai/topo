@@ -1,0 +1,1541 @@
+{
+ "vol": 2,
+ "page": 84,
+ "rot": 180,
+ "kind": "topo+table",
+ "title": "선운산 도솔암 개념도",
+ "region": "전라",
+ "area": "전북 고창 아산면 선운산",
+ "crag": "선운산 도솔암",
+ "sector": "",
+ "lat": 35.49,
+ "lng": 126.6,
+ "latlng_confident": false,
+ "bg": {
+  "mode": "line",
+  "crop": [
+   8,
+   8,
+   90,
+   88
+  ]
+ },
+ "routes": [
+  {
+   "n": 1,
+   "name": "겨울나그네",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 2,
+   "name": "소녀를 위한 길",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 3,
+   "name": "일연",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 4,
+   "name": "악우",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 5,
+   "name": "동백꽃",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 6,
+   "name": "운명",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 6번",
+   "pts": []
+  },
+  {
+   "n": 7,
+   "name": "카오스 탈출",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 7번",
+   "pts": []
+  },
+  {
+   "n": 8,
+   "name": "투섹스",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 8번",
+   "pts": []
+  },
+  {
+   "n": 9,
+   "name": "섹스",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 9번",
+   "pts": []
+  },
+  {
+   "n": 10,
+   "name": "어린왕자1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 10번",
+   "pts": []
+  },
+  {
+   "n": 11,
+   "name": "어린왕자2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 11번",
+   "pts": []
+  },
+  {
+   "n": 12,
+   "name": "젊은 베르테르의 슬픔",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 12번",
+   "pts": []
+  },
+  {
+   "n": 13,
+   "name": "한등 1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 13번",
+   "pts": []
+  },
+  {
+   "n": 14,
+   "name": "한등 2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 14번",
+   "pts": []
+  },
+  {
+   "n": 15,
+   "name": "정렬의 로즈 이브닝",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 15번",
+   "pts": []
+  },
+  {
+   "n": 16,
+   "name": "미란",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[1구역] 16번",
+   "pts": []
+  },
+  {
+   "n": 17,
+   "name": "강넝쿨과 김이끼",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 18,
+   "name": "일연아 불밝혀라",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 19,
+   "name": "주고 싶은 선물",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 20,
+   "name": "메리크리스마스",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 21,
+   "name": "태현",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 22,
+   "name": "여자를 위한길",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 6번",
+   "pts": []
+  },
+  {
+   "n": 23,
+   "name": "내가 버린여자",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[2구역] 7번",
+   "pts": []
+  },
+  {
+   "n": 24,
+   "name": "티코",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 25,
+   "name": "내일을 향하여",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 26,
+   "name": "바람은 불어도",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 27,
+   "name": "돌무리3",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 28,
+   "name": "돌무리2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 29,
+   "name": "돌무리1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 6번",
+   "pts": []
+  },
+  {
+   "n": 30,
+   "name": "독고탁 희운",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[3구역] 7번",
+   "pts": []
+  },
+  {
+   "n": 31,
+   "name": "아비1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[4구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 32,
+   "name": "태진",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[4구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 33,
+   "name": "철부지 시절",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[4구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 34,
+   "name": "볼더링1",
+   "type": "boulder",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[4구역] 4번, 볼더링",
+   "pts": []
+  },
+  {
+   "n": 35,
+   "name": "볼더링2",
+   "type": "boulder",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[4구역] 5번, 볼더링",
+   "pts": []
+  },
+  {
+   "n": 36,
+   "name": "볼더링3",
+   "type": "boulder",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[4구역] 6번, 볼더링",
+   "pts": []
+  },
+  {
+   "n": 37,
+   "name": "서울광주 찍고 턴",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 38,
+   "name": "서울부산 찍고 턴",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 39,
+   "name": "바위의 슬픔",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 40,
+   "name": "종마 부인",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 41,
+   "name": "애마 부인",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 42,
+   "name": "종식이 형",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 6번",
+   "pts": []
+  },
+  {
+   "n": 43,
+   "name": "아비2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 7번",
+   "pts": []
+  },
+  {
+   "n": 44,
+   "name": "포장마차",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 8번",
+   "pts": []
+  },
+  {
+   "n": 45,
+   "name": "동가",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 9번",
+   "pts": []
+  },
+  {
+   "n": 46,
+   "name": "장지갑",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 10번",
+   "pts": []
+  },
+  {
+   "n": 47,
+   "name": "희윤",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 11번",
+   "pts": []
+  },
+  {
+   "n": 48,
+   "name": "바위와 윤희",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 12번",
+   "pts": []
+  },
+  {
+   "n": 49,
+   "name": "강형",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[5구역] 13번",
+   "pts": []
+  },
+  {
+   "n": 50,
+   "name": "백팔 번뇌",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[6구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 51,
+   "name": "너에게로",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[6구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 52,
+   "name": "96남자결승",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[6구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 53,
+   "name": "저 높은곳을 향하여",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[6구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 54,
+   "name": "비틀즈",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[7구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 55,
+   "name": "승재",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[7구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 56,
+   "name": "경오",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[7구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 57,
+   "name": "경희와 진희",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[7구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 58,
+   "name": "초희",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[7구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 59,
+   "name": "바이러스2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[8구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 60,
+   "name": "바이러스1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[8구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 61,
+   "name": "달빛 소나타",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[8구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 62,
+   "name": "EM",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 63,
+   "name": "중봉",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 64,
+   "name": "슈퍼마리오",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 65,
+   "name": "꿈",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 66,
+   "name": "우리별 2호",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 67,
+   "name": "우리별 1호",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 6번",
+   "pts": []
+  },
+  {
+   "n": 68,
+   "name": "사랑 하리라",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 7번",
+   "pts": []
+  },
+  {
+   "n": 69,
+   "name": "난 네가 싫어",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 8번",
+   "pts": []
+  },
+  {
+   "n": 70,
+   "name": "난 네가 좋아",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[9구역] 9번",
+   "pts": []
+  },
+  {
+   "n": 71,
+   "name": "석이",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[10구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 72,
+   "name": "미상?",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[10구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 73,
+   "name": "점프",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[11구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 74,
+   "name": "미녀와 야수",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[11구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 75,
+   "name": "그림의 떡",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 76,
+   "name": "자유공간",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 77,
+   "name": "월동기",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 78,
+   "name": "왕왕",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 79,
+   "name": "한 우물의 청개구리",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 80,
+   "name": "모기",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 6번",
+   "pts": []
+  },
+  {
+   "n": 81,
+   "name": "한우물",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 7번",
+   "pts": []
+  },
+  {
+   "n": 82,
+   "name": "목가2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 8번",
+   "pts": []
+  },
+  {
+   "n": 83,
+   "name": "목가1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[12구역] 9번",
+   "pts": []
+  },
+  {
+   "n": 84,
+   "name": "미상?",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[13구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 85,
+   "name": "수원1",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[13구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 86,
+   "name": "수원2",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[13구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 87,
+   "name": "수원3",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[13구역] 4번",
+   "pts": []
+  },
+  {
+   "n": 88,
+   "name": "수원4",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[13구역] 5번",
+   "pts": []
+  },
+  {
+   "n": 89,
+   "name": "너를 만나기 위해…",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 1번",
+   "pts": []
+  },
+  {
+   "n": 90,
+   "name": "한줄",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 2번",
+   "pts": []
+  },
+  {
+   "n": 91,
+   "name": "첫대면",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 3번",
+   "pts": []
+  },
+  {
+   "n": 92,
+   "name": "은여우",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 4번",
+   "pts": []
+  },
+  {
+   "n": 93,
+   "name": "도우미",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 5번",
+   "pts": []
+  },
+  {
+   "n": 94,
+   "name": "엑스포 93",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 6번",
+   "pts": []
+  },
+  {
+   "n": 95,
+   "name": "꿈돌이",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[14구역 천마봉] 7번",
+   "pts": []
+  },
+  {
+   "n": 96,
+   "name": "희",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[15구역] 1번",
+   "pts": []
+  },
+  {
+   "n": 97,
+   "name": "선",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[15구역] 2번",
+   "pts": []
+  },
+  {
+   "n": 98,
+   "name": "까뻬스똥",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[15구역] 3번",
+   "pts": []
+  },
+  {
+   "n": 99,
+   "name": "모로생각",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[16구역 사자봉·송곳봉] 1번",
+   "pts": []
+  },
+  {
+   "n": 100,
+   "name": "미미",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[16구역 사자봉·송곳봉] 2번",
+   "pts": []
+  },
+  {
+   "n": 101,
+   "name": "철수",
+   "type": "sport",
+   "p": [
+    [
+     "?",
+     null
+    ]
+   ],
+   "bolts": null,
+   "fa": "?",
+   "notes": "[16구역 사자봉·송곳봉] 3번",
+   "pts": []
+  }
+ ],
+ "notes": "도솔암 일대 1~16구역 배치도. 선운사 매표소에서 도솔계곡을 따라 진흥굴(천연기념물)을 지나 매점에서 도솔암까지 약 1.5km, 도솔암에서 용문굴까지 250m. 1~3구역은 용문굴 주변, 7~11구역은 도솔암 위 등산로 옆, 15구역은 주차장 부근(등산로에서 약 200m), 14구역(천마봉)은 약 300m, 16구역(사자봉·송곳봉)은 약 400m. 도솔제(저수지) 부근에 투구바위·속살바위·문바위. 4구역 4~6번은 볼더링 가능. 난이도·길이는 이 페이지에 없음."
+}
