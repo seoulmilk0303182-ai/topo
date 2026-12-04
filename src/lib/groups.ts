@@ -5,7 +5,7 @@ export const REGION_ORDER = ['서울', '경기', '인천', '강원', '충청', '
 
 /** 이름이 '…산'으로 끝나지만 산이 아닌 도시·지명 */
 const NOT_MOUNTAIN = new Set([
-  '부산', '울산', '마산', '양산', '서산', '아산', '군산', '논산', '익산', '용산', '경산', '문산', '오산', '일산', '창산', '광산', '사산', '대산', '중산', '산',
+  '부산', '울산', '마산', '안산', '양산', '서산', '아산', '군산', '논산', '익산', '용산', '경산', '문산', '오산', '일산', '창산', '광산', '사산', '대산', '중산', '산',
 ])
 
 /** 이름이나 주소에 들어 있으면 그 묶음으로 넣는 지명 (산 이름이 없을 때) */
@@ -90,7 +90,7 @@ export const regionPath = (region: string) => `/r/${encodeURIComponent(region)}`
 export const groupPath = (region: string, group: string) => `/r/${encodeURIComponent(region)}/${encodeURIComponent(group)}`
 
 /** 주소가 경기에 걸쳐 있어도 보통 '서울의 산'으로 찾는 곳 */
-const SEOUL_GROUPS = new Set(['북한산', '도봉산', '수락산', '불암산', '관악산', '인왕산', '안산'])
+const SEOUL_GROUPS = new Set(['북한산', '도봉산', '수락산', '불암산', '관악산', '인왕산'])
 
 /**
  * '서울·경기'로 적힌 암장을 서울 / 경기 / 인천으로 나눈다.

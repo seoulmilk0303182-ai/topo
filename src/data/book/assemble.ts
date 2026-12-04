@@ -31,6 +31,7 @@ const ALIAS: Record<string, string> = {
   저승봉: 'jecheon-jeoseungbong',
   미인봉: 'jecheon-jeoseungbong',
   배바위: 'jecheon-jakseongsan',
+  작성산: 'jecheon-jakseongsan',
   하나개: 'muuido-hanagae',
   진널: 'sacheon-jinneol',
   상바위: 'wonju-sangbawi',
@@ -53,7 +54,19 @@ function matchExisting(e: BookEntry, base: Crag[]): Crag | undefined {
     for (const [a, id] of Object.entries(ALIAS)) if (n.includes(a)) return base.find((c) => c.id === id)
   }
   const n = N(e.crag)
-  if (n.length >= 2) return base.find((c) => N(c.name) === n || N(c.name).includes(n) || (n.includes(N(c.name)) && N(c.name).length >= 3))
+  const region = regionOf(e.region || e.area)
+  if (n.length >= 2)
+    return base.find(
+      (c) => c.region === region && (N(c.name) === n || N(c.name).includes(n) || (n.includes(N(c.name)) && N(c.name).length >= 3)),
+    )
+}
+
+/** 새 암장 이름: '병풍암'처럼 흔한 이름은 제목의 산 이름을 붙인다 (예: "북한산 병풍암 개념도" → "북한산 병풍암") */
+function cragName(e: BookEntry) {
+  const crag = e.crag || e.page.title
+  const title = (e.page.title || '').replace(/\s*개념도.*$/, '')
+  const i = title.indexOf(crag)
+  return i > 0 && i + crag.length <= 16 ? title.slice(0, i + crag.length) : crag
 }
 
 export function applyBook(base: Crag[]): Crag[] {
@@ -63,14 +76,14 @@ export function applyBook(base: Crag[]): Crag[] {
     const e = raw
     let target = matchExisting(e, out)
     if (!target) {
-      const key = N(e.crag || e.page.title)
+      const key = regionOf(e.region || e.area) + '|' + N(cragName(e))
       target = fresh.get(key)
       if (!target) {
         const region = regionOf(e.region || e.area)
         const [lat, lng] = e.lat && e.lng ? [e.lat, e.lng] : placeOf(e) ?? CENTER[region]
         target = {
           id: 'bk-' + (fresh.size + 1),
-          name: e.crag || e.page.title,
+          name: cragName(e),
           region,
           address: e.area || region,
           location: { lat, lng, approximate: true },
