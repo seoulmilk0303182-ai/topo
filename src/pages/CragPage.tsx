@@ -257,8 +257,9 @@ function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; 
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   const shown = routes.filter(matches)
   const dimmed = new Set(routes.filter((r) => !matches(r)).map((r) => r.id))
-  // 그림 없이 순서대로만 늘어놓은 선은 실제 위치가 아니라서 보여 주지 않는다 (목록만)
-  const hasTopo = !!sector.topo?.image && sector.topo.lines.length > 0
+  const hasTopo = !!sector.topo && sector.topo.lines.length > 0
+  // 그림 없이 번호 순서대로 늘어놓은 선 — 실제 위치가 아님을 알린다
+  const schematic = hasTopo && !sector.topo!.image
 
   // 선택한 루트가 화면에 보이게. 모바일(개념도가 목록 위에 고정)과 데스크톱(옆에 고정)을 나눠 처리
   const fromTopo = useRef(false)
@@ -296,6 +297,7 @@ function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; 
             <button className="fold-btn" onClick={() => setFolded(!folded)} aria-expanded={!folded}>
               {folded ? '▼ 개념도 펼치기' : '▲ 접기'}
             </button>
+            {!folded && schematic && <p className="schematic-note">개념도 그림이 없어 번호 순서대로 늘어놓은 배치입니다 (실제 위치와 다를 수 있음)</p>}
             {!folded && <TopoView
               topo={sector.topo!}
               routes={routes}
