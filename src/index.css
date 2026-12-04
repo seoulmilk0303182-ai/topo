@@ -112,9 +112,12 @@ h1, h2 { line-height: 1.25; }
 
 /* 개념도 */
 .topo { position: relative; width: 100%; margin: 0 auto; border-radius: var(--radius); overflow: hidden; background: #e7e5e4; box-shadow: 0 1px 3px rgba(0,0,0,.12); user-select: none; -webkit-user-select: none; }
-.topo > img, .topo > .topo-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.topo > svg:not(.topo-bg) { position: absolute; inset: 0; width: 100%; height: 100%; }
-.topo > svg.editing { cursor: crosshair; }
+.topo-zoom { position: absolute; inset: 0; transform-origin: 0 0; transition: transform .35s ease; }
+.topo-zoom > img, .topo-zoom > .topo-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.topo-zoom > svg:not(.topo-bg) { position: absolute; inset: 0; width: 100%; height: 100%; }
+.topo-zoom > svg.editing { cursor: crosshair; }
+.zoom-out { position: absolute; left: 8px; bottom: 8px; z-index: 2; border: 1px solid var(--line); background: rgba(255,255,255,.94); border-radius: 999px; padding: 5px 12px; font-size: .82rem; font-weight: 600; color: #44403c; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+@media (prefers-reduced-motion: reduce) { .topo-zoom { transition: none; } }
 .topo-line { cursor: pointer; transition: opacity .15s; }
 .topo text { font-family: inherit; pointer-events: none; }
 
@@ -309,3 +312,6 @@ input[type='checkbox'] { padding: 0; }
   .crag-intro.clamped .facts dd { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .more-btn { display: inline-block; border: none; background: none; color: #c2410c; font-weight: 600; padding: 0 0 8px; cursor: pointer; font-size: 0.9rem; }
 }
+
+.dup-tag.jump { cursor: pointer; color: #c2410c; background: #fff7ed; border-color: #fed7aa; }
+.dup-tag.jump:hover { text-decoration: underline; }

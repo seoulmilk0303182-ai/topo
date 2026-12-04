@@ -82,8 +82,8 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
     ro.observe(el)
     return () => ro.disconnect()
   }, [])
-  /** 화면 1px 에 해당하는 viewBox 단위 — 기호를 화면 기준 고정 크기로 그린다 */
-  const u = W / pxWidth
+  const [zoomOff, setZoomOff] = useState(false)
+  useEffect(() => setZoomOff(false), [selectedId])
 
   const byId = new Map(routes.map((r) => [r.id, r]))
   const toPx = (p: Point): [number, number] => [p[0] * W, p[1] * H]
@@ -93,10 +93,30 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
       : (imageBase ?? import.meta.env.BASE_URL) + topo.image
     : null
 
-  const R = 12 * u // 번호 원 반지름 (화면 12px)
   const lines = topo.lines
     .map((line) => ({ line, route: byId.get(line.routeId), pts: line.points.map(toPx) }))
     .filter((x): x is { line: typeof x.line; route: Route; pts: [number, number][] } => !!x.route && x.pts.length > 0)
+
+  // ── 루트를 고르면 그 루트 쪽으로 확대 (편집 중에는 안 함) ──
+  const zoom = (() => {
+    const sel = !onCanvasClick && !zoomOff && lines.find((l) => l.route.id === selectedId)
+    if (!sel || sel.pts.length < 2) return null
+    const xs = sel.pts.map((p) => p[0])
+    const ys = sel.pts.map((p) => p[1])
+    // 피치 라벨이 옆에 붙으니 가로 여백을 넉넉히
+    const bw = Math.max(...xs) - Math.min(...xs) + W * 0.36
+    const bh = Math.max(...ys) - Math.min(...ys) + H * 0.16
+    const s = Math.min(2.6, W / bw, H / bh)
+    if (s < 1.2) return null
+    const cx = (Math.max(...xs) + Math.min(...xs)) / 2
+    const cy = (Math.max(...ys) + Math.min(...ys)) / 2
+    const tx = Math.min(0, Math.max(W - W * s, W / 2 - cx * s))
+    const ty = Math.min(0, Math.max(H - H * s, H / 2 - cy * s))
+    return { s, tx, ty }
+  })()
+  /** 화면 1px 에 해당하는 viewBox 단위 — 기호를 화면 기준 고정 크기로 그린다 (확대하면 그만큼 작게) */
+  const u = W / pxWidth / (zoom?.s ?? 1)
+  const R = 12 * u // 번호 원 반지름 (화면 12px)
 
   // ── 번호 라벨 배치: 출발점 아래, 같은 줄끼리 겹치지 않게 ──
   const labelY0 = lines.map(({ pts }) => Math.min(pts[0][1] + R * 2.2, H - R - 4 * u))
@@ -137,6 +157,10 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
 
   return (
     <div className="topo" ref={ref} style={{ aspectRatio: String(topo.aspect), maxWidth: `calc(70vh * ${topo.aspect})`, ['--a' as string]: topo.aspect, ['--mh' as string]: topo.aspect < 0.7 ? '58vh' : '42vh' }}>
+      <div
+        className="topo-zoom"
+        style={zoom ? { transform: `translate(${(zoom.tx / W) * 100}%, ${(zoom.ty / H) * 100}%) scale(${zoom.s})` } : undefined}
+      >
       {imgSrc ? <img src={imgSrc} alt="" draggable={false} /> : <SchematicBg />}
       <svg viewBox={`0 0 ${W} ${H}`} onClick={handleClick} className={onCanvasClick ? 'editing' : undefined} role="img" aria-label="루트 개념도">
         {(topo.context ?? []).map((pts, k) => (
@@ -200,6 +224,12 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
           )
         })}
       </svg>
+      </div>
+      {zoom && (
+        <button className="zoom-out" onClick={() => setZoomOff(true)}>
+          ⤢ 벽 전체
+        </button>
+      )}
     </div>
   )
 }
@@ -221,17 +251,41 @@ function PitchLabels({ pts, belays, route, u }: { pts: [number, number][]; belay
     })
   }
   const h = 22 * u
-  // 세로로 겹치면 아래로 밀기
-  const ys = items.map((i) => i.y)
-  for (let k = 1; k < ys.length; k++) if (Math.abs(ys[k] - ys[k - 1]) < h + 2 * u) ys[k] = ys[k - 1] - (h + 2 * u)
+  const gap = h + 3 * u
+  // 선 오른쪽·왼쪽 두 줄로 나눠 놓는다: 겹치면 반대쪽, 그래도 겹치면 덜 밀리는 쪽으로 민다
+  const last: Record<'l' | 'r', number[]> = { l: [], r: [] }
+  const placed = items.map((it) => {
+    const w = (it.label.length * 7.4 + 14) * u
+    const fits = { r: it.x + 10 * u + w <= W, l: it.x - 10 * u - w >= 0 }
+    const pref: ('l' | 'r')[] = it.x > W * 0.62 ? ['l', 'r'] : ['r', 'l']
+    const sides = pref.filter((sd) => fits[sd])
+    if (!sides.length) sides.push(pref[0])
+    const free = (sd: 'l' | 'r', y: number) => last[sd].every((y2) => Math.abs(y - y2) >= gap)
+    let side = sides.find((sd) => free(sd, it.y))
+    let y = it.y
+    if (!side) {
+      // 위로 밀어서 빈 자리 찾기 (피치는 아래→위로 이어지므로)
+      const shifted = sides.map((sd) => {
+        let yy = it.y
+        while (!free(sd, yy)) yy -= gap / 2
+        return { sd, yy }
+      })
+      shifted.sort((a, b) => Math.abs(a.yy - it.y) - Math.abs(b.yy - it.y))
+      side = shifted[0].sd
+      y = shifted[0].yy
+    }
+    last[side].push(y)
+    return { ...it, w, y, oy: it.y, bx: side === 'l' ? it.x - w - 10 * u : it.x + 10 * u }
+  })
   return (
     <g className="pitch-label">
-      {items.map((it, k) => {
-        const w = (it.label.length * 7.4 + 14) * u
-        const left = it.x > W * 0.62
-        const bx = left ? it.x - w - 10 * u : it.x + 10 * u
+      {placed.map((it, k) => {
+        const { w, bx } = it
+        const ys = placed.map((p) => p.y)
+        const moved = Math.abs(it.y - it.oy) > h * 0.6
         return (
           <g key={k}>
+            {moved && <path d={`M${it.x},${it.oy} L${bx < it.x ? bx + w : bx},${it.y}`} stroke={it.color} strokeWidth={1.2 * u} strokeDasharray={`${3 * u} ${2 * u}`} fill="none" />}
             <rect x={bx} y={ys[k] - h / 2} width={w} height={h} rx={h / 2} fill="#fff" stroke={it.color} strokeWidth={2 * u} />
             <text x={bx + w / 2} y={ys[k]} dy="0.36em" textAnchor="middle" fontSize={12.5 * u} fontWeight={800} fill={it.color}>
               {it.label}

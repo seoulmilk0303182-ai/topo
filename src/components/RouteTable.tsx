@@ -15,6 +15,9 @@ interface Props {
   sources?: Source[]
   /** 앞 개념도에 이미 나온 루트 (이름 키 → 그 난이도) */
   prior?: Map<string, string>
+  /** 같은 이름 루트 중 정보가 가장 많은 것 */
+  best?: Map<string, { id: string; score: number; sector: string }>
+  onJump?: (routeId: string) => void
 }
 
 const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> = {
@@ -48,7 +51,7 @@ function ShareButton({ title }: { title: string }) {
   )
 }
 
-export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior }: Props) {
+export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior, best, onJump }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
@@ -89,6 +92,9 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
         ].filter(Boolean)
         const k = routeKey(r.name)
         const before = k ? prior?.get(k) : undefined
+        const better = k ? best?.get(k) : undefined
+        const ownScore = (r.pitches?.filter((p) => p.grade !== '?').length ?? 0) * 10
+        const jump = better && better.id !== r.id && better.score >= ownScore + 10 ? better : undefined
         const chk = r.check ? CHECK[r.check.status] : null
         const showPitches = np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM)
         const pn = splitPitchNotes(showPitches ? r.notes : undefined, np)
@@ -112,8 +118,29 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                 </strong>
                 <small>
                   {meta.join(' · ')}
-                  {before !== undefined && (
-                    <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>
+                  {jump ? (
+                    <span
+                      className="dup-tag jump"
+                      role="link"
+                      tabIndex={0}
+                      title={jump.sector}
+                      onClick={(e) => {
+                        e.stopPropagation()
+                        onJump?.(jump.id)
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.stopPropagation()
+                          onJump?.(jump.id)
+                        }
+                      }}
+                    >
+                      피치별 자세히 →
+                    </span>
+                  ) : (
+                    before !== undefined && (
+                      <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>
+                    )
                   )}
                 </small>
                 {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (

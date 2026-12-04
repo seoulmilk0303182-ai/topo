@@ -213,9 +213,12 @@ export default function CragPage() {
             <GradeLegend />
             <CheckLegend />
           </details>
-          {crag.sectors.map((s, i) => (
-            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(crag.sectors, i)} />
-          ))}
+          {(() => {
+            const best = bestRoutes(crag.sectors)
+            return crag.sectors.map((s, i) => (
+            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(crag.sectors, i)} best={best} />
+            ))
+          })()}
         </>
       )}
 
@@ -251,6 +254,20 @@ export default function CragPage() {
 }
 
 /** 앞 섹터(다른 개념도)에 이미 나온 루트: 이름 키 → 그때의 난이도 */
+/** 같은 이름 루트 중 정보가 가장 많은 것 (피치 난이도 수 → 개념도 선 유무) */
+function bestRoutes(sectors: Sector[]) {
+  const m = new Map<string, { id: string; score: number; sector: string }>()
+  for (const s of sectors)
+    for (const r of s.routes) {
+      const k = routeKey(r.name)
+      if (!k) continue
+      const score = (r.pitches?.filter((p) => p.grade !== '?').length ?? 0) * 10 + (s.topo?.lines.some((l) => l.routeId === r.id) ? 5 : 0) + (r.notes ? 1 : 0)
+      const cur = m.get(k)
+      if (!cur || score > cur.score) m.set(k, { id: r.id, score, sector: s.name })
+    }
+  return m
+}
+
 function priorRoutes(sectors: Sector[], i: number) {
   const m = new Map<string, string>()
   for (const s of sectors.slice(0, i))
@@ -261,7 +278,7 @@ function priorRoutes(sectors: Sector[], i: number) {
   return m
 }
 
-function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean; prior: Map<string, string> }) {
+function SectorBlock({ crag, sector, sources, matches, prior, best }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean; prior: Map<string, string>; best: Map<string, { id: string; score: number; sector: string }> }) {
   // 펼친 루트는 주소(?r=)에 남겨 링크로 공유할 수 있게
   const [params, setParams] = useSearchParams()
   const inSector = (rid: string | null) => !!rid && sector.routes.some((x) => x.id === rid)
@@ -278,11 +295,14 @@ function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; 
     )
   }
   const [folded, setFolded] = useState(false)
-  // 링크로 들어온 경우 그 루트까지 스크롤
+  // 링크로 들어오거나 다른 개념도의 '자세한 개념도' 표시를 누르면(?r= 이 바뀜) 그 루트를 펼치고 스크롤
+  const wanted = params.get('r')
   useEffect(() => {
-    if (!selected) return
+    if (!wanted || !inSector(wanted)) return
+    setSel(wanted)
+    setFolded(false)
     const t = setTimeout(() => {
-      const el = document.getElementById(`route-${selected}`)
+      const el = document.getElementById(`route-${wanted}`)
       if (!el) return
       el.scrollIntoView({ block: 'start' })
       // 모바일은 개념도가 위에 고정되니 그 아래로, 데스크톱은 상단바 아래로 맞춘다
@@ -295,7 +315,7 @@ function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; 
     }, 300)
     return () => clearTimeout(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [wanted])
   const topoRef = useRef<HTMLDivElement>(null)
   const routes = [...sector.routes].sort((a, b) => a.number - b.number)
   const shown = routes.filter(matches)
@@ -354,7 +374,16 @@ function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; 
           </div>
         )}
         <div className="sector-routes">
-          <RouteTable crag={crag} routes={shown} selectedId={selected} onSelect={setSelected} sources={sources} prior={prior} />
+          <RouteTable
+            crag={crag}
+            routes={shown}
+            selectedId={selected}
+            onSelect={setSelected}
+            sources={sources}
+            prior={prior}
+            best={best}
+            onJump={(rid) => setParams((p) => (p.set('r', rid), p))}
+          />
         </div>
       </div>
     </section>
