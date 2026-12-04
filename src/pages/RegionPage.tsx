@@ -2,7 +2,7 @@ import { lazy, Suspense, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import CragCard, { GradeRange, gradeRange } from '../components/CragCard'
 import { ROUTE_TYPE_LABEL } from '../lib/grades'
-import { cragGroup, groupPath, groupsOf, regionPath, shortName } from '../lib/groups'
+import { cragGroup, groupPath, groupPlace, groupsOf, regionPath, shortName } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
 import type { RouteType } from '../types'
 
@@ -87,6 +87,7 @@ export default function RegionPage() {
                     <h2>{single ? g.crags[0].name : g.name}</h2>
                     {!single && <span className="group-n">{g.crags.length}곳</span>}
                   </div>
+                  {!single && groupPlace(g.crags) && <p className="group-place">{groupPlace(g.crags)}</p>}
                   <p className="group-sub">
                     {single
                       ? g.crags[0].address
@@ -124,7 +125,9 @@ export function GroupPage() {
     <div className="page">
       <Crumbs region={region} group={group} />
       <h1 className="list-h1">{group}</h1>
-      <p className="muted">암장 {shown.length}곳</p>
+      <p className="muted">
+        {groupPlace(crags) && <>{groupPlace(crags)} · </>}암장 {shown.length}곳
+      </p>
       <div className="filters">{chips}</div>
       <ul className="crag-grid">
         {shown.map((c) => (

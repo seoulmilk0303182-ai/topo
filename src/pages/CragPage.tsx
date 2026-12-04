@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
-import { cragGroup } from '../lib/groups'
+import { cragGroup, routeKey } from '../lib/groups'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
@@ -202,8 +202,8 @@ export default function CragPage() {
             <GradeLegend />
             <CheckLegend />
           </details>
-          {crag.sectors.map((s) => (
-            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} />
+          {crag.sectors.map((s, i) => (
+            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(crag.sectors, i)} />
           ))}
         </>
       )}
@@ -239,7 +239,18 @@ export default function CragPage() {
   )
 }
 
-function SectorBlock({ crag, sector, sources, matches }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean }) {
+/** 앞 섹터(다른 개념도)에 이미 나온 루트: 이름 키 → 그때의 난이도 */
+function priorRoutes(sectors: Sector[], i: number) {
+  const m = new Map<string, string>()
+  for (const s of sectors.slice(0, i))
+    for (const r of s.routes) {
+      const k = routeKey(r.name)
+      if (k && !m.has(k)) m.set(k, r.grade)
+    }
+  return m
+}
+
+function SectorBlock({ crag, sector, sources, matches, prior }: { crag: string; sector: Sector; sources: Source[]; matches: (r: Route) => boolean; prior: Map<string, string> }) {
   const [selected, setSelected] = useState<string | null>(null)
   const [folded, setFolded] = useState(false)
   const topoRef = useRef<HTMLDivElement>(null)
@@ -297,7 +308,7 @@ function SectorBlock({ crag, sector, sources, matches }: { crag: string; sector:
           </div>
         )}
         <div className="sector-routes">
-          <RouteTable crag={crag} routes={shown} selectedId={selected} onSelect={setSelected} sources={sources} />
+          <RouteTable crag={crag} routes={shown} selectedId={selected} onSelect={setSelected} sources={sources} prior={prior} />
         </div>
       </div>
     </section>

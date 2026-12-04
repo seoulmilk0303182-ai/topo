@@ -107,8 +107,52 @@ export function assignGroups(crags: Crag[]): Crag[] {
   })
 }
 
+/** 같은 루트인지 볼 때 쓰는 이름 키 (괄호·공백 무시). 이름 모르는 루트는 null */
+export function routeKey(name: string) {
+  const k = name.replace(/\(.*?\)|[\s·.\-]/g, '')
+  return !k || k.startsWith('?') || k === '미상' ? null : k
+}
+
+/** 루트 수. 여러 개념도에 같은 이름으로 나오는 루트는 한 번만 센다 */
 export function routeCount(c: Crag) {
-  return c.sectors.reduce((n, s) => n + s.routes.length, 0)
+  const seen = new Set<string>()
+  let n = 0
+  for (const s of c.sectors)
+    for (const r of s.routes) {
+      const k = routeKey(r.name)
+      if (k && seen.has(k)) continue
+      if (k) seen.add(k)
+      n++
+    }
+  return n
+}
+
+const PROVINCE = new Set(['서울', '경기', '인천', '강원', '충북', '충남', '충청', '전북', '전남', '경북', '경남', '부산', '대구', '광주', '대전', '울산', '제주', '세종'])
+const METRO = new Set(['서울', '부산', '대구', '인천', '광주', '대전', '울산'])
+const GUN = new Set(['청원', '기장', '달성', '강화', '옹진', '괴산', '고성', '인제', '철원', '양평', '가평', '고창', '부안', '신안', '영암', '진안', '완주', '임실', '산청', '의령', '칠곡', '울릉', '구례', '화천', '양구', '홍천', '횡성', '평창', '정선', '영월', '단양', '보은', '옥천', '영동', '함양', '거창', '합천', '하동', '남해', '청도', '군위', '청송', '영양', '봉화', '예천', '무주', '장수', '순창', '담양', '곡성', '화순', '장흥', '강진', '해남', '무안', '함평', '영광', '장성', '완도', '진도', '보성', '고흥', '연천', '태안', '홍성', '예산', '청양', '부여', '서천', '금산'])
+
+/** 묶음의 대략 주소 (예: "강원 춘천시 신동면"). 주소에서 도·시군(·읍면동)이 겹치는 만큼만 */
+export function groupPlace(crags: Crag[]): string {
+  const parts = crags
+    .map((c) => c.address.replace(/[,()]/g, ' ').split(/\s+/).filter(Boolean))
+    .filter((t) => PROVINCE.has(t[0]?.slice(0, 2)) && t.length > 1)
+  if (!parts.length) return ''
+  const top = (xs: string[]) => [...xs.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map<string, number>())].sort((a, b) => b[1] - a[1])
+  const prov = top(parts.map((t) => t[0]))[0][0]
+  const inProv = parts.filter((t) => t[0] === prov)
+  const city = (w: string) => (/(시|군|구)$/.test(w) ? w : w + (GUN.has(w) ? '군' : METRO.has(prov) ? '구' : '시'))
+  const cities = top(
+    inProv
+      .map((t) => t[1].split('/')[0])
+      .filter((w) => /^[가-힣]{2,4}$/.test(w) && !/[읍면동리]$/.test(w) && !(/산$/.test(w) && !NOT_MOUNTAIN.has(w) && !GUN.has(w)))
+      .map((w) => (w.length > 2 && /(시|군|구)$/.test(w) ? w.slice(0, -1) : w)),
+  )
+  if (!cities.length) return prov
+  if (cities.length > 1) return `${prov} ${cities.slice(0, 2).map(([w]) => city(w)).join('·')}`
+  const [w] = cities[0]
+  const towns = top(inProv.flatMap((t) => t.slice(2).flatMap((x) => x.split('/'))).filter((x) => /^[가-힣]{1,4}(읍|면|동)$/.test(x)))
+  const town = towns.length && towns[0][1] * 2 > inProv.length ? ` ${towns[0][0]}` : ''
+  return `${prov} ${city(w)}${town}`
 }
 
 export interface CragGroup {

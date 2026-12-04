@@ -131,12 +131,13 @@ export function splitPitchNotes(notes: string | undefined, np: number) {
   text = text.trim()
   const general: string[] = []
   for (const s of text.split(/(?<=[.。])\s+(?=\S)/)) {
-    const m = s.match(PITCH_HEAD)
+    const s0 = s.replace(/^첫\s*피치/, '1피치').replace(/^마지막\s*피치/, `${np}피치`)
+    const m = s0.match(PITCH_HEAD)
     const i = m ? +m[1] - 1 : -1
     if (m && i >= 0 && i < np) {
-      const rest = s.slice(m[0].length)
+      const rest = s0.slice(m[0].length)
       // "5P→6P 사이 …" 처럼 피치 번호가 문장의 일부면 문장 그대로 둔다
-      const body = /^[→~\-]/.test(rest) ? s.replace(/\.$/, '') : (m[2] ? `(~${m[2]}P) ` : '') + rest.replace(/\.$/, '')
+      const body = /^[→~\-]/.test(rest) ? s0.replace(/\.$/, '') : (m[2] ? `(~${m[2]}P) ` : '') + rest.replace(/\.$/, '')
       byPitch[i] = byPitch[i] ? `${byPitch[i]}. ${body}` : body
     } else if (s.trim()) general.push(s.trim())
   }

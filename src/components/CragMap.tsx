@@ -33,7 +33,7 @@ export default function CragMap({ crags }: { crags: Crag[] }) {
       zoom={bounds ? undefined : 7}
       maxZoom={13}
       className="map map-vector"
-      scrollWheelZoom={false}
+      scrollWheelZoom
     >
       <GeoJSON
         data={korea as unknown as GeoJsonObject}

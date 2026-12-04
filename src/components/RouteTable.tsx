@@ -1,4 +1,5 @@
 import { conflictNote, numLabel, splitPitchNotes } from '../lib/routeHelpers'
+import { routeKey } from '../lib/groups'
 import { useCommentCounts } from '../lib/comments'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
 import RouteComments from './RouteComments'
@@ -11,6 +12,8 @@ interface Props {
   onSelect?: (id: string | null) => void
   /** 출처 id → 출처 (번호는 배열 순서 + 1) */
   sources?: Source[]
+  /** 앞 개념도에 이미 나온 루트 (이름 키 → 그 난이도) */
+  prior?: Map<string, string>
 }
 
 const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> = {
@@ -19,7 +22,7 @@ const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> =
   single: { icon: '1', label: '출처 1곳', cls: 'single' },
 }
 
-export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [] }: Props) {
+export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
@@ -58,6 +61,8 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
           r.lengthM ? `${r.lengthM}m` : null,
           r.bolts ? `볼트 ${r.bolts}` : null,
         ].filter(Boolean)
+        const k = routeKey(r.name)
+        const before = k ? prior?.get(k) : undefined
         const chk = r.check ? CHECK[r.check.status] : null
         const showPitches = np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM)
         const pn = splitPitchNotes(showPitches ? r.notes : undefined, np)
@@ -79,7 +84,12 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                   )}
                   {counts[r.id] ? <span className="cmt-count" title="댓글">💬 {counts[r.id]}</span> : null}
                 </strong>
-                <small>{meta.join(' · ')}</small>
+                <small>
+                  {meta.join(' · ')}
+                  {before !== undefined && (
+                    <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>
+                  )}
+                </small>
                 {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (
                   <span className="pitch-strip" aria-label="피치별 난이도">
                     {r.pitches!.map((p, i) => (
