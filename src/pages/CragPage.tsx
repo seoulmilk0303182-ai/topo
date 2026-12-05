@@ -1,3 +1,4 @@
+import { has3D } from '../lib/faces3d'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
@@ -92,6 +93,11 @@ export default function CragPage() {
           {isMine && <span className="tag mine">내 개념도</span>}
         </div>
         <h1>{crag.name}</h1>
+        {has3D(crag.id) && (
+          <Link className="btn-3d" to={`/crag/${crag.id}/3d`}>
+            ⛰ 3D로 보기
+          </Link>
+        )}
         <p className="addr">{crag.address}</p>
         <div className={'crag-intro' + (more || !longIntro(crag) ? '' : ' clamped')}>
         {crag.description && <p className="desc">{crag.description}</p>}

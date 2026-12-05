@@ -321,3 +321,15 @@ input[type='checkbox'] { padding: 0; }
 .alt-topo .topo { max-width: min(100%, calc(48vh * var(--a, 1))) !important; margin: 0; }
 /* 모바일: 루트를 펼쳐 설명을 읽는 동안엔 개념도가 따라 내려오지 않게 */
 @media (max-width: 859px) { .sector-topo.unstick { position: static; } }
+
+/* 3D 보기 */
+.btn-3d { display: inline-block; margin: 2px 0 8px; padding: 6px 12px; border-radius: 999px; background: #1c1917; color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none; }
+.view3d-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.view3d-head h1 { margin: 0; font-size: 1.4rem; }
+.face-btns { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; }
+.face-btns button { flex: none; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-weight: 600; cursor: pointer; }
+.view3d-canvas { position: relative; height: min(72vh, 760px); border-radius: 12px; overflow: hidden; border: 1px solid var(--line); touch-action: none; }
+.view3d-pick { display: flex; align-items: center; gap: 10px; margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.view3d-pick .num { flex: none; width: 28px; height: 28px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-weight: 800; }
+.view3d-pick .go { margin-left: auto; font-weight: 700; white-space: nowrap; }
+.view3d-hint, .view3d-note { font-size: 0.85rem; margin: 8px 0 0; }
