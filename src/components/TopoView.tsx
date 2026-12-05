@@ -69,9 +69,14 @@ interface Props {
   onCanvasClick?: (p: Point) => void
   showPoints?: boolean
   imageBase?: string
+  /** 전체화면 보기 안: 자동 확대 끄고, 바깥에서 확대한 배율만큼 기호를 작게 */
+  fullscreen?: boolean
+  extScale?: number
+  /** 있으면 '크게 보기' 버튼을 보인다 */
+  onExpand?: () => void
 }
 
-export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds, onCanvasClick, showPoints, imageBase }: Props) {
+export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds, onCanvasClick, showPoints, imageBase, fullscreen, extScale = 1, onExpand }: Props) {
   const H = W / topo.aspect
   const ref = useRef<HTMLDivElement>(null)
   const [pxWidth, setPxWidth] = useState(600)
@@ -99,7 +104,7 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
 
   // ── 루트를 고르면 그 루트 쪽으로 확대 (편집 중에는 안 함) ──
   const zoom = (() => {
-    const sel = !onCanvasClick && !zoomOff && lines.find((l) => l.route.id === selectedId)
+    const sel = !onCanvasClick && !fullscreen && !zoomOff && lines.find((l) => l.route.id === selectedId)
     if (!sel || sel.pts.length < 2) return null
     const xs = sel.pts.map((p) => p[0])
     const ys = sel.pts.map((p) => p[1])
@@ -115,7 +120,7 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
     return { s, tx, ty }
   })()
   /** 화면 1px 에 해당하는 viewBox 단위 — 기호를 화면 기준 고정 크기로 그린다 (확대하면 그만큼 작게) */
-  const u = W / pxWidth / (zoom?.s ?? 1)
+  const u = W / pxWidth / (zoom?.s ?? 1) / extScale
   const R = 12 * u // 번호 원 반지름 (화면 12px)
 
   // ── 번호 라벨 배치: 출발점 아래, 같은 줄끼리 겹치지 않게 ──
@@ -156,7 +161,15 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
   }
 
   return (
-    <div className="topo" ref={ref} style={{ aspectRatio: String(topo.aspect), maxWidth: `calc(70vh * ${topo.aspect})`, ['--a' as string]: topo.aspect, ['--mh' as string]: topo.aspect < 0.7 ? '58vh' : '42vh' }}>
+    <div
+      className={'topo' + (fullscreen ? ' topo-fs' : '')}
+      ref={ref}
+      style={
+        fullscreen
+          ? { width: '100%', height: '100%' }
+          : { aspectRatio: String(topo.aspect), maxWidth: `calc(70vh * ${topo.aspect})`, ['--a' as string]: topo.aspect, ['--mh' as string]: topo.aspect < 0.7 ? '58vh' : '42vh' }
+      }
+    >
       <div
         className="topo-zoom"
         style={zoom ? { transform: `translate(${(zoom.tx / W) * 100}%, ${(zoom.ty / H) * 100}%) scale(${zoom.s})` } : undefined}
@@ -228,6 +241,11 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
       {zoom && (
         <button className="zoom-out" onClick={() => setZoomOff(true)}>
           ⤢ 벽 전체
+        </button>
+      )}
+      {onExpand && !onCanvasClick && (
+        <button className="expand-btn" onClick={onExpand} aria-label="개념도 크게 보기">
+          ⛶ 크게
         </button>
       )}
     </div>

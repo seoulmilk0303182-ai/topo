@@ -14,6 +14,8 @@ interface Props {
   /** 이 섹터가 3D 보기에 올라가 있으면 '3D에서 보기' 링크 */
   view3d?: boolean
   routes: Route[]
+  /** 개념도가 있는 섹터: 선이 그려진 루트 id (없는 루트엔 '선 없음' 표시) */
+  drawnIds?: Set<string>
   selectedId?: string | null
   onSelect?: (id: string | null) => void
   /** 출처 id → 출처 (번호는 배열 순서 + 1) */
@@ -101,7 +103,7 @@ function missingInfo(r: Route) {
   return m.join('·') + (m[m.length - 1] === '이름' ? '을' : '를')
 }
 
-export default function RouteTable({ crag, view3d, routes, selectedId, onSelect, sources = [], prior, alts }: Props) {
+export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, onSelect, sources = [], prior, alts }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
@@ -166,6 +168,7 @@ export default function RouteTable({ crag, view3d, routes, selectedId, onSelect,
                 </strong>
                 <small>
                   {meta.join(' · ')}
+                  {drawnIds && !drawnIds.has(r.id) && <span className="dup-tag noline" title="이 개념도에는 이 루트의 선이 없습니다">그림에 선 없음</span>}
                   {more.length > 0 && <span className="dup-tag more">개념도 +{more.length}</span>}
                   {before !== undefined && (
                     <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>

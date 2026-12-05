@@ -4,6 +4,8 @@ import { useMemo, useState } from 'react'
 import { CircleMarker, GeoJSON, MapContainer, Popup, TileLayer } from 'react-leaflet'
 import { Link } from 'react-router-dom'
 import korea from '../data/koreaMap.json'
+import { routeCount } from '../lib/groups'
+import { distanceKm, fmtKm, type Origin } from '../lib/geo'
 import type { Crag } from '../types'
 
 /**
@@ -11,23 +13,25 @@ import type { Crag } from '../types'
  * 온라인 지도 타일은 불러올 수 있을 때만 그 위에 얹는다.
  * (외부 이미지를 막는 환경 — 예: claude.ai 아티팩트 — 에서도 지도가 보이도록)
  */
-export default function CragMap({ crags }: { crags: Crag[] }) {
+export default function CragMap({ crags, origin }: { crags: Crag[]; origin?: Origin | null }) {
   const real = crags.filter((c) => !c.demo)
   const [tilesOk, setTilesOk] = useState(true)
   const bounds = useMemo(() => {
     if (real.length === 0) return undefined
-    const lats = real.map((c) => c.location.lat)
-    const lngs = real.map((c) => c.location.lng)
+    // 기준 위치가 있으면 가까운 10곳과 기준점이 보이게
+    const pick = origin ? [...real].sort((a, b) => distanceKm(origin, a.location) - distanceKm(origin, b.location)).slice(0, 10) : real
+    const lats = [...pick.map((c) => c.location.lat), ...(origin ? [origin.lat] : [])]
+    const lngs = [...pick.map((c) => c.location.lng), ...(origin ? [origin.lng] : [])]
     const pad = 0.15
     return [
       [Math.min(...lats) - pad, Math.min(...lngs) - pad],
       [Math.max(...lats) + pad, Math.max(...lngs) + pad],
     ] as [[number, number], [number, number]]
-  }, [real])
+  }, [real, origin])
 
   return (
     <MapContainer
-      key={real.length}
+      key={real.length + (origin ? `${origin.lat},${origin.lng}` : '')}
       bounds={bounds}
       center={bounds ? undefined : [36.4, 127.8]}
       zoom={bounds ? undefined : 7}
@@ -64,10 +68,17 @@ export default function CragMap({ crags }: { crags: Crag[] }) {
             <br />
             {c.address}
             <br />
+            루트 {routeCount(c)}개{origin && ` · ${origin.label}에서 ${fmtKm(distanceKm(origin, c.location))}`}
+            <br />
             <Link to={`/crag/${c.id}`}>개념도 보기 →</Link>
           </Popup>
         </CircleMarker>
       ))}
+      {origin && (
+        <CircleMarker center={[origin.lat, origin.lng]} radius={7} pathOptions={{ color: '#fff', weight: 3, fillColor: '#2563eb', fillOpacity: 1 }}>
+          <Popup>{origin.label}</Popup>
+        </CircleMarker>
+      )}
     </MapContainer>
   )
 }

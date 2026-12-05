@@ -7,6 +7,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
+import TopoFullscreen from '../components/TopoFullscreen'
 import { GRADE_BANDS, gradeBand } from '../lib/grades'
 import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
 import type { Crag, FieldInfo, Route, Sector, Source, SourceKind, SourcePermission } from '../types'
@@ -128,6 +129,7 @@ function CragView({ crag }: { crag: Crag }) {
 
   // 여러 개념도에 겹친 루트는 한 번만 (나머지는 '다른 개념도'로)
   const { sectors: viewSectors, dupOf, alts } = dedupeSectors(crag.sectors)
+  const anyTopo = viewSectors.some((s) => s.topo?.lines.length)
 
   const mapUrl = `https://map.naver.com/p/search/${encodeURIComponent(crag.name)}`
   const osmUrl = `https://www.openstreetmap.org/?mlat=${crag.location.lat}&mlon=${crag.location.lng}#map=15/${crag.location.lat}/${crag.location.lng}`
@@ -283,7 +285,7 @@ function CragView({ crag }: { crag: Crag }) {
             <CheckLegend />
           </details>
           {viewSectors.map((s, i) => (
-            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} />
+            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} collapse={anyTopo} />
           ))}
         </>
       )}
@@ -338,7 +340,10 @@ function SectorBlock({
   prior,
   alts,
   dupOf,
+  collapse,
 }: {
+  /** 다른 섹터에 개념도가 있으면, 그림 없이 표만 있는 섹터는 접어 둔다 */
+  collapse?: boolean
   crag: string
   sector: Sector
   sources: Source[]
@@ -401,6 +406,9 @@ function SectorBlock({
   const hasTopo = !!sector.topo && sector.topo.lines.some((l) => sector.routes.some((r) => r.id === l.routeId))
   // 그림 없이 번호 순서대로 늘어놓은 선 — 실제 위치가 아님을 알린다
   const schematic = hasTopo && !sector.topo!.image
+  const drawnIds = new Set(hasTopo ? sector.topo!.lines.filter((l) => l.points.length > 1).map((l) => l.routeId) : [])
+  const [listOpen, setListOpen] = useState(false)
+  const [fs, setFs] = useState(false)
 
   // 선택한 루트가 화면에 보이게. 모바일(개념도가 목록 위에 고정)과 데스크톱(옆에 고정)을 나눠 처리
   const fromTopo = useRef(false)
@@ -423,6 +431,18 @@ function SectorBlock({
   }, [selected])
 
   if (shown.length === 0) return null
+  if (!hasTopo && collapse && !listOpen && !(wanted && inSector(wanted)))
+    return (
+      <section className="sector sector-listonly" id={`sector-${sector.id}`}>
+        <button className="listonly-btn" onClick={() => setListOpen(true)} aria-expanded={false}>
+          <b>{sector.name}</b>
+          <span className="muted">
+            {' '}
+            · 그림 없이 표만 있는 루트 {shown.length}개 ▾
+          </span>
+        </button>
+      </section>
+    )
   return (
     <section className="sector" id={`sector-${sector.id}`}>
       <h2>
@@ -445,7 +465,30 @@ function SectorBlock({
                 fromTopo.current = true
                 setSelected(id)
               }}
+              onExpand={() => setFs(true)}
             />}
+            {fs && (
+              <TopoFullscreen
+                title={sector.name}
+                topo={sector.topo!}
+                routes={routes}
+                selectedId={selected}
+                dimmedIds={dimmed}
+                onSelect={(id) => setSel(id)}
+                onClose={(showInList) => {
+                  setFs(false)
+                  // 전체화면에서 고른 루트를 주소에도 반영하고, 원하면 목록의 설명으로 이동
+                  setSelected(selected)
+                  if (showInList && selected)
+                    requestAnimationFrame(() => {
+                      const el = document.getElementById(`route-${selected}`)
+                      if (!el) return
+                      if (window.matchMedia('(max-width: 859px)').matches) placeStacked(el, false, 'auto')
+                      else el.scrollIntoView({ block: 'center' })
+                    })
+                }}
+              />
+            )}
           </div>
         )}
         <div className="sector-routes">
@@ -453,6 +496,7 @@ function SectorBlock({
             crag={crag}
             view3d={!!VIEWS_3D[crag]?.faces[sector.id]}
             routes={shown}
+            drawnIds={hasTopo ? drawnIds : undefined}
             selectedId={selected}
             onSelect={setSelected}
             sources={sources}
