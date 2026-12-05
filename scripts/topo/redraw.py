@@ -18,6 +18,11 @@
   원본 이미지는 src/data/web/<id>.json 의 topos[k].src (조사 때 받은 이미지 경로) 를 쓴다.
   install 결과는 그 topo 의 img (public/topos/web-*.webp) 를 덮어쓴다.
 
+사이트에 이미 있는 배경 그림(public/topos/*.webp)을 바탕으로 다시 그릴 때는 vol 대신 'img', page 대신 '<암장 id>:<섹터 id>':
+  python3 -I scripts/topo/redraw.py prep img jobisan:right <outdir>
+  바탕은 data/redraw/src/<그림 이름>.webp (처음 prep 때 public/topos 의 원래 그림을 복사해 둔다 — install 이 덮어써도 원본이 남게).
+  루트 선은 src/data/gen/c/<id>.json (npm run data 결과) 의 topo.lines 를 쓴다. install 은 같은 비율로 public/topos/<그림> 을 덮어쓴다.
+
 SVG 는 viewBox="0 0 W H" (info.json 의 W, H) 로 그린다.
 """
 import json, os, subprocess, sys
@@ -74,6 +79,22 @@ def web_base(key):
     return im, h, lines, f"{ROOT}/public/{t['img']}"
 
 
+def img_base(key):
+    import shutil
+    cid, sid = key.split(':')
+    c = json.load(open(f'{ROOT}/src/data/gen/c/{cid}.json'))
+    t = next(s['topo'] for s in c['sectors'] if s['id'] == sid)
+    name = os.path.basename(t['image'])
+    src = f'{ROOT}/data/redraw/src/{name}'
+    if not os.path.exists(src):
+        os.makedirs(os.path.dirname(src), exist_ok=True)
+        shutil.copy(f"{ROOT}/public/{t['image']}", src)
+    h = round(W / t['aspect'])
+    im = Image.open(src).convert('RGB').resize((W, h), Image.LANCZOS)
+    lines = [{'n': l['routeId'], 'name': l['routeId'], 'pts': [[round(x * W, 1), round(y * h, 1)] for x, y in l['points']]} for l in t['lines']]
+    return im, h, lines, f"{ROOT}/public/{t['image']}"
+
+
 def render(svg, w, h, out):
     js = f"""
 const {{ chromium }} = require('playwright');
@@ -93,9 +114,9 @@ const {{ chromium }} = require('playwright');
 
 def main():
     cmd = sys.argv[1]
-    if sys.argv[2] == 'web':
+    if sys.argv[2] in ('web', 'img'):
         key = sys.argv[3]
-        im, h, lines, dest = web_base(key)
+        im, h, lines, dest = (web_base if sys.argv[2] == 'web' else img_base)(key)
         global base
         base = lambda v, p: (im, h, lines)
         v, p = 0, 0
