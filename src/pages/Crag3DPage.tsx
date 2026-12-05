@@ -4,64 +4,98 @@ import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { getCrag } from '../data/crags'
 import { dedupeSectors } from '../lib/dedupe'
-import { FACES_3D, type Face3D } from '../lib/faces3d'
+import { VIEWS_3D, type Face3D, type View3D } from '../lib/faces3d'
 import { gradeColor } from '../lib/grades'
 import type { Route, Sector } from '../types'
 
 /**
- * 바위를 3D로 보고, 면마다 정리한 개념도의 루트 선을 바위 표면에 감싸 붙인다.
- * 바위 모양은 실측(DEM)이 아니라 방위별로 가파름을 다르게 준 근사 모양이다.
+ * 실제 지형(공개 DEM) 위에 바위를 세우고, 면마다 정리한 개념도의 루트 선을 바위 표면에 감싸 붙인다.
+ * - 주변 산줄기·봉우리(백운대·만경대 등)는 DEM 그대로 (30m 격자)
+ * - 30m 격자로는 인수봉 같은 뾰족한 바위가 뭉개지므로, 바위는 실제 정상 높이까지 따로 세운다.
+ *   방위별 기슭 높이는 DEM 에서 읽고, 모양(동면이 가파르고 서면은 슬랩, 귀바위 돌출)은 근사
+ * 좌표: 1 단위 = 100m, x 동쪽 · z 남쪽 · y 위 (해발 BASE 를 0 으로)
  */
 const D2R = Math.PI / 180
-const HS = 1.5 // 높이 배율 (밑지름 약 2 — 인수봉은 폭에 비해 높이 솟은 종 모양)
+const U = 100
+const BASE = 400
+
+interface Terrain {
+  rows: number
+  cols: number
+  x0: number
+  z0: number
+  dx: number
+  dz: number
+  h: number[]
+  summit: [number, number]
+}
 
 const angDiff = (a: number, b: number) => ((a - b + 540) % 360) - 180
 
-function baseR(az: number) {
-  // 남북으로 조금 길고, 남서쪽이 살짝 부푼 밑면
-  return 1 + 0.12 * Math.cos(2 * (az - 15) * D2R) + 0.05 * Math.cos((az - 210) * D2R)
-}
-function steep(az: number) {
-  // 클수록 벽이 곧게 서다가 위에서 둥글어진다 — 동면이 가장 가파르고 서면은 슬랩
-  return 2 + 1.6 * Math.max(0, Math.cos((az - 70) * D2R)) + 0.6 * Math.max(0, Math.cos((az - 175) * D2R))
-}
-function radius(az: number, h: number) {
-  let r = baseR(az) * Math.pow(Math.max(0, 1 - Math.pow(h, steep(az))), 0.38)
-  // 귀바위: 동북 어깨에 귀처럼 튀어나온 바위
-  const da = angDiff(az, 56) / 9
-  const dh = (h - 0.86) / 0.06
-  r += 0.11 * Math.exp(-(da * da + dh * dh))
-  // 세로 골(크랙 결)
-  r *= 1 + 0.012 * Math.sin(az * D2R * 15) * (1 - h)
-  return r
-}
-function surf(az: number, h: number, lift = 0) {
-  const r = radius(az, h) + lift
-  return new THREE.Vector3(r * Math.sin(az * D2R), h * HS, -r * Math.cos(az * D2R))
-}
-function toAzH(f: Face3D, u: number, y: number): [number, number] {
-  return [f.az + (0.5 - u) * f.w, f.h0 + (1 - y) * (f.h1 - f.h0)]
+function demAt(t: Terrain, x: number, z: number) {
+  const c = Math.min(t.cols - 1.001, Math.max(0, (x - t.x0) / t.dx))
+  const r = Math.min(t.rows - 1.001, Math.max(0, (z - t.z0) / t.dz))
+  const i = Math.floor(r)
+  const j = Math.floor(c)
+  const fr = r - i
+  const fc = c - j
+  const g = (a: number, b: number) => t.h[a * t.cols + b]
+  return g(i, j) * (1 - fr) * (1 - fc) + g(i + 1, j) * fr * (1 - fc) + g(i, j + 1) * (1 - fr) * fc + g(i + 1, j + 1) * fr * fc
 }
 
-function rockGeometry() {
+/** 바위 모델: 방위별 기슭 높이(DEM)와 모양 */
+function makeRock(t: Terrain, v: View3D) {
+  const S = v.summit
+  const shape = (az: number) => 1 + 0.12 * Math.cos(2 * (az - 15) * D2R) + 0.05 * Math.cos((az - 210) * D2R)
+  // 30m 격자는 벽 아래를 높게 뭉개므로, 기슭보다 조금 바깥 링에서 읽고 조금 낮춘다
+  const footRaw = Array.from({ length: 360 }, (_, az) => {
+    const d = v.footR * shape(az) * 1.1
+    return demAt(t, d * Math.sin(az * D2R), -d * Math.cos(az * D2R)) - 15
+  })
+  const foot = footRaw.map((_, az) => {
+    let s = 0
+    for (let k = -8; k <= 8; k++) s += footRaw[(az + k + 360) % 360]
+    return s / 17
+  })
+  const F = (az: number) => foot[Math.round(((az % 360) + 360) % 360) % 360]
+  const Rf = (az: number) => v.footR * shape(az)
+  const steep = (az: number) => 1.7 + 1.4 * Math.max(0, Math.cos((az - 70) * D2R)) + 0.6 * Math.max(0, Math.cos((az - 175) * D2R))
+  /** h: 0 기슭 ~ 1 정상 (음수는 땅속) → 정상에서의 수평 거리(m) */
+  const radius = (az: number, h: number) => {
+    let r = h < 0 ? Rf(az) * (1 - h * 0.5) : Rf(az) * Math.pow(Math.max(0, 1 - Math.pow(h, steep(az))), 0.48)
+    const da = angDiff(az, 56) / 9
+    const dh = (h - 0.86) / 0.06
+    r += 0.11 * Rf(az) * Math.exp(-(da * da + dh * dh)) // 귀바위
+    r *= 1 + 0.012 * Math.sin(az * D2R * 15) * (1 - Math.min(1, Math.abs(h)))
+    return r
+  }
+  const elev = (az: number, h: number) => F(az) + h * (S - F(az))
+  const point = (az: number, h: number, liftM = 0) => {
+    const r = radius(az, h) + liftM
+    return new THREE.Vector3((r * Math.sin(az * D2R)) / U, (elev(az, h) - BASE) / U, (-r * Math.cos(az * D2R)) / U)
+  }
+  return { F, Rf, radius, elev, point }
+}
+type Rock = ReturnType<typeof makeRock>
+
+function rockGeometry(rock: Rock) {
   const A = 180
-  const H = 80
+  const H = 90
   const pos: number[] = []
   const col: number[] = []
   const idx: number[] = []
-  const c = new THREE.Color()
   for (let j = 0; j <= H; j++) {
-    const h = Math.min(j / H, 0.9995)
+    const h = Math.min(-0.25 + (j / H) * 1.25, 0.9995)
     for (let i = 0; i <= A; i++) {
       const az = (i / A) * 360
-      const p = surf(az, h)
+      const p = rock.point(az, h)
       pos.push(p.x, p.y, p.z)
-      // 화강암 바탕 + 세로 물때 줄무늬(인수봉 특유의 검은 줄), 아래쪽은 이끼로 조금 어둡게
-      const n = 0.025 * Math.sin(az * 0.7) * Math.cos(h * 23)
+      // 화강암 바탕 + 세로 물때 줄무늬, 아래쪽은 이끼로 조금 어둡게
+      const hh = Math.max(0, h)
+      const n = 0.025 * Math.sin(az * 0.7) * Math.cos(hh * 23)
       const streak = Math.max(0, Math.sin(az * D2R * 23 + Math.sin(az * D2R * 7) * 2) * Math.sin(az * D2R * 11 + 1.3)) ** 3
-      const wet = 0.16 * streak * Math.sin(Math.PI * Math.min(1, h * 1.15)) + 0.07 * (1 - h) ** 3
-      c.setRGB(0.78 + n - wet, 0.75 + n - wet * 0.95, 0.7 + n - wet * 0.85)
-      col.push(c.r, c.g, c.b)
+      const wet = 0.16 * streak * Math.sin(Math.PI * Math.min(1, hh * 1.15)) + 0.08 * (1 - hh) ** 3
+      col.push(0.78 + n - wet, 0.75 + n - wet * 0.95, 0.7 + n - wet * 0.85)
     }
   }
   for (let j = 0; j < H; j++)
@@ -78,7 +112,59 @@ function rockGeometry() {
   return g
 }
 
-function labelSprite(text: string) {
+/** DEM 지형. 바위 자리는 기슭 높이 아래로 눌러 바위가 땅에서 솟게 한다 */
+function terrainGeometry(t: Terrain, rock: Rock) {
+  const K = 3 // 격자 보간 배수
+  const R = (t.rows - 1) * K + 1
+  const C = (t.cols - 1) * K + 1
+  const pos = new Float32Array(R * C * 3)
+  const hs = new Float32Array(R * C)
+  for (let i = 0; i < R; i++)
+    for (let j = 0; j < C; j++) {
+      const x = t.x0 + (j / K) * t.dx
+      const z = t.z0 + (i / K) * t.dz
+      let e = demAt(t, x, z)
+      const d = Math.hypot(x, z)
+      const az = (Math.atan2(x, -z) / D2R + 360) % 360
+      const rf = rock.Rf(az)
+      if (d < rf * 1.3) e = Math.min(e, rock.F(az) - 3 + Math.max(0, d - rf) * 0.8)
+      hs[i * C + j] = e
+      pos.set([x / U, (e - BASE) / U, z / U], (i * C + j) * 3)
+    }
+  const col = new Float32Array(R * C * 3)
+  const c = new THREE.Color()
+  const forest = new THREE.Color('#7d9268')
+  const forestHi = new THREE.Color('#9aab84')
+  const granite = new THREE.Color('#c9c2b6')
+  for (let i = 0; i < R; i++)
+    for (let j = 0; j < C; j++) {
+      const k = i * C + j
+      const gx = (hs[i * C + Math.min(C - 1, j + 1)] - hs[i * C + Math.max(0, j - 1)]) / ((2 * t.dx) / K)
+      const gz = (hs[Math.min(R - 1, i + 1) * C + j] - hs[Math.max(0, i - 1) * C + j]) / ((2 * t.dz) / K)
+      const slope = Math.atan(Math.hypot(gx, gz)) / D2R
+      const e = hs[k]
+      c.copy(forest).lerp(forestHi, Math.min(1, Math.max(0, (e - 350) / 400)))
+      // 가파른 곳·높은 능선은 바위가 드러나게
+      const rockiness = Math.min(1, Math.max(0, (slope - 28) / 14)) * Math.min(1, Math.max(0, (e - 450) / 150))
+      c.lerp(granite, rockiness)
+      col.set([c.r, c.g, c.b], k * 3)
+    }
+  const idx: number[] = []
+  for (let i = 0; i < R - 1; i++)
+    for (let j = 0; j < C - 1; j++) {
+      const a = i * C + j
+      idx.push(a, a + C, a + 1, a + 1, a + C, a + C + 1)
+    }
+  const g = new THREE.BufferGeometry()
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3))
+  g.setAttribute('color', new THREE.BufferAttribute(col, 3))
+  g.setIndex(idx)
+  g.computeVertexNormals()
+  return g
+}
+
+// 이름표는 거리와 상관없이 화면에서 같은 크기 (size: 화면 높이 대비)
+function labelSprite(text: string, size = 0.04) {
   const cv = document.createElement('canvas')
   const ctx = cv.getContext('2d')!
   ctx.font = 'bold 44px system-ui, sans-serif'
@@ -95,8 +181,8 @@ function labelSprite(text: string) {
   ctx.fillText(text, 18, 36)
   const tex = new THREE.CanvasTexture(cv)
   tex.colorSpace = THREE.SRGBColorSpace
-  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true }))
-  s.scale.set((w / 68) * 0.09, 0.09, 1)
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, sizeAttenuation: false }))
+  s.scale.set((w / 68) * size, size, 1)
   s.renderOrder = 10
   return s
 }
@@ -107,130 +193,139 @@ interface Placed {
   face: Face3D
 }
 
+const faceAzH = (f: Face3D, u: number, y: number): [number, number] => [f.az + (0.5 - u) * f.w, f.h0 + (1 - y) * (f.h1 - f.h0)]
+
 export default function Crag3DPage() {
   const { id = '' } = useParams()
   const crag = getCrag(id)
-  const faces = FACES_3D[id]
+  const view = VIEWS_3D[id]
   const placed = useMemo(() => {
-    if (!crag || !faces) return [] as Placed[]
+    if (!crag || !view) return [] as Placed[]
     const { sectors } = dedupeSectors(crag.sectors)
     const out: Placed[] = []
     for (const s of sectors) {
-      const f = faces[s.id]
+      const f = view.faces[s.id]
       if (!f || !s.topo) continue
       for (const r of s.routes) if (s.topo.lines.some((l) => l.routeId === r.id)) out.push({ route: r, sector: s, face: f })
     }
     return out
-  }, [crag, faces])
+  }, [crag, view])
 
   const box = useRef<HTMLDivElement>(null)
   const api = useRef<{ look: (az: number) => void; select: (id: string | null) => void } | null>(null)
   const [sel, setSel] = useState<Placed | null>(null)
+  const [terrain, setTerrain] = useState<Terrain | null>(null)
+  const [err, setErr] = useState(false)
 
   useEffect(() => {
-    if (!box.current || !crag || !faces) return
+    if (!view) return
+    fetch(view.terrain)
+      .then((r) => r.json())
+      .then(setTerrain)
+      .catch(() => setErr(true))
+  }, [view])
+
+  useEffect(() => {
+    if (!box.current || !crag || !view || !terrain) return
     const el = box.current
+    const rock = makeRock(terrain, view)
     const scene = new THREE.Scene()
-    scene.background = new THREE.Color('#eef1f4')
-    scene.fog = new THREE.Fog('#eef1f4', 6, 12)
-    const cam = new THREE.PerspectiveCamera(38, el.clientWidth / el.clientHeight, 0.05, 50)
+    scene.background = new THREE.Color('#e8edf2')
+    scene.fog = new THREE.Fog('#e8edf2', 9, 26)
+    const cam = new THREE.PerspectiveCamera(38, el.clientWidth / el.clientHeight, 0.05, 80)
     const renderer = new THREE.WebGLRenderer({ antialias: true })
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     renderer.setSize(el.clientWidth, el.clientHeight)
     el.appendChild(renderer.domElement)
 
-    scene.add(new THREE.HemisphereLight('#ffffff', '#7d8a70', 1.25))
+    scene.add(new THREE.HemisphereLight('#ffffff', '#6f7d63', 1.25))
     const sun = new THREE.DirectionalLight('#fff4e2', 2.4)
-    sun.position.set(3, 4, 2) // 남동쪽 위에서
+    sun.position.set(6, 8, 4) // 남동쪽 위에서
     scene.add(sun)
 
-    const rock = new THREE.Mesh(rockGeometry(), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }))
-    scene.add(rock)
-    // 바닥 숲
-    const ground = new THREE.Mesh(new THREE.CircleGeometry(4.5, 64), new THREE.MeshStandardMaterial({ color: '#a9b897', roughness: 1 }))
-    ground.rotation.x = -Math.PI / 2
-    ground.position.y = -0.005
+    const rockMesh = new THREE.Mesh(rockGeometry(rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }))
+    scene.add(rockMesh)
+    const ground = new THREE.Mesh(terrainGeometry(terrain, rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 }))
     scene.add(ground)
-    const treeMat = new THREE.MeshStandardMaterial({ color: '#7f9670', roughness: 1 })
-    const treeGeo = new THREE.ConeGeometry(0.06, 0.18, 6)
-    const trees = new THREE.InstancedMesh(treeGeo, treeMat, 260)
-    const m = new THREE.Matrix4()
-    for (let k = 0; k < 260; k++) {
-      const az = (k * 137.508) % 360
-      const d = baseR(az) + 0.12 + ((k * 0.618) % 1) * 1.6
-      const s = 0.7 + ((k * 0.37) % 1) * 0.8
-      m.compose(new THREE.Vector3(d * Math.sin(az * D2R), 0.09 * s, -d * Math.cos(az * D2R)), new THREE.Quaternion(), new THREE.Vector3(s, s, s))
-      trees.setMatrixAt(k, m)
-    }
-    scene.add(trees)
 
-    // 면 이름표
-    for (const f of Object.values(faces)) {
-      const sp = labelSprite(f.label)
-      sp.position.copy(surf(f.az, 0.12, 0.35))
+    // 이름표: 면, 주변 봉우리
+    for (const f of Object.values(view.faces)) {
+      const sp = labelSprite(f.label, 0.032)
+      sp.position.copy(rock.point(f.az, 0.16, 70))
       scene.add(sp)
     }
+    const [lat0, lng0] = terrain.summit
+    for (const [name, lat, lng, ele] of view.peaks) {
+      const x = (lng - lng0) * 111320 * Math.cos(lat0 * D2R)
+      const z = -(lat - lat0) * 111320
+      const sp = labelSprite(name, 0.036)
+      sp.position.set(x / U, (Math.max(ele, demAt(terrain, x, z)) + 40 - BASE) / U, z / U)
+      scene.add(sp)
+    }
+    const top = labelSprite(`${crag.name} ${view.summit}m`, 0.04)
+    top.position.set(0, (view.summit + 45 - BASE) / U, 0)
+    scene.add(top)
 
     // 루트 선
     const pickables: THREE.Mesh[] = []
     const visuals = new Map<string, THREE.Mesh>()
     const dots = new THREE.MeshBasicMaterial({ color: '#ffffff' })
     const dotGeo = new THREE.SphereGeometry(0.011, 8, 6)
-    for (const p of placed) {
+    const routePts = (p: Placed) => {
       const line = p.sector.topo!.lines.find((l) => l.routeId === p.route.id)!
-      const pts = line.points.map(([u, y]) => surf(...toAzH(p.face, u, y), 0.012))
+      return { line, pts: line.points.map(([u, y]) => rock.point(...faceAzH(p.face, u, y), 1.2)) }
+    }
+    for (const p of placed) {
+      const { line, pts } = routePts(p)
       if (pts.length < 2) continue
       const curve = new THREE.CatmullRomCurve3(pts)
       const segs = Math.max(16, pts.length * 8)
-      const color = new THREE.Color(gradeColor(p.route.grade))
-      const mat = new THREE.MeshBasicMaterial({ color, transparent: true, opacity: 1 })
-      const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, segs, 0.0065, 6), mat)
+      const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color(gradeColor(p.route.grade)), transparent: true, opacity: 1 })
+      const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, segs, 0.0075, 6), mat)
       scene.add(tube)
       visuals.set(p.route.id, tube)
-      const pick = new THREE.Mesh(new THREE.TubeGeometry(curve, segs, 0.025, 5), new THREE.MeshBasicMaterial({ visible: false }))
+      const pick = new THREE.Mesh(new THREE.TubeGeometry(curve, segs, 0.03, 5), new THREE.MeshBasicMaterial({ visible: false }))
       pick.userData.id = p.route.id
       scene.add(pick)
       pickables.push(pick)
       for (const b of line.belays ?? []) {
         const d = new THREE.Mesh(dotGeo, dots)
-        d.position.copy(surf(...toAzH(p.face, line.points[b][0], line.points[b][1]), 0.014))
+        d.position.copy(rock.point(...faceAzH(p.face, line.points[b][0], line.points[b][1]), 1.5))
         tube.add(d)
       }
     }
 
+    const mid = new THREE.Vector3(0, (rock.elev(90, 0.45) - BASE) / U, 0)
     const controls = new OrbitControls(cam, renderer.domElement)
-    controls.target.set(0, 0.65, 0)
+    controls.target.copy(mid)
     controls.enableDamping = true
-    controls.minDistance = 1.2
-    controls.maxDistance = 7
-    controls.maxPolarAngle = 88 * D2R
-    const place = (az: number, dist = 3.6, up = 1.1) => {
-      cam.position.set(dist * Math.sin(az * D2R), up, -dist * Math.cos(az * D2R))
-    }
-    place(80)
+    controls.minDistance = 0.8
+    controls.maxDistance = 20
+    controls.maxPolarAngle = 86 * D2R
+    const camAt = (az: number, dist: number, up: number) =>
+      new THREE.Vector3(dist * Math.sin(az * D2R), mid.y + up, -dist * Math.cos(az * D2R))
+    cam.position.copy(camAt(100, 6.5, 2.2))
     controls.update()
 
     let anim: { from: THREE.Vector3; to: THREE.Vector3; t: number; tf: THREE.Vector3; tt: THREE.Vector3 } | null = null
     const flyTo = (pos: THREE.Vector3, target: THREE.Vector3) => {
       anim = { from: cam.position.clone(), to: pos, t: 0, tf: controls.target.clone(), tt: target }
     }
-    const look = (az: number) => flyTo(new THREE.Vector3(3.3 * Math.sin(az * D2R), 1.05, -3.3 * Math.cos(az * D2R)), new THREE.Vector3(0, 0.65, 0))
+    const look = (az: number) => flyTo(camAt(az, 4.2, 2.0), mid.clone())
     const select = (rid: string | null) => {
-      for (const [k, t] of visuals) {
-        const mt = t.material as THREE.MeshBasicMaterial
-        mt.opacity = !rid || k === rid ? 1 : 0.28
-        t.scale.setScalar(1)
-        t.renderOrder = k === rid ? 5 : 0
+      for (const [k, tb] of visuals) {
+        ;(tb.material as THREE.MeshBasicMaterial).opacity = !rid || k === rid ? 1 : 0.28
+        tb.renderOrder = k === rid ? 5 : 0
       }
       const p = placed.find((x) => x.route.id === rid)
       if (!p) return
       // 그 루트의 가운데를 정면에서 보도록
       const line = p.sector.topo!.lines.find((l) => l.routeId === rid)!
-      const mid = line.points[Math.floor(line.points.length / 2)]
-      const [az, h] = toAzH(p.face, mid[0], mid[1])
-      const target = surf(az, h)
-      const out = new THREE.Vector3(Math.sin(az * D2R), 0.25, -Math.cos(az * D2R)).normalize()
-      flyTo(target.clone().add(out.multiplyScalar(1.7)), target)
+      const m = line.points[Math.floor(line.points.length / 2)]
+      const [az, h] = faceAzH(p.face, m[0], m[1])
+      const target = rock.point(az, h)
+      const out = new THREE.Vector3(Math.sin(az * D2R), 0.3, -Math.cos(az * D2R)).normalize()
+      flyTo(target.clone().add(out.multiplyScalar(2.6)), target)
     }
     api.current = { look, select }
 
@@ -242,9 +337,8 @@ export default function Crag3DPage() {
       if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return
       const r = renderer.domElement.getBoundingClientRect()
       ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam)
-      const hit = ray.intersectObjects([rock, ...pickables])[0]
-      const rid = hit && hit.object !== rock ? (hit.object.userData.id as string) : null
-      // 바위 앞쪽 선만 — 바위에 먼저 맞으면 선택 해제
+      const hit = ray.intersectObjects([rockMesh, ground, ...pickables])[0]
+      const rid = hit && pickables.includes(hit.object as THREE.Mesh) ? (hit.object.userData.id as string) : null
       setSel(placed.find((x) => x.route.id === rid) ?? null)
       select(rid)
     }
@@ -261,13 +355,16 @@ export default function Crag3DPage() {
     let raf = 0
     const tick = () => {
       if (anim) {
-        anim.t = Math.min(1, anim.t + 0.04)
+        anim.t = Math.min(1, anim.t + 0.035)
         const e = 1 - (1 - anim.t) ** 3
         cam.position.lerpVectors(anim.from, anim.to, e)
         controls.target.lerpVectors(anim.tf, anim.tt, e)
         if (anim.t >= 1) anim = null
       }
       controls.update()
+      // 카메라가 산비탈 속으로 들어가지 않게
+      const floor = (demAt(terrain, cam.position.x * U, cam.position.z * U) + 25 - BASE) / U
+      if (cam.position.y < floor) cam.position.y = floor
       renderer.render(scene, cam)
       raf = requestAnimationFrame(tick)
     }
@@ -289,10 +386,9 @@ export default function Crag3DPage() {
       el.removeChild(renderer.domElement)
       api.current = null
     }
-  }, [crag, faces, placed])
+  }, [crag, view, placed, terrain])
 
-  if (!crag || !faces) return <p>3D 보기가 없는 암장입니다.</p>
-  const faceList = Object.entries(faces)
+  if (!crag || !view) return <p>3D 보기가 없는 암장입니다.</p>
   return (
     <div className="view3d">
       <div className="view3d-head">
@@ -300,13 +396,15 @@ export default function Crag3DPage() {
         <h1>{crag.name} 3D</h1>
       </div>
       <div className="face-btns">
-        {faceList.map(([sid, f]) => (
+        {Object.entries(view.faces).map(([sid, f]) => (
           <button key={sid} onClick={() => api.current?.look(f.az)}>
             {f.label}
           </button>
         ))}
       </div>
-      <div className="view3d-canvas" ref={box} />
+      <div className="view3d-canvas" ref={box}>
+        {!terrain && <p className="view3d-loading muted">{err ? '지형 데이터를 불러오지 못했습니다.' : '지형 불러오는 중…'}</p>}
+      </div>
       {sel ? (
         <div className="view3d-pick">
           <span className="num" style={{ background: gradeColor(sel.route.grade) }}>
@@ -328,8 +426,10 @@ export default function Crag3DPage() {
         <p className="view3d-hint muted">끌어서 돌리고, 두 손가락(휠)으로 확대합니다. 선을 누르면 그 루트로 갑니다.</p>
       )}
       <p className="view3d-note muted">
-        바위 모양은 실측이 아닌 근사 모양입니다. 선은 면별 개념도({placed.length}개 루트)를 방위에 맞춰 감싸 붙였으므로 위치는 대략적입니다.
+        주변 지형은 실측 공개 DEM(30m 격자)입니다. 인수봉 바위는 그 격자로는 뭉개져서, 실제 정상 높이({view.summit}m)와 방위별 기슭 높이에 맞춰
+        따로 세운 근사 모양입니다. 선은 면별 개념도({placed.length}개 루트)를 감싸 붙인 것이라 위치는 대략적입니다.
       </p>
+      <p className="view3d-note muted">{view.credit}</p>
     </div>
   )
 }

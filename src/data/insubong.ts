@@ -379,7 +379,7 @@ export const insubong: Crag = {
   name: '인수봉',
   region: '서울·경기',
   address: '서울 강북구 우이동, 북한산국립공원',
-  location: { lat: 37.6611, lng: 126.9868, approximate: true },
+  location: { lat: 37.6602, lng: 126.9802 },
   rockType: '화강암',
   styles: ['multipitch', 'trad'],
   description:
