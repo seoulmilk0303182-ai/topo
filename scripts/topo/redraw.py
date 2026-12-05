@@ -90,7 +90,8 @@ def img_base(key):
         os.makedirs(os.path.dirname(src), exist_ok=True)
         shutil.copy(f"{ROOT}/public/{t['image']}", src)
     h = round(W / t['aspect'])
-    im = Image.open(src).convert('RGB').resize((W, h), Image.LANCZOS)
+    # 더 선명한 원본이 따로 있으면 REDRAW_BASE 로 넘긴다 (사이트 그림과 같은 영역으로 잘라 둔 것; 저장소에는 넣지 않음)
+    im = Image.open(os.environ.get('REDRAW_BASE') or src).convert('RGB').resize((W, h), Image.LANCZOS)
     lines = [{'n': l['routeId'], 'name': l['routeId'], 'pts': [[round(x * W, 1), round(y * h, 1)] for x, y in l['points']]} for l in t['lines']]
     return im, h, lines, f"{ROOT}/public/{t['image']}"
 
