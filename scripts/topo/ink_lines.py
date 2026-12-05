@@ -110,12 +110,12 @@ def ink(img, routes, labels=()):
             if not t:
                 continue
             bh, bw = y1 - y0 - 6, x1 - x0 - 6
-            # 한 그림 안에서는 글자 크기를 고르게 (OCR 칸 높이 들쭉날쭉)
-            size = max(14, int(min(max(bh, med * 0.9), med * 1.25) * 0.8))
+            # 한 그림 안에서는 글자 크기를 고르게 (OCR 칸 높이 들쭉날쭉), 너무 작지 않게
+            size = int(min(max(med * 0.85, 24), 34))
             f = ImageFont.truetype(FONT, size)
             tw = dr.textlength(t, font=f)
-            if tw > bw * 1.2:
-                size = max(11, int(size * bw * 1.2 / tw)); f = ImageFont.truetype(FONT, size)
+            if tw > bw * 1.1:
+                size = max(16, int(size * bw * 1.1 / tw)); f = ImageFont.truetype(FONT, size)
             cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
             dr.text((cx, cy), t, font=f, fill=TEXT, anchor='mm', stroke_width=max(2, size // 8), stroke_fill=(250, 249, 248))
         out = cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2BGR)
