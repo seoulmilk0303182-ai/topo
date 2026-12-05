@@ -24,7 +24,6 @@ const server = await createServer({
 })
 try {
   const { crags } = await server.ssrLoadModule('/src/data/crags.ts')
-  const { cragTags } = await server.ssrLoadModule('/src/lib/tags.ts')
   mkdirSync(join(OUT, 'c'), { recursive: true })
   const keep = new Set()
   const write = (f, s) => {
@@ -40,7 +39,6 @@ try {
   // 색인: 목록 카드·지역 묶음·지도·검색에 쓰는 것만 (루트는 이름·등급만, 개념도·설명·출처 없음)
   const lite = crags.map(({ sectors, sources, description, approach, parking, cautions, field, ...meta }) => ({
     ...meta,
-    tags: cragTags({ sectors, description, approach, parking, cautions, field }),
     sectors: sectors.map((s) => ({ name: s.name, routes: s.routes.map((r) => ({ name: r.name, grade: r.grade })) })),
   }))
   write(join(OUT, 'index.json'), JSON.stringify(lite))

@@ -151,6 +151,4 @@ export interface Crag {
   demo?: boolean
   /** 데이터 마지막 확인일 (YYYY-MM-DD) */
   updatedAt: string
-  /** 목록 필터용 특징 (색인에만 있음, src/lib/tags.ts) */
-  tags?: import('./lib/tags').CragTags
 }

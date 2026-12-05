@@ -386,14 +386,3 @@ input[type='checkbox'] { padding: 0; }
 .listonly-btn { width: 100%; text-align: left; border: 1px dashed var(--line); background: #fafaf9; border-radius: var(--radius); padding: 12px 14px; font: inherit; cursor: pointer; color: inherit; }
 .dup-tag.noline { color: #57534e; background: #fff; border: 1px dashed #d6d3d1; }
 
-/* 첫 화면 조건 찾기 · 내 주변 */
-.find-bar { margin: 12px 0 4px; }
-.find-bar .chips { justify-content: center; flex-wrap: wrap; }
-.find-bar .chip small { opacity: .65; font-weight: 600; margin-left: 2px; }
-.near-chip.on { background: #2563eb; border-color: #2563eb; color: #fff; }
-.loc-note { text-align: center; margin: 6px 0 0; }
-.loc-pick { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; align-items: center; margin-top: 8px; }
-.loc-pick .city { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 3px 9px; font: inherit; font-size: .78rem; cursor: pointer; color: #44403c; }
-.loc-pick .city.on { background: #2563eb; border-color: #2563eb; color: #fff; }
-.tag.dist { background: #eff6ff; color: #1d4ed8; margin-left: auto; }
-.crag-tags { margin: -2px 0 6px; font-size: .8rem; color: #57534e; }
