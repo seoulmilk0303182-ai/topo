@@ -1,6 +1,6 @@
 import { confirmed, conflict, mp, single, sp } from '../lib/routeHelpers'
 import { photoTopo } from '../lib/vecTopo'
-import { JB_FRONT, JB_LEFT, JB_RIGHT } from './photoRoutes'
+import { JB_CAVE, JB_FRONT, JB_LEFT, JB_RIGHT } from './photoRoutes'
 import type { Crag, Route, Variant } from '../types'
 
 /**
@@ -8,7 +8,7 @@ import type { Crag, Route, Variant } from '../types'
  *
  * 기준 자료: 루트 안내표(1~49번 + 좌벽), 2024·2026 블로그 개념도.
  * 교차 확인: 2020년 게시된 과거 개념도(난이도 다수 하향 조정 전), 블로그 등반기, 디시인사이드.
- * 동굴 루트는 선이 서로 얽혀 있어 출발 위치 순서만 정리했다.
+ * 동굴 루트는 선이 서로 얽혀 있어 2024년 개념도 사진을 따라 대략의 등반선만 그렸다.
  */
 
 const T24 = 'topo2024'
@@ -315,7 +315,8 @@ export const jobisan: Crag = {
       id: 'cave',
       name: '동굴 (루프)',
       description:
-        '깊이 30~40m 동굴 천장을 따라 나오는 5.12~5.14급 루트. 선이 서로 얽혀 있어 개념도 대신 출발 위치 순서(왼쪽→오른쪽)로 정리. 홍길동·붉은여우는 정면벽 참고',
+        '깊이 30~40m 동굴 천장을 따라 나오는 5.12~5.14급 루트. 선이 서로 얽혀 있어 2024년 개념도 사진을 따라 대략의 등반선만 그렸다(동굴 속 구간은 짐작). SuperStar(2026년 신규)는 위치 미확인. 홍길동·붉은여우는 정면벽 참고',
+      topo: ph(cave, JB_CAVE, 'topos/jb-cave.webp', 1.4453, [0, 0, 100, 92]),
       routes: cave,
     },
     {

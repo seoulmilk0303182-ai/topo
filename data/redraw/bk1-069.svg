@@ -21,7 +21,4 @@
   <path d="M540 300 C541 330 545 450 546 480" fill="none" stroke="#d8d2c8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M700 300 C701 328.3 705 441.7 706 470" fill="none" stroke="#d8d2c8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M820 300 C821 326.7 825 433.3 826 460" fill="none" stroke="#d8d2c8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="500" y="120" font-family="Pretendard, 'Noto Sans KR', 'Nanum Gothic', sans-serif" font-weight="700" font-size="19" fill="#5a524a" text-anchor="middle" dominant-baseline="middle" paint-order="stroke" stroke="#fbfaf8" stroke-width="5">한백 종료지점</text>
-  <text x="650" y="148" font-family="Pretendard, 'Noto Sans KR', 'Nanum Gothic', sans-serif" font-weight="700" font-size="19" fill="#5a524a" text-anchor="middle" dominant-baseline="middle" paint-order="stroke" stroke="#fbfaf8" stroke-width="5">만절필동 종료지점</text>
-  <text x="800" y="120" font-family="Pretendard, 'Noto Sans KR', 'Nanum Gothic', sans-serif" font-weight="700" font-size="19" fill="#5a524a" text-anchor="middle" dominant-baseline="middle" paint-order="stroke" stroke="#fbfaf8" stroke-width="5">환희 종료지점</text>
 </svg>
