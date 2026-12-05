@@ -1,6 +1,6 @@
 import { confirmed, conflict, mp, single, sp } from '../lib/routeHelpers'
 import { photoTopo } from '../lib/vecTopo'
-import { JB_CAVE, JB_FRONT, JB_LEFT, JB_RIGHT } from './photoRoutes'
+import { JB_CAVE, JB_FRONT, JB_INNER, JB_LEFT, JB_RIGHT } from './photoRoutes'
 import type { Crag, Route, Variant } from '../types'
 
 /**
@@ -130,20 +130,20 @@ const leftWall: Route[] = [
   sp(8, '은빛모래', '5.9', 10, 4, '정제이', { prefix: 'l', sources: [TBL], notes: '빌레이 주의. 안내표 좌벽 3번 — 개념도 위치 미확인', check: single() }),
 ]
 
-// ── 안내표의 나머지 루트 (개념도 위치 미확인) ─────────────────
+// ── 안내표 8번~ : 8~32번은 '우벽 안쪽' 개념도, 33~49번은 위치 미확인 ─────────
 const t = (n: number, name: string, grade: string, len: number | undefined, bolts: number | undefined, fa: string | undefined, notes?: string): Route =>
-  sp(n, name, grade, len, bolts, fa, { prefix: 't', sources: [TBL], notes, check: single() })
+  sp(n, name, grade, len, bolts, fa, { prefix: 't', sources: JB_INNER[n] ? [TBL, T26] : [TBL], notes, check: JB_INNER[n] ? confirmed() : single() })
 
-const others: Route[] = [
+const tableRoutes: Route[] = [
   t(8, '아등바등', '5.9', 15, 6, '정제이'),
   { ...t(9, '굳세어라 금순아', '5.10a', 40, 12, '이명인', '1·2피치 합계 40m. 오래전 등반 흔적 있음'), type: 'multipitch' },
   t(10, '아이언팔스', '5.11c', 30, 15, '정제이', '기산심해 연장 루트. 첫 번째 턱에 슬링 80cm 1개'),
   t(11, '기산심해', '5.10d', 10, 6, '정제이'),
   t(12, '사선으로', '5.10d', 12, 5, '정제이'),
-  t(13, '스핑크스', '5.12c', 25, 14, '정제이', '사선으로 연장 루트. 슬링 60cm 5개, 40cm 1개'),
+  { ...t(13, '스핑크스', '5.12c', 25, 14, '정제이', '사선으로 연장 루트. 슬링 60cm 5개, 40cm 1개'), check: conflict(undefined, ['난이도', ['5.12c', [TBL]], ['5.12b', [T26]]]) },
   t(14, '옵티머스', '5.11c', 30, 13, '정제이', '슬링 60cm 1개, 40cm 1개'),
   t(15, '한결같이', '5.11a', 30, 12, '정제이'),
-  t(16, '선배랑 후배랑 1', '5.11d', 30, 12, '벽우회, 정제이', '기존 볼트 7개에서 보수·연장 리볼팅'),
+  { ...t(16, '선배랑 후배랑 1', '5.11d', 30, 12, '벽우회, 정제이', '기존 볼트 7개에서 보수·연장 리볼팅'), check: conflict(undefined, ['난이도', ['5.11d', [TBL]], ['5.12', [T26]]]) },
   t(17, '크리스탈 러브', '5.11c', 30, 12, '정제이', '⚠️ 낙석 주의'),
   t(18, 'EPNI', '5.10d', 30, 10, '정제이'),
   t(19, '엑스맨', '5.13a', 30, 9, '정제이'),
@@ -151,7 +151,7 @@ const others: Route[] = [
   t(21, '서랍장', '5.10b', 12, 6, '정제이'),
   t(22, '부스럼', '5.9', 9, 4, '정제이', '⚠️ 낙석 주의'),
   t(23, '디스커버리', '5.10b', 15, 7, '정제이'),
-  { ...t(24, '에스라인', '5.10b', undefined, 11, '정제이', '2피치 (1P 20m). 테라스 양호, 60m 로프 한 동으로 가능'), type: 'multipitch' },
+  { ...t(24, '에스라인', '5.10b', undefined, 11, '정제이', '2피치 (1P 20m). 테라스 양호, 60m 로프 한 동으로 가능'), type: 'multipitch', check: conflict("개념도 표기 'S라인'", ['난이도', ['5.10b', [TBL]], ['5.9', [T26]]]) },
   t(25, '코스모스', '5.10b', 14, 7, '정제이'),
   t(26, '선배랑 후배랑 2', '5.10d', 14, 7, '정제이', '미완 루트의 푸석 바위 제거 후 리볼팅'),
   t(27, '황금들녘', '5.10b', 18, 8, '정제이'),
@@ -159,9 +159,9 @@ const others: Route[] = [
   mp(29, '앤트로드', [['?', 12], ['?', 8], ['?', 10]], '정제이', {
     prefix: 't',
     grade: '5.10b',
-    sources: [TBL],
-    notes: '3피치 교육길. 피치별 난이도 미표기(전체 5.10b). 테라스 양호, ⚠️ 낙석 주의',
-    check: single(),
+    sources: [TBL, T26],
+    notes: "개념도 표기 'ANT LOAD'. 3피치 교육길. 피치별 난이도 미표기(전체 5.10b). 테라스 양호, ⚠️ 낙석 주의",
+    check: confirmed(),
   }),
   t(30, '혹성탈출', '5.10d', 10, 4, '정제이', '턱 넘어설 때 확보 주의'),
   t(31, '나무의자', '5.10d', 10, 5, '정제이', '턱 넘어설 때 확보 주의'),
@@ -184,6 +184,9 @@ const others: Route[] = [
   t(48, '개미와 바위꾼', '5.10b', 15, 6, '정제이', '엄지길 1피치 종료 지점'),
   mp(49, '엄지길', [['?', 20], ['?']], '정제이', { prefix: 't', grade: '5.10a', sources: [TBL], notes: '2피치 (1P 20m). 40m 로프로 하강 가능', check: single() }),
 ]
+
+const inner = tableRoutes.filter((r) => r.number <= 32)
+const others = tableRoutes.filter((r) => r.number > 32)
 
 type C4 = [number, number, number, number]
 const ph = (routes: Route[], pts: Record<number, [number, number][]>, img: string, aspect: number, crop: C4, ctx: [number, number][][] = []) =>
@@ -240,7 +243,7 @@ export const jobisan: Crag = {
       date: '2026-08-21',
       permission: 'reference',
       accessedAt: '2026-12-02',
-      note: '동굴·정면벽·좌벽·우벽 개념도 (볼트 수 표기 포함)',
+      note: '동굴·정면벽·좌벽·우벽·우벽 안쪽(8~32번) 개념도 (볼트 수 표기 포함, 행복한산행산악회 카페 개념도 재게시)',
     },
     {
       id: OLD,
@@ -327,8 +330,15 @@ export const jobisan: Crag = {
       routes: leftWall,
     },
     {
+      id: 'inner',
+      name: '우벽 안쪽 (안내표 8~32번)',
+      description: '우벽 왼쪽 안쪽의 넓은 벽. 5.9~5.13a, 대부분 25~30m. 사선으로(12)·부스럼(22)·디스커버리(23)는 개념도에 선이 없음. 오전에는 그늘',
+      topo: ph(inner, JB_INNER, 'topos/jb-inner.webp', 1.6154, [0, 0, 100, 100]),
+      routes: inner,
+    },
+    {
       id: 'others',
-      name: '안내표의 나머지 루트 (8~49번)',
+      name: '안내표의 나머지 루트 (33~49번)',
       description:
         "안내표에만 있고 개념도 위치를 아직 확인하지 못한 루트. 과거 개념도에는 '인연'(5.9, 2피치), '걸어서 하늘 끝까지'(5.9, 2피치), '크레이지'(5.10c), '스노우라인'(5.10b), 무지개 티롤리안(25m)도 있었음",
       routes: others,
