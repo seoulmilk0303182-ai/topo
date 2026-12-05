@@ -9,7 +9,7 @@ import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
 import { GRADE_BANDS, gradeBand } from '../lib/grades'
 import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
-import type { Crag, Route, Sector, Source, SourceKind, SourcePermission } from '../types'
+import type { Crag, FieldInfo, Route, Sector, Source, SourceKind, SourcePermission } from '../types'
 
 const PERMISSION_LABEL: Record<SourcePermission, string> = {
   granted: '사용 허락',
@@ -42,6 +42,49 @@ const longIntro = (c: { description?: string; approach?: string; parking?: strin
 
 function headerBottom() {
   return (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
+}
+
+const FIELD_ROWS: [keyof FieldInfo, string][] = [
+  ['approach', '가는 길'],
+  ['descent', '하강·하산'],
+  ['gear', '장비'],
+  ['protection', '확보물'],
+  ['rules', '이용 규칙'],
+]
+
+/** 현장 정보: 기본은 접혀 있어 첫 화면을 어지럽히지 않는다 */
+function FieldInfoBox({ f }: { f: FieldInfo }) {
+  const rows = FIELD_ROWS.filter(([k]) => f[k])
+  if (!rows.length && !f.park) return null
+  const labels = [...rows.map(([, l]) => l), ...(f.park ? ['국립공원'] : [])]
+  return (
+    <details className="field-info">
+      <summary>
+        <b>현장 정보</b> <span className="muted">{labels.join(' · ')}</span>
+      </summary>
+      <dl className="facts">
+        {rows.map(([k, l]) => (
+          <div key={k} className="facts-row">
+            <dt>{l}</dt>
+            <dd>{f[k] as string}</dd>
+          </div>
+        ))}
+        {f.park && (
+          <div className="facts-row">
+            <dt>국립공원</dt>
+            <dd>
+              {f.park} 구역 — 출입 통제 구간·등반 관련 공지를{' '}
+              <a href="https://www.knps.or.kr" target="_blank" rel="noreferrer">
+                국립공원공단 누리집
+              </a>
+              에서 확인
+            </dd>
+          </div>
+        )}
+      </dl>
+      {f.src.length > 0 && <p className="muted small field-src">근거: {f.src.join(', ')} — 책이 나온 뒤 바뀌었을 수 있으니 현장에서 확인하세요.</p>}
+    </details>
+  )
 }
 
 export default function CragPage() {
@@ -156,6 +199,7 @@ function CragView({ crag }: { crag: Crag }) {
             ))}
           </ul>
         )}
+        {crag.field && <FieldInfoBox f={crag.field} />}
         {isMine && (
           <div className="row-actions">
             <Link className="btn" to={`/editor?id=${crag.id}`}>

@@ -37,7 +37,7 @@ try {
   for (const f of readdirSync(join(OUT, 'c'))) if (!keep.has(f)) rmSync(join(OUT, 'c', f))
 
   // 색인: 목록 카드·지역 묶음·지도·검색에 쓰는 것만 (루트는 이름·등급만, 개념도·설명·출처 없음)
-  const lite = crags.map(({ sectors, sources, description, approach, parking, cautions, ...meta }) => ({
+  const lite = crags.map(({ sectors, sources, description, approach, parking, cautions, field, ...meta }) => ({
     ...meta,
     sectors: sectors.map((s) => ({ name: s.name, routes: s.routes.map((r) => ({ name: r.name, grade: r.grade })) })),
   }))

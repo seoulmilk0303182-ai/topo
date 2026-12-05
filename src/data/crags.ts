@@ -18,6 +18,7 @@ import { janggunJeokbyeok, mireukjanggun, seorakRidges, ulsanbawi } from './seor
 import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 import { yeongyeong } from './yeongyeong'
 import { mergeWebSectors, webCrags } from './webCrags'
+import { withFieldInfo } from './fieldInfo'
 
 /**
  * 암장 데이터.
@@ -123,7 +124,7 @@ const base: Crag[] = [
   ...webCrags,
 ]
 
-export const crags: Crag[] = splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base))))))
+export const crags: Crag[] = withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

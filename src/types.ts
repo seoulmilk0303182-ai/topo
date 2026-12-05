@@ -109,6 +109,26 @@ export interface Source {
   note?: string
 }
 
+/** 현장 정보 (암장 페이지에서 접어 두는 칸) */
+export interface FieldInfo {
+  /** 하강·하산 */
+  descent?: string
+  /** 필요 장비 */
+  gear?: string
+  /** 볼트·확보물 상태 */
+  protection?: string
+  /** 이용 규칙·제한 */
+  rules?: string
+  /** 가는 길 (암장에 approach 가 없을 때만) */
+  approach?: string
+  /** 등반 금지·폐쇄 등 꼭 봐야 하는 것 → 주의사항 칸에도 보임 */
+  alert?: string
+  /** 국립공원 이름 (통제 구간·공지 확인 안내) */
+  park?: string
+  /** 근거 */
+  src: string[]
+}
+
 export interface Crag {
   id: string
   name: string
@@ -124,6 +144,7 @@ export interface Crag {
   approach?: string
   parking?: string
   cautions?: string[]
+  field?: FieldInfo
   sectors: Sector[]
   sources: Source[]
   /** 데모용 가상 데이터 여부 */
