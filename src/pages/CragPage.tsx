@@ -1,4 +1,4 @@
-import { has3D } from '../lib/faces3d'
+import { has3D, VIEWS_3D } from '../lib/faces3d'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
@@ -396,6 +396,7 @@ function SectorBlock({
         <div className="sector-routes">
           <RouteTable
             crag={crag}
+            view3d={!!VIEWS_3D[crag]?.faces[sector.id]}
             routes={shown}
             selectedId={selected}
             onSelect={setSelected}

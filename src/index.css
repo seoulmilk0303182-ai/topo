@@ -334,3 +334,13 @@ input[type='checkbox'] { padding: 0; }
 .view3d-pick .go { margin-left: auto; font-weight: 700; white-space: nowrap; }
 .view3d-hint, .view3d-note { font-size: 0.85rem; margin: 8px 0 0; }
 .view3d-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; }
+.face-btns button.on { background: #1c1917; color: #fff; border-color: #1c1917; }
+.face-routes { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.face-routes button { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 0.86rem; cursor: pointer; }
+.face-routes button.on { border-color: #1c1917; box-shadow: 0 0 0 1px #1c1917 inset; font-weight: 700; }
+.face-routes .dot { width: 9px; height: 9px; border-radius: 50%; }
+.face-routes small { color: #78716c; }
+.compass { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.85); box-shadow: 0 1px 3px rgba(0,0,0,0.2); display: grid; place-items: center; z-index: 2; pointer-events: none; }
+.compass > div { display: flex; flex-direction: column-reverse; align-items: center; line-height: 0.9; font-size: 11px; color: #dc2626; }
+.compass b { color: #1c1917; font-size: 12px; }
+.alt-3d { margin-left: 6px; }

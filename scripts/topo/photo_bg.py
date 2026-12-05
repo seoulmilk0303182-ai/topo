@@ -52,7 +52,11 @@ if '--line' in sys.argv:
             small[lab == i] = 255
     g2 = g.copy(); g2[cv2.dilate(small, np.ones((3, 3), np.uint8)) > 0] = 255
     t = g2.astype(np.float32) / 255.0
-    light = np.array([246, 248, 249], np.float32); ink = np.array([140, 152, 160], np.float32)
+    # 연필선이 옅은 쪽은 거의 하얗게 사라지므로, 가장 진한 선(상위 0.5%)이 충분히 보이도록 늘린다
+    d = 1 - t
+    p = max(float(np.percentile(d, 99.5)), 0.08)
+    t = 1 - np.clip(d / p, 0, 1) ** 0.85
+    light = np.array([246, 248, 249], np.float32); ink = np.array([118, 128, 136], np.float32)
     out = (ink[None, None, :] + (light - ink)[None, None, :] * t[:, :, None]).astype(np.uint8)
     cv2.imwrite(dst, out, [cv2.IMWRITE_WEBP_QUALITY, 80])
     print(dst, w, h, round(w / h, 4))

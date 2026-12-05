@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { getCrag } from '../data/crags'
@@ -46,7 +46,8 @@ function demAt(t: Terrain, x: number, z: number) {
 /** 바위 모델: 방위별 기슭 높이(DEM)와 모양 */
 function makeRock(t: Terrain, v: View3D) {
   const S = v.summit
-  const shape = (az: number) => 1 + 0.12 * Math.cos(2 * (az - 15) * D2R) + 0.05 * Math.cos((az - 210) * D2R)
+  const sh = v.shape
+  const shape = (az: number) => 1 + sh.elong * Math.cos(2 * (az - sh.axis) * D2R) + 0.05 * Math.cos((az - 210) * D2R)
   // 30m 격자는 벽 아래를 높게 뭉개므로, 기슭보다 조금 바깥 링에서 읽고 조금 낮춘다
   const footRaw = Array.from({ length: 360 }, (_, az) => {
     const d = v.footR * shape(az) * 1.1
@@ -59,14 +60,25 @@ function makeRock(t: Terrain, v: View3D) {
   })
   const F = (az: number) => foot[Math.round(((az % 360) + 360) % 360) % 360]
   const Rf = (az: number) => v.footR * shape(az)
-  const steep = (az: number) => 1.7 + 1.4 * Math.max(0, Math.cos((az - 70) * D2R)) + 0.6 * Math.max(0, Math.cos((az - 175) * D2R))
+  const steep = (az: number) => 1.7 + 1.4 * Math.max(0, Math.cos((az - sh.steepAz) * D2R)) + 0.6 * Math.max(0, Math.cos((az - sh.steepAz - 105) * D2R))
+  // 바위 표면 요철: 여러 주기의 물결을 겹친 결정적 노이즈 (같은 입력이면 같은 모양)
+  const bumpy = (az: number, h: number) => {
+    const a = az * D2R
+    return (
+      0.022 * Math.sin(a * 7 + h * 9.1) * Math.cos(h * 13 - a * 3) +
+      0.012 * Math.sin(a * 19 + h * 23 + 1.7) +
+      0.007 * Math.sin(a * 41 - h * 37 + 0.4) * Math.cos(a * 11 + h * 29)
+    )
+  }
   /** h: 0 기슭 ~ 1 정상 (음수는 땅속) → 정상에서의 수평 거리(m) */
   const radius = (az: number, h: number) => {
     let r = h < 0 ? Rf(az) * (1 - h * 0.5) : Rf(az) * Math.pow(Math.max(0, 1 - Math.pow(h, steep(az))), 0.48)
-    const da = angDiff(az, 56) / 9
-    const dh = (h - 0.86) / 0.06
-    r += 0.11 * Rf(az) * Math.exp(-(da * da + dh * dh)) // 귀바위
-    r *= 1 + 0.012 * Math.sin(az * D2R * 15) * (1 - Math.min(1, Math.abs(h)))
+    if (sh.bump) {
+      const da = angDiff(az, sh.bump[0]) / 9
+      const dh = (h - sh.bump[1]) / 0.06
+      r += sh.bump[2] * Rf(az) * Math.exp(-(da * da + dh * dh))
+    }
+    r *= 1 + (0.012 * Math.sin(az * D2R * 15) + bumpy(az, h)) * (1 - Math.min(1, Math.abs(h)) ** 3)
     return r
   }
   const elev = (az: number, h: number) => F(az) + h * (S - F(az))
@@ -79,8 +91,8 @@ function makeRock(t: Terrain, v: View3D) {
 type Rock = ReturnType<typeof makeRock>
 
 function rockGeometry(rock: Rock) {
-  const A = 180
-  const H = 90
+  const A = 240
+  const H = 120
   const pos: number[] = []
   const col: number[] = []
   const idx: number[] = []
@@ -214,6 +226,9 @@ export default function Crag3DPage() {
   const box = useRef<HTMLDivElement>(null)
   const api = useRef<{ look: (az: number) => void; select: (id: string | null) => void } | null>(null)
   const [sel, setSel] = useState<Placed | null>(null)
+  const [face, setFace] = useState<string | null>(null)
+  const [params] = useSearchParams()
+  const compass = useRef<HTMLDivElement>(null)
   const [terrain, setTerrain] = useState<Terrain | null>(null)
   const [err, setErr] = useState(false)
 
@@ -235,17 +250,27 @@ export default function Crag3DPage() {
     const cam = new THREE.PerspectiveCamera(38, el.clientWidth / el.clientHeight, 0.05, 80)
     const renderer = new THREE.WebGLRenderer({ antialias: true })
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
+    renderer.shadowMap.enabled = true
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap
     renderer.setSize(el.clientWidth, el.clientHeight)
     el.appendChild(renderer.domElement)
 
     scene.add(new THREE.HemisphereLight('#ffffff', '#6f7d63', 1.25))
     const sun = new THREE.DirectionalLight('#fff4e2', 2.4)
-    sun.position.set(6, 8, 4) // 남동쪽 위에서
+    sun.position.set(6, 8, 4) // 남동쪽 위에서 — 바위 그림자가 서북쪽 비탈에 진다
+    sun.castShadow = true
+    sun.shadow.mapSize.set(2048, 2048)
+    Object.assign(sun.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 1, far: 30 })
+    sun.shadow.bias = -0.0008
+    sun.shadow.normalBias = 0.02
     scene.add(sun)
 
     const rockMesh = new THREE.Mesh(rockGeometry(rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }))
+    rockMesh.castShadow = true
+    rockMesh.receiveShadow = true
     scene.add(rockMesh)
     const ground = new THREE.Mesh(terrainGeometry(terrain, rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 }))
+    ground.receiveShadow = true
     scene.add(ground)
 
     // 이름표: 면, 주변 봉우리
@@ -328,6 +353,14 @@ export default function Crag3DPage() {
       flyTo(target.clone().add(out.multiplyScalar(2.6)), target)
     }
     api.current = { look, select }
+    // 개념도의 '3D에서 보기'로 들어오면 그 루트를 골라 둔다
+    const want = params.get('r')
+    const wanted = want && placed.find((x) => x.route.id === want)
+    if (wanted) {
+      setSel(wanted)
+      setFace(wanted.sector.id)
+      setTimeout(() => select(want), 300)
+    }
 
     // 누르기(끌기와 구분)
     const ray = new THREE.Raycaster()
@@ -366,6 +399,12 @@ export default function Crag3DPage() {
       const floor = (demAt(terrain, cam.position.x * U, cam.position.z * U) + 25 - BASE) / U
       if (cam.position.y < floor) cam.position.y = floor
       renderer.render(scene, cam)
+      // 나침반: 화면 위쪽이 가리키는 방위만큼 N 을 돌린다
+      if (compass.current) {
+        const d = new THREE.Vector3().subVectors(controls.target, cam.position)
+        const heading = Math.atan2(d.x, -d.z) / D2R
+        compass.current.style.transform = `rotate(${-heading}deg)`
+      }
       raf = requestAnimationFrame(tick)
     }
     tick()
@@ -386,6 +425,7 @@ export default function Crag3DPage() {
       el.removeChild(renderer.domElement)
       api.current = null
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [crag, view, placed, terrain])
 
   if (!crag || !view) return <p>3D 보기가 없는 암장입니다.</p>
@@ -397,14 +437,36 @@ export default function Crag3DPage() {
       </div>
       <div className="face-btns">
         {Object.entries(view.faces).map(([sid, f]) => (
-          <button key={sid} onClick={() => api.current?.look(f.az)}>
+          <button key={sid} className={face === sid ? 'on' : undefined} onClick={() => (api.current?.look(f.az), setFace(face === sid ? null : sid))}>
             {f.label}
           </button>
         ))}
       </div>
       <div className="view3d-canvas" ref={box}>
+        <div className="compass" aria-hidden="true">
+          <div ref={compass}>
+            <b>N</b>▲
+          </div>
+        </div>
         {!terrain && <p className="view3d-loading muted">{err ? '지형 데이터를 불러오지 못했습니다.' : '지형 불러오는 중…'}</p>}
       </div>
+      {face && (
+        <div className="face-routes">
+          {placed
+            .filter((x) => x.sector.id === face)
+            .sort((a, b) => a.route.number - b.route.number)
+            .map((x) => (
+              <button
+                key={x.route.id}
+                className={sel?.route.id === x.route.id ? 'on' : undefined}
+                onClick={() => (setSel(x), api.current?.select(x.route.id))}
+              >
+                <span className="dot" style={{ background: gradeColor(x.route.grade) }} />
+                {x.route.name} <small>{x.route.grade}</small>
+              </button>
+            ))}
+        </div>
+      )}
       {sel ? (
         <div className="view3d-pick">
           <span className="num" style={{ background: gradeColor(sel.route.grade) }}>

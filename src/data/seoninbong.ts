@@ -1,5 +1,6 @@
 import { autoLines, conflict, mp, single } from '../lib/routeHelpers'
 import type { Crag, Route, Source } from '../types'
+import { bookWalls } from './book/bookWalls'
 
 /**
  * 도봉산 선인봉 — 대표 멀티피치
@@ -72,6 +73,23 @@ const routes: Route[] = [
   }),
 ]
 
+// 면마다 책 개념도 한 장 (남면 ❶❷ → 동면 ❶~⑦, 왼쪽에서 오른쪽)
+const { walls, rest } = bookWalls(
+  2,
+  [
+    [8, 'south1', '남면 ① (양지·에스침니·남측)'],
+    [10, 'south2', '남면 ② (측면·허리·물개·정양)'],
+    [12, 'east1', '동면 ① (영·청악·표범·박쥐)'],
+    [14, 'east2', '동면 ② (하늘·선인A·현암·설우)'],
+    [16, 'east3', '동면 ③ (한마음·요델버트레스·써미트)'],
+    [18, 'east4', '동면 ④ (학교·선인C·막내·경송B)'],
+    [20, 'east5', '동면 ⑤ (써미트·한솔·처음처럼·삼선)'],
+    [22, 'east6', '동면 ⑥ (은벽·경송A·진달래)'],
+    [24, 'east7', '동면 ⑦ (명심·어센트·외벽·영우)'],
+  ],
+  routes,
+)
+
 export const seoninbong: Crag = {
   id: 'seoninbong',
   name: '선인봉',
@@ -128,12 +146,17 @@ export const seoninbong: Crag = {
     blog('cg2025', '도봉산 선인봉 선인B - 모두에게 처음일 침니', 'https://m.blog.naver.com/changgon02/223873531557', 'changgon02', '2025-05-21', '1피치 5.9'),
   ],
   sectors: [
-    {
-      id: 'main',
-      name: '대표 멀티피치',
-      description: '개념도는 피치 길이와 확보점 위치를 보여주는 도식 — 루트 사이의 실제 위치 관계는 현장 확인',
-      topo: { aspect: 1.0, lines: autoLines(routes, { x0: 0.1, x1: 0.9, bottom: 0.95, top: 0.05, maxLen: 250, sway: 0.012 }) },
-      routes,
-    },
+    ...walls,
+    ...(rest.length
+      ? [
+          {
+            id: 'main',
+            name: '그 밖의 멀티피치',
+            description: '책 개념도에 없는 루트 — 피치 길이와 확보점 위치를 보여주는 도식',
+            topo: { aspect: 0.8, lines: autoLines(rest, { x0: 0.2, x1: 0.8, bottom: 0.95, top: 0.05, maxLen: 250, sway: 0.012 }) },
+            routes: rest,
+          },
+        ]
+      : []),
   ],
 }

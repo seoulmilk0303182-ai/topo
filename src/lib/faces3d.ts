@@ -20,6 +20,8 @@ export interface View3D {
   terrain: string
   summit: number
   footR: number
+  /** 바위 모양: 밑면이 길쭉한 방향(axis, 도)과 정도(elong), 가장 가파른 면의 방위(steepAz), 돌출 바위 [방위, 높이 0~1, 크기] */
+  shape: { axis: number; elong: number; steepAz: number; bump?: [number, number, number] }
   faces: Record<string, Face3D>
   peaks: [name: string, lat: number, lng: number, ele: number][]
   credit: string
@@ -31,6 +33,7 @@ export const VIEWS_3D: Record<string, View3D> = {
     terrain: 'terrain/insubong.json',
     summit: 810.5,
     footR: 125,
+    shape: { axis: 15, elong: 0.12, steepAz: 70, bump: [56, 0.86, 0.11] }, // 귀바위
     faces: {
       'insubong-photo-s0': { az: 28, w: 22, h0: 0.08, h1: 0.93, label: '구조대' },
       east: { az: 62, w: 44, h0: 0.04, h1: 0.99, label: '동면 취나드 벽' },
@@ -48,6 +51,30 @@ export const VIEWS_3D: Record<string, View3D> = {
     ],
     credit: '지형: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공) · 정상 위치: OpenStreetMap',
   },
+}
+
+VIEWS_3D.seoninbong = {
+  // 선인봉: 동쪽을 바라보는 남북으로 긴 큰 벽. 동면 ①~⑦은 남→북, 남면 ①(양지·남측)이 서쪽
+  terrain: 'terrain/seoninbong.json',
+  summit: 708,
+  footR: 130,
+  shape: { axis: 5, elong: 0.42, steepAz: 95 },
+  faces: {
+    south1: { az: 208, w: 30, h0: 0.08, h1: 0.92, label: '남면 ①' },
+    south2: { az: 176, w: 28, h0: 0.06, h1: 0.94, label: '남면 ②' },
+    east1: { az: 146, w: 18, h0: 0.05, h1: 0.95, label: '동면 ①' },
+    east2: { az: 128, w: 18, h0: 0.04, h1: 0.97, label: '동면 ②' },
+    east3: { az: 111, w: 16, h0: 0.04, h1: 0.97, label: '동면 ③' },
+    east4: { az: 96, w: 14, h0: 0.05, h1: 0.95, label: '동면 ④' },
+    east5: { az: 77, w: 22, h0: 0.05, h1: 0.95, label: '동면 ⑤' },
+    east6: { az: 58, w: 14, h0: 0.08, h1: 0.92, label: '동면 ⑥' },
+    east7: { az: 41, w: 18, h0: 0.1, h1: 0.9, label: '동면 ⑦' },
+  },
+  peaks: [
+    ['자운봉 740m', 37.69972, 127.015, 740],
+    ['만장봉 718m', 37.69861, 127.015, 718],
+  ],
+  credit: '지형: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공) · 정상 위치: OpenStreetMap · 자운봉·만장봉 위치는 지형에서 읽은 대략값',
 }
 
 export const has3D = (cragId: string) => !!VIEWS_3D[cragId]

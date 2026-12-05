@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import { conflictNote, numLabel, splitPitchNotes } from '../lib/routeHelpers'
 import { routeKey } from '../lib/groups'
@@ -10,6 +11,8 @@ import type { CheckStatus, Route, Source } from '../types'
 
 interface Props {
   crag: string
+  /** 이 섹터가 3D 보기에 올라가 있으면 '3D에서 보기' 링크 */
+  view3d?: boolean
   routes: Route[]
   selectedId?: string | null
   onSelect?: (id: string | null) => void
@@ -86,7 +89,7 @@ function ShareButton({ title }: { title: string }) {
   )
 }
 
-export default function RouteTable({ crag, routes, selectedId, onSelect, sources = [], prior, alts }: Props) {
+export default function RouteTable({ crag, view3d, routes, selectedId, onSelect, sources = [], prior, alts }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
@@ -232,6 +235,11 @@ export default function RouteTable({ crag, routes, selectedId, onSelect, sources
                 {more.length > 0 && <AltTopos alts={more} />}
                 <div className="detail-foot">
                   {r.sources && r.sources.length > 0 && <span className="muted small">출처 {r.sources.map(ref)}</span>}
+                  {view3d && (
+                    <Link className="share-btn alt-3d" to={`/crag/${crag}/3d?r=${r.id}`}>
+                      ⛰ 3D에서 보기
+                    </Link>
+                  )}
                   <ShareButton title={`${r.name} ${r.grade}`} />
                 </div>
                 <RouteComments crag={crag} route={r.id} />
