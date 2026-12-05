@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { getCrag } from '../data/crags'
+import { useCrag } from '../lib/store'
 import { dedupeSectors } from '../lib/dedupe'
 import { VIEWS_3D, type Face3D, type View3D } from '../lib/faces3d'
 import { gradeColor } from '../lib/grades'
@@ -209,7 +209,7 @@ const faceAzH = (f: Face3D, u: number, y: number): [number, number] => [f.az + (
 
 export default function Crag3DPage() {
   const { id = '' } = useParams()
-  const crag = getCrag(id)
+  const { crag, loading } = useCrag(id)
   const view = VIEWS_3D[id]
   const placed = useMemo(() => {
     if (!crag || !view) return [] as Placed[]
@@ -428,6 +428,7 @@ export default function Crag3DPage() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [crag, view, placed, terrain])
 
+  if (loading) return <p className="muted">불러오는 중…</p>
   if (!crag || !view) return <p>3D 보기가 없는 암장입니다.</p>
   return (
     <div className="view3d">

@@ -8,8 +8,8 @@ import GradeLegend from '../components/GradeLegend'
 import RouteTable from '../components/RouteTable'
 import TopoView from '../components/TopoView'
 import { GRADE_BANDS, gradeBand } from '../lib/grades'
-import { deleteUserCrag, useAllCrags, useUserCrags } from '../lib/store'
-import type { Route, Sector, Source, SourceKind, SourcePermission } from '../types'
+import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
+import type { Crag, Route, Sector, Source, SourceKind, SourcePermission } from '../types'
 
 const PERMISSION_LABEL: Record<SourcePermission, string> = {
   granted: '사용 허락',
@@ -46,7 +46,27 @@ function headerBottom() {
 
 export default function CragPage() {
   const { id } = useParams()
-  const crag = useAllCrags().find((c) => c.id === id)
+  const { crag, loading, failed } = useCrag(id)
+  if (loading) {
+    return (
+      <div className="page">
+        <p className="muted">개념도 불러오는 중…</p>
+      </div>
+    )
+  }
+  if (!crag) {
+    return (
+      <div className="page">
+        <p>{failed ? '암장 정보를 받지 못했습니다. 인터넷 연결을 확인해 주세요.' : '암장을 찾을 수 없습니다.'}</p>
+        <Link to="/">← 목록으로</Link>
+      </div>
+    )
+  }
+  return <CragView key={crag.id} crag={crag} />
+}
+
+function CragView({ crag }: { crag: Crag }) {
+  const id = crag.id
   const isMine = useUserCrags().some((c) => c.id === id)
   const navigate = useNavigate()
   const [bands, setBands] = useState<Set<string>>(new Set())
@@ -62,15 +82,6 @@ export default function CragPage() {
     },
     [bands, kind],
   )
-
-  if (!crag) {
-    return (
-      <div className="page">
-        <p>암장을 찾을 수 없습니다.</p>
-        <Link to="/">← 목록으로</Link>
-      </div>
-    )
-  }
 
   // 여러 개념도에 겹친 루트는 한 번만 (나머지는 '다른 개념도'로)
   const { sectors: viewSectors, dupOf, alts } = dedupeSectors(crag.sectors)
