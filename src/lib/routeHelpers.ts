@@ -130,16 +130,44 @@ export function splitPitchNotes(notes: string | undefined, np: number) {
   })
   text = text.trim()
   const general: string[] = []
-  for (const s of text.split(/(?<=[.。])\s+(?=\S)/)) {
-    const s0 = s.replace(/^첫\s*피치/, '1피치').replace(/^마지막\s*피치/, `${np}피치`)
+  /** "2P …" 로 시작하는 조각을 그 피치 칸에 넣는다. 피치 칸에 못 넣으면 false */
+  const put = (seg: string) => {
+    const s0 = seg.replace(/^첫\s*피치/, '1피치').replace(/^마지막\s*피치/, `${np}피치`)
     const m = s0.match(PITCH_HEAD)
     const i = m ? +m[1] - 1 : -1
-    if (m && i >= 0 && i < np) {
-      const rest = s0.slice(m[0].length)
-      // "5P→6P 사이 …" 처럼 피치 번호가 문장의 일부면 문장 그대로 둔다
-      const body = /^[→~\-]/.test(rest) ? s0.replace(/\.$/, '') : (m[2] ? `(~${m[2]}P) ` : '') + rest.replace(/\.$/, '')
-      byPitch[i] = byPitch[i] ? `${byPitch[i]}. ${body}` : body
-    } else if (s.trim()) general.push(s.trim())
+    if (!m || i < 0 || i >= np) return false
+    const rest = s0.slice(m[0].length)
+    // "3피치까지만 하고 …" 는 그 피치 이야기가 아니다
+    if (/^(까지|부터|만\s|이후|이상|이하)/.test(rest)) return false
+    // "5P→6P 사이 …" 처럼 피치 번호가 문장의 일부면 문장 그대로 둔다
+    let body = /^[→~\-]/.test(rest) ? s0.replace(/\.$/, '') : (m[2] ? `(~${m[2]}P) ` : '') + rest.replace(/\.$/, '')
+    // "선물(볼트4, 슬랩)" 의 볼트 수는 볼트 칸으로
+    if (bolts[i] === undefined && !m[2])
+      body = body.replace(/볼트\s*(\d{1,2})(?![.\d])\s*개?(?!\s*번)\s*(?:,\s*)?/, (_, n: string) => {
+        bolts[i] = +n
+        return ''
+      })
+    body = body.replace(/\(\s*\)/g, '').replace(/\(\s*,\s*/g, '(').replace(/\s*,\s*\)/g, ')').trim()
+    byPitch[i] = byPitch[i] ? `${byPitch[i]}. ${body}` : body
+    return true
+  }
+  for (const s of text.split(/(?<=[.。])\s+(?=\S)/)) {
+    // "피치 이름: 1P 선물(…) / 2P 김밥두줄(…) / …" 처럼 한 문장에 피치를 나열한 것
+    const at = s.search(/\d{1,2}\s*(?:P|피치)(?![A-Za-z])/)
+    if (at >= 0) {
+      const head = s.slice(0, at).trim()
+      // 마지막 조각 뒤 " · 인기 …" 같은 일반 메모는 떼어 둔다
+      const [list, ...tail] = s.slice(at).split(/\s+·\s+/)
+      const segs = list.split(/\s*[/,;]\s*(?=\d{1,2}\s*(?:P|피치)(?![A-Za-z]))/)
+      if (segs.length >= 2 && segs.every((g) => PITCH_HEAD.test(g)) && segs.every(put)) {
+        // "피치 이름:" 같은 머리말만 있으면 버리고, 내용이 있으면 남긴다
+        if (head && !/^[^.]{0,12}[:：]$/.test(head)) general.push(head)
+        if (tail.length) general.push(tail.join(' · '))
+        continue
+      }
+    }
+    if (put(s)) continue
+    if (s.trim()) general.push(s.trim())
   }
   return { general: general.join(' '), byPitch, bolts }
 }

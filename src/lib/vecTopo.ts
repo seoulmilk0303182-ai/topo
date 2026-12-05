@@ -6,31 +6,45 @@ type Poly = [number, number][]
 export function vecLine(route: Route, poly: Poly, crop: [number, number, number, number]): TopoLine {
   const [x0, y0, x1, y1] = crop
   const pts: Point[] = poly.map(([x, y]) => [+((x - x0) / (x1 - x0)).toFixed(4), +((y - y0) / (y1 - y0)).toFixed(4)])
-  const seg: number[] = [0]
-  for (let i = 1; i < poly.length; i++) seg.push(seg[i - 1] + Math.hypot(poly[i][0] - poly[i - 1][0], poly[i][1] - poly[i - 1][1]))
-  const total = seg[seg.length - 1] || 1
+  return placeBelays({ routeId: route.id, points: pts }, route)
+}
+
+/**
+ * 멀티피치인데 중간 확보점이 없는 선에 피치 길이 비율대로 확보점을 둔다 (길이를 모르면 똑같이 나눔).
+ * 그 위치에 점을 끼워 넣어 확보점을 정확히 둔다. 이미 확보점이 있거나 단피치면 그대로.
+ */
+export function placeBelays(line: TopoLine, route: Route): TopoLine {
   const pitches = route.pitches ?? []
+  if (pitches.length < 2 || line.belays?.length || line.points.length < 2) return line
+  const pts: Point[] = line.points.map((p) => [p[0], p[1]])
+  const seg: number[] = [0]
+  for (let i = 1; i < pts.length; i++) seg.push(seg[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]))
+  const total = seg[seg.length - 1] || 1
+  const lens = pitches.map((p) => p.lengthM ?? 0)
+  const sum = lens.reduce((a, b) => a + b, 0)
+  const known = lens.every((l) => l > 0)
+  const fr = known && sum > 0 ? lens.map((l) => l / sum) : pitches.map(() => 1 / pitches.length)
   const belays: number[] = []
-  if (pitches.length > 1) {
-    const lens = pitches.map((p) => p.lengthM ?? 0)
-    const sum = lens.reduce((a, b) => a + b, 0)
-    const fr = sum > 0 ? lens.map((l) => l / sum) : pitches.map(() => 1 / pitches.length)
-    let acc = 0
-    for (let k = 0; k < fr.length - 1; k++) {
-      acc += fr[k]
-      const target = acc * total
-      let i = seg.findIndex((d) => d >= target)
-      if (i <= 0) i = 1
-      // 그 위치에 점을 끼워 넣어 확보점을 정확히 둔다
-      const t = (target - seg[i - 1]) / (seg[i] - seg[i - 1] || 1)
-      const p: Point = [+(pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * t).toFixed(4), +(pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * t).toFixed(4)]
-      pts.splice(i, 0, p)
-      seg.splice(i, 0, target)
+  let acc = 0
+  for (let k = 0; k < fr.length - 1; k++) {
+    acc += fr[k]
+    const target = acc * total
+    let i = seg.findIndex((d) => d >= target)
+    if (i <= 0) i = 1
+    const t = (target - seg[i - 1]) / (seg[i] - seg[i - 1] || 1)
+    if (t > 0.999) {
+      // 이미 있는 점과 겹치면 그 점을 확보점으로
       belays.push(i)
-      for (let b = 0; b < belays.length - 1; b++) if (belays[b] >= i) belays[b]++
+      continue
     }
+    const p: Point = [+(pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * t).toFixed(4), +(pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * t).toFixed(4)]
+    pts.splice(i, 0, p)
+    seg.splice(i, 0, target)
+    for (let b = 0; b < belays.length; b++) if (belays[b] >= i) belays[b]++
+    belays.push(i)
   }
-  return { routeId: route.id, points: pts, belays: belays.length ? belays : undefined }
+  const ok = belays.filter((b) => b > 0 && b < pts.length - 1)
+  return ok.length ? { ...line, points: pts, belays: ok } : line
 }
 
 export function vecTopo(

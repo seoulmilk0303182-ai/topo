@@ -356,7 +356,10 @@ function SectorBlock({
   const [params, setParams] = useSearchParams()
   const inSector = (rid: string | null) => !!rid && sector.routes.some((x) => x.id === rid)
   const [selected, setSel] = useState<string | null>(() => (inSector(params.get('r')) ? params.get('r') : null))
+  // 목록·개념도에서 직접 고른 루트 — 주소(?r=)만 바뀐 것이니 스크롤하지 않는다
+  const picked = useRef<string | null>(null)
   const setSelected = (rid: string | null) => {
+    picked.current = rid
     setSel(rid)
     setParams(
       (p) => {
@@ -372,7 +375,7 @@ function SectorBlock({
   // 예전 링크가 목록에서 빠진 중복 루트를 가리키면 대표 루트로
   const wanted = params.get('r') && (dupOf.get(params.get('r')!) ?? params.get('r'))
   useEffect(() => {
-    if (!wanted || !inSector(wanted)) return
+    if (!wanted || !inSector(wanted) || wanted === picked.current) return
     setSel(wanted)
     setFolded(false)
     const t = setTimeout(() => {
@@ -388,8 +391,8 @@ function SectorBlock({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wanted])
   const topoRef = useRef<HTMLDivElement>(null)
-  // 모바일: 루트를 펼치면 개념도 고정을 풀어(.unstick) 설명을 읽을 때 화면을 가리지 않게 한다.
-  // 펼친 직후엔 개념도와 행이 한 화면에 들어오면 개념도부터 보이게, 아니면 행을 위로 맞춘다
+  // 모바일: 링크로 들어왔거나 전체화면에서 '설명 보기'를 눌렀을 때만 쓰는 위치 맞춤.
+  // 개념도와 행이 한 화면에 들어오면 개념도부터 보이게, 아니면 행을 위로 맞춘다
   function placeStacked(el: HTMLElement, viaTopo: boolean, behavior: ScrollBehavior) {
     const header = headerBottom()
     const r = el.getBoundingClientRect()
@@ -410,25 +413,6 @@ function SectorBlock({
   const [listOpen, setListOpen] = useState(false)
   const [fs, setFs] = useState(false)
 
-  // 선택한 루트가 화면에 보이게. 모바일(개념도가 목록 위에 고정)과 데스크톱(옆에 고정)을 나눠 처리
-  const fromTopo = useRef(false)
-  useEffect(() => {
-    if (!selected) return
-    const viaTopo = fromTopo.current
-    fromTopo.current = false
-    const el = document.getElementById(`route-${selected}`)
-    if (!el) return
-    const stacked = window.matchMedia('(max-width: 859px)').matches
-    requestAnimationFrame(() => {
-      const r = el.getBoundingClientRect()
-      const header = headerBottom()
-      if (stacked) placeStacked(el, viaTopo, 'smooth')
-      else if (r.top < header + 4 || r.top > window.innerHeight - 60) {
-        // 데스크톱: 행이 화면 밖일 때만 최소한으로 스크롤 (누른 행은 그대로)
-        window.scrollBy({ top: r.top < header + 4 ? r.top - header - 8 : r.top - window.innerHeight * 0.4, behavior: 'smooth' })
-      }
-    })
-  }, [selected])
 
   if (shown.length === 0) return null
   if (!hasTopo && collapse && !listOpen && !(wanted && inSector(wanted)))
@@ -451,7 +435,7 @@ function SectorBlock({
       {sector.description && <p className="sector-desc">{sector.description}</p>}
       <div className={'sector-body' + (hasTopo ? '' : ' no-topo')}>
         {hasTopo && (
-          <div className={'sector-topo' + (folded ? ' folded' : '') + (selected ? ' unstick' : '')} ref={topoRef}>
+          <div className={'sector-topo' + (folded ? ' folded' : '')} ref={topoRef}>
             <button className="fold-btn" onClick={() => setFolded(!folded)} aria-expanded={!folded}>
               {folded ? '▼ 개념도 펼치기' : '▲ 접기'}
             </button>
@@ -461,10 +445,7 @@ function SectorBlock({
               routes={routes}
               selectedId={selected}
               dimmedIds={dimmed}
-              onSelect={(id) => {
-                fromTopo.current = true
-                setSelected(id)
-              }}
+              onSelect={(id) => setSelected(id)}
               onExpand={() => setFs(true)}
             />}
             {fs && (

@@ -87,8 +87,6 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
     ro.observe(el)
     return () => ro.disconnect()
   }, [])
-  const [zoomOff, setZoomOff] = useState(false)
-  useEffect(() => setZoomOff(false), [selectedId])
 
   const byId = new Map(routes.map((r) => [r.id, r]))
   const toPx = (p: Point): [number, number] => [p[0] * W, p[1] * H]
@@ -102,25 +100,8 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
     .map((line) => ({ line, route: byId.get(line.routeId), pts: line.points.map(toPx) }))
     .filter((x): x is { line: typeof x.line; route: Route; pts: [number, number][] } => !!x.route && x.pts.length > 0)
 
-  // ── 루트를 고르면 그 루트 쪽으로 확대 (편집 중에는 안 함) ──
-  const zoom = (() => {
-    const sel = !onCanvasClick && !fullscreen && !zoomOff && lines.find((l) => l.route.id === selectedId)
-    if (!sel || sel.pts.length < 2) return null
-    const xs = sel.pts.map((p) => p[0])
-    const ys = sel.pts.map((p) => p[1])
-    // 피치 라벨이 옆에 붙으니 가로 여백을 넉넉히
-    const bw = Math.max(...xs) - Math.min(...xs) + W * 0.36
-    const bh = Math.max(...ys) - Math.min(...ys) + H * 0.16
-    const s = Math.min(2.6, W / bw, H / bh)
-    if (s < 1.2) return null
-    const cx = (Math.max(...xs) + Math.min(...xs)) / 2
-    const cy = (Math.max(...ys) + Math.min(...ys)) / 2
-    const tx = Math.min(0, Math.max(W - W * s, W / 2 - cx * s))
-    const ty = Math.min(0, Math.max(H - H * s, H / 2 - cy * s))
-    return { s, tx, ty }
-  })()
-  /** 화면 1px 에 해당하는 viewBox 단위 — 기호를 화면 기준 고정 크기로 그린다 (확대하면 그만큼 작게) */
-  const u = W / pxWidth / (zoom?.s ?? 1) / extScale
+  /** 화면 1px 에 해당하는 viewBox 단위 — 기호를 화면 기준 고정 크기로 그린다 */
+  const u = W / pxWidth / extScale
   const R = 12 * u // 번호 원 반지름 (화면 12px)
 
   // ── 번호 라벨 배치: 출발점 아래, 같은 줄끼리 겹치지 않게 ──
@@ -172,7 +153,6 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
     >
       <div
         className="topo-zoom"
-        style={zoom ? { transform: `translate(${(zoom.tx / W) * 100}%, ${(zoom.ty / H) * 100}%) scale(${zoom.s})` } : undefined}
       >
       {imgSrc ? <img src={imgSrc} alt="" draggable={false} /> : <SchematicBg />}
       <svg viewBox={`0 0 ${W} ${H}`} onClick={handleClick} className={onCanvasClick ? 'editing' : undefined} role="img" aria-label="루트 개념도">
@@ -238,11 +218,6 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
         })}
       </svg>
       </div>
-      {zoom && (
-        <button className="zoom-out" onClick={() => setZoomOff(true)}>
-          ⤢ 벽 전체
-        </button>
-      )}
       {onExpand && !onCanvasClick && (
         <button className="expand-btn" onClick={onExpand} aria-label="개념도 크게 보기">
           ⛶ 크게

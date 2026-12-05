@@ -19,6 +19,7 @@ import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 import { yeongyeong } from './yeongyeong'
 import { mergeWebSectors, webCrags } from './webCrags'
 import { withFieldInfo } from './fieldInfo'
+import { placeBelays } from '../lib/vecTopo'
 
 /**
  * 암장 데이터.
@@ -124,7 +125,19 @@ const base: Crag[] = [
   ...webCrags,
 ]
 
-export const crags: Crag[] = withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))
+/** 멀티피치인데 중간 확보점 표시가 없는 선은 피치 길이 비율대로 확보점을 둔다 (모든 자료 공통) */
+function withBelays(list: Crag[]): Crag[] {
+  return list.map((c) => ({
+    ...c,
+    sectors: c.sectors.map((s) => {
+      if (!s.topo) return s
+      const byId = new Map(s.routes.map((r) => [r.id, r]))
+      return { ...s, topo: { ...s.topo, lines: s.topo.lines.map((l) => (byId.has(l.routeId) ? placeBelays(l, byId.get(l.routeId)!) : l)) } }
+    }),
+  }))
+}
+
+export const crags: Crag[] = withBelays(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base))))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

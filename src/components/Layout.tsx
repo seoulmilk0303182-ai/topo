@@ -5,9 +5,11 @@ import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-do
 function ScrollTop() {
   const { pathname } = useLocation()
   const nav = useNavigationType()
+  // 화면(pathname)이 바뀔 때만 — 같은 화면에서 ?r= 만 바뀌는(루트 선택) 경우는 그대로 둔다
   useEffect(() => {
     if (nav !== 'POP') window.scrollTo(0, 0)
-  }, [pathname, nav])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname])
   return null
 }
 
