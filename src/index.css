@@ -344,3 +344,7 @@ input[type='checkbox'] { padding: 0; }
 .compass > div { display: flex; flex-direction: column-reverse; align-items: center; line-height: 0.9; font-size: 11px; color: #dc2626; }
 .compass b { color: #1c1917; font-size: 12px; }
 .alt-3d { margin-left: 6px; }
+
+/* 비어 있는 정보 */
+.name-unknown { color: var(--muted); font-weight: 500; }
+.ask-info { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--accent-soft); color: #9a3412; font-size: 0.85rem; }

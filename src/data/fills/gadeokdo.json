@@ -1,0 +1,672 @@
+{
+ "sources": [
+  {
+   "id": "g1",
+   "kind": "cafe",
+   "title": "가덕도해벽 개념도 (현장 안내판 루트표·루트설명 전재)",
+   "url": "https://cafe.daum.net/M2CC/RkLn/156",
+   "author": "",
+   "date": "2018-03",
+   "what": "1~49번 루트 이름·난이도·길이·볼트 수 표 (개척자 김철규, 2011년 공개)"
+  },
+  {
+   "id": "g2",
+   "kind": "blog",
+   "title": "가덕도 해벽 개념도",
+   "url": "https://m.blog.naver.com/genie102517/221849819024",
+   "author": "지니",
+   "date": "2020-03",
+   "what": "안내판 루트설명(번호·이름·난이도) — 표와 대조"
+  }
+ ],
+ "routes": [
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 1,
+   "name": "송계",
+   "lengthM": 17,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 2,
+   "name": "물의나라",
+   "lengthM": 16,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 3,
+   "name": "요트",
+   "lengthM": 16,
+   "bolts": 7,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 4,
+   "name": "포세이돈",
+   "lengthM": 30,
+   "bolts": 13,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.13a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 5,
+   "name": "네피림",
+   "lengthM": 23,
+   "bolts": 10,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 6,
+   "name": "어망대",
+   "lengthM": 22,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 7,
+   "name": "거루",
+   "lengthM": 20,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 8,
+   "name": "죠스Ⅱ",
+   "lengthM": 22,
+   "bolts": 10,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 9,
+   "name": "수영",
+   "lengthM": 20,
+   "bolts": 10,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 10,
+   "name": "스노클링",
+   "lengthM": 21,
+   "bolts": 10,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 11,
+   "name": "하롱베이",
+   "lengthM": 21,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 12,
+   "name": "방주",
+   "lengthM": 21,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 13,
+   "name": "무지개",
+   "lengthM": 21,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 14,
+   "name": "노아",
+   "lengthM": 20,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 15,
+   "name": "모세",
+   "lengthM": 18,
+   "bolts": 7,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 16,
+   "name": "요나",
+   "lengthM": 18,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 17,
+   "name": "플랑크톤",
+   "lengthM": 18,
+   "bolts": 7,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 18,
+   "name": "H2O",
+   "lengthM": 20,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 19,
+   "name": "Ⅲ암초",
+   "lengthM": 25,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.13a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 20,
+   "name": "구명동의",
+   "lengthM": 23,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 21,
+   "name": "유토피아",
+   "lengthM": 15,
+   "bolts": 6,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 22,
+   "name": "거가대교",
+   "lengthM": 34,
+   "bolts": 14,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 23,
+   "name": "수중발레",
+   "lengthM": 27,
+   "bolts": 11,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.13b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 24,
+   "name": "인어",
+   "lengthM": 27,
+   "bolts": 13,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.13b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 25,
+   "name": "진주",
+   "lengthM": 28,
+   "bolts": 12,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 26,
+   "name": "쭈꾸미춤",
+   "lengthM": 28,
+   "bolts": 13,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.13",
+   "note": "블로그 완등기록(sasinamu98, difranco425)은 쭈꾸미춤 5.13b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 27,
+   "name": "클리프어부",
+   "lengthM": 15,
+   "bolts": 6,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 28,
+   "name": "공포의바다",
+   "lengthM": 44,
+   "bolts": 14,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "pitches": [
+    "5.11b",
+    "5.12"
+   ],
+   "note": "1피치 22m 볼트 7, 2피치 22m 볼트 7"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 29,
+   "name": "천수대",
+   "lengthM": 12,
+   "bolts": 5,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-35",
+   "n": 30,
+   "name": "해저마을",
+   "lengthM": 12,
+   "bolts": 5,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 31,
+   "name": "병산열도",
+   "lengthM": 28,
+   "bolts": 11,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.12a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 32,
+   "name": "숭어축제",
+   "lengthM": 15,
+   "bolts": 7,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 33,
+   "name": "해저철도",
+   "lengthM": 55,
+   "bolts": 18,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "pitches": [
+    "5.10c",
+    "5.11c"
+   ],
+   "note": "1피치 30m 볼트 11, 2피치 25m 볼트 7"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 34,
+   "name": "해삼반란",
+   "lengthM": 12,
+   "bolts": 5,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11b",
+   "note": "월간지 기사(레드페이스)는 5.11a — 안내판 표는 5.11b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 35,
+   "name": "해물나라",
+   "lengthM": 25,
+   "bolts": 11,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 36,
+   "name": "해적",
+   "lengthM": 10,
+   "bolts": 6,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 37,
+   "name": "어항",
+   "lengthM": 10,
+   "bolts": 5,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 38,
+   "name": "멍게반란",
+   "lengthM": 20,
+   "bolts": 10,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 39,
+   "name": "심청",
+   "lengthM": 22,
+   "bolts": 10,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 40,
+   "name": "용궁",
+   "lengthM": 12,
+   "bolts": 5,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 41,
+   "name": "바다사랑",
+   "lengthM": 17,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10c",
+   "agree": "불일치: 안내판 표 5.10c, 같은 안내판 루트설명은 5.10d"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 42,
+   "name": "해궁",
+   "lengthM": 19,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 43,
+   "name": "익투스",
+   "lengthM": 11,
+   "bolts": 4,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 44,
+   "name": "마도로스",
+   "lengthM": 12,
+   "bolts": 6,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10c"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 45,
+   "name": "상륙",
+   "lengthM": 11,
+   "bolts": 5,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 46,
+   "name": "소라의꿈",
+   "lengthM": 11,
+   "bolts": 6,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.9"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 47,
+   "name": "해파리춤",
+   "lengthM": 20,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11b"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 48,
+   "name": "가덕갈매기",
+   "lengthM": 27,
+   "bolts": 9,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.11a"
+  },
+  {
+   "crag": "가덕도 해벽",
+   "sector": "book1-36",
+   "n": 49,
+   "name": "물놀이",
+   "lengthM": 20,
+   "bolts": 8,
+   "src": [
+    "g1",
+    "g2"
+   ],
+   "grade": "5.10a"
+  }
+ ]
+}

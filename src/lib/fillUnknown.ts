@@ -48,8 +48,14 @@ export function fillFromSiblings(crags: Crag[]): Crag[] {
 
 interface FillFile {
   sources: { id: string; kind: 'blog' | 'cafe' | 'web'; title: string; url: string; author: string; date: string; what: string }[]
-  routes: { crag: string; name: string; grade?: string; pitches?: string[]; src: string[]; agree?: string }[]
+  /**
+   * 이름으로 맞추거나, 개념도에 번호만 있고 이름이 '?'인 루트는 sector(섹터 id) + n(개념도 번호)으로 맞춘다.
+   * 번호로 맞출 때는 이름도 채운다. lengthM·bolts 는 비어 있을 때만.
+   */
+  routes: { crag: string; name: string; sector?: string; n?: number; grade?: string; pitches?: string[]; lengthM?: number; bolts?: number; src: string[]; agree?: string; note?: string }[]
 }
+
+const unknownName = (n: string) => !n.trim() || /\?|미상/.test(n)
 const fillFiles = import.meta.glob<FillFile>('../data/fills/*.json', { eager: true, import: 'default' })
 
 /** 인터넷 조사로 찾은 값(src/data/fills/*.json)으로 '?'만 채운다. 이미 있는 값은 건드리지 않는다 */
@@ -60,17 +66,22 @@ export function fillFromResearch(crags: Crag[]): Crag[] {
     out = out.map((c) => {
       const mine = f.routes.filter((r) => r.crag === c.name || r.crag === c.id)
       if (!mine.length) return c
-      const byKey = new Map(mine.map((r) => [routeKey(r.name), r]))
+      const byKey = new Map(mine.filter((r) => r.n === undefined).map((r) => [routeKey(r.name), r]))
+      const byNum = new Map(mine.filter((r) => r.n !== undefined).map((r) => [`${r.sector}#${r.n}`, r]))
       const used = new Set<string>()
       const sectors = c.sectors.map((s) => ({
         ...s,
         routes: s.routes.map((r) => {
           const k = routeKey(r.name)
-          const fr = k ? byKey.get(k) : undefined
+          const fr = byNum.get(`${s.id}#${r.number}`) ?? (k ? byKey.get(k) : undefined)
           if (!fr) return r
           let next = r
-          if (fr.pitches && r.pitches && r.pitches.length === fr.pitches.length && r.pitches.some((p) => unknown(p.grade))) {
-            const ps = r.pitches.map((p, i) => (unknown(p.grade) && !unknown(fr.pitches![i]) ? { ...p, grade: fr.pitches![i] } : p))
+          if (fr.n !== undefined && unknownName(r.name) && fr.name) next = { ...next, name: fr.name }
+          if (fr.lengthM && !next.lengthM) next = { ...next, lengthM: fr.lengthM }
+          if (fr.bolts && !next.bolts) next = { ...next, bolts: fr.bolts }
+          if (fr.note && !next.notes?.includes(fr.note)) next = { ...next, notes: [next.notes, fr.note].filter(Boolean).join(' · ') }
+          if (fr.pitches && next.pitches && next.pitches.length === fr.pitches.length && next.pitches.some((p) => unknown(p.grade))) {
+            const ps = next.pitches.map((p, i) => (unknown(p.grade) && !unknown(fr.pitches![i]) ? { ...p, grade: fr.pitches![i] } : p))
             next = { ...next, pitches: ps, grade: unknown(next.grade) ? hardestPitch(ps.map((p) => p.grade)) : next.grade }
           }
           // 피치 수가 달라도, 우리 쪽 피치 난이도를 하나도 모르면 출처의 피치 구성을 그대로 쓴다

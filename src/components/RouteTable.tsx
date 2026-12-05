@@ -89,6 +89,18 @@ function ShareButton({ title }: { title: string }) {
   )
 }
 
+const nameUnknown = (n: string) => !n.trim() || /\?|미상/.test(n)
+
+/** 비어 있는 정보 ("이름·난이도를") — 없으면 '' */
+function missingInfo(r: Route) {
+  const m = [
+    nameUnknown(r.name) && '이름',
+    (r.grade.includes('?') || r.pitches?.some((p) => p.grade.includes('?'))) && '난이도',
+  ].filter(Boolean) as string[]
+  if (!m.length) return ''
+  return m.join('·') + (m[m.length - 1] === '이름' ? '을' : '를')
+}
+
 export default function RouteTable({ crag, view3d, routes, selectedId, onSelect, sources = [], prior, alts }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
@@ -144,7 +156,7 @@ export default function RouteTable({ crag, view3d, routes, selectedId, onSelect,
               </span>
               <span className="body">
                 <strong>
-                  {r.name}
+                  {nameUnknown(r.name) ? <span className="name-unknown">이름 모름</span> : r.name}
                   {chk && (
                     <span className={`chk chk-${chk.cls}`} title={chk.label}>
                       {chk.icon}
@@ -242,7 +254,8 @@ export default function RouteTable({ crag, view3d, routes, selectedId, onSelect,
                   )}
                   <ShareButton title={`${r.name} ${r.grade}`} />
                 </div>
-                <RouteComments crag={crag} route={r.id} />
+                {missingInfo(r) && <p className="ask-info">이 루트의 {missingInfo(r)} 아시면 아래 댓글로 알려 주세요. 확인해서 반영합니다.</p>}
+                <RouteComments crag={crag} route={r.id} placeholder={missingInfo(r) ? `예: ${nameUnknown(r.name) ? '루트 이름, ' : ''}난이도, 볼트 수, 어디서 봤는지` : undefined} />
               </div>
             )}
           </li>

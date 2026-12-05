@@ -11,7 +11,7 @@ function ago(t: number) {
   return `${d.getFullYear()}.${d.getMonth() + 1}.${d.getDate()}`
 }
 
-export default function RouteComments({ crag, route }: { crag: string; route: string }) {
+export default function RouteComments({ crag, route, placeholder }: { crag: string; route: string; placeholder?: string }) {
   const { list, backend, canWrite, names, error } = useComments(crag, route)
   const [text, setText] = useState('')
   const [busy, setBusy] = useState(false)
@@ -89,7 +89,7 @@ export default function RouteComments({ crag, route }: { crag: string; route: st
             })
           }}
         >
-          <textarea value={text} maxLength={500} rows={2} placeholder="이 루트에 대한 정보나 후기를 남겨 주세요" onChange={(e) => setText(e.target.value)} />
+          <textarea value={text} maxLength={500} rows={2} placeholder={placeholder ?? '이 루트에 대한 정보나 후기를 남겨 주세요'} onChange={(e) => setText(e.target.value)} />
           <button className="btn" disabled={busy || !text.trim()}>
             등록
           </button>
