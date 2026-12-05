@@ -32,6 +32,8 @@ export function dedupeSectors(sectors: Sector[]) {
       const b = gradeValue(r.grade)
       if (a !== null && b !== null && Math.abs(a - b) > 3) continue
       dupOf.set(r.id, c.route.id)
+      // 같은 그림(같은 책 쪽)을 다시 보여 줄 필요는 없다
+      if (s.topo?.image && s.topo.image === c.sector.topo?.image) continue
       alts.set(c.route.id, [...(alts.get(c.route.id) ?? []), { sector: s, route: r }])
     }
   const view = sectors

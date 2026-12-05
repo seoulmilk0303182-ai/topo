@@ -1,6 +1,9 @@
 import { gradeValue, hardestPitch } from '../lib/grades'
 import { autoLines, conflict, mp, single, sp } from '../lib/routeHelpers'
-import type { Crag, Route, RouteCheck, Topo } from '../types'
+import type { Crag, Route, RouteCheck, Sector, Topo } from '../types'
+import { routeKey } from '../lib/groups'
+import { bookSector } from './book/bookHelpers'
+import { BOOK_ENTRIES } from './book/generated'
 
 /**
  * 북한산 인수봉 — 대표 멀티피치 루트
@@ -310,6 +313,55 @@ const eastWall: Topo = {
 }
 const oasisAll: Route[] = [...oasis, { ...byId('e1'), number: oasis.length + 1 }]
 
+// 나머지 면: 「한국의 암벽」 개념도 쪽을 벽 그림으로 쓰고, 사이트에 있는 루트는 사이트 자료(피치·출처)로 바꿔 끼운다.
+// 책에만 있는 루트는 책 자료 그대로. 어느 쪽에도 안 그려진 사이트 루트는 면별 도식으로 남긴다
+const siteFaces: Route[] = [...oasisAll, ...southEast, ...seMore, ...south, ...southMore, ...southWest, ...west, ...westMore, ...singles]
+const usedIds = new Set<string>()
+function bookWall(page: number, id: string, name: string, description?: string): Sector | null {
+  const e = BOOK_ENTRIES.find((x) => x.page.vol === 1 && x.page.page === page && x.page.img?.endsWith(`bk1-${String(page).padStart(3, '0')}.webp`))
+  if (!e) return null
+  const { sector } = bookSector({ ...e.page, title: name }, siteFaces, `ib${page}-`)
+  if (!sector.topo) return null
+  const swap = new Map<string, string>()
+  const routes = sector.routes.map((r) => {
+    const k = routeKey(r.name)
+    const site = k ? siteFaces.find((x) => !usedIds.has(x.id) && routeKey(x.name) === k) : undefined
+    // 책에만 있는 루트: '마이러브린다 (My love Linda)' → 한글 이름만
+    if (!site) return { ...r, name: r.name.replace(/\s*\([A-Za-z][^)]*\)\s*$/, '') }
+    usedIds.add(site.id)
+    swap.set(r.id, site.id)
+    return { ...site, number: r.number }
+  })
+  const lines = sector.topo.lines.map((l) => ({ ...l, routeId: swap.get(l.routeId) ?? l.routeId }))
+  return { id, name, description: join(description, `책 「한국의 암벽」 1권 ${page}쪽 개념도`), routes, topo: { ...sector.topo, lines } }
+}
+const bookWalls = [
+  bookWall(106, 'oasis', '동면 · 오아시스 (영~인덕·의대)', '오아시스 위쪽에서 출발하는 루트. 양지·취나드B·비원은 취나드 벽에'),
+  bookWall(104, 'east-left', '동면 · 오아시스 왼쪽 (생공사~여명)'),
+  bookWall(102, 'southeast', '남동면 · 대슬랩 좌측 (크로니~검악B)'),
+  bookWall(98, 'south', '남면 ① (알핀로제스~써미트)'),
+  bookWall(100, 'south2', '남면 ② (거룡~청맥)'),
+  bookWall(96, 'west', '서면 ① (비둘기·서면슬랩·늦바람)', '정상 하강 루트가 있는 면'),
+  bookWall(94, 'west2', '서면 ② (인수C·서면벽·알프스)', '크랙 위주, 캠 소·중·대형'),
+].filter((x): x is Sector => !!x)
+const rest = (rs: Route[]) => rs.filter((r) => !usedIds.has(r.id))
+const restSectors: Sector[] = (
+  [
+    ['rest-east', '동면 · 그 밖의 루트', rest(oasisAll)],
+    ['rest-southeast', '남동면 · 그 밖의 루트', rest([...southEast, ...seMore])],
+    ['rest-south', '남면 · 그 밖의 루트', rest([...south, ...southMore])],
+    ['rest-southwest', '남서면', rest(southWest)],
+    ['rest-west', '서면 · 그 밖의 루트', rest([...west, ...westMore])],
+    ['singles', '1피치 루트 (남면 하단 · 인수동면)', rest(singles)],
+  ] as [string, string, Route[]][]
+)
+  .filter(([, , rs]) => rs.length)
+  .map(([id, name, rs]) =>
+    id === 'singles'
+      ? { id, name, description: '짧은 고난도 페이스·크랙 — 책 개념도에 없어 목록으로', routes: rs }
+      : { id, name, description: '책 개념도에 그려지지 않은 루트 — 피치 길이에 맞춘 도식', topo: tall(rs, 240, 0.1, 0.9), routes: rs },
+  )
+
 const blog = (id: string, title: string, url: string, author: string, date: string, note: string) => ({
   id,
   kind: 'blog' as const,
@@ -417,17 +469,7 @@ export const insubong: Crag = {
       topo: eastWall,
       routes: eastWallRoutes,
     },
-    { id: 'oasis', name: '동면 · 오아시스', description: '오아시스 위쪽에서 출발하는 4~6피치 루트 (의대길은 오아시스 우측 상부에서 출발)', topo: tall(oasisAll, 160, 0.08, 0.92), routes: oasisAll },
-    {
-      id: 'southeast',
-      name: '남동면 · 대슬랩 좌측',
-      topo: tall([...southEast, ...seMore], 240, 0.08, 0.92),
-      routes: [...southEast, ...seMore],
-    },
-    { id: 'south', name: '남면', topo: tall([...south, ...southMore], 230, 0.1, 0.9), routes: [...south, ...southMore] },
-    { id: 'southwest', name: '남서면', topo: tall(southWest, 200, 0.15, 0.85), routes: southWest },
-    { id: 'west', name: '서면 ①', description: '정상 하강 루트가 있는 면. 비둘기길·에코·알핀로제스·가로·남측슬랩·서면슬랩', topo: tall([...west, ...westMore.slice(0, 5)], 190, 0.1, 0.9), routes: [...west, ...westMore.slice(0, 5)] },
-    { id: 'west2', name: '서면 ②', description: '늦바람, 서면벽 1~3, 뱀길 — 크랙 위주, 캠 소·중·대형', topo: tall(westMore.slice(5), 120, 0.1, 0.9), routes: westMore.slice(5) },
-    { id: 'singles', name: '1피치 루트 (남면 하단 · 인수동면)', description: '짧은 고난도 페이스·크랙 — 개념도 없이 목록', routes: singles },
+    ...bookWalls,
+    ...restSectors,
   ],
 }
