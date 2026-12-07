@@ -50,7 +50,7 @@ export const VIEWS_3D: Record<string, View3D> = {
       ['만경대 799m', 37.6564, 126.9797, 799],
     ],
     credit:
-      '지형: 국토지리정보원 1:1000 수치지형도(2024) 등고선·표고점·산길 · 도엽 밖 가장자리: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공)',
+      '지형: 국토지리정보원 1:1000 수치지형도(2024) 등고선·표고점·산길 · 바위·숲 구분: Copernicus Sentinel-2 (2025-07-10) 위성영상 · 도엽 밖 가장자리: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공)',
   },
 }
 

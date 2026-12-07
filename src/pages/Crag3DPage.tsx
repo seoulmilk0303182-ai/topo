@@ -32,6 +32,9 @@ interface Terrain {
   hb64?: string
   /** 산길·도로 (x 동쪽, z 남쪽 m) */
   trails?: { k: string; p: [number, number][] }[]
+  /** 위성영상으로 나눈 바위(255)·숲(0) — 지형과 같은 원점·범위, 격자 d m */
+  rock?: { rows: number; cols: number; d: number; b64?: string; v?: Float32Array }
+  rockSource?: string
 }
 
 /** 격자가 촘촘하면(10m 이하) 바위를 따로 세우지 않고 지형 그대로 쓴다 */
@@ -45,7 +48,42 @@ function decodeTerrain(t: Terrain): Terrain {
   const dv = new DataView(u8.buffer)
   const h = new Float32Array(u8.length / 2)
   for (let i = 0; i < h.length; i++) h[i] = dv.getUint16(i * 2, true) / 10
-  return { ...t, h, hb64: undefined }
+  let rock = t.rock
+  if (rock?.b64) {
+    const rb = atob(rock.b64)
+    const v = new Float32Array(rb.length)
+    for (let i = 0; i < rb.length; i++) v[i] = rb.charCodeAt(i) / 255
+    rock = { ...rock, b64: undefined, v }
+  }
+  return { ...t, h, hb64: undefined, rock }
+}
+
+/** 위성영상 바위 정도 0(숲)~1(맨바위). 자료가 없으면 -1 */
+function rockAt(t: Terrain, x: number, z: number) {
+  const r = t.rock
+  if (!r?.v) return -1
+  const c = Math.min(r.cols - 1.001, Math.max(0, (x - t.x0) / r.d))
+  const q = Math.min(r.rows - 1.001, Math.max(0, (z - t.z0) / r.d))
+  const i = Math.floor(q)
+  const j = Math.floor(c)
+  const fr = q - i
+  const fc = c - j
+  const g = (a: number, b: number) => r.v![a * r.cols + b]
+  return g(i, j) * (1 - fr) * (1 - fc) + g(i + 1, j) * fr * (1 - fc) + g(i, j + 1) * (1 - fr) * fc + g(i + 1, j + 1) * fr * fc
+}
+
+/** 결정적 난수 (같은 칸이면 같은 값) */
+const hash2 = (i: number, j: number) => {
+  const s = Math.sin(i * 127.1 + j * 311.7) * 43758.5453
+  return s - Math.floor(s)
+}
+
+/** 바위 정도: 위성영상(숲/맨바위) + 아주 가파른 곳(위에서 찍은 영상엔 수직벽이 거의 안 보임) */
+function rockiness(t: Terrain, x: number, z: number, slope: number) {
+  const sat = rockAt(t, x, z)
+  const steep = Math.min(1, Math.max(0, (slope - 48) / 14))
+  if (sat < 0) return -1
+  return Math.max(Math.min(1, Math.max(0, (sat - 0.25) / 0.5)), steep)
 }
 
 const angDiff = (a: number, b: number) => ((a - b + 540) % 360) - 180
@@ -191,7 +229,8 @@ function terrainGeometry(t: Terrain, rock: Rock) {
   const c = new THREE.Color()
   const forest = new THREE.Color('#7d9268')
   const forestHi = new THREE.Color('#9aab84')
-  const granite = new THREE.Color('#c9c2b6')
+  const granite = new THREE.Color('#d3cdc2')
+  const forestDeep = new THREE.Color('#3e5a30')
   for (let i = 0; i < R; i++)
     for (let j = 0; j < C; j++) {
       const k = i * C + j
@@ -201,14 +240,20 @@ function terrainGeometry(t: Terrain, rock: Rock) {
       const e = hs[k]
       c.copy(forest).lerp(forestHi, Math.min(1, Math.max(0, (e - 350) / 400)))
       // 가파른 곳·높은 능선은 바위가 드러나게
-      const rockiness = hires
-        ? Math.min(1, Math.max(0, (slope - 34) / 14)) * Math.min(1, Math.max(0, (e - 420) / 120))
-        : Math.min(1, Math.max(0, (slope - 28) / 14)) * Math.min(1, Math.max(0, (e - 450) / 150))
-      c.lerp(granite, rockiness)
-      if (hires && rockiness > 0.5) {
-        // 화강암 물때 줄무늬 (결정적 노이즈)
-        const n = 0.035 * Math.sin(j * 1.7 + i * 0.3) * Math.cos(i * 0.9 - j * 0.4)
-        c.offsetHSL(0, 0, n)
+      const x = t.x0 + (j / K) * t.dx
+      const z = t.z0 + (i / K) * t.dz
+      const sat = hires ? rockiness(t, x, z, slope) : -1
+      if (sat >= 0) {
+        // 숲: 짙은 초록에 얼룩, 바위: 화강암 회백색에 물때 줄무늬
+        const n = hash2(i, j)
+        c.copy(forestDeep).lerp(forest, 0.35 + 0.4 * n)
+        c.lerp(granite, sat)
+        if (sat > 0.4) c.offsetHSL(0, 0, 0.04 * Math.sin(j * 1.7 + i * 0.3) * Math.cos(i * 0.9 - j * 0.4) - 0.03 * n)
+      } else {
+        const rk = hires
+          ? Math.min(1, Math.max(0, (slope - 34) / 14)) * Math.min(1, Math.max(0, (e - 420) / 120))
+          : Math.min(1, Math.max(0, (slope - 28) / 14)) * Math.min(1, Math.max(0, (e - 450) / 150))
+        c.lerp(granite, rk)
       }
       col.set([c.r, c.g, c.b], k * 3)
     }
@@ -340,6 +385,36 @@ export default function Crag3DPage() {
     ground.receiveShadow = true
     ground.castShadow = rock.hires
     scene.add(ground)
+
+    // 숲에 작은 나무 (위성영상으로 숲인 곳, 정상 둘레 700m 안)
+    if (rock.hires && terrain.rock?.v) {
+      const SP = 10
+      const R0 = 700
+      const mats: THREE.Matrix4[] = []
+      const cols: THREE.Color[] = []
+      const m4 = new THREE.Matrix4()
+      const q = new THREE.Quaternion()
+      for (let i = -R0 / SP; i <= R0 / SP; i++)
+        for (let j = -R0 / SP; j <= R0 / SP; j++) {
+          const x = j * SP + (hash2(i, j) - 0.5) * SP * 0.9
+          const z = i * SP + (hash2(j, i) - 0.5) * SP * 0.9
+          if (x * x + z * z > R0 * R0) continue
+          const e = demAt(terrain, x, z)
+          const sl = Math.atan(Math.hypot(demAt(terrain, x + 3, z) - demAt(terrain, x - 3, z), demAt(terrain, x, z + 3) - demAt(terrain, x, z - 3)) / 6) / D2R
+          if (rockiness(terrain, x, z, sl) > 0.2 || sl > 42 || hash2(i + 7, j - 3) < 0.25) continue
+          const hgt = 7 + hash2(i - 5, j + 9) * 6
+          m4.compose(new THREE.Vector3(x / U, (e + hgt * 0.42 - BASE) / U, z / U), q, new THREE.Vector3(hgt / U, hgt / U, hgt / U))
+          mats.push(m4.clone())
+          cols.push(new THREE.Color().setHSL(0.27 + hash2(i, j + 1) * 0.06, 0.38, 0.22 + hash2(i + 2, j) * 0.1))
+        }
+      const cone = new THREE.ConeGeometry(0.28, 1, 5)
+      const trees = new THREE.InstancedMesh(cone, new THREE.MeshStandardMaterial({ roughness: 1 }), mats.length)
+      mats.forEach((mm, k) => (trees.setMatrixAt(k, mm), trees.setColorAt(k, cols[k])))
+      trees.instanceMatrix.needsUpdate = true
+      if (trees.instanceColor) trees.instanceColor.needsUpdate = true
+      trees.receiveShadow = true
+      scene.add(trees)
+    }
 
     // 산길·도로: 지형 위에 흰 선
     if (terrain.trails?.length) {
@@ -582,7 +657,7 @@ export default function Crag3DPage() {
       {terrain && isHires(terrain) ? (
         <p className="view3d-note muted">
           지형은 1:1000 수치지형도의 5m 간격 등고선과 표고점으로 만든 {terrain.dx}m 격자입니다. 바위 모양도 이 실측 지형 그대로이지만, 수직벽·오버행은
-          등고선으로 다 나타나지 않아 실제보다 덜 가파르게 보일 수 있습니다. 흰 선은 지도의 산길·도로입니다. 루트 선은 면별 개념도({placed.length}개
+          등고선으로 다 나타나지 않아 실제보다 덜 가파르게 보일 수 있습니다. 흰 선은 지도의 산길·도로입니다. 바위와 숲은 위성영상(10m)의 식생으로 나눴고, 위에서 찍은 영상에 잘 안 보이는 아주 가파른 벽은 바위로 칠했습니다. 루트 선은 면별 개념도({placed.length}개
           루트)를 벽면에 감싸 붙인 것이라 위치는 대략적입니다.
         </p>
       ) : (
