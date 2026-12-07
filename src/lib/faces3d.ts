@@ -31,7 +31,7 @@ export const VIEWS_3D: Record<string, View3D> = {
   // 인수봉: 동면 ①~④는 남→북 순서, 남면 ②(거룡~청맥)이 동쪽, ①(알핀로제스~)이 서쪽
   insubong: {
     terrain: 'terrain/insubong.json',
-    summit: 810.5,
+    summit: 811.1,
     footR: 125,
     shape: { axis: 15, elong: 0.12, steepAz: 70, bump: [56, 0.86, 0.11] }, // 귀바위
     faces: {
@@ -49,7 +49,8 @@ export const VIEWS_3D: Record<string, View3D> = {
       ['백운대 836m', 37.6589, 126.9778, 836],
       ['만경대 799m', 37.6564, 126.9797, 799],
     ],
-    credit: '지형: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공) · 정상 위치: OpenStreetMap',
+    credit:
+      '지형: 국토지리정보원 1:1000 수치지형도(2024) 등고선·표고점·산길 · 도엽 밖 가장자리: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공)',
   },
 }
 

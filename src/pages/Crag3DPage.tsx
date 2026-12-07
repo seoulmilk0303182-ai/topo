@@ -26,8 +26,26 @@ interface Terrain {
   z0: number
   dx: number
   dz: number
-  h: number[]
+  h: ArrayLike<number>
   summit: [number, number]
+  /** 고해상도 지형: 높이×10 을 Uint16(LE) 로 담은 base64 */
+  hb64?: string
+  /** 산길·도로 (x 동쪽, z 남쪽 m) */
+  trails?: { k: string; p: [number, number][] }[]
+}
+
+/** 격자가 촘촘하면(10m 이하) 바위를 따로 세우지 않고 지형 그대로 쓴다 */
+const isHires = (t: Terrain) => t.dx <= 10
+
+function decodeTerrain(t: Terrain): Terrain {
+  if (!t.hb64) return t
+  const bin = atob(t.hb64)
+  const u8 = new Uint8Array(bin.length)
+  for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i)
+  const dv = new DataView(u8.buffer)
+  const h = new Float32Array(u8.length / 2)
+  for (let i = 0; i < h.length; i++) h[i] = dv.getUint16(i * 2, true) / 10
+  return { ...t, h, hb64: undefined }
 }
 
 const angDiff = (a: number, b: number) => ((a - b + 540) % 360) - 180
@@ -48,16 +66,30 @@ function makeRock(t: Terrain, v: View3D) {
   const S = v.summit
   const sh = v.shape
   const shape = (az: number) => 1 + sh.elong * Math.cos(2 * (az - sh.axis) * D2R) + 0.05 * Math.cos((az - 210) * D2R)
-  // 30m 격자는 벽 아래를 높게 뭉개므로, 기슭보다 조금 바깥 링에서 읽고 조금 낮춘다
-  const footRaw = Array.from({ length: 360 }, (_, az) => {
-    const d = v.footR * shape(az) * 1.1
-    return demAt(t, d * Math.sin(az * D2R), -d * Math.cos(az * D2R)) - 15
-  })
-  const foot = footRaw.map((_, az) => {
-    let s = 0
-    for (let k = -8; k <= 8; k++) s += footRaw[(az + k + 360) % 360]
-    return s / 17
-  })
+  const hires = isHires(t)
+  // 30m 격자는 벽 아래를 높게 뭉개므로, 기슭보다 조금 바깥 링에서 읽고 조금 낮춘다.
+  // 고해상도 지형은 정상에서 그 방위로 나가며 경사가 32° 아래로 처음 누그러지는 곳을 벽 밑동으로 본다
+  const footAt = (az: number): [number, number] => {
+    const sx = Math.sin(az * D2R)
+    const sz = -Math.cos(az * D2R)
+    const d0 = v.footR * shape(az) * 1.1
+    if (!hires) return [demAt(t, d0 * sx, d0 * sz) - 15, d0]
+    const lim = Math.tan(32 * D2R)
+    for (let r = 12; r < d0 * 2; r += 1) {
+      const a = demAt(t, r * sx, r * sz)
+      if ((a - demAt(t, (r + 6) * sx, (r + 6) * sz)) / 6 < lim) return [a, r]
+    }
+    return [demAt(t, d0 * sx, d0 * sz), d0]
+  }
+  const raw = Array.from({ length: 360 }, (_, az) => footAt(az))
+  const smooth = (k: 0 | 1) =>
+    raw.map((_, az) => {
+      let s = 0
+      for (let q = -8; q <= 8; q++) s += raw[(az + q + 360) % 360][k]
+      return s / 17
+    })
+  const foot = smooth(0)
+  const footRad = smooth(1)
   const F = (az: number) => foot[Math.round(((az % 360) + 360) % 360) % 360]
   const Rf = (az: number) => v.footR * shape(az)
   const steep = (az: number) => 1.7 + 1.4 * Math.max(0, Math.cos((az - sh.steepAz) * D2R)) + 0.6 * Math.max(0, Math.cos((az - sh.steepAz - 105) * D2R))
@@ -82,11 +114,22 @@ function makeRock(t: Terrain, v: View3D) {
     return r
   }
   const elev = (az: number, h: number) => F(az) + h * (S - F(az))
-  const point = (az: number, h: number, liftM = 0) => {
-    const r = radius(az, h) + liftM
-    return new THREE.Vector3((r * Math.sin(az * D2R)) / U, (elev(az, h) - BASE) / U, (-r * Math.cos(az * D2R)) / U)
+  // 고해상도 지형: 정상에서 그 방위로 걸어 나가며 그 높이 아래로 처음 내려가는 곳이 벽면
+  // (바깥에서 들어오면 남쪽의 더 높은 백운대 쪽 땅에 먼저 닿는다)
+  const demRadius = (az: number, h: number) => {
+    const e = elev(az, h)
+    const sx = Math.sin(az * D2R)
+    const sz = -Math.cos(az * D2R)
+    const max = footRad[Math.round(((az % 360) + 360) % 360) % 360] * 1.15
+    for (let r = 0; r < max; r += 0.5) if (demAt(t, r * sx, r * sz) < e) return Math.max(0, r - 0.25)
+    return max
   }
-  return { F, Rf, radius, elev, point }
+  const point = (az: number, h: number, liftM = 0) => {
+    const r = (hires ? demRadius(az, h) : radius(az, h)) + liftM
+    const y = hires ? Math.max(elev(az, h), demAt(t, r * Math.sin(az * D2R), -r * Math.cos(az * D2R))) + liftM * 0.6 : elev(az, h)
+    return new THREE.Vector3((r * Math.sin(az * D2R)) / U, (y - BASE) / U, (-r * Math.cos(az * D2R)) / U)
+  }
+  return { F, Rf, radius, elev, point, hires }
 }
 type Rock = ReturnType<typeof makeRock>
 
@@ -126,7 +169,8 @@ function rockGeometry(rock: Rock) {
 
 /** DEM 지형. 바위 자리는 기슭 높이 아래로 눌러 바위가 땅에서 솟게 한다 */
 function terrainGeometry(t: Terrain, rock: Rock) {
-  const K = 3 // 격자 보간 배수
+  const hires = isHires(t)
+  const K = hires ? 1 : 3 // 격자 보간 배수
   const R = (t.rows - 1) * K + 1
   const C = (t.cols - 1) * K + 1
   const pos = new Float32Array(R * C * 3)
@@ -139,7 +183,7 @@ function terrainGeometry(t: Terrain, rock: Rock) {
       const d = Math.hypot(x, z)
       const az = (Math.atan2(x, -z) / D2R + 360) % 360
       const rf = rock.Rf(az)
-      if (d < rf * 1.3) e = Math.min(e, rock.F(az) - 3 + Math.max(0, d - rf) * 0.8)
+      if (!hires && d < rf * 1.3) e = Math.min(e, rock.F(az) - 3 + Math.max(0, d - rf) * 0.8)
       hs[i * C + j] = e
       pos.set([x / U, (e - BASE) / U, z / U], (i * C + j) * 3)
     }
@@ -157,8 +201,15 @@ function terrainGeometry(t: Terrain, rock: Rock) {
       const e = hs[k]
       c.copy(forest).lerp(forestHi, Math.min(1, Math.max(0, (e - 350) / 400)))
       // 가파른 곳·높은 능선은 바위가 드러나게
-      const rockiness = Math.min(1, Math.max(0, (slope - 28) / 14)) * Math.min(1, Math.max(0, (e - 450) / 150))
+      const rockiness = hires
+        ? Math.min(1, Math.max(0, (slope - 34) / 14)) * Math.min(1, Math.max(0, (e - 420) / 120))
+        : Math.min(1, Math.max(0, (slope - 28) / 14)) * Math.min(1, Math.max(0, (e - 450) / 150))
       c.lerp(granite, rockiness)
+      if (hires && rockiness > 0.5) {
+        // 화강암 물때 줄무늬 (결정적 노이즈)
+        const n = 0.035 * Math.sin(j * 1.7 + i * 0.3) * Math.cos(i * 0.9 - j * 0.4)
+        c.offsetHSL(0, 0, n)
+      }
       col.set([c.r, c.g, c.b], k * 3)
     }
   const idx: number[] = []
@@ -236,7 +287,7 @@ export default function Crag3DPage() {
     if (!view) return
     fetch(view.terrain)
       .then((r) => r.json())
-      .then(setTerrain)
+      .then((t: Terrain) => setTerrain(decodeTerrain(t)))
       .catch(() => setErr(true))
   }, [view])
 
@@ -245,8 +296,21 @@ export default function Crag3DPage() {
     const el = box.current
     const rock = makeRock(terrain, view)
     const scene = new THREE.Scene()
-    scene.background = new THREE.Color('#e8edf2')
-    scene.fog = new THREE.Fog('#e8edf2', 9, 26)
+    // 하늘: 위는 짙은 파랑, 지평선 쪽은 옅게 (안개 색과 이어지게)
+    const sky = document.createElement('canvas')
+    sky.width = 2
+    sky.height = 256
+    const sg = sky.getContext('2d')!
+    const grad = sg.createLinearGradient(0, 0, 0, 256)
+    grad.addColorStop(0, '#3f7fc4')
+    grad.addColorStop(0.55, '#9cc4e8')
+    grad.addColorStop(1, '#dfe9f1')
+    sg.fillStyle = grad
+    sg.fillRect(0, 0, 2, 256)
+    const skyTex = new THREE.CanvasTexture(sky)
+    skyTex.colorSpace = THREE.SRGBColorSpace
+    scene.background = skyTex
+    scene.fog = new THREE.Fog('#d6e4ef', 9, 26)
     const cam = new THREE.PerspectiveCamera(38, el.clientWidth / el.clientHeight, 0.05, 80)
     const renderer = new THREE.WebGLRenderer({ antialias: true })
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
@@ -265,13 +329,39 @@ export default function Crag3DPage() {
     sun.shadow.normalBias = 0.02
     scene.add(sun)
 
-    const rockMesh = new THREE.Mesh(rockGeometry(rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }))
+    const rockMesh = new THREE.Mesh(
+      rock.hires ? new THREE.BufferGeometry() : rockGeometry(rock),
+      new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }),
+    )
     rockMesh.castShadow = true
     rockMesh.receiveShadow = true
-    scene.add(rockMesh)
+    if (!rock.hires) scene.add(rockMesh)
     const ground = new THREE.Mesh(terrainGeometry(terrain, rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 }))
     ground.receiveShadow = true
+    ground.castShadow = rock.hires
     scene.add(ground)
+
+    // 산길·도로: 지형 위에 흰 선
+    if (terrain.trails?.length) {
+      const trailMat = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.85 })
+      const lim = Math.min(-terrain.x0, -terrain.z0) - 5
+      for (const tr of terrain.trails) {
+        const pts: THREE.Vector3[] = []
+        for (let k = 0; k < tr.p.length - 1; k++) {
+          const [ax, az] = tr.p[k]
+          const [bx, bz] = tr.p[k + 1]
+          const n = Math.max(1, Math.ceil(Math.hypot(bx - ax, bz - az) / 4))
+          for (let q = 0; q < n; q++) {
+            const x = ax + ((bx - ax) * q) / n
+            const z = az + ((bz - az) * q) / n
+            if (Math.abs(x) < lim && Math.abs(z) < lim) pts.push(new THREE.Vector3(x / U, (demAt(terrain, x, z) + 1.2 - BASE) / U, z / U))
+          }
+        }
+        if (pts.length < 2) continue
+        const curve = new THREE.CatmullRomCurve3(pts)
+        scene.add(new THREE.Mesh(new THREE.TubeGeometry(curve, pts.length * 2, 0.004, 4), trailMat))
+      }
+    }
 
     // 이름표: 면, 주변 봉우리
     for (const f of Object.values(view.faces)) {
@@ -421,6 +511,7 @@ export default function Crag3DPage() {
         if (Array.isArray(mt)) mt.forEach((x) => x.dispose())
         else mt?.dispose()
       })
+      skyTex.dispose()
       renderer.dispose()
       el.removeChild(renderer.domElement)
       api.current = null
@@ -488,10 +579,18 @@ export default function Crag3DPage() {
       ) : (
         <p className="view3d-hint muted">끌어서 돌리고, 두 손가락(휠)으로 확대합니다. 선을 누르면 그 루트로 갑니다.</p>
       )}
-      <p className="view3d-note muted">
-        주변 지형은 실측 공개 DEM(30m 격자)입니다. 인수봉 바위는 그 격자로는 뭉개져서, 실제 정상 높이({view.summit}m)와 방위별 기슭 높이에 맞춰
-        따로 세운 근사 모양입니다. 선은 면별 개념도({placed.length}개 루트)를 감싸 붙인 것이라 위치는 대략적입니다.
-      </p>
+      {terrain && isHires(terrain) ? (
+        <p className="view3d-note muted">
+          지형은 1:1000 수치지형도의 5m 간격 등고선과 표고점으로 만든 {terrain.dx}m 격자입니다. 바위 모양도 이 실측 지형 그대로이지만, 수직벽·오버행은
+          등고선으로 다 나타나지 않아 실제보다 덜 가파르게 보일 수 있습니다. 흰 선은 지도의 산길·도로입니다. 루트 선은 면별 개념도({placed.length}개
+          루트)를 벽면에 감싸 붙인 것이라 위치는 대략적입니다.
+        </p>
+      ) : (
+        <p className="view3d-note muted">
+          주변 지형은 실측 공개 DEM(30m 격자)입니다. {crag.name} 바위는 그 격자로는 뭉개져서, 실제 정상 높이({view.summit}m)와 방위별 기슭 높이에
+          맞춰 따로 세운 근사 모양입니다. 선은 면별 개념도({placed.length}개 루트)를 감싸 붙인 것이라 위치는 대략적입니다.
+        </p>
+      )}
       <p className="view3d-note muted">{view.credit}</p>
     </div>
   )
