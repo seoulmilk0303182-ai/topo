@@ -78,12 +78,12 @@ const hash2 = (i: number, j: number) => {
   return s - Math.floor(s)
 }
 
-/** 바위 정도: 위성영상(숲/맨바위) + 아주 가파른 곳(위에서 찍은 영상엔 수직벽이 거의 안 보임) */
+/** 바위 정도: 임상도·위성영상으로 정한 값 + 아주 가파른 곳(위에서 찍은 영상엔 수직벽이 거의 안 보임) */
 function rockiness(t: Terrain, x: number, z: number, slope: number) {
   const sat = rockAt(t, x, z)
   const steep = Math.min(1, Math.max(0, (slope - 48) / 14))
   if (sat < 0) return -1
-  return Math.max(Math.min(1, Math.max(0, (sat - 0.25) / 0.5)), steep)
+  return Math.max(sat, steep)
 }
 
 const angDiff = (a: number, b: number) => ((a - b + 540) % 360) - 180
@@ -401,7 +401,10 @@ export default function Crag3DPage() {
           if (x * x + z * z > R0 * R0) continue
           const e = demAt(terrain, x, z)
           const sl = Math.atan(Math.hypot(demAt(terrain, x + 3, z) - demAt(terrain, x - 3, z), demAt(terrain, x, z + 3) - demAt(terrain, x, z - 3)) / 6) / D2R
-          if (rockiness(terrain, x, z, sl) > 0.2 || sl > 42 || hash2(i + 7, j - 3) < 0.25) continue
+          // 숲은 빽빽이, 나무가 드문드문 선 바위 지역(0.5~0.7)은 듬성듬성
+          const rk = rockiness(terrain, x, z, sl)
+          const keep = rk < 0.2 ? 0.75 : rk < 0.7 && rk > 0.45 ? 0.22 : 0
+          if (sl > 42 || hash2(i + 7, j - 3) >= keep) continue
           const hgt = 7 + hash2(i - 5, j + 9) * 6
           m4.compose(new THREE.Vector3(x / U, (e + hgt * 0.42 - BASE) / U, z / U), q, new THREE.Vector3(hgt / U, hgt / U, hgt / U))
           mats.push(m4.clone())
@@ -657,7 +660,7 @@ export default function Crag3DPage() {
       {terrain && isHires(terrain) ? (
         <p className="view3d-note muted">
           지형은 1:1000 수치지형도의 5m 간격 등고선과 표고점으로 만든 {terrain.dx}m 격자입니다. 바위 모양도 이 실측 지형 그대로이지만, 수직벽·오버행은
-          등고선으로 다 나타나지 않아 실제보다 덜 가파르게 보일 수 있습니다. 흰 선은 지도의 산길·도로입니다. 바위와 숲은 위성영상(10m)의 식생으로 나눴고, 위에서 찍은 영상에 잘 안 보이는 아주 가파른 벽은 바위로 칠했습니다. 루트 선은 면별 개념도({placed.length}개
+          등고선으로 다 나타나지 않아 실제보다 덜 가파르게 보일 수 있습니다. 흰 선은 지도의 산길·도로입니다. 바위와 숲은 산림청 임상도(1:5000)의 비산림 경계와 위성영상(10m) 식생으로 나눴고, 위에서 찍은 영상에 잘 안 보이는 아주 가파른 벽은 바위로 칠했습니다. 루트 선은 면별 개념도({placed.length}개
           루트)를 벽면에 감싸 붙인 것이라 위치는 대략적입니다.
         </p>
       ) : (
