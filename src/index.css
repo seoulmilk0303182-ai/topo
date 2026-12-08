@@ -88,12 +88,13 @@ h1, h2 { line-height: 1.25; }
 .sector h2 small { font-size: 0.9rem; font-weight: 600; }
 .sector-desc { margin: 0 0 12px; color: #57534e; font-size: 0.92rem; line-height: 1.55; }
 .sector-body { display: grid; gap: 12px; }
-.sector-topo { position: sticky; top: calc(var(--topbar) + var(--secnav)); z-index: 5; background: var(--bg); padding: 4px 0 6px; }
+/* 모바일은 개념도를 고정하지 않는다 (스크롤해도 따라오지 않게). 데스크톱은 목록 옆에 고정 */
+.sector-topo { position: relative; background: var(--bg); padding: 4px 0 6px; }
 .sector-topo .topo { max-width: calc(var(--mh, 42vh) * var(--a, 1)) !important; }
 @media (min-width: 860px) {
   .sector-body { grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr); align-items: start; gap: 20px; }
   .sector-body.no-topo { grid-template-columns: minmax(0, 720px); }
-  .sector-topo { padding: 0; }
+  .sector-topo { position: sticky; top: calc(var(--topbar) + var(--secnav)); z-index: 5; padding: 0; }
   .sector-topo .topo { max-width: calc(72vh * var(--a, 1)) !important; }
 }
 
