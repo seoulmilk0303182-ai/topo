@@ -1,4 +1,4 @@
-import type { Crag, FieldInfo } from '../types'
+import type { Crag, FieldInfo, Source } from '../types'
 
 /**
  * 현장 정보: 하강·하산, 장비, 확보물 상태, 이용 제한, (접근 정보가 없던 암장의) 가는 길.
@@ -101,14 +101,84 @@ const PARK: [RegExp, string][] = [
   [/월악산/, '월악산국립공원'],
 ]
 
+
+/**
+ * 인터넷 조사로 채운 가는 길·주차 (책에 없거나 바뀐 것). 원문은 출처로 남기고 사실만 요약한다.
+ * approach·parking 은 암장에 값이 없을 때만 넣는다.
+ */
+type WebInfo = { approach?: string; parking?: string; descent?: string; gear?: string; protection?: string; src: Omit<Source, 'permission'>[] }
+const ONUL = (id: string, title: string, date: string) => ({ kind: 'blog' as const, title, url: `https://m.blog.naver.com/onulbawi/${id}`, author: '오늘바위', date, note: '주차·어프로치 정리' })
+const WEB: Record<string, WebInfo> = {
+  'bk-62': {
+    parking: '북한산생태공원 A 공영주차장 (은평구 불광동 630-4, 십여 대 — 자리가 적어 대중교통 권장, 3호선·6호선 불광역에서 걸어서 접근 가능)',
+    approach: '주차장 앞 카페 건물 오른쪽 시멘트 비탈길로 약 20분 올라 등산로를 만나면 오른쪽으로 조금 내려가 암장 (총 20~25분). B 주차장 쪽 족두리봉 우회길은 1시간 가까이 걸리니 피할 것',
+    src: [
+      { kind: 'blog', title: '수리봉 암장 어프로치 (주차·들머리)', url: 'https://m.blog.naver.com/zhfal68/223619960306', author: 'zhfal68', date: '2024-10', note: '주차장·들머리·소요 시간, 개념도 컬러 사진' },
+      { kind: 'blog', title: '9월 북한산 수리봉 암장', url: 'https://m.blog.naver.com/aimhigh777_/224420454711', author: 'aimhigh777_', date: '2025-09', note: '어프로치 22분 기록' },
+      { kind: 'blog', title: '슬랩의 성지 수리봉', url: 'https://m.blog.naver.com/mylifeisforever/223712603822', author: 'mylifeisforever', date: '2024-12', note: '불광역 → 북한산 생태공원 → 족두리봉 방향 들머리' },
+    ],
+  },
+  'bk-90': {
+    parking: '학도암(노원구 중계로14다길 89) 앞 공터 — 평일만 가능, 주말은 노원침례교회(중계로14다길 79) 부근 공터. 둘 다 자리가 적음',
+    approach: '학도암 오른쪽 길로 올라 이정표에서 왼쪽 등산로 → 볼더 바위 지나 넓은 공터에서 왼쪽 길 → 오른쪽에 암장 표지판 (10~15분, 나무에 흰 띠 표시)',
+    src: [
+      ONUL('224332032514', '불암산 학도암 한성대암장 슬랩등반 개념도 어프로치', '2025'),
+      { kind: 'blog', title: '불암산 학도암 한성대암장 주차 및 어프로치', url: 'https://m.blog.naver.com/kyutang87/224238638751', author: 'kyutang87', date: '2025', note: '주말 주차 불가·임시 주차 공터' },
+    ],
+  },
+  'bk-67': {
+    parking: '삼막사 노상 공영주차장 (1일 6,000원, 화장실은 주차장)',
+    approach: '주차장에서 삼막사 방향 도로 왼쪽 반사경 아래로 내려가 계곡 건넘 → 왼쪽 펜스 낀 샛길 → 다시 계곡 건너 오른쪽 완만한 길 (짧음, 남향)',
+    src: [ONUL('224379193410', '안양 삼성산 숨은암장 가는법 개념도 어프로치', '2025')],
+  },
+  'bk-68': {
+    parking: '안양예술공원 공영주차장',
+    approach: '주차장에서 생태예술공원 방향 산길 → 명상의 숲 이정표 지나 삼막사 이정표 갈림길에서 오른쪽 → 핑크 리본 부근에서 왼쪽으로 빠져 오르면 용암장 (약 30분)',
+    src: [ONUL('224400409027', '안양 삼성산 용암장 등반정보 개념도', '2025'), ONUL('224437765263', '안양 삼성산 용암장 개념도 어프로치', '2025')],
+  },
+  'bk-seodaemun-ansan': {
+    approach: '3호선 무악재역 3번 출구 → 무악재 방향 3분, 오른쪽 골목으로 안산 쪽 콘크리트 길 → 왼쪽 계단 등산로 → 갈림길 오른쪽 → 약수터 지나 정자 옆 샛길 (대중교통 권장)',
+    src: [{ kind: 'blog', title: '안산 암장 가는길 어프로치', url: 'https://m.blog.naver.com/alsgh5015/222646598326', author: 'alsgh5015', date: '2022-02', note: '무악재역에서 가는 길' }],
+  },
+  seoninbong: {
+    parking: '도봉산 공영주차장 (08:00 개장, 10분당 170원) — 도봉산역에서 걸어도 됨',
+    src: [ONUL('224480077615', '도봉산 공영 주차장과 석굴암 방향 선인봉 어프로치', '2025')],
+  },
+  'daedun-yongmungol': {
+    parking: '대둔산 집단시설지구에서 대전 방향으로 약 300m 오른쪽 도로변 주차장 → 대전 쪽으로 50m 가다 왼쪽 용문골 등산로',
+    descent: '대부분 루트를 따라 바로 하강',
+    gear: '로프 2동, 대부분 퀵드로만으로 충분(크랙 구간 일부 프렌드). 식수는 용문골 암자(신선암)에서',
+    protection: '노후 볼트는 대전산악연맹 구조대가 전체 보수 (2014년 기사 기준)',
+    src: [{ kind: 'blog', title: '대둔산 용문골 암장 (월간 산 기사 발췌)', url: 'https://m.blog.naver.com/musemuse70/220213729746', author: 'musemuse70', date: '2014-12', note: '주차·접근 거리·장비·하강' }],
+  },
+  'seonun-sokbawi': {
+    parking: '선운산도립공원 공영주차장(넓음) — 주차장에서 속살바위까지 40~50분(평지 35분 + 오르막 10분)',
+    src: [{ kind: 'blog', title: '선운산 속살바위 투구바위 주차 어프로치 정보', url: 'https://m.blog.naver.com/heei407/223452164697', author: 'heei407', date: '2024-05', note: '주차장·구간별 소요 시간' }],
+  },
+  'seonun-tugubawi': {
+    parking: '선운산도립공원 공영주차장 — 속살바위를 거쳐 약 50분',
+    src: [{ kind: 'blog', title: '선운산 속살바위 투구바위 주차 어프로치 정보', url: 'https://m.blog.naver.com/heei407/223452164697', author: 'heei407', date: '2024-05', note: '주차장·구간별 소요 시간' }],
+  },
+}
+
+function withWeb(c: Crag): Crag {
+  const w = WEB[c.id]
+  if (!w) return c
+  const sources = [...c.sources, ...w.src.filter((s) => !c.sources.some((o) => o.url === s.url)).map((s) => ({ ...s, permission: 'reference' as const }))]
+  const extra: Partial<FieldInfo> = {}
+  for (const k of ['descent', 'gear', 'protection'] as const) if (w[k] && !c.field?.[k]) extra[k] = w[k]
+  const field = Object.keys(extra).length ? { ...(c.field ?? { src: [] }), ...extra, src: [...(c.field?.src ?? []), ...w.src.map((s) => `${s.author} 블로그`)] } : c.field
+  return { ...c, approach: c.approach ?? w.approach, parking: c.parking ?? w.parking, sources, field }
+}
+
 export function withFieldInfo(crags: Crag[]): Crag[] {
-  return crags.map((c) => {
+  return crags.map(withWeb).map((c) => {
     const own = INFO[c.id]
     const text = `${c.name} ${c.address} ${c.group ?? ''}`
     let park = PARK.find(([re]) => re.test(text))?.[1]
     if (!park && /계룡산/.test(text) && c.region === '충청') park = '계룡산국립공원'
     if (!own && !park) return c
-    const field: FieldInfo = { ...own, src: own?.src ?? [] }
+    const field: FieldInfo = { ...c.field, ...own, src: [...(c.field?.src ?? []), ...(own?.src ?? [])] }
     if (park) field.park = park
     if (field.approach && c.approach) delete field.approach
     const cautions = field.alert ? [field.alert, ...(c.cautions ?? [])] : c.cautions

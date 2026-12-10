@@ -83,7 +83,7 @@ function FieldInfoBox({ f }: { f: FieldInfo }) {
           </div>
         )}
       </dl>
-      {f.src.length > 0 && <p className="muted small field-src">근거: {f.src.join(', ')} — 책이 나온 뒤 바뀌었을 수 있으니 현장에서 확인하세요.</p>}
+      {f.src.length > 0 && <p className="muted small field-src">근거: {f.src.join(', ')} — {f.src.every((x) => x.startsWith('「')) ? '책이 나온 뒤' : '글을 쓴 뒤'} 바뀌었을 수 있으니 현장에서 확인하세요.</p>}
     </details>
   )
 }
