@@ -27,6 +27,7 @@ interface WebCrag {
   lng: number
   latlng_confident?: boolean
   approach?: string
+  parking?: string
   descent?: string
   gear?: string
   notes?: string
@@ -94,6 +95,7 @@ function toCrag(c: WebCrag): Crag {
     styles,
     description: c.notes ?? '',
     approach: [c.approach, c.descent && `하강: ${c.descent}`, c.gear && `장비: ${c.gear}`].filter(Boolean).join('\n'),
+    parking: c.parking,
     updatedAt: '2026-12-04',
     sources: c.sources.map((s) => ({ id: `${c.id}:${s.id}`, kind: s.kind, title: s.title, url: s.url, author: s.author, date: s.date, permission: 'reference', accessedAt: '2026-12-04', note: s.what })),
     sectors,

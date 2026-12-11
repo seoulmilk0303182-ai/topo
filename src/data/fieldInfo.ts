@@ -1,4 +1,5 @@
 import type { Crag, FieldInfo, Source } from '../types'
+import webInfo from './webInfo.json'
 
 /**
  * 현장 정보: 하강·하산, 장비, 확보물 상태, 이용 제한, (접근 정보가 없던 암장의) 가는 길.
@@ -106,7 +107,7 @@ const PARK: [RegExp, string][] = [
  * 인터넷 조사로 채운 가는 길·주차 (책에 없거나 바뀐 것). 원문은 출처로 남기고 사실만 요약한다.
  * approach·parking 은 암장에 값이 없을 때만 넣는다.
  */
-type WebInfo = { approach?: string; parking?: string; descent?: string; gear?: string; protection?: string; src: Omit<Source, 'permission'>[] }
+type WebInfo = { approach?: string; parking?: string; descent?: string; gear?: string; protection?: string; rules?: string; src: Omit<Source, 'permission'>[] }
 const ONUL = (id: string, title: string, date: string) => ({ kind: 'blog' as const, title, url: `https://m.blog.naver.com/onulbawi/${id}`, author: '오늘바위', date, note: '주차·어프로치 정리' })
 const WEB: Record<string, WebInfo> = {
   'bk-62': {
@@ -161,12 +162,18 @@ const WEB: Record<string, WebInfo> = {
   },
 }
 
+/** 블로그 조사 묶음 (webInfo.json): src 는 [제목, 주소, 글쓴이, 날짜, 메모] */
+type RawWebInfo = Omit<WebInfo, 'src'> & { src: [string, string, string, string, string][] }
+for (const [id, w] of Object.entries(webInfo as unknown as Record<string, RawWebInfo>)) {
+  WEB[id] ??= { ...w, src: w.src.map(([title, url, author, date, note]) => ({ kind: 'blog' as const, title, url, author, date, note })) }
+}
+
 function withWeb(c: Crag): Crag {
   const w = WEB[c.id]
   if (!w) return c
   const sources = [...c.sources, ...w.src.filter((s) => !c.sources.some((o) => o.url === s.url)).map((s) => ({ ...s, permission: 'reference' as const }))]
   const extra: Partial<FieldInfo> = {}
-  for (const k of ['descent', 'gear', 'protection'] as const) if (w[k] && !c.field?.[k]) extra[k] = w[k]
+  for (const k of ['descent', 'gear', 'protection', 'rules'] as const) if (w[k] && !c.field?.[k]) extra[k] = w[k]
   const field = Object.keys(extra).length ? { ...(c.field ?? { src: [] }), ...extra, src: [...(c.field?.src ?? []), ...w.src.map((s) => `${s.author} 블로그`)] } : c.field
   return { ...c, approach: c.approach ?? w.approach, parking: c.parking ?? w.parking, sources, field }
 }
