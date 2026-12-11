@@ -14,6 +14,8 @@ export interface BookRoute {
   pts?: BP[]
   type?: Route['type']
   notes?: string
+  /** 피치별은 모르고 전체 최고 난이도만 알 때 */
+  g?: string
 }
 export interface BookPage {
   vol: 1 | 2
@@ -85,7 +87,7 @@ export function bookSector(pg: BookPage, existing: Route[] = [], prefix = `b${pg
       id: prefix + d.n,
       number: d.n,
       name: d.name,
-      grade: hardestPitch(pitches.map((p) => p.grade)),
+      grade: d.g ?? hardestPitch(pitches.map((p) => p.grade)),
       type: d.type ?? (multi ? 'multipitch' : 'sport'),
       lengthM: total || undefined,
       pitches: multi ? pitches : undefined,

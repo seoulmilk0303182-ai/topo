@@ -222,12 +222,14 @@ function CragView({ crag }: { crag: Crag }) {
         )}
       </header>
 
-      {crag.sectors.length === 0 ? (
+      {crag.sectors.every((s) => s.routes.length === 0) ? (
         <section className="empty">
-          <h2>개념도 준비 중</h2>
+          <h2>{crag.sectors.length === 0 ? '개념도 준비 중' : '루트 목록 준비 중'}</h2>
           <p>
-            아직 이 암장의 개념도가 없습니다. 직접 찍은 사진이나 허락받은 자료로{' '}
-            <Link to="/editor">개념도를 만들어</Link> 기여해 주세요.
+            {crag.sectors.length === 0
+              ? '아직 이 암장의 개념도가 없습니다.'
+              : '아직 루트 이름·난이도가 정리되어 공개된 자료가 없습니다(개척 중인 암장이면 안내판이 생긴 뒤 채웁니다). 위의 가는 길·주차 정보와 아래 출처를 참고하세요.'}{' '}
+            직접 찍은 사진이나 허락받은 자료로 <Link to="/editor">개념도를 만들어</Link> 기여해 주세요.
           </p>
         </section>
       ) : (

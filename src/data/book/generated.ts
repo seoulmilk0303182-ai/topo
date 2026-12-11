@@ -76792,7 +76792,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 8,
 "name": "마당(Yard)",
 "p": [
-"?"
+"5.10b"
 ],
 "pts": [
 [
@@ -76832,7 +76832,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.0
 ]
 ],
-"type": "trad"
+"type": "trad",
+"notes": "난이도 5.10b는 책에 없어 블로그(anka71 2015, edunix) 기준"
 },
 {
 "n": 9,
@@ -121862,17 +121863,19 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 34,
 "name": "준수랑 아빠랑 (Junsu and father together)",
 "p": [
-"?"
+"5.13a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.13a는 책에 없어 블로그(songclimber 2025, somang5014 2024) 기준"
 },
 {
 "n": 35,
 "name": "어딘가 너머 무지개 (Somewhere over the rainbow)",
 "p": [
-"?"
+"5.12c"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.12c는 책에 없어 블로그(yoomin113, zzooday, jjunmh) 기준"
 },
 {
 "n": 36,
@@ -125861,7 +125864,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 34.3
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10a",
+"notes": "최고 난이도 5.10a(피치별 미상)는 책에 없어 블로그(wskim3278 2020, gksdnfl012) 기준"
 },
 {
 "n": 4,
@@ -126196,7 +126201,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치에 턱(오버행) 구간"
+"notes": "1피치에 턱(오버행) 구간. 최고 난이도 5.11b(피치별 미상)는 책에 없어 블로그(gksdnfl012, wskim3278, marter40) 기준",
+"g": "5.11b"
 },
 {
 "n": 9,
@@ -126341,7 +126347,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치에 턱(오버행) 구간"
+"notes": "1피치에 턱(오버행) 구간. 최고 난이도 5.10(피치별 미상)는 책에 없어 블로그(gksdnfl012, wskim3278; 5.10a라는 글도 1곳) 기준",
+"g": "5.10"
 },
 {
 "n": 11,
@@ -127304,7 +127311,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "리지 루트. 하늘벽 위 능선을 따라 이어지며 중간에 여러 곳에서 하강 탈출 가능"
+"notes": "리지 루트. 하늘벽 위 능선을 따라 이어지며 중간에 여러 곳에서 하강 탈출 가능. 최고 난이도 5.10c(피치별 미상)는 책에 없어 블로그(rockcrawler 2023, duryusan) 기준",
+"g": "5.10c"
 }
 ],
 "img": "topos/bk2-088.webp",
@@ -128351,7 +128359,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 5,
 "name": "인동초2 (Indongcho 2)",
 "p": [
-"?"
+"5.13a"
 ],
 "pts": [
 [
@@ -128392,7 +128400,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전주바위오름팀"
+"notes": "개척 전주바위오름팀. 난이도 5.13a는 책에 없어 블로그(dosxmanswjd 2023, jjunmh 2021) 기준"
 },
 {
 "n": 6,
@@ -141455,9 +141463,10 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 1,
 "name": "미완성",
 "p": [
-"?"
+"5.12a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.12a는 책에 없어 블로그(everlite, sudony) 기준"
 },
 {
 "n": 2,
@@ -141551,7 +141560,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 7,
 "name": "고독한 천사",
 "p": [
-"?"
+"5.12a/b"
 ],
 "pts": [
 [
@@ -141583,7 +141592,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.1
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.12a/b는 책에 없어 블로그(everlite, sudony) 기준"
 },
 {
 "n": 8,

@@ -107,7 +107,7 @@ const PARK: [RegExp, string][] = [
  * 인터넷 조사로 채운 가는 길·주차 (책에 없거나 바뀐 것). 원문은 출처로 남기고 사실만 요약한다.
  * approach·parking 은 암장에 값이 없을 때만 넣는다.
  */
-type WebInfo = { approach?: string; parking?: string; descent?: string; gear?: string; protection?: string; rules?: string; src: Omit<Source, 'permission'>[] }
+type WebInfo = { approach?: string; parking?: string; descent?: string; gear?: string; protection?: string; rules?: string; alert?: string; src: Omit<Source, 'permission'>[] }
 const ONUL = (id: string, title: string, date: string) => ({ kind: 'blog' as const, title, url: `https://m.blog.naver.com/onulbawi/${id}`, author: '오늘바위', date, note: '주차·어프로치 정리' })
 const WEB: Record<string, WebInfo> = {
   'bk-62': {
@@ -173,7 +173,7 @@ function withWeb(c: Crag): Crag {
   if (!w) return c
   const sources = [...c.sources, ...w.src.filter((s) => !c.sources.some((o) => o.url === s.url)).map((s) => ({ ...s, permission: 'reference' as const }))]
   const extra: Partial<FieldInfo> = {}
-  for (const k of ['descent', 'gear', 'protection', 'rules'] as const) if (w[k] && !c.field?.[k]) extra[k] = w[k]
+  for (const k of ['descent', 'gear', 'protection', 'rules', 'alert'] as const) if (w[k] && !c.field?.[k]) extra[k] = w[k]
   const field = Object.keys(extra).length ? { ...(c.field ?? { src: [] }), ...extra, src: [...(c.field?.src ?? []), ...w.src.map((s) => `${s.author} 블로그`)] } : c.field
   return { ...c, approach: c.approach ?? w.approach, parking: c.parking ?? w.parking, sources, field }
 }
@@ -184,7 +184,7 @@ export function withFieldInfo(crags: Crag[]): Crag[] {
     const text = `${c.name} ${c.address} ${c.group ?? ''}`
     let park = PARK.find(([re]) => re.test(text))?.[1]
     if (!park && /계룡산/.test(text) && c.region === '충청') park = '계룡산국립공원'
-    if (!own && !park) return c
+    if (!own && !park) return c.field?.alert ? { ...c, cautions: [c.field.alert, ...(c.cautions ?? [])] } : c
     const field: FieldInfo = { ...c.field, ...own, src: [...(c.field?.src ?? []), ...(own?.src ?? [])] }
     if (park) field.park = park
     if (field.approach && c.approach) delete field.approach
