@@ -5,3 +5,5 @@ dev-dist
 .DS_Store
 __pycache__/
 src/data/gen/
+handoff/miner/cache/
+*.zip
