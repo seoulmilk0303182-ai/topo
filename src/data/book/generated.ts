@@ -106452,7 +106452,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "인공(Ao) 볼트 사다리, 중간에 동판"
+"notes": "인공(Ao) 볼트 사다리, 중간에 동판. 책 판독값 'Ao'는 인공등반 등급 A0(영)으로 보정",
+"g": "A0"
 },
 {
 "n": 18,

@@ -305,7 +305,7 @@ export const jinneolHaebyeok: Crag = {
   sources: [
     src(JN, 'cafe', '[사천] 삼천포 진널 해벽 개념도', 'https://cafe.daum.net/chuncle/Fh5a/94', '춘천클라이머스 카페', '2016', '손글씨 루트 목록(이름·난이도·볼트 수)과 구역별 사진 개념도'),
     src('jm', 'blog', '[삼천포 진널해벽] 당신의 하늘', 'https://m.blog.naver.com/jjunmh/80188744330', 'jjunmh', '2010년대', '당신의 하늘 5.12a, 인어공주·파도소리·수평선너머·까만소 이름'),
-    src('gi2024', 'blog', '경남 사천 삼천포 진널해벽, 딥워터솔로잉 가능한 자연암벽', 'https://m.blog.naver.com/growing_island/223563514954', '다이브', '2024-08-28', '주차·어프로치, 빠삐용'),
+    src('gi2024', 'blog', '경남 사천 삼천포 진널해벽, 딥워터솔로잉 가능한 자연암벽', 'https://m.blog.naver.com/growing_island/223563514954', '다이브', '2024-08-28', '주차·어프로치, 빠삐용 (2026-12 재확인 시 비공개 글로 바뀜)'),
   ],
   sectors: [
     { id: 'a', name: '진널 해벽 1~8', topo: lay(jinneol.slice(0, 8), 16, 1.3), routes: jinneol.slice(0, 8) },

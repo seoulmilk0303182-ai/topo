@@ -254,7 +254,7 @@ export const ganhyeon: Crag = {
       date: '2024-09-11',
       permission: 'reference',
       accessedAt: '2026-12-02',
-      note: '안내판 사진, 주차장·어프로치 정보',
+      note: '안내판 사진, 주차장·어프로치 정보 (2026-12 재확인 시 비공개 글로 바뀜)',
     },
     {
       id: 'old2007',
@@ -285,7 +285,7 @@ export const ganhyeon: Crag = {
       url: 'http://kormp.co.kr/kmpdb/6343',
       permission: 'reference',
       accessedAt: '2026-12-02',
-      note: '검색 요약으로만 확인(신토불이 5.13a, 1004 5.13c/d). 사이트 직접 접속 불가',
+      note: '검색 요약으로만 확인(신토불이 5.13a, 1004 5.13c/d). 사이트 직접 접속 불가 (2026-12 재확인도 접속 불가)',
     },
     {
       id: 'b2024b',
