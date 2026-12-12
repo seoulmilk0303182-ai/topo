@@ -393,22 +393,16 @@ input[type='checkbox'] { padding: 0; }
 .kmap-go { border: 0; background: none; color: #c2410c; font-weight: 600; padding: 0; cursor: pointer; font-size: 14px; }
 .kmap-x { position: absolute; top: 4px; right: 6px; border: 0; background: none; font-size: 18px; line-height: 1; color: #78716c; cursor: pointer; }
 
-/* 내장 지도 (CragMap.tsx): 점·묶음·이름표 */
+/* 내장 지도 (CragMap.tsx): 산·지역 점과 이름표 */
 .cm { position: relative; }
-.cm-dot, .cm-n { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); border-radius: 50%; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
-.cm-dot { width: 12px; height: 12px; background: #ea580c; border: 2px solid #fff; }
-.cm-n { min-width: 24px; height: 24px; padding: 0 4px; box-sizing: border-box; background: #c2410c; border: 2px solid #fff; color: #fff; font: 700 12px/20px system-ui, sans-serif; text-align: center; }
-.cm-label { position: absolute; top: 0; transform: translateY(-50%); white-space: nowrap; font: 600 12.5px/1 system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #292524; padding: 3px 5px; border-radius: 4px; background: rgba(255,255,255,.82); cursor: pointer; text-shadow: 0 0 2px #fff; }
-.cm-label.cm-r { left: 9px; }
-.cm-label.cm-l { right: 9px; }
-.cm-label.cm-group.cm-r { left: 14px; }
-.cm-label.cm-group.cm-l { right: 14px; }
+.cm-dot { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); width: 12px; height: 12px; border-radius: 50%; background: #ea580c; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); cursor: pointer; }
+.cm-dot.cm-multi { width: 14px; height: 14px; background: #c2410c; box-shadow: 0 0 0 2px rgba(194,65,12,.25), 0 1px 3px rgba(0,0,0,.3); }
+.cm-label { position: absolute; top: 0; transform: translateY(-50%); white-space: nowrap; font: 600 12.5px/1 system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #292524; padding: 3px 5px; border-radius: 4px; background: rgba(255,255,255,.85); cursor: pointer; }
+.cm-label.cm-r { left: 10px; }
+.cm-label.cm-l { right: 10px; }
 .cm-label.cm-t, .cm-label.cm-b { left: 0; }
-.cm-label.cm-t { transform: translate(-50%, calc(-100% - 8px)); }
-.cm-label.cm-b { transform: translate(-50%, 8px); }
-.cm-label.cm-group.cm-t { transform: translate(-50%, calc(-100% - 13px)); }
-.cm-label.cm-group.cm-b { transform: translate(-50%, 13px); }
-.cm-label.cm-group { color: #9a3412; }
+.cm-label.cm-t { transform: translate(-50%, calc(-100% - 9px)); }
+.cm-label.cm-b { transform: translate(-50%, 9px); }
 .cm:hover { z-index: 2000 !important; }
 .cm:hover .cm-label { background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.2); }
 .cm-prov { pointer-events: none; }
@@ -419,5 +413,6 @@ input[type='checkbox'] { padding: 0; }
 .cm-pop-meta { color: #44403c; font-size: 13px; margin: 2px 0 6px; }
 .cm-pop-list { list-style: none; padding: 0; margin: 6px 0 0; max-height: 220px; overflow: auto; }
 .cm-pop-list li { padding: 3px 0; border-top: 1px solid #f0ece6; }
+.cm-pop-place + .cm-pop-place { margin-top: 8px; }
 /* 온라인 타일은 옅게 — 암장 점·이름이 먼저 보이도록 */
-.map-tiles .leaflet-tile-pane { filter: saturate(0.3) brightness(1.07) contrast(0.85); }
+.map-vector .leaflet-tile-pane { filter: saturate(0.3) brightness(1.07) contrast(0.85); }

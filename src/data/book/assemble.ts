@@ -53,7 +53,7 @@ const PLACE: [string, [number, number]][] = [
   ['거제도 애바위', [34.88, 128.62]],
   ['고래바위', [34.84, 128.42]],
   ['신선바위', [34.84, 128.42]],
-  ['나이스뵌트', [37.65, 126.98]],
+  ['나이스봔트', [37.65, 126.98]],
 ]
 const placeOf = (e: BookEntry) => PLACE.find(([k]) => [e.crag, e.area, e.page.title].some((x) => x?.includes(k)))?.[1]
 const regionOf = (r: string) => REGIONS.find((x) => r.includes(x.slice(0, 2))) ?? (r.includes('서울') || r.includes('경기') ? '서울·경기' : '강원')

@@ -18,9 +18,10 @@ import { GradeRange, gradeRange } from './CragCard'
  * 앱 빌드에서는 OSM 타일을 쓰지 않는다 (OSM 타일 서버 이용 정책 — 앱 지도는 카카오맵, KakaoMap.tsx).
  *
  * 읽기 쉽게:
- *  - 화면에서 가까이 붙은 암장은 숫자 동그라미 하나로 묶고 산·지역 이름을 붙인다 (누르면 확대)
- *  - 따로 떨어진 암장은 점 옆에 이름. 이름끼리 겹치면 덜 중요한(루트 적은) 쪽 이름은 숨기고
- *    점에 손을 올리면 보인다
+ *  - 점 하나 = 산·지역 하나, 이름표는 산·지역 이름만 (예: "용화산 새남·장수바위" → 용화산).
+ *    눌러서 그 안의 암장을 고른다
+ *  - 화면에서 겹치는 산·지역은 점 하나로 합치고 "북한산·도봉산"처럼 이름을 잇는다 (누르면 확대)
+ *  - 이름끼리 겹치면 루트가 적은 쪽 이름은 숨기고, 점에 손을 올리면 보인다
  *  - 지도 타일이 없을 때는 도 이름을 옅게 깐다
  */
 export default function CragMap({ crags }: { crags: Crag[] }) {
@@ -48,7 +49,7 @@ export default function CragMap({ crags }: { crags: Crag[] }) {
       zoomDelta={0.5}
       minZoom={6}
       maxZoom={14}
-      className={tilesOk ? 'map map-tiles' : 'map map-vector'}
+      className="map map-vector"
       scrollWheelZoom
     >
       {/* 타일이 보이면 내장 경계는 투명하게 (육지 위 타일을 가리지 않게) */}
@@ -151,23 +152,42 @@ function ProvinceLabels() {
   )
 }
 
-// ── 암장 점·묶음·이름 ─────────────────────────────
+// ── 산·지역 점과 이름 ─────────────────────────────
+
+/** 지도에 찍는 한 곳 = 산·지역 하나 (예: 용화산, 북한산). 그 안의 암장은 눌러서 고른다 */
+type Place = { key: string; name: string; at: [number, number]; crags: Crag[]; weight: number }
+
+function placesOf(crags: Crag[]): Place[] {
+  const m = new Map<string, Crag[]>()
+  for (const c of crags) {
+    const k = `${c.region}|${cragGroup(c)}`
+    m.set(k, [...(m.get(k) ?? []), c])
+  }
+  return [...m.entries()].map(([key, cs]) => {
+    // 위치: 구성 암장 평균에 가장 가까운 실제 암장 자리 (바다 한가운데 찍히지 않게)
+    const lat = cs.reduce((s, c) => s + c.location.lat, 0) / cs.length
+    const lng = cs.reduce((s, c) => s + c.location.lng, 0) / cs.length
+    const near = cs.reduce((a, b) => (Math.hypot(b.location.lat - lat, b.location.lng - lng) < Math.hypot(a.location.lat - lat, a.location.lng - lng) ? b : a))
+    const sorted = [...cs].sort((a, b) => routeCount(b) - routeCount(a))
+    return { key, name: cragGroup(cs[0]), at: [near.location.lat, near.location.lng], crags: sorted, weight: cs.reduce((s, c) => s + routeCount(c), 0) }
+  })
+}
 
 type Item = {
   key: string
   at: [number, number]
-  crags: Crag[]
-  /** 이름표 (묶음이면 산·지역 이름) */
+  /** 화면에서 겹쳐 하나로 합친 산·지역들 (보통 하나) */
+  places: Place[]
   label: string
   /** 이름표를 놓은 쪽 (오른쪽·왼쪽·위·아래). null = 겹쳐서 숨김 */
   side: 'r' | 'l' | 't' | 'b' | null
-  /** 묶음을 눌렀을 때 확대하면 풀리는가 (아니면 목록 팝업) */
+  /** 여러 곳이 합쳐진 점을 눌렀을 때 확대하면 풀리는가 (아니면 목록 팝업) */
   zoomable: boolean
 }
 
-const MERGE_PX = 32 // 점 중심이 이만큼 가까우면 묶음
+const MERGE_PX = 22 // 점 중심이 이만큼 가까우면 하나로
 const DOT_R = 7
-const CLUSTER_R = 12
+const MULTI_R = 8
 
 let ctx: CanvasRenderingContext2D | null = null
 function textWidth(s: string) {
@@ -177,55 +197,40 @@ function textWidth(s: string) {
   return ctx.measureText(s).width
 }
 
-function clusterLabel(cs: Crag[]) {
-  const count = new Map<string, number>()
-  for (const c of cs) count.set(cragGroup(c), (count.get(cragGroup(c)) ?? 0) + 1)
-  const gs = [...count.entries()].sort((a, b) => b[1] - a[1]).map(([g]) => g)
-  if (gs.length === 1) return gs[0]
-  if (gs.length === 2) return `${gs[0]}·${gs[1]}`
-  return `${gs[0]} 등`
-}
+const placesLabel = (ps: Place[]) => (ps.length === 1 ? ps[0].name : ps.length === 2 ? `${ps[0].name}·${ps[1].name}` : `${ps[0].name} 등`)
 
 type Box = [number, number, number, number] // x1 y1 x2 y2
 const hit = (a: Box, b: Box) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]
 
-function layout(crags: Crag[], map: L.Map, zoom: number, view: Box): Item[] {
-  const weight = (c: Crag) => routeCount(c)
-  const sorted = [...crags].sort((a, b) => weight(b) - weight(a))
-  const groups: { px: L.Point; crags: Crag[] }[] = []
-  for (const c of sorted) {
-    const p = map.project([c.location.lat, c.location.lng], zoom)
-    const g = groups.find((g) => g.px.distanceTo(p) < MERGE_PX)
-    if (g) g.crags.push(c)
-    else groups.push({ px: p, crags: [c] })
+function layout(places: Place[], map: L.Map, zoom: number, view: Box): Item[] {
+  const sorted = [...places].sort((a, b) => b.weight - a.weight)
+  const merged: { px: L.Point; places: Place[] }[] = []
+  for (const p of sorted) {
+    const px = map.project(p.at, zoom)
+    const g = merged.find((g) => g.px.distanceTo(px) < MERGE_PX)
+    if (g) g.places.push(p)
+    else merged.push({ px, places: [p] })
   }
-  // 묶음 위치 = 구성원 평균
-  const items = groups.map((g) => {
-    const lat = g.crags.reduce((s, c) => s + c.location.lat, 0) / g.crags.length
-    const lng = g.crags.reduce((s, c) => s + c.location.lng, 0) / g.crags.length
-    const px = map.project([lat, lng], zoom)
-    const multi = g.crags.length > 1
+  const items = merged.map((g) => {
+    const multi = g.places.length > 1
     let zoomable = false
     if (multi) {
-      const b = L.latLngBounds(g.crags.map((c) => [c.location.lat, c.location.lng]))
       const max = map.getMaxZoom()
-      const pts = g.crags.map((c) => map.project([c.location.lat, c.location.lng], max))
+      const pts = g.places.map((p) => map.project(p.at, max))
       const spread = Math.hypot(Math.max(...pts.map((q) => q.x)) - Math.min(...pts.map((q) => q.x)), Math.max(...pts.map((q) => q.y)) - Math.min(...pts.map((q) => q.y)))
-      // 가장 크게 확대해도 붙어 있는 묶음(같은 바위의 여러 벽 등)은 확대 대신 목록
-      zoomable = spread >= MERGE_PX && Math.min(map.getBoundsZoom(b.pad(0.3)), max) > zoom + 0.4
+      zoomable = spread >= MERGE_PX && Math.min(map.getBoundsZoom(L.latLngBounds(g.places.map((p) => p.at)).pad(0.3)), max) > zoom + 0.4
     }
-    return { px, item: { key: g.crags.map((c) => c.id).join('+'), at: [lat, lng] as [number, number], crags: g.crags, label: multi ? clusterLabel(g.crags) : g.crags[0].name, side: null as Item['side'], zoomable } }
+    return { px: g.px, item: { key: g.places.map((p) => p.key).join('+'), at: g.places[0].at, places: g.places, label: placesLabel(g.places), side: null as Item['side'], zoomable } }
   })
-  // 이름표 자리: 점들을 먼저 장애물로 두고, 큰 묶음·루트 많은 암장부터 오른쪽 → 왼쪽 → 위 → 아래 순으로 빈자리를 찾는다
-  // (점 가장자리에 살짝 걸치는 건 괜찮게 장애물은 점보다 조금 작게)
+  // 이름표 자리: 점들을 먼저 장애물로 두고(점보다 조금 작게), 루트 많은 곳부터 오른쪽 → 왼쪽 → 위 → 아래로 빈자리를 찾는다
+  const radius = (it: Item) => (it.places.length > 1 ? MULTI_R : DOT_R)
   const boxes: Box[] = items.map(({ px, item }) => {
-    const r = (item.crags.length > 1 ? CLUSTER_R : DOT_R) - 3
+    const r = radius(item) - 3
     return [px.x - r, px.y - r, px.x + r, px.y + r]
   })
   const inView = (b: Box) => b[0] >= view[0] + 4 && b[2] <= view[2] - 4 && b[1] >= view[1] + 4 && b[3] <= view[3] - 4
-  const order = [...items].sort((a, b) => b.item.crags.length - a.item.crags.length || weight(b.item.crags[0]) - weight(a.item.crags[0]))
-  for (const { px, item } of order) {
-    const r = item.crags.length > 1 ? CLUSTER_R : DOT_R
+  for (const { px, item } of items) {
+    const r = radius(item)
     const w = textWidth(item.label) + 10
     const h = 20
     const right: Box = [px.x + r + 2, px.y - h / 2, px.x + r + 2 + w, px.y + h / 2]
@@ -251,33 +256,29 @@ function pixelBox(map: L.Map): Box {
 const esc = (s: string) => s.replace(/[&<>"']/g, (ch) => `&#${ch.charCodeAt(0)};`)
 
 function icon(it: Item) {
-  const n = it.crags.length
-  const dot = n > 1 ? `<span class="cm-n">${n}</span>` : '<span class="cm-dot"></span>'
-  const label = it.side ? `<span class="cm-label cm-${it.side}${n > 1 ? ' cm-group' : ''}">${esc(it.label)}</span>` : ''
+  const dot = `<span class="cm-dot${it.places.length > 1 ? ' cm-multi' : ''}"></span>`
+  const label = it.side ? `<span class="cm-label cm-${it.side}">${esc(it.label)}</span>` : ''
   return L.divIcon({ className: 'cm', html: dot + label, iconSize: [0, 0] })
 }
 
 function CragLayer({ crags }: { crags: Crag[] }) {
   const map = useMap()
+  const places = useMemo(() => placesOf(crags), [crags])
   // 화면을 옮기거나 확대할 때마다 다시 배치 (이름표가 화면 밖으로 잘리지 않게)
   const [view, setView] = useState(() => ({ zoom: map.getZoom(), box: pixelBox(map) }))
   const update = () => setView({ zoom: map.getZoom(), box: pixelBox(map) })
   useMapEvents({ moveend: update, resize: update })
-  const items = useMemo(() => layout(crags, map, view.zoom, view.box), [crags, map, view])
+  const items = useMemo(() => layout(places, map, view.zoom, view.box), [places, map, view])
 
   return items.map((it) => (
     <Marker
       key={it.key}
       position={it.at}
       icon={icon(it)}
-      zIndexOffset={it.crags.length > 1 ? 500 + it.crags.length : routeCount(it.crags[0])}
-      title={it.side ? undefined : it.label}
+      zIndexOffset={Math.min(999, it.places.reduce((s, p) => s + p.weight, 0))}
       eventHandlers={
         it.zoomable
-          ? {
-              click: () =>
-                map.flyToBounds(L.latLngBounds(it.crags.map((c) => [c.location.lat, c.location.lng])).pad(0.3), { duration: 0.5, maxZoom: map.getMaxZoom() }),
-            }
+          ? { click: () => map.flyToBounds(L.latLngBounds(it.places.map((p) => p.at)).pad(0.3), { duration: 0.5, maxZoom: map.getMaxZoom() }) }
           : undefined
       }
     >
@@ -286,9 +287,34 @@ function CragLayer({ crags }: { crags: Crag[] }) {
           {it.label}
         </Tooltip>
       )}
-      {!it.zoomable && <Popup>{it.crags.length > 1 ? <ClusterPopup crags={it.crags} /> : <CragPopup c={it.crags[0]} />}</Popup>}
+      {!it.zoomable && (
+        <Popup>
+          <PlacePopup places={it.places} />
+        </Popup>
+      )}
     </Marker>
   ))
+}
+
+function PlacePopup({ places }: { places: Place[] }) {
+  if (places.length === 1 && places[0].crags.length === 1) return <CragPopup c={places[0].crags[0]} />
+  return (
+    <div className="cm-pop">
+      {places.map((p) => (
+        <div key={p.key} className="cm-pop-place">
+          <strong>{p.name}</strong>
+          <span className="cm-pop-sub"> {p.crags[0].region}</span>
+          <ul className="cm-pop-list">
+            {p.crags.map((c) => (
+              <li key={c.id}>
+                <Link to={`/crag/${c.id}`}>{c.name}</Link> <span className="muted">루트 {routeCount(c)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  )
 }
 
 function CragPopup({ c }: { c: Crag }) {
@@ -312,21 +338,6 @@ function CragPopup({ c }: { c: Crag }) {
         {c.styles.length > 0 && <> · {c.styles.map((s) => ROUTE_TYPE_LABEL[s]).join('·')}</>}
       </div>
       <Link to={`/crag/${c.id}`}>개념도 보기 →</Link>
-    </div>
-  )
-}
-
-function ClusterPopup({ crags }: { crags: Crag[] }) {
-  return (
-    <div className="cm-pop">
-      <strong>{clusterLabel(crags)}</strong>
-      <ul className="cm-pop-list">
-        {crags.map((c) => (
-          <li key={c.id}>
-            <Link to={`/crag/${c.id}`}>{c.name}</Link> <span className="muted">루트 {routeCount(c)}</span>
-          </li>
-        ))}
-      </ul>
     </div>
   )
 }

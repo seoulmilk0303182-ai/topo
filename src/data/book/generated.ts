@@ -66668,7 +66668,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 }
 },
 {
-"crag": "나이스뵌트",
+"crag": "나이스봔트",
 "sector": "",
 "region": "서울·경기",
 "area": "북한산",
@@ -66678,7 +66678,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "page": {
 "vol": 1,
 "page": 123,
-"title": "북한산 나이스뵌트 1 개념도 / 북한산 나이스뵌트 2 개념도",
+"title": "북한산 나이스봔트 1 개념도 / 북한산 나이스봔트 2 개념도",
 "routes": [
 {
 "n": 1,
@@ -66717,7 +66717,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. 왼쪽 크랙 따라 볼트(×)까지"
+"notes": "나이스봔트 1. 왼쪽 크랙 따라 볼트(×)까지"
 },
 {
 "n": 2,
@@ -66764,7 +66764,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1"
+"notes": "나이스봔트 1"
 },
 {
 "n": 3,
@@ -66803,7 +66803,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1. 크랙(톱니) 따라 꼭대기 쌍볼트까지"
+"notes": "나이스봔트 1. 크랙(톱니) 따라 꼭대기 쌍볼트까지"
 },
 {
 "n": 4,
@@ -66834,7 +66834,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1"
+"notes": "나이스봔트 1"
 },
 {
 "n": 5,
@@ -66869,7 +66869,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 1"
+"notes": "나이스봔트 1"
 },
 {
 "n": 6,
@@ -66896,7 +66896,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 },
 {
 "n": 7,
@@ -66927,7 +66927,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 },
 {
 "n": 8,
@@ -66954,7 +66954,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 },
 {
 "n": 9,
@@ -66989,7 +66989,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 },
 {
 "n": 10,
@@ -67032,7 +67032,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 },
 {
 "n": 11,
@@ -67075,7 +67075,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 },
 {
 "n": 12,
@@ -67114,7 +67114,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "나이스뵌트 2"
+"notes": "나이스봔트 2"
 }
 ],
 "img": "topos/bk1-123.webp",
