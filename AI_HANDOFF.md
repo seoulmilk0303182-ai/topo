@@ -6,7 +6,7 @@ Snapshot: 2026-12-12 (updated; first written 2026-12-11), git HEAD = commit "Add
 ## 0. TL;DR
 - Product: Korean outdoor rock-climbing crag topo web app. All UI text Korean. Static SPA (Vite 8 + React 19 + TS 7, react-router HashRouter, leaflet map, three.js 3D page, PWA).
 - Repo: GitHub `seoulmilk0303182-ai/topo`, branch `main`. The user allows commit + push to main without asking.
-- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797111963-4f44`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
+- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797113165-f80f`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
 - Current numbers (displayed routes after dedupe, 2026-12-12): 190 crags, 3993 routes, 483 without a drawn line (new crags have no lines yet), 505 without a grade.
 - Your job: keep improving data coverage (routes/lines/grades/practical info/new crags) and UX, using only facts with sources. See §8 for the ordered task list.
 
@@ -177,3 +177,4 @@ Otherwise just push; the user republishes.
 ### 화면용 글 다듬기 (cleanText)
 - `src/lib/cleanText.ts` — crags.ts 마지막 단계 `withCleanText` 에서 암장·섹터 설명, 루트·피치 메모의 자료 정리 과정 문장(책 쪽수, 블로그 아이디, '이어 붙였다' 등)을 빼고, 루트 이름의 영어 병기를 뗀다. 안전 문장(낙석·주의 등)은 남김. 원문 데이터는 그대로.
 - 목록 줄에는 출처 배지(✓/!/1)·'개념도 +N'·'앞 개념도' 표시 없음. '자료마다 다름'은 루트를 펼치면 나온다. 출처 목록은 '출처 N곳 보기'로 접힘.
+- 개념도 만들기(편집기)는 방문자 화면에서 숨김: 상단 메뉴·데이터 원칙의 '기여하는 방법'·빈 암장 안내에서 링크 제거. /#/editor 주소로 직접 열면 그대로 쓸 수 있음.
