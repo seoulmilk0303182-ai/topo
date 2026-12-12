@@ -307,8 +307,6 @@ input[type='checkbox'] { padding: 0; }
 /* 긴 설명은 모바일에서 접어 개념도를 빨리 보이게 */
 .more-btn { display: none; }
 @media (max-width: 859px) {
-  .crag-intro.clamped .desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .crag-intro.clamped .facts dd { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .more-btn { display: inline-block; border: none; background: none; color: #c2410c; font-weight: 600; padding: 0 0 8px; cursor: pointer; font-size: 0.9rem; }
 }
 
@@ -439,3 +437,24 @@ input[type='checkbox'] { padding: 0; }
 .share-manual { display: flex; gap: 4px; align-items: center; flex: 1 1 100%; }
 .share-manual input { flex: 1; min-width: 0; font-size: 16px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
 .share-x { background: none; border: 0; font-size: 1.2rem; color: var(--muted); cursor: pointer; padding: 0 6px; }
+
+/* 긴 글: 항목별 줄 나눔·문장별 목록 */
+.prose p { margin: 0; }
+.prose ul { margin: 0; padding-left: 1.1em; }
+.prose li { margin: 1px 0; }
+.prose li::marker { color: #a8a29e; }
+.prose-row + .prose-row { margin-top: 5px; }
+.prose-row.labeled { display: grid; grid-template-columns: auto 1fr; gap: 0 8px; align-items: baseline; }
+.prose-label { font-weight: 600; color: #44403c; white-space: nowrap; }
+.prose-label::after { content: ''; }
+.prose.summary ul { padding-left: 1.1em; }
+.desc.prose { line-height: 1.6; }
+.sector-desc.prose li { margin: 0; }
+.more-btn.always { display: inline-block; border: none; background: none; color: #c2410c; font-weight: 600; padding: 0 0 8px; cursor: pointer; font-size: 0.9rem; }
+@media (max-width: 859px) {
+  .crag-intro.clamped .desc.prose, .crag-intro.clamped .facts dd .prose { max-height: 4.8em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 60%, transparent); mask-image: linear-gradient(#000 60%, transparent); }
+}
+@media (max-width: 859px) {
+  .prose:not(.summary) .prose-row.labeled { display: block; }
+  .prose:not(.summary) .prose-label { display: block; margin-bottom: 1px; }
+}

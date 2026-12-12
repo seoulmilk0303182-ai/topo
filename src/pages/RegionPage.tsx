@@ -3,7 +3,7 @@ import { lazy, Suspense, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import CragCard, { GradeRange, gradeRange } from '../components/CragCard'
 import { ROUTE_TYPE_LABEL } from '../lib/grades'
-import { cragGroup, groupPath, groupPlace, groupsOf, regionPath, shortName } from '../lib/groups'
+import { cragGroup, groupLabel, withCity, groupPath, groupPlace, groupsOf, regionPath, shortName } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
 import type { RouteType } from '../types'
 import { KAKAO_KEY } from '../lib/env'
@@ -28,7 +28,9 @@ function useStyleFilter() {
 export function Crumbs({ region, group, crag }: { region: string; group?: string; crag?: string }) {
   // 암장 페이지에서: 묶음에 암장이 하나뿐이면(묶음 이름 = 암장) 묶음 단계는 건너뛴다
   const crags = useAllCrags()
-  const groupHasMany = !!group && crags.filter((c) => !c.demo && c.region === region && cragGroup(c) === group).length > 1
+  const members = group ? crags.filter((c) => !c.demo && c.region === region && cragGroup(c) === group) : []
+  const groupHasMany = members.length > 1
+  const label = group ? groupLabel(group, members) : ''
   return (
     <nav className="crumbs" aria-label="위치">
       <Link to="/">전체</Link>
@@ -37,7 +39,7 @@ export function Crumbs({ region, group, crag }: { region: string; group?: string
       {group && (!crag || groupHasMany) && (
         <>
           <span>›</span>
-          {crag ? <Link to={groupPath(region, group)}>{group}</Link> : <b>{group}</b>}
+          {crag ? <Link to={groupPath(region, group)}>{label}</Link> : <b>{label}</b>}
         </>
       )}
       {crag && (
@@ -95,7 +97,7 @@ export default function RegionPage() {
               <li key={g.name}>
                 <Link to={to} className="group-card">
                   <div className="group-head">
-                    <h2>{single ? g.crags[0].name : g.name}</h2>
+                    <h2>{single ? withCity(g.crags[0].name, g.name, g.label) : g.label}</h2>
                     {!single && <span className="group-n">{g.crags.length}곳</span>}
                   </div>
                   {!single && groupPlace(g.crags) && <p className="group-place">{groupPlace(g.crags)}</p>}
@@ -131,12 +133,13 @@ export function GroupPage() {
     crags.filter((c) => style === '전체' || c.styles.includes(style)),
     region,
   ).flatMap((g) => g.crags)
-  useTitle(group)
+  const label = groupLabel(group, crags)
+  useTitle(label)
 
   return (
     <div className="page">
       <Crumbs region={region} group={group} />
-      <h1 className="list-h1">{group}</h1>
+      <h1 className="list-h1">{label}</h1>
       <p className="muted">
         {groupPlace(crags) && <>{groupPlace(crags)} · </>}암장 {shown.length}곳
       </p>

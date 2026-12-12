@@ -9,6 +9,8 @@ import GradeLegend from '../components/GradeLegend'
 import RouteTable, { RouteDetail } from '../components/RouteTable'
 import TopoView from '../components/TopoView'
 import TopoFullscreen from '../components/TopoFullscreen'
+import { Prose, Summary } from '../components/Prose'
+import { SUMMARIES } from '../data/summaries'
 import { GRADE_BANDS, gradeBand, gradeColor } from '../lib/grades'
 import { numLabel } from '../lib/routeHelpers'
 import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
@@ -184,6 +186,7 @@ function CragView({ crag }: { crag: Crag }) {
   const { sectors: viewSectors, dupOf, alts } = dedupeSectors(crag.sectors)
   const anyTopo = viewSectors.some((s) => s.topo?.lines.length)
 
+  const sum = isMine ? undefined : SUMMARIES[crag.id]
   const mapUrl = `https://map.naver.com/p/search/${encodeURIComponent(crag.name)}`
   const osmUrl = `https://www.openstreetmap.org/?mlat=${crag.location.lat}&mlon=${crag.location.lng}#map=15/${crag.location.lat}/${crag.location.lng}`
 
@@ -208,8 +211,9 @@ function CragView({ crag }: { crag: Crag }) {
           </Link>
         )}
         <p className="addr">{crag.address}</p>
-        <div className={'crag-intro' + (more || !longIntro(crag) ? '' : ' clamped')}>
-        {crag.description && <p className="desc">{crag.description}</p>}
+        <div className={'crag-intro' + (more || sum || !longIntro(crag) ? '' : ' clamped')}>
+        {crag.description &&
+          (sum?.desc && !more ? <Summary className="desc" lines={sum.desc} /> : <Prose className="desc" text={crag.description} />)}
         <dl className="facts">
           {crag.rockType && (
             <>
@@ -220,7 +224,7 @@ function CragView({ crag }: { crag: Crag }) {
           {crag.approach && (
             <>
               <dt>접근</dt>
-              <dd>{crag.approach}</dd>
+              <dd>{sum?.approach && !more ? <Summary lines={sum.approach} /> : <Prose text={crag.approach} />}</dd>
             </>
           )}
           {crag.parking && (
@@ -242,10 +246,16 @@ function CragView({ crag }: { crag: Crag }) {
           </dd>
         </dl>
         </div>
-        {longIntro(crag) && (
-          <button className="more-btn" onClick={() => setMore(!more)} aria-expanded={more}>
-            {more ? '접기 ▴' : '설명 더보기 ▾'}
+        {sum ? (
+          <button className="more-btn always" onClick={() => setMore(!more)} aria-expanded={more}>
+            {more ? '요약만 보기 ▴' : '자세히 보기 ▾'}
           </button>
+        ) : (
+          longIntro(crag) && (
+            <button className="more-btn" onClick={() => setMore(!more)} aria-expanded={more}>
+              {more ? '접기 ▴' : '설명 더보기 ▾'}
+            </button>
+          )
         )}
         {crag.cautions && crag.cautions.length > 0 && <Cautions list={crag.cautions} />}
         {crag.field && <FieldInfoBox f={crag.field} />}
@@ -494,7 +504,7 @@ function SectorBlock({
       <h2>
         {sector.name} <small className="muted">{shown.length < routes.length ? `${shown.length}/${routes.length}` : routes.length}개</small>
       </h2>
-      {sector.description && <p className="sector-desc">{sector.description}</p>}
+      {sector.description && <Prose className="sector-desc" text={sector.description} />}
       <div className={'sector-body' + (hasTopo ? '' : ' no-topo')}>
         {hasTopo && (
           <div className={'sector-topo' + (folded ? ' folded' : '')} ref={topoRef}>

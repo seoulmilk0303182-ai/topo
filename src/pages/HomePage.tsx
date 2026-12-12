@@ -32,7 +32,7 @@ export default function HomePage() {
     return names.map((r) => {
       const cs = crags.filter((c) => c.region === r)
       const groups = groupsOf(cs, r)
-      return { name: r, crags: cs.length, routes: cs.reduce((n, c) => n + routeCount(c), 0), top: groups.slice(0, 4).map((g) => g.name) }
+      return { name: r, crags: cs.length, routes: cs.reduce((n, c) => n + routeCount(c), 0), top: groups.slice(0, 4).map((g) => g.label) }
     })
   }, [crags])
 

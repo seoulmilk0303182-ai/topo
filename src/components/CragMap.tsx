@@ -6,7 +6,7 @@ import { GeoJSON, MapContainer, Marker, Popup, TileLayer, Tooltip, useMap, useMa
 import { Link } from 'react-router-dom'
 import korea from '../data/koreaMap.json'
 import { ROUTE_TYPE_LABEL } from '../lib/grades'
-import { cragGroup, routeCount } from '../lib/groups'
+import { cragGroup, groupLabel, routeCount } from '../lib/groups'
 import { IS_APP } from '../lib/env'
 import type { Crag } from '../types'
 import { GradeRange, gradeRange } from './CragCard'
@@ -169,7 +169,7 @@ function placesOf(crags: Crag[]): Place[] {
     const lng = cs.reduce((s, c) => s + c.location.lng, 0) / cs.length
     const near = cs.reduce((a, b) => (Math.hypot(b.location.lat - lat, b.location.lng - lng) < Math.hypot(a.location.lat - lat, a.location.lng - lng) ? b : a))
     const sorted = [...cs].sort((a, b) => routeCount(b) - routeCount(a))
-    return { key, name: cragGroup(cs[0]), at: [near.location.lat, near.location.lng], crags: sorted, weight: cs.reduce((s, c) => s + routeCount(c), 0) }
+    return { key, name: groupLabel(cragGroup(cs[0]), cs), at: [near.location.lat, near.location.lng], crags: sorted, weight: cs.reduce((s, c) => s + routeCount(c), 0) }
   })
 }
 
@@ -319,12 +319,12 @@ function PlacePopup({ places }: { places: Place[] }) {
 
 function CragPopup({ c }: { c: Crag }) {
   const n = routeCount(c)
-  const g = cragGroup(c)
+  const g = groupLabel(cragGroup(c), [c])
   return (
     <div className="cm-pop">
       <div className="cm-pop-sub">
         {c.region}
-        {g && g !== c.name ? ` · ${g}` : ''}
+        {g && !c.name.startsWith(g) && !c.name.startsWith(cragGroup(c)) ? ` · ${g}` : ''}
       </div>
       <strong>{c.name}</strong>
       <div className="cm-pop-meta">

@@ -163,6 +163,8 @@ export function groupPlace(crags: Crag[]): string {
 
 export interface CragGroup {
   name: string
+  /** 화면용 이름 (예: '춘천 드름산') */
+  label: string
   region: string
   crags: Crag[]
   routes: number
@@ -174,12 +176,15 @@ export function groupsOf(crags: Crag[], region: string): CragGroup[] {
   for (const c of crags) {
     if (c.region !== region) continue
     const name = cragGroup(c)
-    const g = map.get(name) ?? { name, region, crags: [], routes: 0 }
+    const g = map.get(name) ?? { name, label: name, region, crags: [], routes: 0 }
     g.crags.push(c)
     g.routes += routeCount(c)
     map.set(name, g)
   }
-  for (const g of map.values()) g.crags.sort((a, b) => routeCount(b) - routeCount(a))
+  for (const g of map.values()) {
+    g.crags.sort((a, b) => routeCount(b) - routeCount(a))
+    g.label = groupLabel(g.name, g.crags)
+  }
   return [...map.values()].sort((a, b) => b.routes - a.routes || a.name.localeCompare(b.name, 'ko'))
 }
 
@@ -220,4 +225,48 @@ export function splitCapital(crags: Crag[]): Crag[] {
     const region = [...m.entries()].sort((a, b) => b[1] - a[1] || (a[0] === '경기' ? -1 : 1))[0][0]
     return { ...c, region }
   })
+}
+
+/** 이름 앞에 붙일 시·군 (예: 춘천). 서울의 산은 '서울', 광역시는 그 이름 */
+function labelCity(c: Crag): string | undefined {
+  const t = c.address
+    .replace(/[,·()/]/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean)
+    .filter((x) => x !== '북한')
+  const first = t[0]?.replace(/(특별시|광역시|특별자치시|특별자치도)$/, '')
+  if (first && (METRO.has(first) || first === '세종')) return first
+  for (const x of t.slice(PROVINCE.has(first ?? '') ? 1 : 0)) {
+    if (!/^[가-힣]{2,4}$/.test(x) || /[읍면동리로길구]$/.test(x)) continue
+    if (PROVINCE.has(x)) continue
+    // '춘천시'·'괴산군'처럼 시·군이 붙어 있으면 확실한 시·군
+    if (x.length > 2 && /(시|군)$/.test(x)) return x.slice(0, -1)
+    // '…산'은 대개 산 이름 (예산·안산 같은 시·군은 예외)
+    if (/산$/.test(x) && !NOT_MOUNTAIN.has(x) && !GUN.has(x)) continue
+    return x
+  }
+}
+
+/**
+ * 화면에 보여 줄 묶음 이름: 시·군 + 산 (예: '춘천 드름산', '춘천 용화산', '서울 북한산').
+ *
+ * 묶음 이름 자체가 시·군이면 그대로 ('원주', '부산'). 묶음 키(cragGroup)는 주소(URL)에 쓰이므로 바꾸지 않고 화면에만 쓴다.
+ */
+export function groupLabel(group: string, crags: Crag[]): string {
+  const count = new Map<string, number>()
+  for (const c of crags) {
+    const w = labelCity(c)
+    if (w) count.set(w, (count.get(w) ?? 0) + 1)
+  }
+  const city = [...count].sort((a, b) => b[1] - a[1])[0]?.[0]
+  const bare = group.replace(/\s*\([^)]*\)$/, '')
+  if (!city || bare === city || bare.startsWith(city) || city.startsWith(bare) || count.has(bare)) return group
+  return `${city} ${bare}`
+}
+
+/** 암장 이름 앞에 묶음의 시·군을 붙인다 (이미 있으면 그대로). 예: '용화산 새남·장수바위' → '춘천 용화산 새남·장수바위' */
+export function withCity(name: string, group: string, label: string): string {
+  if (label === group) return name
+  const city = label.slice(0, label.indexOf(' '))
+  return !city || name.startsWith(city) ? name : `${city} ${name}`
 }
