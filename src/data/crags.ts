@@ -19,6 +19,7 @@ import { halmaebawi, sokbawi, tugubawi } from './seonunsan'
 import { yeongyeong } from './yeongyeong'
 import { mergeWebSectors, webCrags } from './webCrags'
 import { withFieldInfo } from './fieldInfo'
+import { withRouteGear } from './routeGear'
 import { placeBelays } from '../lib/vecTopo'
 
 /**
@@ -137,7 +138,7 @@ function withBelays(list: Crag[]): Crag[] {
   }))
 }
 
-export const crags: Crag[] = withBelays(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base))))))))
+export const crags: Crag[] = withBelays(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

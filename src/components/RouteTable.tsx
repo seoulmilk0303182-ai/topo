@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
-import { useState } from 'react'
-import { conflictNote, numLabel, splitPitchNotes } from '../lib/routeHelpers'
+import { useState, type ReactNode } from 'react'
+import { conflictNote, numLabel, splitGear, splitPitchNotes } from '../lib/routeHelpers'
 import { routeKey } from '../lib/groups'
 import { useCommentCounts } from '../lib/comments'
 import { COMMENTS_ON } from '../lib/env'
@@ -18,7 +18,11 @@ interface Props {
   /** 개념도가 있는 섹터: 선이 그려진 루트 id (없는 루트엔 '선 없음' 표시) */
   drawnIds?: Set<string>
   selectedId?: string | null
+  /** 설명을 펼칠 루트 (기본 = selectedId). 모바일에서 개념도를 눌러 고르면 설명은 개념도 밑에 나오므로 목록은 펼치지 않음 */
+  expandedId?: string | null
   onSelect?: (id: string | null) => void
+  /** 펼친 루트 설명 위에 넣을 것 (모바일: 개념도를 설명 바로 위에 다시 보여 줌) */
+  inlineTopo?: (r: Route) => ReactNode
   /** 출처 id → 출처 (번호는 배열 순서 + 1) */
   sources?: Source[]
   /** 앞 개념도에 이미 나온 루트 (이름 키 → 그 난이도) */
@@ -104,34 +108,10 @@ function missingInfo(r: Route) {
   return m.join('·') + (m[m.length - 1] === '이름' ? '을' : '를')
 }
 
-export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, onSelect, sources = [], prior, alts }: Props) {
+export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, expandedId, onSelect, inlineTopo, sources = [], prior, alts }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
-  const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
-  const ref = (id: string) => {
-    const n = srcIndex.get(id)
-    const src = sources[(n ?? 0) - 1]
-    return (
-      <a
-        key={id}
-        className="src-ref"
-        href={src?.url && /^https:\/\//.test(src.url) ? src.url : undefined}
-        title={src?.title}
-        onClick={(e) => {
-          e.preventDefault()
-          e.stopPropagation()
-          const el = document.getElementById(`src-${n}`)
-          if (!el) return
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' })
-          el.classList.remove('flash')
-          void el.offsetWidth
-          el.classList.add('flash')
-        }}
-      >
-        [{n ?? id}]
-      </a>
-    )
-  }
+  const expanded = expandedId === undefined ? selectedId : expandedId
   return (
     <ol className="route-list">
       {routes.map((r) => {
@@ -145,12 +125,8 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
         ].filter(Boolean)
         const k = routeKey(r.name)
         const before = k ? prior?.get(k) : undefined
-        const more = alts?.get(r.id) ?? []
         const chk = r.check ? CHECK[r.check.status] : null
-        const showPitches = np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM)
-        const pn = splitPitchNotes(showPitches ? r.notes : undefined, np)
-        const notes = showPitches ? pn.general : r.notes
-        const cNote = r.check?.status === 'conflict' ? conflictNote(r.check.note) : ''
+        const more = alts?.get(r.id) ?? []
         return (
           <li key={r.id} id={`route-${r.id}`}>
             <button className={'route-row' + (active ? ' active' : '')} onClick={() => onSelect?.(active ? null : r.id)} aria-pressed={active} aria-expanded={active}>
@@ -189,82 +165,130 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
                 {r.grade}
               </span>
             </button>
-            {active && (
-              <div className="route-detail">
-                {showPitches && (
-                  <table className="pitch-table">
-                    <thead>
-                      <tr>
-                        <th>피치</th>
-                        <th>난이도</th>
-                        <th>길이</th>
-                        <th>볼트/장비</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {r.pitches!.map((p, i) => {
-                        const b = p.bolts ?? pn.bolts[i]
-                        const note = [p.notes, pn.byPitch[i]].filter(Boolean).join('. ')
-                        return [
-                          <tr key={i} className={note ? 'has-note' : undefined}>
-                            <td>{i + 1}P</td>
-                            <td style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade), fontWeight: 700 }}>{p.grade === '?' ? '-' : p.grade}</td>
-                            <td>{p.lengthM ? `${p.lengthM}m` : '-'}</td>
-                            <td>{[b ? `${b}개` : null, p.gear].filter(Boolean).join(' + ') || '-'}</td>
-                          </tr>,
-                          note ? (
-                            <tr key={`${i}n`} className="pitch-note">
-                              <td />
-                              <td colSpan={3}>{note}</td>
-                            </tr>
-                          ) : null,
-                        ]
-                      })}
-                    </tbody>
-                  </table>
-                )}
-                {(r.firstAscent || notes) && (
-                  <p>
-                    {r.firstAscent && <>개척: {r.firstAscent}</>}
-                    {r.firstAscent && notes && <br />}
-                    {notes}
-                  </p>
-                )}
-                {r.check?.status === 'conflict' && (
-                  <div className="check-box chk-warn">
-                    <b>{CHECK.conflict.label}</b>
-                    {cNote && <span> — {cNote}</span>}
-                    {r.check.variants?.map((v) => (
-                      <div key={v.label} className="variant">
-                        <span className="muted">{v.label}</span>
-                        <span className="variant-vals">
-                          {v.values.map((val) => (
-                            <span key={val.value} className="variant-val">
-                              <b>{val.value}</b> {val.sources.map(ref)}
-                            </span>
-                          ))}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-                {more.length > 0 && <AltTopos alts={more} />}
-                <div className="detail-foot">
-                  {r.sources && r.sources.length > 0 && <span className="muted small">출처 {r.sources.map(ref)}</span>}
-                  {view3d && (
-                    <Link className="share-btn alt-3d" to={`/crag/${crag}/3d?r=${r.id}`}>
-                      ⛰ 3D에서 보기
-                    </Link>
-                  )}
-                  <ShareButton title={`${r.name} ${r.grade}`} />
-                </div>
-                {COMMENTS_ON && missingInfo(r) && <p className="ask-info">이 루트의 {missingInfo(r)} 아시면 아래 댓글로 알려 주세요. 확인해서 반영합니다.</p>}
-                {COMMENTS_ON && <RouteComments crag={crag} route={r.id} placeholder={missingInfo(r) ? `예: ${nameUnknown(r.name) ? '루트 이름, ' : ''}난이도, 볼트 수, 어디서 봤는지` : undefined} />}
-              </div>
+            {expanded === r.id && (
+              <>
+                {inlineTopo?.(r)}
+                <RouteDetail r={r} crag={crag} view3d={view3d} sources={sources} alts={alts} />
+              </>
             )}
           </li>
         )
       })}
     </ol>
+  )
+}
+
+/** 루트 한 줄을 펼쳤을 때의 설명 (피치표·장비·메모·출처). 모바일에서는 개념도 바로 밑에도 쓴다 */
+export function RouteDetail({ r, crag, view3d, sources = [], alts }: { r: Route; crag: string; view3d?: boolean; sources?: Source[]; alts?: Map<string, AltView[]> }) {
+  const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
+  const ref = (id: string) => {
+    const n = srcIndex.get(id)
+    const src = sources[(n ?? 0) - 1]
+    return (
+      <a
+        key={id}
+        className="src-ref"
+        href={src?.url && /^https:\/\//.test(src.url) ? src.url : undefined}
+        title={src?.title}
+        onClick={(e) => {
+          e.preventDefault()
+          e.stopPropagation()
+          const el = document.getElementById(`src-${n}`)
+          if (!el) return
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+          el.classList.remove('flash')
+          void el.offsetWidth
+          el.classList.add('flash')
+        }}
+      >
+        [{n ?? id}]
+      </a>
+    )
+  }
+  const np = r.pitches?.length ?? 0
+  const more = alts?.get(r.id) ?? []
+  const showPitches = np > 1 && r.pitches!.some((p) => p.grade !== '?' || p.lengthM)
+  const pn = splitPitchNotes(showPitches ? r.notes : undefined, np)
+  const { gear, rest: notes } = splitGear(showPitches ? pn.general : r.notes, r.gear)
+  const cNote = r.check?.status === 'conflict' ? conflictNote(r.check.note) : ''
+  // 볼트·장비가 피치별로 하나도 없으면 그 칸은 빼고 (전부 '-' 가 되지 않게)
+  const pitchGear = showPitches && r.pitches!.some((p, i) => p.bolts ?? pn.bolts[i] ?? p.gear)
+  return (
+    <div className="route-detail">
+      {showPitches && (
+        <table className="pitch-table">
+          <thead>
+            <tr>
+              <th>피치</th>
+              <th>난이도</th>
+              <th>길이</th>
+              {pitchGear && <th>볼트/장비</th>}
+            </tr>
+          </thead>
+          <tbody>
+            {r.pitches!.map((p, i) => {
+              const b = p.bolts ?? pn.bolts[i]
+              const note = [p.notes, pn.byPitch[i]].filter(Boolean).join('. ')
+              return [
+                <tr key={i} className={note ? 'has-note' : undefined}>
+                  <td>{i + 1}P</td>
+                  <td style={{ color: isAid(p.grade) ? '#57534e' : gradeColor(p.grade), fontWeight: 700 }}>{p.grade === '?' ? '-' : p.grade}</td>
+                  <td>{p.lengthM ? `${p.lengthM}m` : '-'}</td>
+                  {pitchGear && <td>{[b ? `${b}개` : null, p.gear].filter(Boolean).join(' + ') || '-'}</td>}
+                </tr>,
+                note ? (
+                  <tr key={`${i}n`} className="pitch-note">
+                    <td />
+                    <td colSpan={pitchGear ? 3 : 2}>{note}</td>
+                  </tr>
+                ) : null,
+              ]
+            })}
+          </tbody>
+        </table>
+      )}
+      {gear && (
+        <p className="route-gear">
+          <b>장비</b> {gear}
+        </p>
+      )}
+      {(r.firstAscent || notes) && (
+        <p>
+          {r.firstAscent && <>개척: {r.firstAscent}</>}
+          {r.firstAscent && notes && <br />}
+          {notes}
+        </p>
+      )}
+      {r.check?.status === 'conflict' && (
+        <div className="check-box chk-warn">
+          <b>{CHECK.conflict.label}</b>
+          {cNote && <span> — {cNote}</span>}
+          {r.check.variants?.map((v) => (
+            <div key={v.label} className="variant">
+              <span className="muted">{v.label}</span>
+              <span className="variant-vals">
+                {v.values.map((val) => (
+                  <span key={val.value} className="variant-val">
+                    <b>{val.value}</b> {val.sources.map(ref)}
+                  </span>
+                ))}
+              </span>
+            </div>
+          ))}
+        </div>
+      )}
+      {more.length > 0 && <AltTopos alts={more} />}
+      <div className="detail-foot">
+        {r.sources && r.sources.length > 0 && <span className="muted small">출처 {r.sources.map(ref)}</span>}
+        {view3d && (
+          <Link className="share-btn alt-3d" to={`/crag/${crag}/3d?r=${r.id}`}>
+            ⛰ 3D에서 보기
+          </Link>
+        )}
+        <ShareButton title={`${r.name} ${r.grade}`} />
+      </div>
+      {COMMENTS_ON && missingInfo(r) && <p className="ask-info">이 루트의 {missingInfo(r)} 아시면 아래 댓글로 알려 주세요. 확인해서 반영합니다.</p>}
+      {COMMENTS_ON && <RouteComments crag={crag} route={r.id} placeholder={missingInfo(r) ? `예: ${nameUnknown(r.name) ? '루트 이름, ' : ''}난이도, 볼트 수, 어디서 봤는지` : undefined} />}
+    </div>
   )
 }

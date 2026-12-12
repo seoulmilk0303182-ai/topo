@@ -44,6 +44,8 @@ export interface Route {
   type: RouteType
   lengthM?: number
   bolts?: number
+  /** 루트 전체에 필요한 장비 (예: '퀵드로 12개, 캠 0.3~3호') */
+  gear?: string
   firstAscent?: string
   notes?: string
   /** 멀티피치: 피치별 정보 (피치마다 난이도가 다름) */

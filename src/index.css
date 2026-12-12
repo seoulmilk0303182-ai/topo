@@ -416,3 +416,17 @@ input[type='checkbox'] { padding: 0; }
 .cm-pop-place + .cm-pop-place { margin-top: 8px; }
 /* 온라인 타일은 옅게 — 암장 점·이름이 먼저 보이도록 */
 .map-vector .leaflet-tile-pane { filter: saturate(0.3) brightness(1.07) contrast(0.85); }
+.route-gear { margin: 6px 0; font-size: 0.92rem; }
+.route-gear b { display: inline-block; font-size: 0.78rem; color: #9a3412; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 4px; padding: 0 5px; margin-right: 4px; }
+/* 모바일: 개념도에서 고른 루트 설명을 개념도 바로 밑에 */
+.topo-pick { margin-top: 8px; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 10px 12px 4px; }
+.topo-pick-head { display: flex; align-items: center; gap: 8px; }
+.topo-pick-head .num { flex: none; min-width: 26px; height: 26px; border-radius: 999px; color: #fff; font-weight: 800; font-size: 0.85rem; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; }
+.topo-pick-head b { flex: 1; font-size: 1.02rem; }
+.topo-pick-head .grade { font-weight: 800; }
+.topo-pick-x { border: none; background: none; font-size: 22px; line-height: 1; color: #78716c; cursor: pointer; padding: 0 2px; }
+.topo-pick .route-detail { padding: 4px 0 8px; background: none; }
+.inline-topo { padding: 0 14px; background: var(--accent-soft); }
+/* 모바일: 목록에서 고른 루트 설명 바로 위에 개념도를 다시 */
+.inline-topo { margin: 8px 0 4px; }
+.inline-topo .topo { max-width: min(100%, calc(48vh * var(--a, 1))) !important; margin: 0 auto; }

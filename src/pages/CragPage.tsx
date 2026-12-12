@@ -5,10 +5,11 @@ import { cragGroup, routeKey } from '../lib/groups'
 import { dedupeSectors, type AltView } from '../lib/dedupe'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
-import RouteTable from '../components/RouteTable'
+import RouteTable, { RouteDetail } from '../components/RouteTable'
 import TopoView from '../components/TopoView'
 import TopoFullscreen from '../components/TopoFullscreen'
-import { GRADE_BANDS, gradeBand } from '../lib/grades'
+import { GRADE_BANDS, gradeBand, gradeColor } from '../lib/grades'
+import { numLabel } from '../lib/routeHelpers'
 import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
 import type { Crag, FieldInfo, Route, Sector, Source, SourceKind, SourcePermission } from '../types'
 
@@ -43,6 +44,19 @@ const longIntro = (c: { description?: string; approach?: string; parking?: strin
 
 function headerBottom() {
   return (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 52) + (document.querySelector('.sector-nav')?.getBoundingClientRect().height ?? 0)
+}
+
+/** 모바일(개념도와 목록이 위아래로 쌓이는 폭)인가 */
+const NARROW = '(max-width: 859px)'
+function useNarrow() {
+  const [n, setN] = useState(() => window.matchMedia(NARROW).matches)
+  useEffect(() => {
+    const m = window.matchMedia(NARROW)
+    const on = () => setN(m.matches)
+    m.addEventListener('change', on)
+    return () => m.removeEventListener('change', on)
+  }, [])
+  return n
 }
 
 const FIELD_ROWS: [keyof FieldInfo, string][] = [
@@ -360,9 +374,21 @@ function SectorBlock({
   const [selected, setSel] = useState<string | null>(() => (inSector(params.get('r')) ? params.get('r') : null))
   // 목록·개념도에서 직접 고른 루트 — 주소(?r=)만 바뀐 것이니 스크롤하지 않는다
   const picked = useRef<string | null>(null)
-  const setSelected = (rid: string | null) => {
+  // 모바일: 어디서 골랐나. 개념도에서 고르면 설명을 개념도 바로 밑에, 목록에서 고르면 개념도를 설명 바로 위에 보여 준다
+  const narrow = useNarrow()
+  const [via, setVia] = useState<'topo' | 'list'>('list')
+  const setSelected = (rid: string | null, from: 'topo' | 'list' = 'list') => {
     picked.current = rid
+    setVia(from)
     setSel(rid)
+    // 목록에서 고른 줄이 (위에 펼쳐져 있던 설명이 접히면서) 화면 위로 밀려 올라가면 다시 보이게
+    if (rid && from === 'list' && window.matchMedia(NARROW).matches)
+      requestAnimationFrame(() => {
+        const el = document.getElementById(`route-${rid}`)
+        if (!el) return
+        const top = el.getBoundingClientRect().top
+        if (top < headerBottom()) window.scrollBy({ top: top - headerBottom() - 8 })
+      })
     setParams(
       (p) => {
         if (rid) p.set('r', rid)
@@ -414,6 +440,7 @@ function SectorBlock({
   const drawnIds = new Set(hasTopo ? sector.topo!.lines.filter((l) => l.points.length > 1).map((l) => l.routeId) : [])
   const [listOpen, setListOpen] = useState(false)
   const [fs, setFs] = useState(false)
+  const topoPick = narrow && hasTopo && via === 'topo' && selected ? (routes.find((r) => r.id === selected) ?? null) : null
 
 
   if (shown.length === 0) return null
@@ -447,9 +474,26 @@ function SectorBlock({
               routes={routes}
               selectedId={selected}
               dimmedIds={dimmed}
-              onSelect={(id) => setSelected(id)}
+              onSelect={(id) => setSelected(id, 'topo')}
               onExpand={() => setFs(true)}
             />}
+            {!folded && topoPick && (
+              <div className="topo-pick">
+                <div className="topo-pick-head">
+                  <span className="num" style={{ background: gradeColor(topoPick.grade) }}>
+                    {numLabel(topoPick.number)}
+                  </span>
+                  <b>{topoPick.name}</b>
+                  <span className="grade" style={{ color: gradeColor(topoPick.grade) }}>
+                    {topoPick.grade}
+                  </span>
+                  <button className="topo-pick-x" onClick={() => setSelected(null, 'topo')} aria-label="닫기">
+                    ×
+                  </button>
+                </div>
+                <RouteDetail r={topoPick} crag={crag} view3d={!!VIEWS_3D[crag]?.faces[sector.id]} sources={sources} alts={alts} />
+              </div>
+            )}
             {fs && (
               <TopoFullscreen
                 title={sector.name}
@@ -481,7 +525,18 @@ function SectorBlock({
             routes={shown}
             drawnIds={hasTopo ? drawnIds : undefined}
             selectedId={selected}
-            onSelect={setSelected}
+            expandedId={narrow && hasTopo && via === 'topo' ? null : selected}
+            onSelect={(id) => setSelected(id, 'list')}
+            inlineTopo={
+              narrow && hasTopo && !folded
+                ? (r) =>
+                    drawnIds.has(r.id) ? (
+                      <div className="inline-topo">
+                        <TopoView topo={sector.topo!} routes={routes} selectedId={r.id} dimmedIds={dimmed} onExpand={() => setFs(true)} />
+                      </div>
+                    ) : null
+                : undefined
+            }
             sources={sources}
             prior={prior}
             alts={alts}

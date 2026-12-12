@@ -181,3 +181,21 @@ export function conflictNote(note: string | undefined) {
     .filter((s) => s && (!/일치|동일|같음/.test(s) || /불일치/.test(s)) && !/^최고 난이도/.test(s))
     .join('. ')
 }
+
+/**
+ * 메모에서 장비 문장을 떼어 낸다. "퀵드로 10개, 캠 소형·중형" 처럼 장비 이름으로 시작하는 문장만
+ * (문장 중간의 "…캠 1세트 필요" 는 어느 피치 얘기인지가 앞에 있으므로 메모에 그대로 둔다)
+ * gear 가 따로 있으면 그것을 앞에 둔다.
+ */
+const GEAR_HEAD = /^(?:필요\s*)?(?:장비|준비물|퀵\s*드로|퀵|캠|프렌드|너트|스토퍼|슬링|하켄|볼트\s*\d)/
+export function splitGear(notes: string | undefined, gear?: string): { gear: string; rest: string } {
+  const found: string[] = gear ? [gear] : []
+  const keep: string[] = []
+  for (const sent of (notes ?? '').split(/(?<=[.。])\s+/)) {
+    const t = sent.trim()
+    if (!t) continue
+    if (GEAR_HEAD.test(t) && t.length <= 80) found.push(t.replace(/^(?:필요\s*)?(?:장비|준비물)\s*[:：]?\s*/, '').replace(/\.$/, ''))
+    else keep.push(t)
+  }
+  return { gear: [...new Set(found)].join(' · '), rest: keep.join(' ') }
+}
