@@ -17961,7 +17961,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.3
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 공포의 전주곡를 5.10c로 적음 — 책 5.10d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 3,
@@ -18121,7 +18122,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 33.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 스카이월 2를 5.13로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 7,
@@ -18164,7 +18166,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "스카이월 2로 출발해 중간에서 오른쪽으로 갈라짐"
+"notes": "스카이월 2로 출발해 중간에서 오른쪽으로 갈라짐. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 스카이월 1를 5.11c로 적음 — 책 5.12d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 8,
@@ -18214,7 +18216,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.2
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 형님들의 사랑를 5.13b로 적음 — 책 5.13a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 9,
@@ -18314,7 +18317,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.8
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 펌핑 스페샬를 5.11d로 적음 — 책 5.11c와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 11,
@@ -18670,7 +18674,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 억지를 5.10c로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 6,
@@ -18724,7 +18729,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 엉거주춤를 5.10c로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 7,
@@ -18849,7 +18855,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 PC5를 5.11a로 적음 — 책 5.10d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 9,
@@ -18907,7 +18914,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 38.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존A를 5.8로 적음 — 책 5.7와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 10,
@@ -18963,7 +18971,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 26.1
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존B를 5.9로 적음 — 책 5.10c와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 11,
@@ -19009,7 +19018,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.2
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존C를 5.10d로 적음 — 책 5.11d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 12,
@@ -19085,7 +19095,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.5
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 시선를 5.11a로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 14,
@@ -19131,7 +19142,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 우정B를 5.10c로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 15,
@@ -19185,7 +19197,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 37.8
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 뫼우리(표: 뫼무리)를 5.12a로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 16,
@@ -19519,7 +19532,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 7,
 "name": "소금",
 "p": [
-"?"
+"5.9"
 ],
 "pts": [
 [
@@ -19539,13 +19552,14 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"notes": "난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 소금길 5.9, 30m, 프렌드 1조"
 },
 {
 "n": 8,
 "name": "시지프스 2",
 "p": [
-"?"
+"5.12a"
 ],
 "pts": [
 [
@@ -19565,13 +19579,14 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"notes": "난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 시지프스 II 5.12a, 15m, 퀵드로 7"
 },
 {
 "n": 9,
 "name": "꼴뚜기",
 "p": [
-"?"
+"5.10b"
 ],
 "pts": [
 [
@@ -19591,13 +19606,14 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"notes": "난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 꼴뚜기길 5.10b, 30m, 프렌드 1조"
 },
 {
 "n": 10,
 "name": "소나무",
 "p": [
-"?"
+"5.10b"
 ],
 "pts": [
 [
@@ -19621,13 +19637,14 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"notes": "난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 소나무길 5.10b, 30m, 프렌드 1조"
 },
 {
 "n": 11,
 "name": "자일의 정",
 "p": [
-"?"
+"5.9"
 ],
 "pts": [
 [
@@ -19644,13 +19661,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx"
+"notes": "자일록 1~2번 구간, 종료점 xx. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 자일겔렌더 자일의 정 5.9, 15m"
 },
 {
 "n": 12,
 "name": "키다리 아저씨",
 "p": [
-"?"
+"5.11b"
 ],
 "pts": [
 [
@@ -19671,13 +19688,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx"
+"notes": "자일록 1~2번 구간, 종료점 xx. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 자일겔렌더 키다리아저씨 5.11b, 15m"
 },
 {
 "n": 13,
 "name": "노랑 매듭",
 "p": [
-"?"
+"5.12a/b"
 ],
 "pts": [
 [
@@ -19698,13 +19715,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx"
+"notes": "자일록 1~2번 구간, 종료점 xx. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 자일겔렌더 노랑매듭 5.12a/b, 15m"
 },
 {
 "n": 14,
 "name": "피칠갑",
 "p": [
-"?"
+"5.8"
 ],
 "pts": [
 [
@@ -19725,13 +19742,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx"
+"notes": "자일록 1~2번 구간, 종료점 xx. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 자일겔렌더 피칠갑 5.8, 15m, 프렌드 1조"
 },
 {
 "n": 15,
 "name": "환상의 물질",
 "p": [
-"?"
+"5.12a/b"
 ],
 "pts": [
 [
@@ -19752,13 +19769,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx"
+"notes": "자일록 1~2번 구간, 종료점 xx. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 자일겔렌더 '환상의 물길' 5.12a/b, 15m"
 },
 {
 "n": 16,
 "name": "몸풀이",
 "p": [
-"?"
+"5.9"
 ],
 "pts": [
 [
@@ -19779,7 +19796,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "자일록 1~2번 구간, 종료점 xx"
+"notes": "자일록 1~2번 구간, 종료점 xx. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 자일겔렌더 몸풀이 5.9, 15m, 프렌드 1조"
 },
 {
 "n": 17,
@@ -19880,7 +19897,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.7
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10a/b",
+"notes": "무명암 릿지 — 가장 어려운 곳은 끝의 뾰족바위 5.10a/b 정도(osoul1405 2013, 월간지 글 인용으로 보임, 단일 출처). 확보용·하강용 쌍볼트 외 확보물 거의 없음, 프렌드·너트 1조. 오른쪽 우회로 있음"
 }
 ],
 "img": "topos/bk1-033.webp",
@@ -19939,7 +19958,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 4개"
+"notes": "상단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 록댄스를 5.10d로 적음 — 책 5.10c와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 2,
@@ -19982,7 +20001,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 출발 후 오른쪽 턱을 따라 트래버스한 뒤 5.10a 선으로 오름. 볼트 4개"
+"notes": "상단벽. 출발 후 오른쪽 턱을 따라 트래버스한 뒤 5.10a 선으로 오름. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 이단를 5.10b로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 3,
@@ -20119,7 +20138,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽"
+"notes": "상단벽. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존A를 5.8로 적음 — 책 5.7와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 6,
@@ -20209,7 +20228,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 4개"
+"notes": "상단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존C를 5.10c로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 8,
@@ -20338,7 +20357,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 축제5와 종료점 공유. 볼트 3개"
+"notes": "상단벽. 축제5와 종료점 공유. 볼트 3개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제4를 5.11b로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 11,
@@ -20369,7 +20388,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 3개"
+"notes": "상단벽. 볼트 3개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제5를 5.10c로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 12,
@@ -20443,7 +20462,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 4개"
+"notes": "하단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 사랑만들기를 5.10a로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 14,
@@ -20478,7 +20497,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 4개"
+"notes": "하단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 TO YOU를 5.13a로 적음 — 책 5.12d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 15,
@@ -20517,7 +20536,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 쓰레기를 5.10a로 적음 — 책 5.9와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 16,
@@ -20556,7 +20575,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제1를 5.11a로 적음 — 책 5.10d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 17,
@@ -20677,7 +20696,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 두드레기와 종료점 공유. 볼트 5개"
+"notes": "하단벽. 두드레기와 종료점 공유. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 계단를 5.10b로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 20,
@@ -20716,7 +20735,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 가을의 문턱를 5.12a로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
 },
 {
 "n": 21,
@@ -20761,7 +20780,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 22,
 "name": "숲속의 빈터",
 "p": [
-"?"
+"5.11b"
 ],
 "pts": [
 [
@@ -20798,7 +20817,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 신루트와 종료점 공유. 볼트 5개"
+"notes": "하단벽. 신루트와 종료점 공유. 볼트 5개. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 숲속의 빈터 5.11b, 15m, 퀵드로 6"
 },
 {
 "n": 23,
@@ -76833,7 +76852,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "난이도 5.10b는 책에 없어 블로그(anka71 2015, edunix) 기준"
+"notes": "난이도 5.10b는 책에 없어 블로그(anka71 2015, edunix) 기준",
+"chk": "confirmed"
 },
 {
 "n": 9,
@@ -121869,7 +121889,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.13a"
 ],
 "type": "sport",
-"notes": "난이도 5.13a는 책에 없어 블로그(songclimber 2025, somang5014 2024) 기준"
+"notes": "난이도 5.13a는 책에 없어 블로그(songclimber 2025, somang5014 2024) 기준",
+"chk": "confirmed"
 },
 {
 "n": 35,
@@ -121878,7 +121899,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.12c"
 ],
 "type": "sport",
-"notes": "난이도 5.12c는 책에 없어 블로그(yoomin113, zzooday, jjunmh) 기준"
+"notes": "난이도 5.12c는 책에 없어 블로그(yoomin113, zzooday, jjunmh) 기준",
+"chk": "confirmed"
 },
 {
 "n": 36,
@@ -125880,7 +125902,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ],
 "type": "multipitch",
 "g": "5.10a",
-"notes": "최고 난이도 5.10a(피치별 미상)는 책에 없어 블로그(wskim3278 2020, gksdnfl012) 기준"
+"notes": "최고 난이도 5.10a(피치별 미상)는 책에 없어 블로그(wskim3278 2020, gksdnfl012) 기준. 두 블로그는 같은 옛 글을 옮긴 것이라 독립 확인은 아님",
+"chk": "single"
 },
 {
 "n": 4,
@@ -126217,7 +126240,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ],
 "type": "multipitch",
 "notes": "1피치에 턱(오버행) 구간. 최고 난이도 5.11b(피치별 미상)는 책에 없어 블로그(gksdnfl012, wskim3278, marter40) 기준",
-"g": "5.11b"
+"g": "5.11b",
+"chk": "confirmed"
 },
 {
 "n": 9,
@@ -126289,7 +126313,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ],
 "type": "multipitch",
 "g": "5.10b",
-"notes": "5.10b — 2008 천등산 하늘벽 안내문(wskim3278·gksdnfl012 블로그)과 wooltraveler 2021 후기(10B / 3P / 80M)가 같음"
+"notes": "5.10b — 2008 천등산 하늘벽 안내문(wskim3278·gksdnfl012 블로그)과 wooltraveler 2021 후기(10B / 3P / 80M)가 같음",
+"chk": "confirmed"
 },
 {
 "n": 10,
@@ -126364,8 +126389,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "1피치에 턱(오버행) 구간. 최고 난이도 5.10(피치별 미상)는 책에 없어 블로그(gksdnfl012, wskim3278; 5.10a라는 글도 1곳) 기준",
-"g": "5.10"
+"notes": "1피치에 턱(오버행) 구간. 최고 난이도 5.10(피치별 미상)는 책에 없어 블로그(gksdnfl012, wskim3278; 5.10a라는 글도 1곳) 기준. 두 블로그는 같은 옛 글을 옮긴 것이라 독립 확인은 아님",
+"g": "5.10",
+"chk": "single"
 },
 {
 "n": 11,
@@ -126576,7 +126602,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ],
 "type": "multipitch",
 "notes": "하강은 정상부에서. 블로그 2곳(623308m 2024, lynours_ 2025)이 6피치로 같게 적음: 1P 5.10a/b 30m, 2P 5.10c 30m, 3P 5.10c 15m, 4P 5.8 20~25m, 5P 5.10d 25m(핵심), 6P 5.8 10m — 책은 5피치로 나눔. 5P 5.10d는 marter40 2025·shjmix 2026도 같음",
-"g": "5.10d"
+"g": "5.10d",
+"chk": "confirmed"
 },
 {
 "n": 2,
@@ -127209,7 +127236,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ],
 "type": "multipitch",
 "g": "5.10b",
-"notes": "5.10b — 2008 하늘벽 안내문과 wooltraveler 2021 후기(10B / 3P / 80M)가 같음. 둘째 마디 오른쪽 벙어리 크랙이 힘듦"
+"notes": "5.10b — 2008 하늘벽 안내문과 wooltraveler 2021 후기(10B / 3P / 80M)가 같음. 둘째 마디 오른쪽 벙어리 크랙이 힘듦",
+"chk": "confirmed"
 },
 {
 "n": 14,
@@ -128433,7 +128461,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전주바위오름팀. 난이도 5.13a는 책에 없어 블로그(dosxmanswjd 2023, jjunmh 2021) 기준"
+"notes": "개척 전주바위오름팀. 난이도 5.13a는 책에 없어 블로그(dosxmanswjd 2023, jjunmh 2021) 기준",
+"chk": "confirmed"
 },
 {
 "n": 6,
@@ -141499,7 +141528,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "5.12a"
 ],
 "type": "sport",
-"notes": "난이도 5.12a는 책에 없어 블로그(everlite, sudony) 기준"
+"notes": "난이도 5.12a는 책에 없어 블로그(everlite, sudony) 기준. 두 블로그는 같은 옛 글을 옮긴 것이라 독립 확인은 아님",
+"chk": "single"
 },
 {
 "n": 2,
@@ -141628,7 +141658,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "난이도 5.12a/b는 책에 없어 블로그(everlite, sudony) 기준"
+"notes": "난이도 5.12a/b는 책에 없어 블로그(everlite, sudony) 기준. 두 블로그는 같은 옛 글을 옮긴 것이라 독립 확인은 아님",
+"chk": "single"
 },
 {
 "n": 8,

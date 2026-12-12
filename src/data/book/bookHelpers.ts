@@ -16,6 +16,8 @@ export interface BookRoute {
   notes?: string
   /** 피치별은 모르고 전체 최고 난이도만 알 때 */
   g?: string
+  /** 책 밖 자료로 채운 난이도의 확인 상태 (메모에 출처) */
+  chk?: 'single' | 'confirmed' | 'conflict'
 }
 export interface BookPage {
   vol: 1 | 2
@@ -96,6 +98,13 @@ export function bookSector(pg: BookPage, existing: Route[] = [], prefix = `b${pg
     }
     const old = byName.get(norm(d.name))
     r.check = compare(r, old, sid)
+    if (!old) {
+      const cn = d.notes ?? ''
+      const sent = (re: RegExp) => cn.split(/\.\s+/).find((s) => re.test(s)) ?? cn
+      if (d.chk === 'conflict' || /불일치/.test(cn)) r.check = { status: 'conflict', note: sent(/불일치/) }
+      else if (d.chk === 'confirmed') r.check = { status: 'confirmed', note: '책 밖의 자료 둘 이상이 같은 난이도 — 메모의 출처 참고' }
+      else if (d.chk === 'single' || /책에 없어|블로그|안내문|루트표|난이도표|후기|Walls/.test(cn)) r.check = { status: 'single', note: '난이도는 책이 아닌 다른 자료 기준 — 메모의 출처 참고' }
+    }
     if (old?.sources) r.sources = [sid, ...old.sources]
     return r
   })
