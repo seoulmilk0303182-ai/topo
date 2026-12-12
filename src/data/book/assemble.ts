@@ -36,7 +36,10 @@ const ALIAS: Record<string, string> = {
   진널: 'sacheon-jinneol',
   상바위: 'wonju-sangbawi',
   예솔암: 'wonju-yesolam',
+  예술암: 'wonju-yesolam', // 책 표기 '여주 예술암' — 여주·원주 경계의 같은 뚝바위
 }
+/** 도·시 경계에 있어 책과 지역 표기가 다른 별칭 */
+const CROSS_REGION = new Set(['예술암'])
 
 const REGIONS = ['서울·경기', '강원', '충청', '전라', '경상', '제주']
 const CENTER: Record<string, [number, number]> = {
@@ -67,7 +70,7 @@ function matchExisting(e: BookEntry, base: Crag[]): Crag | undefined {
       if (!n.includes(a)) continue
       // 다른 지역의 같은 이름(예: 서울 안산의 '투구바위' ↔ 선운산 투구바위)은 건너뛴다
       const hit = base.find((c) => c.id === id)
-      if (hit && hit.region === region) return hit
+      if (hit && (hit.region === region || CROSS_REGION.has(a))) return hit
     }
   }
   const n = N(e.crag)
@@ -91,9 +94,17 @@ export function applyBook(base: Crag[]): Crag[] {
   const fresh = new Map<string, Crag>()
   // 나중에 갈라낸 암장은 고정 id — 기존 bk-N 번호(링크·댓글)가 밀리지 않게
   const PINNED: Record<string, string> = { 서대문안산: 'bk-seodaemun-ansan' }
+  // 나중에 기존 암장에 합친 책 암장은 그 bk-N 번호를 비워 두어 뒤 번호가 밀리지 않게 (예술암 = 옛 bk-91)
+  const RETIRED = ['예술암']
+  const retiredSeen = new Set<string>()
   let seq = 0
   for (const raw of BOOK_ENTRIES) {
     const e = raw
+    for (const r of RETIRED)
+      if (!retiredSeen.has(r) && [e.crag, e.page.title, e.area].some((k) => k && N(k).includes(r))) {
+        retiredSeen.add(r)
+        seq++
+      }
     let target = matchExisting(e, out)
     if (!target) {
       // '수리산 수암봉'처럼 책이 이미 산 이름까지 붙인 이름은 그대로 묶는다 (제목에 붙은 '안산' 같은 도시 이름 무시)

@@ -145,8 +145,12 @@ function FieldInfoBox({ f }: { f: FieldInfo }) {
   )
 }
 
+/** 다른 암장에 합친 옛 암장 주소 → 지금 주소 */
+const MERGED: Record<string, string> = { 'bk-91': 'wonju-yesolam' }
+
 export default function CragPage() {
-  const { id } = useParams()
+  const { id: raw } = useParams()
+  const id = raw && MERGED[raw] ? MERGED[raw] : raw
   const { crag, loading, failed } = useCrag(id)
   useTitle(crag?.name ?? (loading ? null : '암장을 찾을 수 없음'))
   if (loading) {
