@@ -42,6 +42,9 @@ def naver_search(q, pages=2):
     for p in range(pages):
         url = f"https://search.naver.com/search.naver?ssc=tab.blog.all&where=blog&query={quote(q)}&start={p*30+1}"
         html = get(url).text
+        if not re.search(r'blog\.naver\.com/[A-Za-z0-9_\-]+/\d{9,}', html):
+            # PC 검색이 빈 응답을 줄 때(일시 차단 등) 모바일 검색으로 대신
+            html = get(f"https://m.search.naver.com/search.naver?where=m_blog&query={quote(q)}&start={p*15+1}").text
         for m in re.finditer(r'https?://(?:m\.)?blog\.naver\.com/([A-Za-z0-9_\-]+)/(\d{9,})', html):
             key = (m.group(1), m.group(2))
             if key in seen:
@@ -124,6 +127,10 @@ def fetch_post(url, outdir):
         src = re.sub(r"\?type=\w+", "?type=w966", src)
         imgs.append(src)
     saved = []
+    with open(os.path.join(outdir, "text.txt"), "w") as f:  # 본문 먼저 저장
+        f.write(text)
+    if os.environ.get("NOIMG"):  # NOIMG=1 이면 이미지 내려받기 생략(글만 빨리 볼 때)
+        imgs = []
     for i, src in enumerate(dict.fromkeys(imgs)):
         try:
             ir = S.get(src, timeout=20, headers={"Referer": url})

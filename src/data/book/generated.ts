@@ -46581,7 +46581,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 1,
 "name": "맥산(슬랩)",
 "p": [
-"?"
+"5.7"
 ],
 "pts": [
 [
@@ -46622,13 +46622,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(좌) 개념도"
+"notes": "슬랩(좌) 개념도. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 좌측 슬랩 맥산길 5.7, 20m"
 },
 {
 "n": 2,
 "name": "단독",
 "p": [
-"?"
+"5.7"
 ],
 "pts": [
 [
@@ -46661,13 +46661,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(좌)"
+"notes": "슬랩(좌). 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 단독길 5.7, 20m"
 },
 {
 "n": 3,
 "name": "기존B",
 "p": [
-"?"
+"5.8"
 ],
 "pts": [
 [
@@ -46700,13 +46700,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(좌)"
+"notes": "슬랩(좌). 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 기존B 5.8, 25m"
 },
 {
 "n": 4,
 "name": "기존A",
 "p": [
-"?"
+"5.10a"
 ],
 "pts": [
 [
@@ -46739,7 +46739,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "슬랩 사이 걸리 부근 출발, 크랙 따라 오름"
+"notes": "슬랩 사이 걸리 부근 출발, 크랙 따라 오름. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 기존A 5.10a, 20m"
 },
 {
 "n": 5,
@@ -46807,7 +46807,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 7,
 "name": "볼트C",
 "p": [
-"?"
+"5.10a"
 ],
 "pts": [
 [
@@ -46832,7 +46832,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩(우)"
+"notes": "슬랩(우). 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 슬랩 볼트C 5.10a, 20m"
 },
 {
 "n": 8,
@@ -46904,7 +46904,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 10,
 "name": "정면",
 "p": [
-"?"
+"5.9"
 ],
 "pts": [
 [
@@ -46957,13 +46957,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "중앙벽"
+"notes": "중앙벽. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 정면길 5.9, 2피치 45m"
 },
 {
 "n": 11,
 "name": "우정",
 "p": [
-"?"
+"5.9"
 ],
 "pts": [
 [
@@ -46992,7 +46992,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "중앙벽"
+"notes": "중앙벽. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 우정길 5.9, 2피치 40m"
 },
 {
 "n": 12,
@@ -47104,19 +47104,19 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 14,
 "name": "비룡A",
 "p": [
-"?"
+"5.8"
 ],
 "type": "sport",
-"notes": "중앙벽 오른쪽 벽"
+"notes": "중앙벽 오른쪽 벽. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 비룡A 5.8, 2피치 60m, 프렌드 필요"
 },
 {
 "n": 15,
 "name": "산우",
 "p": [
-"?"
+"5.10a"
 ],
 "type": "trad",
-"notes": "직벽 왼쪽 크랙"
+"notes": "직벽 왼쪽 크랙. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 산우길 5.10a, 10m, 프렌드 필요"
 },
 {
 "n": 16,
@@ -47155,7 +47155,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽"
+"notes": "직벽. 옛 상사바위 난이도표(gulkuna 블로그)는 직벽 맥산길을 5.10b로 적음 — 책 5.10a와 다름(불일치)"
 },
 {
 "n": 17,
@@ -47204,7 +47204,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 18,
 "name": "마차A",
 "p": [
-"?"
+"5.11a"
 ],
 "pts": [
 [
@@ -47241,7 +47241,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽"
+"notes": "직벽. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 마차A 5.11a, 15m"
 },
 {
 "n": 19,
@@ -47290,7 +47290,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 20,
 "name": "마차C",
 "p": [
-"?"
+"5.10d"
 ],
 "pts": [
 [
@@ -47327,7 +47327,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "직벽"
+"notes": "직벽. 옛 상사바위 루트 난이도표(gulkuna 블로그 '와룡산 상사바위', 작성 연도 미상, 단일 출처) 기준 — 이 표는 책에 난이도가 있는 루트 9개 중 8개와 같음: 마차C 5.10d, 15m"
 },
 {
 "n": 21,
@@ -124801,57 +124801,64 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 8,
 "name": "한가위",
 "p": [
-"?"
+"5.11a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 한가위 5.11a, 13m, 볼트 8 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 9,
 "name": "위문공연",
 "p": [
-"?"
+"5.10a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 위문공연 5.10a, 13m, 볼트 4 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 10,
 "name": "파트너",
 "p": [
-"?"
+"5.10b"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 파트너 5.10b, 13m, 볼트 5 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 11,
 "name": "데이트",
 "p": [
-"?"
+"5.10c"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 데이트 5.10c, 13m, 볼트 4 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 12,
 "name": "엉뎅이",
 "p": [
-"?"
+"5.10c"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 엉뎅이 5.10c, 13m, 볼트 4 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 13,
 "name": "방뎅이",
 "p": [
-"?"
+"5.11a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 방뎅이 5.11a, 13m, 볼트 6 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 14,
 "name": "궁뎅이",
 "p": [
-"?"
+"5.12a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 궁뎅이 5.12a, 13m, 볼트 3 (최정길 1990). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 15,
@@ -125145,9 +125152,10 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 37,
 "name": "솔리",
 "p": [
-"?"
+"5.10b"
 ],
-"type": "multipitch"
+"type": "multipitch",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 루트표 이름은 '솜리' — 5.10b, 2피치 61m, 볼트 9 (최정길 1992)"
 },
 {
 "n": 38,
@@ -125259,7 +125267,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 56.7
 ]
 ],
-"type": "sport"
+"type": "sport",
+"g": "5.10c",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 백두 5.10c, 3피치 40m, 볼트 8 (전주 파니오시스 1992). ⚠️ 위문공연바위는 등산로와 붙어 있어 관리소가 등반금지 표지판을 세움"
 },
 {
 "n": 17,
@@ -125341,7 +125351,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 19,
 "name": "공악",
 "p": [
-"?"
+"5.10a"
 ],
 "pts": [
 [
@@ -125365,7 +125375,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 24.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "옛 용문골 루트표(춘천클라이머스 카페 2014·jaeilseo 블로그에 같은 표) 기준: 공악길 5.10a, 40m, 볼트 11 (전주공전 1987)"
 },
 {
 "n": 20,
@@ -125710,7 +125721,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "2피치에서 펜듈럼, 폭포 옆을 지남"
+"notes": "2피치에서 펜듈럼, 폭포 옆을 지남. 1P 5.10a는 marter40 2014 글과 같음. 2P 펜듈럼 구간 5.11b(heparee 2021) — 나머지 피치 난이도 미확인"
 },
 {
 "n": 2,
@@ -125809,7 +125820,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "4피치에서 펜듈럼"
+"notes": "4피치에서 펜듈럼. 후기(jjunmh 2026): 1P 5.10a, 2P 5.10b, 3P 5.10c, 4P는 의견이 갈림(글쓴이 생각 5.10d 정도); 1~3P는 '그냥'과 같은 길. 5P는 옆으로 가는 인공등반(mountfisher 2024)"
 },
 {
 "n": 3,
@@ -125941,7 +125952,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 5,
 "name": "칼카우니스(Carcaunis)",
 "p": [
-"?"
+"5.10a"
 ],
 "pts": [
 [
@@ -125969,7 +125980,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 75.4
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "2008 하늘벽 안내문의 표에만 있음(표의 '5.0a'를 5.10a로 읽음, 단일 출처) — 90m, 퀵드로 15"
 },
 {
 "n": 6,
@@ -126275,7 +126287,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 31.2
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10b",
+"notes": "5.10b — 2008 천등산 하늘벽 안내문(wskim3278·gksdnfl012 블로그)과 wooltraveler 2021 후기(10B / 3P / 80M)가 같음"
 },
 {
 "n": 10,
@@ -126426,7 +126440,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "바위 능선을 따라 오르는 리지 루트. 첫 구간 끝 안부에서 하강 가능"
+"notes": "바위 능선을 따라 오르는 리지 루트. 첫 구간 끝 안부에서 하강 가능. 2008 천등산 안내문은 민들레 리지를 7마디·최고 5.11b(5마디 손가락 크랙, 첫 볼트 슬링 잡고 인공 가능)로 적음 — 블로그의 5.10c와 다름(불일치)"
 },
 {
 "n": 12,
@@ -126498,7 +126512,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "area": "전북 완주 운주면 천등산",
 "lat": 36.07,
 "lng": 127.3,
-"notes": "난이도·길이 미상",
+"notes": "책에는 난이도·길이가 없음 — 루트별 난이도는 옛 안내문(2008)·블로그 후기 기준(각 루트 메모에 출처)",
 "page": {
 "vol": 2,
 "page": 88,
@@ -126561,17 +126575,18 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "하강은 정상부에서"
+"notes": "하강은 정상부에서. 블로그 2곳(623308m 2024, lynours_ 2025)이 6피치로 같게 적음: 1P 5.10a/b 30m, 2P 5.10c 30m, 3P 5.10c 15m, 4P 5.8 20~25m, 5P 5.10d 25m(핵심), 6P 5.8 10m — 책은 5피치로 나눔. 5P 5.10d는 marter40 2025·shjmix 2026도 같음",
+"g": "5.10d"
 },
 {
 "n": 2,
 "name": "어느 등반가의 꿈 (A climber's dream)",
 "p": [
-"?",
-"?",
-"?",
-"?",
-"?",
+"5.10b",
+"5.9",
+"5.11a",
+"5.9",
+"5.11b",
 "?"
 ],
 "pts": [
@@ -126622,7 +126637,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "하강은 정상부에서"
+"notes": "하강은 정상부에서. 피치 난이도: 2008 천등산 바위길 안내문(wskim3278·gksdnfl012 블로그에 옮겨 실림) 1마디 35m 5.10b, 2마디 40m 5.9, 3마디 30m 5.11a·A0, 4마디 40m 5.9, 5마디 35m 5.11b·A0, 6마디 45m 걷는 암릉. songpy80 2026 후기(5.10/5.9/5.11 A0/5.9/5.11 A0)·marter40 2025(3P 5.11a)와 맞음. 3·5피치는 볼트 슬링 잡고 A0 가능"
 },
 {
 "n": 3,
@@ -126805,7 +126820,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.0
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"notes": "후기: 1P 5.10a 정도(marter40 2014), 2P 펜듈럼 구간 5.11b(heparee 2021) — 나머지 피치 난이도 미확인"
 },
 {
 "n": 6,
@@ -126872,7 +126888,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "종료점 부근에서 하강"
+"notes": "종료점 부근에서 하강. 후기(jjunmh 2026): 1P 5.10a, 2P 5.10b, 3P 5.10c, 4P는 의견이 갈림(글쓴이 생각 5.10d 정도); 1~3P는 '그냥'과 같은 길. 5P는 옆으로 가는 인공등반(mountfisher 2024)"
 },
 {
 "n": 7,
@@ -126961,7 +126977,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.7
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10a",
+"notes": "2008 천등산 하늘벽 안내문 기준(단일 출처: wskim3278·gksdnfl012가 같은 글을 옮김) — 엄지길 5.10a, 85m, 퀵드로 7, 크랙·오버페이스"
 },
 {
 "n": 9,
@@ -126993,7 +127011,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 51.7
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.11c",
+"notes": "2008 하늘벽 안내문 기준(단일 출처) — 5.11c, 90m, 첫 마디 오버행이 가장 어려움"
 },
 {
 "n": 10,
@@ -127039,7 +127059,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10a",
+"notes": "2008 하늘벽 안내문의 표에만 있음(표의 '5.0a'를 5.10a로 읽음, 단일 출처) — 90m, 퀵드로 15"
 },
 {
 "n": 11,
@@ -127085,7 +127107,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.12c",
+"notes": "2008 하늘벽 안내문 기준(단일 출처) — 하늘벽에서 가장 어려운 길, 첫 마디 120도 오버행 뒤 슬랩"
 },
 {
 "n": 12,
@@ -127129,7 +127153,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.11b",
+"notes": "2008 하늘벽 안내문 기준(단일 출처) — 5.11b, 안내문은 4마디 120m로 적음(책 그림은 2피치)"
 },
 {
 "n": 13,
@@ -127181,7 +127207,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10b",
+"notes": "5.10b — 2008 하늘벽 안내문과 wooltraveler 2021 후기(10B / 3P / 80M)가 같음. 둘째 마디 오른쪽 벙어리 크랙이 힘듦"
 },
 {
 "n": 14,
@@ -127227,7 +127255,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 41.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.10",
+"notes": "2008 하늘벽 안내문: 본문 5.10, 표 5.10a(단일 출처) — 85m 슬랩, 입문용"
 },
 {
 "n": 15,
@@ -127314,7 +127344,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "리지 루트. 하늘벽 위 능선을 따라 이어지며 중간에 여러 곳에서 하강 탈출 가능. 최고 난이도 5.10c(피치별 미상)는 책에 없어 블로그(rockcrawler 2023, duryusan) 기준",
+"notes": "리지 루트. 하늘벽 위 능선을 따라 이어지며 중간에 여러 곳에서 하강 탈출 가능. 최고 난이도 5.10c(피치별 미상)는 책에 없어 블로그(rockcrawler 2023, duryusan) 기준. 주의: 2008 천등산 안내문은 민들레 리지를 7마디·최고 5.11b(5마디 손가락 크랙, 첫 볼트 슬링 잡고 인공 가능)로 적음 — 블로그의 5.10c와 다름(불일치)",
 "g": "5.10c"
 }
 ],
@@ -141475,9 +141505,10 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 2,
 "name": "완성",
 "p": [
-"?"
+"5.13a"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.13a는 책에 없어 월간지 'Walls&Climbers 무수천 광령계곡' 글(sudony·everlite 블로그에 옮겨 실림, 단일 출처) 기준 — '미완성 우측의 완성(5.13a)', 당시 제주에서 가장 어려운 길"
 },
 {
 "n": 3,
@@ -141533,7 +141564,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 6,
 "name": "스페이스파티2",
 "p": [
-"?"
+"5.11c"
 ],
 "pts": [
 [
@@ -141557,7 +141588,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 42.8
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.11c는 책에 없어 Walls&Climbers 무수천 글(단일 출처) 기준 — 기존 루트를 직선으로 이은 16m 페이스"
 },
 {
 "n": 7,
@@ -141634,7 +141666,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 39.1
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "Walls&Climbers 무수천 글은 하얀 거미를 5.11a로 적음 — 책 5.11b와 다름(불일치)"
 },
 {
 "n": 9,
@@ -141834,7 +141867,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 30.9
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "Walls&Climbers 무수천 글은 203을 5.11b로 적음 — 책 5.10d와 다름(불일치)"
 },
 {
 "n": 16,
@@ -142006,7 +142040,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 25.5
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "Walls&Climbers 무수천 글은 날개를 5.12b로 적음 — 책 5.11c와 다름(불일치)"
 },
 {
 "n": 27,
@@ -142132,7 +142167,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "지상낙원 쪽 벽(계곡 건너편)"
+"notes": "지상낙원 쪽 벽(계곡 건너편). Walls&Climbers 무수천 글은 돌무리 1을 5.12a로 적음 — 책 5.11d와 다름(불일치)"
 },
 {
 "n": 32,
@@ -142175,7 +142210,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "지상낙원 쪽 벽(계곡 건너편)"
+"notes": "지상낙원 쪽 벽(계곡 건너편). 돌무리 2 5.12b는 Walls&Climbers 무수천 글과 같음"
 }
 ],
 "img": "topos/bk2-104.webp",
@@ -142389,7 +142424,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "지상낙원 쪽 벽(계곡 건너편)"
+"notes": "지상낙원 쪽 벽(계곡 건너편). Walls&Climbers 무수천 글은 끝없는 방랑을 5.12a로 적음 — 책 5.11c와 다름(불일치)"
 },
 {
 "n": 33,
