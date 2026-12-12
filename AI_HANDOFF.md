@@ -1,13 +1,13 @@
 # AI_HANDOFF — 바위길 (korea-crag-topo)
 
 Audience: an AI coding agent continuing this project. Not for humans. Dense on purpose.
-Snapshot: 2026-12-11, git HEAD = commit "Add 천태산 알프스·의령 부엉이 crags, closures, mined grades" (e231b2b) + this handoff commit.
+Snapshot: 2026-12-12 (updated; first written 2026-12-11), git HEAD = commit "Add 천태산 알프스·의령 부엉이 crags, closures, mined grades" (e231b2b) + this handoff commit.
 
 ## 0. TL;DR
 - Product: Korean outdoor rock-climbing crag topo web app. All UI text Korean. Static SPA (Vite 8 + React 19 + TS 7, react-router HashRouter, leaflet map, three.js 3D page, PWA).
 - Repo: GitHub `seoulmilk0303182-ai/topo`, branch `main`. The user allows commit + push to main without asking.
 - Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797022266-5ed1`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
-- Current numbers (displayed routes after dedupe): 183 crags, 3788 routes, 298 without a drawn line, 560 without a grade.
+- Current numbers (displayed routes after dedupe, 2026-12-12): 190 crags, 3993 routes, 483 without a drawn line (new crags have no lines yet), 505 without a grade.
 - Your job: keep improving data coverage (routes/lines/grades/practical info/new crags) and UX, using only facts with sources. See §8 for the ordered task list.
 
 ## 1. Setup (fresh machine)
@@ -129,14 +129,24 @@ Otherwise just push; the user republishes.
 - 에이스암장 board levels; 우곡 수리 33–35 cross-checked with 2025-12 table (heparee).
 - Mined grades applied (12 routes, ≥2 authors): bk-113 민들레, seonun 버디/준수랑 아빠랑/어딘가 너머 무지개, bk-115 인동초2, bk-112 엄지/화합/한밭 (as `g`), bk-127 미완성/고독한 천사, bk-72 마당; 무라 (설악 적벽) only noted.
 
+## 7b. Work on 2026-12-12 (in git)
+- New web crags (no lines yet unless noted): miryang-badri 42, uiseong-sinsuri 56, haman-gaya 21 (lines, redrawn topo), gumi-cheonghwa 14, asan-yeongin 28, gwangju-seokmun 15, gijang-betle 19, jinju-namgang 11 (on-site board photo in orzasan_238/224038818675 img00 has a clear drawn topo — good candidate for a redraw + lines).
+- Grades filled from old guide texts / blogs (book `generated.ts` via bookpatch.py patch files): 천등산 리지·하늘벽 b2p88/b2p87 (2008 안내문 copied by wskim3278 & gksdnfl012 — ONE source, not two), 와룡산 상사바위 b1p71 (gulkuna old table; 8/9 agree with book), 무수천 b2p104-2/-6 (Walls&Climbers article copied by sudony & everlite — ONE source), 용문골 위문공연바위 b2p86-7..14 (+ climbing-ban note), 금정산 무명암 b1p33 (gulkuna old table), 비너스/고독 linked to existing graded routes.
+- Conflicts recorded as notes containing "불일치" (old tables vs book): 금정산 부채바위·대륙봉 (26 routes), 무수천 5, 상사바위 맥산(직벽), 천등산 민들레 (2008 guide 5.11b vs blogs 5.10c).
+- Book routes now show a real check status: `BookRoute.chk` ('single'|'confirmed'|'conflict') or note keywords (불일치 → conflict; 블로그/안내문/루트표/난이도표/후기/책에 없어 → single "다른 자료 기준"). bookpatch.py accepts `chk` and `pitches`.
+- Re-verification: 영덕 region 경북→경상 (was hidden from region list); b2p60-17 'Ao'→'A0'; 용문골 개척자 최정일→최정길, 공약길→공악길 (jaeilseo copy of the same table); 6 source links dead (growing_island posts went private, kormp.co.kr down) — marked in source notes, no route depended only on them; 우곡 수리암장 alert (2암장 closed in owl breeding season, owner notice 2025-03).
+- Tools: handoff/tools/sanity.ts (coords vs region, near-duplicate coords, odd grades, dup numbers, missing src ids). fetch.py: falls back to m.search.naver.com when PC search returns nothing; `NOIMG=1` env skips image download.
+- Lesson: two blogs carrying the same old magazine/guide text are NOT independent confirmation. Check wording before counting authors.
+- Naver PC search started returning empty pages mid-session (likely rate limit) — mobile search still worked. Keep request rate low (≥1.5 s).
+
 ## 8. Open tasks (do in this order; each = research → data edit → build → check → commit → push)
-1. **Grade miner leftovers**: `handoff/miner` stopped at 80/95 crags (review.py found no new ≥2-author candidates in those 80). Run `mine.py` to finish the remaining 15, then `review.py`; verify each candidate in text; apply (web JSON `p`, book `generated.ts` `p` or `g`, TS crags in their file) with notes "난이도 X는 책에 없어 블로그(author1, author2) 기준". Add rejected ids to `rejected.json`, accepted rows to `accepted.json`.
+1. **Grade miner**: finished for all targets (2026-12-12); nothing new ≥2 authors. For further grades read old guide tables (gulkuna blog series has many 2000s crag tables: search "gulkuna <crag>") and apply (web JSON `p`, book `generated.ts` `p` or `g`, TS crags in their file) with notes "난이도 X는 책에 없어 블로그(author1, author2) 기준". Add rejected ids to `rejected.json`, accepted rows to `accepted.json`.
 2. **Missing crags** (popular, absent from site). Research each with fetch.py; create `src/data/web/<id>.json`; redraw topo if a board/drawn topo photo exists.
-   - 밀양 바드리 암장 — leads: m.blog.naver.com/climbscene/224307274990, gaussmt/224203622914, difranco425/222940378661, seultree/224463497496, tnekfdl90/223615038460
-   - From seultree's 경상권 list: 부산 승학산, 해양대 해벽, 기장 베틀바위, 김해 무척산 성벽바위·새들의 합창 (check existing bk-29 무척산 first), 밀양 오선암, 함안 가야암장, 진주 남강, 구미 청화산, 의성 신수리; also 광주 석문암장, 아산 영인암장. 환성산 = mostly bouldering, skip unless lead routes listed.
+   - DONE 2026-12-12: 바드리, 신수리, 가야, 청화산, 영인, 석문, 베틀, 진주 남강.
+   - Still missing: 부산 승학산, 해양대 해벽, 김해 무척산 성벽바위·새들의 합창 (check bk-29 first), 밀양 오선암, 해남 달마산, 희양산/속리산 multipitch (속리산 산수유 릿지: songpy80/224359569691, sudony/100042598197).
    - Before adding, grep `src/data` + `src/data/gen/index.json` for the name to avoid duplicates.
 3. **Routes without lines** (top by count, see audit): 유학산 학바위 bk-24 (23), 조비산 jobisan (22), 북한산 수리봉 bk-62 (17), 예솔암 wonju-yesolam (15), 와룡산 상사바위 bk-47, 산머루산다래 buram-sanmeoru, 대둔산 용문골, 선운산 할매 h42–h51, 독립봉 9/12/14/19/20, 가덕도 해벽, 모락산 미래암, 우곡 37–41 & 52–55 (heparee topo covers only 1–36, 42–51). Need a drawn topo or clear board photo to place `pts`; otherwise leave.
-4. **Routes without grades** (560): top crags 와룡산 상사바위 bk-47 (22), 백운대·노적봉 (28), 대둔산 용문골 (13). Use miner targets approach (`targets.json` rows: [cragId, cragName, sectorId, routeId, routeName, type, ?]); regenerate targets from audit output if needed.
+4. **Routes without grades** (505): top now 백운대·노적봉 (28, mostly unnamed), 울산바위 book page (24, many unnamed), 운악산 신선암 bk-93 (21; blogs call it 신선대 암장), 신선바위 bk-58, 독산성 bk-94 (unnamed), 진널 (unnamed). Use miner targets approach (`targets.json` rows: [cragId, cragName, sectorId, routeId, routeName, type, ?]); regenerate targets from audit output if needed.
 5. **Practical info gaps**: crags with no approach/parking/descent → add to webInfo.json (task #18). Keep sentences short; cite src.
 6. Optional UX improvements; keep mobile-first readability (README.md explains the design idea: topos as data, not images).
 
