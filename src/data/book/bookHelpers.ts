@@ -18,6 +18,8 @@ export interface BookRoute {
   g?: string
   /** 책 밖 자료로 채운 난이도의 확인 상태 (메모에 출처) */
   chk?: 'single' | 'confirmed' | 'conflict'
+  /** 볼트(확보물) 수 — 책의 표·그림 */
+  b?: number
 }
 export interface BookPage {
   vol: 1 | 2
@@ -92,8 +94,10 @@ export function bookSector(pg: BookPage, existing: Route[] = [], prefix = `b${pg
       grade: d.g ?? hardestPitch(pitches.map((p) => p.grade)),
       type: d.type ?? (multi ? 'multipitch' : 'sport'),
       lengthM: total || undefined,
+      bolts: d.b,
       pitches: multi ? pitches : undefined,
-      notes: d.notes,
+      // 볼트 수는 따로 보이므로 메모의 같은 말은 뺀다
+      notes: d.b ? d.notes?.replace(/\s*bolts 는 [^.]*개수\.?/g, '').replace(/[.,]?\s*볼트 \d+개\s*$/, '').trim() || undefined : d.notes,
       sources: [sid],
     }
     const old = byName.get(norm(d.name))

@@ -28,6 +28,8 @@ interface Props {
   prior?: Map<string, string>
   /** 같은 루트가 나오는 다른 개념도 */
   alts?: Map<string, AltView[]>
+  /** 암장 공통 하강 방법 */
+  descent?: string
 }
 
 const CHECK: Record<CheckStatus, { icon: string; label: string; cls: string }> = {
@@ -159,7 +161,7 @@ function missingInfo(r: Route) {
   return m.join('·') + (m[m.length - 1] === '이름' ? '을' : '를')
 }
 
-export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, expandedId, onSelect, inlineTopo, sources = [], alts }: Props) {
+export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, expandedId, onSelect, inlineTopo, sources = [], alts, descent }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const expanded = expandedId === undefined ? selectedId : expandedId
@@ -206,7 +208,7 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
             {expanded === r.id && (
               <>
                 {inlineTopo?.(r)}
-                <RouteDetail r={r} crag={crag} view3d={view3d} sources={sources} alts={alts} />
+                <RouteDetail r={r} crag={crag} view3d={view3d} sources={sources} alts={alts} descent={descent} />
               </>
             )}
           </li>
@@ -216,8 +218,27 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
   )
 }
 
+const ROPES = [40, 50, 60, 70, 80]
+const singlePitch = (r: Route) => (r.pitches?.length ?? 1) <= 1 && r.type !== 'multipitch' && r.type !== 'boulder'
+
+/** 펼친 루트 맨 위의 짧은 현장 정보: 출발점·하강·로프 */
+export function routeFacts(r: Route, cragDescent?: string): [string, string][] {
+  const out: [string, string][] = []
+  if (r.start) out.push(['출발', r.start])
+  // 싱글피치는 암장 공통 하강(로워다운 등)이 그대로 해당 — 첫 문장만
+  const common = cragDescent && singlePitch(r) && /로워|완등점|앵커|쌍볼트/.test(cragDescent) ? cragDescent.split(/(?<=[.다])\s/)[0].replace(/\.$/, '') : undefined
+  const d = r.descent ?? common
+  if (d) out.push(['하강', d])
+  if (singlePitch(r) && r.lengthM && r.lengthM >= 8) {
+    const need = r.lengthM * 2
+    const rope = ROPES.find((x) => x >= need)
+    out.push(['로프', rope ? `${rope}m 이상 (${r.lengthM}m 로워다운${rope === need ? ' — 여유 없음, 끝 매듭' : ''})` : `${r.lengthM}m라 80m로도 로워다운이 어려울 수 있음 — 하강 확인`])
+  }
+  return out
+}
+
 /** 루트 한 줄을 펼쳤을 때의 설명 (피치표·장비·메모·출처). 모바일에서는 개념도 바로 밑에도 쓴다 */
-export function RouteDetail({ r, crag, view3d, sources = [], alts }: { r: Route; crag: string; view3d?: boolean; sources?: Source[]; alts?: Map<string, AltView[]> }) {
+export function RouteDetail({ r, crag, view3d, sources = [], alts, descent }: { r: Route; crag: string; view3d?: boolean; sources?: Source[]; alts?: Map<string, AltView[]>; descent?: string }) {
   const srcIndex = new Map(sources.map((s, i) => [s.id ?? `#${i}`, i + 1]))
   const ref = (id: string) => {
     const n = srcIndex.get(id)
@@ -252,8 +273,19 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts }: { r: Route;
   const cNote = r.check?.status === 'conflict' ? conflictNote(r.check.note) : ''
   // 볼트·장비가 피치별로 하나도 없으면 그 칸은 빼고 (전부 '-' 가 되지 않게)
   const pitchGear = showPitches && r.pitches!.some((p, i) => p.bolts ?? pn.bolts[i] ?? p.gear)
+  const facts = routeFacts(r, descent)
   return (
     <div className="route-detail">
+      {facts.length > 0 && (
+        <dl className="route-facts">
+          {facts.map(([k, v]) => (
+            <div key={k}>
+              <dt>{k}</dt>
+              <dd>{v}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
       {showPitches && (
         <table className="pitch-table">
           <thead>

@@ -458,3 +458,10 @@ input[type='checkbox'] { padding: 0; }
   .prose:not(.summary) .prose-row.labeled { display: block; }
   .prose:not(.summary) .prose-label { display: block; margin-bottom: 1px; }
 }
+
+/* 펼친 루트의 출발·하강·로프 */
+.route-facts { display: grid; gap: 3px; margin: 0 0 10px; font-size: 0.9rem; }
+.route-facts > div { display: grid; grid-template-columns: 2.6em 1fr; gap: 8px; align-items: baseline; }
+.route-facts dt { color: var(--muted); font-size: 0.84rem; }
+.route-facts dd { margin: 0; }
+.nav-row span { margin-right: 4px; }

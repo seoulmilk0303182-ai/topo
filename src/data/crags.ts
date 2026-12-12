@@ -21,6 +21,7 @@ import { yeongyeong } from './yeongyeong'
 import { mergeWebSectors, webCrags } from './webCrags'
 import { withFieldInfo } from './fieldInfo'
 import { withRouteGear } from './routeGear'
+import { withNoteNumbers, withRouteFacts } from './routeFacts'
 import { placeBelays } from '../lib/vecTopo'
 
 /**
@@ -162,7 +163,7 @@ const withCleanText = (list: Crag[]): Crag[] =>
     })),
   }))
 
-export const crags: Crag[] = withCleanText(withClosedNorth(withBelays(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))))
+export const crags: Crag[] = withCleanText(withClosedNorth(withBelays(withNoteNumbers(withRouteFacts(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

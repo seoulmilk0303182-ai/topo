@@ -54,6 +54,10 @@ export interface Route {
   sources?: string[]
   /** 교차 확인 결과 */
   check?: RouteCheck
+  /** 이 루트의 하강 방법 (예: '완등점 쌍볼트에서 로워다운') */
+  descent?: string
+  /** 출발점 찾는 단서 (예: '이름표 있음', '큰 소나무 오른쪽') */
+  start?: string
 }
 
 export interface TopoLine {
@@ -147,6 +151,10 @@ export interface Crag {
   parking?: string
   cautions?: string[]
   field?: FieldInfo
+  /** 길 안내: 내비에 넣을 주차장 이름·주소 (좌표를 알면 lat/lng) */
+  nav?: { q: string; lat?: number; lng?: number }
+  /** 벽 앞에서 루트 찾는 법 (예: '바위에 이름표 · 번호는 왼쪽부터') */
+  find?: string
   sectors: Sector[]
   sources: Source[]
   /** 데모용 가상 데이터 여부 */

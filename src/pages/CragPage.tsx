@@ -78,6 +78,10 @@ function useHScroll<T extends HTMLElement>() {
   return [ref, more] as const
 }
 
+/** 카카오맵: 좌표를 알면 바로 길찾기, 모르면 검색 */
+const kakaoNav = (n: { q: string; lat?: number; lng?: number }) =>
+  n.lat && n.lng ? `https://map.kakao.com/link/to/${encodeURIComponent(n.q)},${n.lat},${n.lng}` : `https://map.kakao.com/link/search/${encodeURIComponent(n.q)}`
+
 const longIntro = (c: { description?: string; approach?: string; parking?: string; rockType?: string }) =>
   [c.description, c.approach, c.parking, c.rockType].join('').length > 160
 
@@ -187,6 +191,7 @@ function CragView({ crag }: { crag: Crag }) {
   const anyTopo = viewSectors.some((s) => s.topo?.lines.length)
 
   const sum = isMine ? undefined : SUMMARIES[crag.id]
+  const cragDescent = crag.field?.descent ?? crag.approach?.match(/하강\s*:\s*([^\n]+)/)?.[1]
   const mapUrl = `https://map.naver.com/p/search/${encodeURIComponent(crag.name)}`
   const osmUrl = `https://www.openstreetmap.org/?mlat=${crag.location.lat}&mlon=${crag.location.lng}#map=15/${crag.location.lat}/${crag.location.lng}`
 
@@ -231,6 +236,27 @@ function CragView({ crag }: { crag: Crag }) {
             <>
               <dt>주차</dt>
               <dd>{crag.parking}</dd>
+            </>
+          )}
+          {crag.nav && (
+            <>
+              <dt>길찾기</dt>
+              <dd className="nav-row">
+                <span>{crag.nav.q}</span>{' '}
+                <a href={kakaoNav(crag.nav)} target="_blank" rel="noreferrer">
+                  카카오맵
+                </a>{' '}
+                ·{' '}
+                <a href={`https://map.naver.com/p/search/${encodeURIComponent(crag.nav.q)}`} target="_blank" rel="noreferrer">
+                  네이버
+                </a>
+              </dd>
+            </>
+          )}
+          {crag.find && (
+            <>
+              <dt>루트 찾기</dt>
+              <dd>{crag.find}</dd>
             </>
           )}
           <dt>위치</dt>
@@ -342,7 +368,7 @@ function CragView({ crag }: { crag: Crag }) {
             <GradeLegend />
           </details>
           {viewSectors.map((s, i) => (
-            <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} collapse={anyTopo} />
+            <SectorBlock key={s.id} crag={crag.id} descent={cragDescent} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} collapse={anyTopo} />
           ))}
         </>
       )}
@@ -400,7 +426,10 @@ function SectorBlock({
   alts,
   dupOf,
   collapse,
+  descent,
 }: {
+  /** 암장 공통 하강 방법 (싱글피치 루트 설명에 한 줄로) */
+  descent?: string
   /** 다른 섹터에 개념도가 있으면, 그림 없이 표만 있는 섹터는 접어 둔다 */
   collapse?: boolean
   crag: string
@@ -534,7 +563,7 @@ function SectorBlock({
                     ×
                   </button>
                 </div>
-                <RouteDetail r={topoPick} crag={crag} view3d={!!VIEWS_3D[crag]?.faces[sector.id]} sources={sources} alts={alts} />
+                <RouteDetail r={topoPick} crag={crag} descent={descent} view3d={!!VIEWS_3D[crag]?.faces[sector.id]} sources={sources} alts={alts} />
               </div>
             )}
             {fs && (
@@ -564,6 +593,7 @@ function SectorBlock({
         <div className="sector-routes">
           <RouteTable
             crag={crag}
+            descent={descent}
             view3d={!!VIEWS_3D[crag]?.faces[sector.id]}
             routes={shown}
             drawnIds={hasTopo ? drawnIds : undefined}

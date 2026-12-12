@@ -8901,7 +8901,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 (한빛산악회) 지창식. 볼트 7개"
+"notes": "슬랩. 개척 (한빛산악회) 지창식. 볼트 7개",
+"b": 7
 },
 {
 "n": 2,
@@ -8951,7 +8952,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 개척 신봉화. 볼트 7개"
+"notes": "슬랩, 크랙. 개척 신봉화. 볼트 7개",
+"b": 7
 },
 {
 "n": 3,
@@ -9043,7 +9045,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 황명근. 볼트 6개"
+"notes": "슬랩. 개척 황명근. 볼트 6개",
+"b": 6
 },
 {
 "n": 5,
@@ -9185,7 +9188,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 개척 지창식. 볼트 12개"
+"notes": "슬랩, 크랙. 개척 지창식. 볼트 12개",
+"b": 12
 },
 {
 "n": 8,
@@ -9223,7 +9227,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙. 표는 5.9, 18m. 개척 황명근. 볼트 4개"
+"notes": "크랙. 표는 5.9, 18m. 개척 황명근. 볼트 4개",
+"b": 4
 },
 {
 "n": 9,
@@ -9296,7 +9301,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "슬랩, 크랙. 전체 66m. 개척 지창식, 황명근. 볼트 17개"
+"notes": "슬랩, 크랙. 전체 66m. 개척 지창식, 황명근. 볼트 17개",
+"b": 17
 },
 {
 "n": 10,
@@ -9308,7 +9314,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 개척 신봉화. 볼트 5개"
+"notes": "슬랩, 크랙. 개척 신봉화. 볼트 5개",
+"b": 5
 },
 {
 "n": 11,
@@ -9412,7 +9419,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 책의 표와 그림 난이도가 다름 (그림 5.10b, 표 5.10a). 개척 지인경. 볼트 8개"
+"notes": "슬랩. 책의 표와 그림 난이도가 다름 (그림 5.10b, 표 5.10a). 개척 지인경. 볼트 8개",
+"b": 8
 },
 {
 "n": 13,
@@ -9450,7 +9458,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 지창식. 볼트 2개"
+"notes": "슬랩. 개척 지창식. 볼트 2개",
+"b": 2
 },
 {
 "n": 14,
@@ -9488,7 +9497,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 지창식. 볼트 3개"
+"notes": "슬랩. 개척 지창식. 볼트 3개",
+"b": 3
 },
 {
 "n": 15,
@@ -9526,7 +9536,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 김광현. 볼트 3개"
+"notes": "슬랩. 개척 김광현. 볼트 3개",
+"b": 3
 },
 {
 "n": 16,
@@ -9564,7 +9575,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 이승욱. 볼트 3개"
+"notes": "슬랩. 개척 이승욱. 볼트 3개",
+"b": 3
 },
 {
 "n": 17,
@@ -9602,7 +9614,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 황명근. 볼트 3개"
+"notes": "슬랩. 개척 황명근. 볼트 3개",
+"b": 3
 }
 ],
 "img": "topos/bk1-018.webp",
@@ -11253,7 +11266,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 장병국 (2003년 3월). 볼트 7개"
+"notes": "오버행. 개척 장병국 (2003년 3월). 볼트 7개",
+"b": 7
 },
 {
 "n": 2,
@@ -11308,7 +11322,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 볼트 5개 + 프렌드 3,4,5호. 개척 배병춘 (2003년 3월)"
+"notes": "오버행. 볼트 5개 + 프렌드 3,4,5호. 개척 배병춘 (2003년 3월)",
+"b": 5
 },
 {
 "n": 3,
@@ -11355,7 +11370,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 장성현 (2003년 3월). 볼트 5개"
+"notes": "오버행. 개척 장성현 (2003년 3월). 볼트 5개",
+"b": 5
 },
 {
 "n": 4,
@@ -11402,7 +11418,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 강입현 (2003년 3월). 볼트 4개"
+"notes": "오버행. 개척 강입현 (2003년 3월). 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -11449,7 +11466,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 양정도 (2003년 3월). 볼트 4개"
+"notes": "오버행. 개척 양정도 (2003년 3월). 볼트 4개",
+"b": 4
 },
 {
 "n": 6,
@@ -11484,7 +11502,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 송오용 (2003년 3월). 볼트 4개"
+"notes": "페이스. 개척 송오용 (2003년 3월). 볼트 4개",
+"b": 4
 },
 {
 "n": 7,
@@ -11519,7 +11538,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 김용준 (2003년 3월). 볼트 4개"
+"notes": "페이스. 개척 김용준 (2003년 3월). 볼트 4개",
+"b": 4
 },
 {
 "n": 8,
@@ -11558,7 +11578,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 유진희 (2003년 3월). 볼트 5개"
+"notes": "페이스. 개척 유진희 (2003년 3월). 볼트 5개",
+"b": 5
 },
 {
 "n": 9,
@@ -11593,7 +11614,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 임원섭 (2003년 3월). 볼트 4개"
+"notes": "페이스. 개척 임원섭 (2003년 3월). 볼트 4개",
+"b": 4
 },
 {
 "n": 10,
@@ -11632,7 +11654,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 볼트 4개 + 프렌드 3,4호. 개척 권금숙 (2003년 3월)"
+"notes": "페이스, 크랙. 볼트 4개 + 프렌드 3,4호. 개척 권금숙 (2003년 3월)",
+"b": 4
 },
 {
 "n": 11,
@@ -11675,7 +11698,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태 '우측 사선으로', 볼트 '4, 페이스'. 개척 유정현 (2003년 3월). 볼트 4개"
+"notes": "바위 형태 '우측 사선으로', 볼트 '4, 페이스'. 개척 유정현 (2003년 3월). 볼트 4개",
+"b": 4
 },
 {
 "n": 12,
@@ -11718,7 +11742,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 볼트 5개 + 프렌드 1,2,3호. 개척 이주용 (2003년 3월)"
+"notes": "페이스, 크랙. 볼트 5개 + 프렌드 1,2,3호. 개척 이주용 (2003년 3월)",
+"b": 5
 },
 {
 "n": 13,
@@ -11753,7 +11778,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 볼트 4개 + 프렌드 2,3호. 개척 권기진 (2003년 3월)"
+"notes": "페이스. 볼트 4개 + 프렌드 2,3호. 개척 권기진 (2003년 3월)",
+"b": 4
 },
 {
 "n": 14,
@@ -11788,7 +11814,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 인공등반(A2). 개척 김병춘 (2003년 3월). 볼트 4개"
+"notes": "페이스, 크랙. 인공등반(A2). 개척 김병춘 (2003년 3월). 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-021.webp",
@@ -17073,7 +17100,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 10개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 10개",
+"b": 10
 },
 {
 "n": 2,
@@ -17119,7 +17147,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 7개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 7개",
+"b": 7
 },
 {
 "n": 3,
@@ -17173,7 +17202,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 9개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 9개",
+"b": 9
 },
 {
 "n": 4,
@@ -17223,7 +17253,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 9개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 9개",
+"b": 9
 },
 {
 "n": 5,
@@ -17269,7 +17300,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 7개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 7개",
+"b": 7
 },
 {
 "n": 6,
@@ -17319,7 +17351,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 10개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 10개",
+"b": 10
 },
 {
 "n": 7,
@@ -17369,7 +17402,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 10개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 10개",
+"b": 10
 },
 {
 "n": 8,
@@ -17419,7 +17453,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 8개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 8개",
+"b": 8
 },
 {
 "n": 9,
@@ -17465,7 +17500,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 7개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 7개",
+"b": 7
 },
 {
 "n": 10,
@@ -17507,7 +17543,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 4개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 4개",
+"b": 4
 },
 {
 "n": 11,
@@ -17541,7 +17578,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 5개"
+"notes": "페이스, 오버행. 개척 김철규, 우한길, 이춘우. 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk1-029.webp",
@@ -17628,7 +17666,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. bolts 는 표의 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 16개"
+"notes": "페이스, 오버행. bolts 는 표의 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 16개",
+"b": 16
 },
 {
 "n": 2,
@@ -17666,7 +17705,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개"
+"notes": "페이스. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개",
+"b": 14
 },
 {
 "n": 3,
@@ -17704,7 +17744,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개"
+"notes": "페이스. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 14개",
+"b": 14
 },
 {
 "n": 4,
@@ -17767,7 +17808,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
+"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개",
+"b": 15
 },
 {
 "n": 5,
@@ -17805,7 +17847,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
+"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개",
+"b": 15
 },
 {
 "n": 6,
@@ -17868,7 +17911,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개"
+"notes": "페이스, 오버행. bolts 는 '확보물' 개수. 개척 부산 한국벽우회 한상훈, 유동일, 정민섭, 황순헌. 볼트 15개",
+"b": 15
 }
 ],
 "img": "topos/bk1-030.webp",
@@ -19961,7 +20005,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 록댄스를 5.10d로 적음 — 책 5.10c와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "상단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 록댄스를 5.10d로 적음 — 책 5.10c와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 4
 },
 {
 "n": 2,
@@ -20004,7 +20049,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 출발 후 오른쪽 턱을 따라 트래버스한 뒤 5.10a 선으로 오름. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 이단를 5.10b로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "상단벽. 출발 후 오른쪽 턱을 따라 트래버스한 뒤 5.10a 선으로 오름. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 이단를 5.10b로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 4
 },
 {
 "n": 3,
@@ -20043,7 +20089,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 5개"
+"notes": "상단벽. 볼트 5개",
+"b": 5
 },
 {
 "n": 4,
@@ -20090,7 +20137,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 8개"
+"notes": "상단벽. 볼트 8개",
+"b": 8
 },
 {
 "n": 5,
@@ -20192,7 +20240,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 5개"
+"notes": "상단벽. 볼트 5개",
+"b": 5
 },
 {
 "n": 7,
@@ -20231,7 +20280,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존C를 5.10c로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "상단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 기존C를 5.10c로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 4
 },
 {
 "n": 8,
@@ -20321,7 +20371,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 6개"
+"notes": "상단벽. 볼트 6개",
+"b": 6
 },
 {
 "n": 10,
@@ -20360,7 +20411,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 축제5와 종료점 공유. 볼트 3개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제4를 5.11b로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "상단벽. 축제5와 종료점 공유. 볼트 3개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제4를 5.11b로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 3
 },
 {
 "n": 11,
@@ -20391,7 +20443,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단벽. 볼트 3개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제5를 5.10c로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "상단벽. 볼트 3개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제5를 5.10c로 적음 — 책 5.10a와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 3
 },
 {
 "n": 12,
@@ -20430,7 +20483,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개",
+"b": 5
 },
 {
 "n": 13,
@@ -20465,7 +20519,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 사랑만들기를 5.10a로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "하단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 사랑만들기를 5.10a로 적음 — 책 5.10b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 4
 },
 {
 "n": 14,
@@ -20500,7 +20555,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 TO YOU를 5.13a로 적음 — 책 5.12d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "하단벽. 볼트 4개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 TO YOU를 5.13a로 적음 — 책 5.12d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 4
 },
 {
 "n": 15,
@@ -20539,7 +20595,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 쓰레기를 5.10a로 적음 — 책 5.9와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 쓰레기를 5.10a로 적음 — 책 5.9와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 5
 },
 {
 "n": 16,
@@ -20578,7 +20635,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제1를 5.11a로 적음 — 책 5.10d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 축제1를 5.11a로 적음 — 책 5.10d와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 5
 },
 {
 "n": 17,
@@ -20617,7 +20675,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개",
+"b": 5
 },
 {
 "n": 18,
@@ -20656,7 +20715,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개",
+"b": 5
 },
 {
 "n": 19,
@@ -20699,7 +20759,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 두드레기와 종료점 공유. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 계단를 5.10b로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "하단벽. 두드레기와 종료점 공유. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 계단를 5.10b로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 5
 },
 {
 "n": 20,
@@ -20738,7 +20799,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 가을의 문턱를 5.12a로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)"
+"notes": "하단벽. 볼트 5개. 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처)는 가을의 문턱를 5.12a로 적음 — 책 5.11b와 다름(불일치; 옛 표 이후 재평가됐을 수 있음)",
+"b": 5
 },
 {
 "n": 21,
@@ -20777,7 +20839,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개",
+"b": 5
 },
 {
 "n": 22,
@@ -20820,7 +20883,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 신루트와 종료점 공유. 볼트 5개. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 숲속의 빈터 5.11b, 15m, 퀵드로 6"
+"notes": "하단벽. 신루트와 종료점 공유. 볼트 5개. 난이도는 책에 없어 옛 금정산 루트 난이도표(gulkuna 블로그 '금정산 암장', 2000년대 초 글로 보임, 단일 출처) 기준: 숲속의 빈터 5.11b, 15m, 퀵드로 6",
+"b": 5
 },
 {
 "n": 23,
@@ -20863,7 +20927,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "하단벽. 볼트 5개"
+"notes": "하단벽. 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk1-034.webp",
@@ -29734,7 +29799,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "칸테, 오버행. 개척 배재영(1998). 볼트 9개"
+"notes": "칸테, 오버행. 개척 배재영(1998). 볼트 9개",
+"b": 9
 },
 {
 "n": 8,
@@ -29788,7 +29854,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 개척 신순구(1998). 볼트 6개"
+"notes": "페이스, 크랙. 개척 신순구(1998). 볼트 6개",
+"b": 6
 },
 {
 "n": 9,
@@ -29838,7 +29905,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 개척 장윤호(1998). 볼트 6개"
+"notes": "페이스, 크랙. 개척 장윤호(1998). 볼트 6개",
+"b": 6
 },
 {
 "n": 10,
@@ -29892,7 +29960,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "침니, 크랙. 개척 조무룡(1998). 볼트 6개"
+"notes": "침니, 크랙. 개척 조무룡(1998). 볼트 6개",
+"b": 6
 },
 {
 "n": 11,
@@ -29942,7 +30011,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "침니, 크랙. 개척 최광남(1998). 볼트 6개"
+"notes": "침니, 크랙. 개척 최광남(1998). 볼트 6개",
+"b": 6
 },
 {
 "n": 12,
@@ -29992,7 +30062,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 개척 석도영(1998). 볼트 8개"
+"notes": "페이스, 크랙. 개척 석도영(1998). 볼트 8개",
+"b": 8
 },
 {
 "n": 13,
@@ -30046,7 +30117,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 조경호(1998). 볼트 8개"
+"notes": "오버행, 페이스. 개척 조경호(1998). 볼트 8개",
+"b": 8
 },
 {
 "n": 14,
@@ -30092,7 +30164,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 크랙. 개척 정시환(1998). 볼트 8개"
+"notes": "페이스, 크랙. 개척 정시환(1998). 볼트 8개",
+"b": 8
 },
 {
 "n": 15,
@@ -30146,7 +30219,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 크랙. 개척 허용도(1998). 볼트 5개"
+"notes": "오버행, 크랙. 개척 허용도(1998). 볼트 5개",
+"b": 5
 },
 {
 "n": 16,
@@ -30196,7 +30270,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 크랙. 개척 이영아(1998). 볼트 6개"
+"notes": "슬랩, 크랙. 개척 이영아(1998). 볼트 6개",
+"b": 6
 }
 ],
 "img": "topos/bk1-043.webp",
@@ -32479,7 +32554,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -32513,7 +32589,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 3,
@@ -32555,7 +32632,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -32593,7 +32671,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -32627,7 +32706,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 6,
@@ -32665,7 +32745,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 7,
@@ -32703,7 +32784,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 8,
@@ -32741,7 +32823,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 4개"
+"notes": "개척 전상식, 김철규. 볼트 4개",
+"b": 4
 },
 {
 "n": 9,
@@ -32787,7 +32870,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 전상식, 김철규. 볼트 6개"
+"notes": "개척 전상식, 김철규. 볼트 6개",
+"b": 6
 }
 ],
 "img": "topos/bk1-046.webp",
@@ -32845,7 +32929,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 3개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 3개",
+"b": 3
 },
 {
 "n": 2,
@@ -32879,7 +32964,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 3개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 3개",
+"b": 3
 },
 {
 "n": 3,
@@ -32917,7 +33003,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -32955,7 +33042,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -32993,7 +33081,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 },
 {
 "n": 6,
@@ -33035,7 +33124,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-047.webp",
@@ -33097,7 +33187,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 2,
@@ -33139,7 +33230,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 3,
@@ -33177,7 +33269,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 4개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -33219,7 +33312,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 5개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 5개",
+"b": 5
 },
 {
 "n": 5,
@@ -33265,7 +33359,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 6,
@@ -33311,7 +33406,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 7,
@@ -33361,7 +33457,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 8개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 8개",
+"b": 8
 },
 {
 "n": 8,
@@ -33411,7 +33508,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 7개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 7개",
+"b": 7
 },
 {
 "n": 9,
@@ -33461,7 +33559,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 7개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 7개",
+"b": 7
 },
 {
 "n": 10,
@@ -33507,7 +33606,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 11,
@@ -33553,7 +33653,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 12,
@@ -33599,7 +33700,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "오버행, 페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 13,
@@ -33637,7 +33739,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 4개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 4개",
+"b": 4
 },
 {
 "n": 14,
@@ -33683,7 +33786,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 15,
@@ -33729,7 +33833,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 미세한 홀드. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "페이스, 미세한 홀드. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 },
 {
 "n": 16,
@@ -33775,7 +33880,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개"
+"notes": "페이스. 개척 1992~1998년 백두산악회 전삼식 외 회원들, 부산 김철규 등. 볼트 6개",
+"b": 6
 }
 ],
 "img": "topos/bk1-048.webp",
@@ -33837,7 +33943,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 5개"
+"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 5개",
+"b": 5
 },
 {
 "n": 2,
@@ -33887,7 +33994,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 책의 표와 그림 난이도가 다름 (표 5.10b, 그림 5.10). 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개"
+"notes": "페이스. 책의 표와 그림 난이도가 다름 (표 5.10b, 그림 5.10). 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개",
+"b": 7
 },
 {
 "n": 3,
@@ -33937,7 +34045,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개"
+"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개",
+"b": 7
 },
 {
 "n": 4,
@@ -33987,7 +34096,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개"
+"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 7개",
+"b": 7
 },
 {
 "n": 5,
@@ -34025,7 +34135,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 4개",
+"b": 4
 },
 {
 "n": 6,
@@ -34067,7 +34178,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 6개"
+"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 6개",
+"b": 6
 },
 {
 "n": 7,
@@ -34109,7 +34221,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 5개"
+"notes": "페이스. 개척 백두산악회 전삼식 외 회원들(1992). 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk1-049.webp",
@@ -35772,7 +35885,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -35810,7 +35924,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 },
 {
 "n": 3,
@@ -35848,7 +35963,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 백두산악회(1992). 볼트 4개"
+"notes": "페이스. 개척 백두산악회(1992). 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-051.webp",
@@ -39632,7 +39748,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 이청출. 볼트 11개"
+"notes": "페이스. 개척 이청출. 볼트 11개",
+"b": 11
 },
 {
 "n": 2,
@@ -39724,7 +39841,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 채명락. 볼트 8개"
+"notes": "페이스. 개척 채명락. 볼트 8개",
+"b": 8
 },
 {
 "n": 4,
@@ -39790,7 +39908,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 오버행. 책의 표와 그림 난이도가 다름 (표 5.10c, 그림 5.11c). 개척 채명락. 볼트 10개"
+"notes": "크랙, 오버행. 책의 표와 그림 난이도가 다름 (표 5.10c, 그림 5.11c). 개척 채명락. 볼트 10개",
+"b": 10
 },
 {
 "n": 5,
@@ -39832,7 +39951,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 이청출. 볼트 5개"
+"notes": "페이스. 개척 이청출. 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk1-059.webp",
@@ -39890,7 +40010,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 이희정. 볼트 3개"
+"notes": "슬랩. 개척 이희정. 볼트 3개",
+"b": 3
 },
 {
 "n": 2,
@@ -39924,7 +40045,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 계단길. 개척 이상조. 볼트 3개"
+"notes": "슬랩, 계단길. 개척 이상조. 볼트 3개",
+"b": 3
 },
 {
 "n": 3,
@@ -39958,7 +40080,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스. 개척 정진언. 볼트 3개"
+"notes": "슬랩, 페이스. 개척 정진언. 볼트 3개",
+"b": 3
 },
 {
 "n": 4,
@@ -40000,7 +40123,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스. 개척 김영환. 볼트 5개"
+"notes": "슬랩, 페이스. 개척 김영환. 볼트 5개",
+"b": 5
 },
 {
 "n": 5,
@@ -40038,7 +40162,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 이희정. 볼트 4개"
+"notes": "페이스. 개척 이희정. 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-060.webp",
@@ -40100,7 +40225,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "개척 록파티산악회 부산지부 회원들. 볼트 8개",
+"b": 8
 },
 {
 "n": 2,
@@ -40146,7 +40272,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개",
+"b": 7
 },
 {
 "n": 3,
@@ -40192,7 +40319,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개",
+"b": 8
 },
 {
 "n": 4,
@@ -40234,7 +40362,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개",
+"b": 8
 },
 {
 "n": 5,
@@ -40280,7 +40409,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 6개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 6개",
+"b": 6
 },
 {
 "n": 6,
@@ -40326,7 +40456,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 6개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 6개",
+"b": 6
 },
 {
 "n": 7,
@@ -40376,7 +40507,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "부분 오버행, 페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개",
+"b": 8
 },
 {
 "n": 8,
@@ -40426,7 +40558,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 8개",
+"b": 8
 },
 {
 "n": 9,
@@ -40472,7 +40605,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개",
+"b": 7
 },
 {
 "n": 10,
@@ -40518,7 +40652,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개"
+"notes": "페이스. 개척 록파티산악회 부산지부 회원들. 볼트 7개",
+"b": 7
 }
 ],
 "img": "topos/bk1-061.webp",
@@ -40580,7 +40715,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Like a flying petal. 개척 부산 록파티산악회 외(2004). 볼트 5개"
+"notes": "영문명 Like a flying petal. 개척 부산 록파티산악회 외(2004). 볼트 5개",
+"b": 5
 },
 {
 "n": 2,
@@ -40622,7 +40758,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Like flowing water. 개척 부산 록파티산악회 외(2004). 볼트 6개"
+"notes": "영문명 Like flowing water. 개척 부산 록파티산악회 외(2004). 볼트 6개",
+"b": 6
 },
 {
 "n": 3,
@@ -40668,7 +40805,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Afflicted mind. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 Afflicted mind. 개척 부산 록파티산악회 외(2004). 볼트 8개",
+"b": 8
 },
 {
 "n": 4,
@@ -40710,7 +40848,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Ffapping(Flapping) for flight. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 Ffapping(Flapping) for flight. 개척 부산 록파티산악회 외(2004). 볼트 8개",
+"b": 8
 },
 {
 "n": 5,
@@ -40760,7 +40899,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 Smiling you whenever see me. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 Smiling you whenever see me. 개척 부산 록파티산악회 외(2004). 볼트 8개",
+"b": 8
 },
 {
 "n": 6,
@@ -40806,7 +40946,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 What is the reason?. 개척 부산 록파티산악회 외(2004). 볼트 8개"
+"notes": "영문명 What is the reason?. 개척 부산 록파티산악회 외(2004). 볼트 8개",
+"b": 8
 },
 {
 "n": 7,
@@ -40844,7 +40985,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "영문명 One point. 개척 부산 록파티산악회 외(2004). 볼트 4개"
+"notes": "영문명 One point. 개척 부산 록파티산악회 외(2004). 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-062.webp",
@@ -43651,7 +43793,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "책의 표와 그림 난이도가 다름 (그림 5.10a, 표 5.12a/b). 바위 형태: 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 8개"
+"notes": "책의 표와 그림 난이도가 다름 (그림 5.10a, 표 5.12a/b). 바위 형태: 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 8개",
+"b": 8
 },
 {
 "n": 2,
@@ -43697,7 +43840,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 뫼무리산악회(1992~1993). 볼트 8개"
+"notes": "페이스. 개척 뫼무리산악회(1992~1993). 볼트 8개",
+"b": 8
 },
 {
 "n": 3,
@@ -43747,7 +43891,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 5.11a/b. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 9개"
+"notes": "표 5.11a/b. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 9개",
+"b": 9
 },
 {
 "n": 4,
@@ -43789,7 +43934,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 9개"
+"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 9개",
+"b": 9
 },
 {
 "n": 5,
@@ -43835,7 +43981,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 6개"
+"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 6개",
+"b": 6
 },
 {
 "n": 6,
@@ -43885,7 +44032,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개"
+"notes": "페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개",
+"b": 7
 },
 {
 "n": 7,
@@ -43927,7 +44075,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 5.12c/d. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개"
+"notes": "표 5.12c/d. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개",
+"b": 7
 },
 {
 "n": 8,
@@ -43965,7 +44114,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "뫼무리와 출발 공유. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개"
+"notes": "뫼무리와 출발 공유. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 7개",
+"b": 7
 },
 {
 "n": 9,
@@ -44011,7 +44161,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "허공과 출발 공유 후 오른쪽 회색 기둥으로. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 6개"
+"notes": "허공과 출발 공유 후 오른쪽 회색 기둥으로. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 6개",
+"b": 6
 },
 {
 "n": 10,
@@ -44049,7 +44200,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 5.11a/b. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 6개"
+"notes": "표 5.11a/b. 페이스, 오버행. 개척 뫼무리산악회(1992~1993). 볼트 6개",
+"b": 6
 },
 {
 "n": 11,
@@ -44091,7 +44243,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 뫼무리산악회(1992~1993). 볼트 5개"
+"notes": "페이스. 개척 뫼무리산악회(1992~1993). 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk1-066.webp",
@@ -44784,7 +44937,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "고정볼트 1P 1개, 2P 2개, 3P 3개(첫 확보물은 소나무 이용), 4P 없음(소나무 이용), 5P 2개. 1P 슬랩, 2P 쉬운 슬랩·큰 소나무를 확보지점으로 이용, 3P 페이스 및 크랙·릿지 최난구간·쌍볼트 있음, 4P 쉬운 크랙·쌍볼트 있음, 5P 슬랩으로 고도감 절정·쌍볼트 있음. 길이는 '등반거리' 값"
+"notes": "고정볼트 1P 1개, 2P 2개, 3P 3개(첫 확보물은 소나무 이용), 4P 없음(소나무 이용), 5P 2개. 1P 슬랩, 2P 쉬운 슬랩·큰 소나무를 확보지점으로 이용, 3P 페이스 및 크랙·릿지 최난구간·쌍볼트 있음, 4P 쉬운 크랙·쌍볼트 있음, 5P 슬랩으로 고도감 절정·쌍볼트 있음. 길이는 '등반거리' 값",
+"b": 8
 }
 ],
 "img": "topos/bk1-068.webp",
@@ -48203,7 +48357,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 울릉산악회, 아트클라이밍 김형주. 볼트 5개"
+"notes": "페이스, 오버행. 개척 울릉산악회, 아트클라이밍 김형주. 볼트 5개",
+"b": 5
 },
 {
 "n": 2,
@@ -48241,7 +48396,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 울릉산악회, 아트클라이밍 김형주. 볼트 4개"
+"notes": "페이스, 오버행. 개척 울릉산악회, 아트클라이밍 김형주. 볼트 4개",
+"b": 4
 },
 {
 "n": 3,
@@ -48279,7 +48435,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 울릉산악회, 아트클라이밍 김형주. 볼트 4개"
+"notes": "페이스, 오버행. 개척 울릉산악회, 아트클라이밍 김형주. 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-073.webp",
@@ -48341,7 +48498,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스, 오버행. 개척 울릉산악회. 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -48379,7 +48537,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행, 크랙. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스, 오버행, 크랙. 개척 울릉산악회. 볼트 4개",
+"b": 4
 },
 {
 "n": 3,
@@ -48413,7 +48572,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스. 개척 울릉산악회. 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -48451,7 +48611,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 반침니. 개척 울릉산악회. 볼트 4개"
+"notes": "페이스, 반침니. 개척 울릉산악회. 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -48577,7 +48738,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 4개"
+"notes": "슬랩, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -48622,7 +48784,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙, 슬랩/페이스. 총 길이 35m(표). 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 10개"
+"notes": "크랙, 슬랩/페이스. 총 길이 35m(표). 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 10개",
+"b": 10
 },
 {
 "n": 3,
@@ -48668,7 +48831,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
+"notes": "오버행, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개",
+"b": 8
 },
 {
 "n": 4,
@@ -48710,7 +48874,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 6개"
+"notes": "크랙, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 6개",
+"b": 6
 },
 {
 "n": 5,
@@ -48756,7 +48921,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "칸테, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
+"notes": "칸테, 페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개",
+"b": 8
 },
 {
 "n": 6,
@@ -48806,7 +48972,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개"
+"notes": "페이스. 개척 울릉산악회, 아트클라이밍 김형주(2000.5). 볼트 8개",
+"b": 8
 }
 ],
 "img": "topos/bk1-075.webp",
@@ -49850,7 +50017,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 대우조선 산악회(1992). 볼트 6개"
+"notes": "페이스. 개척 대우조선 산악회(1992). 볼트 6개",
+"b": 6
 },
 {
 "n": 4,
@@ -76956,7 +77124,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010)"
+"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010)",
+"b": 3
 },
 {
 "n": 2,
@@ -76998,7 +77167,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010)"
+"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010)",
+"b": 2
 },
 {
 "n": 3,
@@ -77040,7 +77210,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010)"
+"notes": "크랙. 볼트 2개+캠. 개척 윤길수(2010)",
+"b": 2
 },
 {
 "n": 4,
@@ -77082,7 +77253,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010)"
+"notes": "크랙. 볼트 3개+캠. 개척 윤길수(2010)",
+"b": 3
 },
 {
 "n": 5,
@@ -77120,7 +77292,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 1개+캠. 개척 윤길수(2010)"
+"notes": "크랙. 볼트 1개+캠. 개척 윤길수(2010)",
+"b": 1
 },
 {
 "n": 6,
@@ -77154,7 +77327,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 인천등산학교. 볼트 4개"
+"notes": "페이스. 개척 인천등산학교. 볼트 4개",
+"b": 4
 },
 {
 "n": 7,
@@ -77222,7 +77396,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 윤길수(2010). 볼트 5개"
+"notes": "페이스. 개척 윤길수(2010). 볼트 5개",
+"b": 5
 },
 {
 "n": 9,
@@ -77352,7 +77527,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 윤길수. 볼트 4개"
+"notes": "오버행. 개척 윤길수. 볼트 4개",
+"b": 4
 },
 {
 "n": 12,
@@ -77452,7 +77628,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 윤길수. 볼트 5개"
+"notes": "오버행. 개척 윤길수. 볼트 5개",
+"b": 5
 },
 {
 "n": 14,
@@ -77578,7 +77755,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 윤길수. 볼트 4개"
+"notes": "페이스. 개척 윤길수. 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-141.webp",
@@ -77648,7 +77826,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/크랙. 개척 이종필. 볼트 4개"
+"notes": "페이스/크랙. 개척 이종필. 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -77690,7 +77869,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/슬랩. 개척 왕청식. 볼트 4개"
+"notes": "페이스/슬랩. 개척 왕청식. 볼트 4개",
+"b": 4
 },
 {
 "n": 3,
@@ -77732,7 +77912,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/슬랩. 개척 이종필. 볼트 3개"
+"notes": "페이스/슬랩. 개척 이종필. 볼트 3개",
+"b": 3
 },
 {
 "n": 4,
@@ -77778,7 +77959,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/슬랩. 볼트 4개+캠. 개척 왕청식"
+"notes": "페이스/슬랩. 볼트 4개+캠. 개척 왕청식",
+"b": 4
 },
 {
 "n": 5,
@@ -77820,7 +78002,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스/슬랩. 개척 왕청식. 볼트 4개"
+"notes": "페이스/슬랩. 개척 왕청식. 볼트 4개",
+"b": 4
 },
 {
 "n": 6,
@@ -77854,7 +78037,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 이종필(2011). 볼트 4개"
+"notes": "페이스. 개척 이종필(2011). 볼트 4개",
+"b": 4
 },
 {
 "n": 7,
@@ -77892,7 +78076,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙. 왼쪽 삽입 사진. 개척 이종필(2011). 볼트 4개"
+"notes": "크랙. 왼쪽 삽입 사진. 개척 이종필(2011). 볼트 4개",
+"b": 4
 },
 {
 "n": 8,
@@ -77926,7 +78111,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "크랙. 볼트 2개+캠 1세트. 개척 이종필(2011)"
+"notes": "크랙. 볼트 2개+캠 1세트. 개척 이종필(2011)",
+"b": 2
 },
 {
 "n": 9,
@@ -77956,7 +78142,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 이종필(2011). 볼트 2개"
+"notes": "페이스. 개척 이종필(2011). 볼트 2개",
+"b": 2
 },
 {
 "n": 10,
@@ -77968,7 +78155,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 사진에 없음. 개척 이정호. 볼트 2개"
+"notes": "슬랩. 사진에 없음. 개척 이정호. 볼트 2개",
+"b": 2
 }
 ],
 "img": "topos/bk1-142.webp",
@@ -78034,7 +78222,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 5개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 5개",
+"b": 5
 },
 {
 "n": 2,
@@ -78072,7 +78261,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 6개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 6개",
+"b": 6
 },
 {
 "n": 3,
@@ -78106,7 +78296,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 6개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 6개",
+"b": 6
 },
 {
 "n": 4,
@@ -78144,7 +78335,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 6개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 6개",
+"b": 6
 },
 {
 "n": 5,
@@ -78182,7 +78374,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 애스트로맨 윤길수 외(2011). 볼트 6개"
+"notes": "페이스, 오버행. 개척 애스트로맨 윤길수 외(2011). 볼트 6개",
+"b": 6
 },
 {
 "n": 6,
@@ -78224,7 +78417,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 애스트로맨 윤길수 외(2011). 볼트 6개"
+"notes": "페이스, 오버행. 개척 애스트로맨 윤길수 외(2011). 볼트 6개",
+"b": 6
 },
 {
 "n": 7,
@@ -78262,7 +78456,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 애스트로맨 윤길수 외(2011). 볼트 5개"
+"notes": "페이스, 오버행. 개척 애스트로맨 윤길수 외(2011). 볼트 5개",
+"b": 5
 },
 {
 "n": 8,
@@ -78296,7 +78491,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 애스트로맨 윤길수 외(2011). 볼트 5개"
+"notes": "개척 애스트로맨 윤길수 외(2011). 볼트 5개",
+"b": 5
 },
 {
 "n": 9,
@@ -78334,7 +78530,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 5개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 5개",
+"b": 5
 },
 {
 "n": 10,
@@ -78372,7 +78569,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 4개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 4개",
+"b": 4
 },
 {
 "n": 11,
@@ -78402,7 +78600,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 4개"
+"notes": "페이스. 개척 애스트로맨 윤길수 외(2011). 볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk1-143.webp",
@@ -87971,7 +88170,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 120°, 오버행·크랙. 개척 조영주. 볼트 2개"
+"notes": "경사 120°, 오버행·크랙. 개척 조영주. 볼트 2개",
+"b": 2
 },
 {
 "n": 2,
@@ -88013,7 +88213,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 85°, 페이스. 개척 박태원. 볼트 1개"
+"notes": "경사 85°, 페이스. 개척 박태원. 볼트 1개",
+"b": 1
 },
 {
 "n": 3,
@@ -88051,7 +88252,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 90°, 페이스. 개척 정태우. 볼트 2개"
+"notes": "경사 90°, 페이스. 개척 정태우. 볼트 2개",
+"b": 2
 },
 {
 "n": 4,
@@ -88093,7 +88295,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 80°, 크랙, 소요장비 프렌드 3호. 개척 허유미. 볼트 2개"
+"notes": "경사 80°, 크랙, 소요장비 프렌드 3호. 개척 허유미. 볼트 2개",
+"b": 2
 },
 {
 "n": 5,
@@ -88135,7 +88338,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 90°, 크랙. 개척 박경환. 볼트 4개"
+"notes": "경사 90°, 크랙. 개척 박경환. 볼트 4개",
+"b": 4
 },
 {
 "n": 6,
@@ -88177,7 +88381,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 100°, 크랙, 소요장비 프렌드 2호. 표 길이 15m. 개척 차석우. 볼트 2개"
+"notes": "경사 100°, 크랙, 소요장비 프렌드 2호. 표 길이 15m. 개척 차석우. 볼트 2개",
+"b": 2
 },
 {
 "n": 7,
@@ -88231,7 +88436,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 90°, 페이스. 개척 조영주. 볼트 2개"
+"notes": "경사 90°, 페이스. 개척 조영주. 볼트 2개",
+"b": 2
 },
 {
 "n": 8,
@@ -88269,7 +88475,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 80°, 페이스. 개척 이광재. 볼트 3개"
+"notes": "경사 80°, 페이스. 개척 이광재. 볼트 3개",
+"b": 3
 },
 {
 "n": 9,
@@ -88303,7 +88510,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 80°, 크랙. 볼트 3개"
+"notes": "경사 80°, 크랙. 볼트 3개",
+"b": 3
 },
 {
 "n": 10,
@@ -88337,7 +88545,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 85°, 칸테. 개척 신동호. 볼트 2개"
+"notes": "경사 85°, 칸테. 개척 신동호. 볼트 2개",
+"b": 2
 },
 {
 "n": 11,
@@ -88375,7 +88584,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 85°, 페이스. 개척 조영주. 볼트 3개"
+"notes": "경사 85°, 페이스. 개척 조영주. 볼트 3개",
+"b": 3
 },
 {
 "n": 12,
@@ -88425,7 +88635,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "경사 85°, 크랙. 개척 신동호. 볼트 3개"
+"notes": "경사 85°, 크랙. 개척 신동호. 볼트 3개",
+"b": 3
 }
 ],
 "img": "topos/bk2-030.webp",
@@ -93332,7 +93543,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 1번. 바위형태: 완경사. 볼트 3개"
+"notes": "전면 하나 암장 1번. 바위형태: 완경사. 볼트 3개",
+"b": 3
 },
 {
 "n": 2,
@@ -93344,7 +93556,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 2번. 바위형태: 완경사. 개척 이정관. 볼트 3개"
+"notes": "전면 하나 암장 2번. 바위형태: 완경사. 개척 이정관. 볼트 3개",
+"b": 3
 },
 {
 "n": 3,
@@ -93356,7 +93569,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 3번. 바위형태: 완경사. 볼트 4개"
+"notes": "전면 하나 암장 3번. 바위형태: 완경사. 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -93368,7 +93582,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 4번. 바위형태: 완경사, 오버행. 개척 정연학. 볼트 4개"
+"notes": "전면 하나 암장 4번. 바위형태: 완경사, 오버행. 개척 정연학. 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -93380,7 +93595,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 하나 암장 5번. 바위형태: 완경사, 오버행. 개척 엄지훈. 볼트 3개"
+"notes": "전면 하나 암장 5번. 바위형태: 완경사, 오버행. 개척 엄지훈. 볼트 3개",
+"b": 3
 },
 {
 "n": 6,
@@ -93430,7 +93646,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 1번. 바위형태: 오버행, 볼더. 개척 안종능. 볼트 2개"
+"notes": "전면 둘 암장 1번. 바위형태: 오버행, 볼더. 개척 안종능. 볼트 2개",
+"b": 2
 },
 {
 "n": 7,
@@ -93472,7 +93689,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 2번. 바위형태: 오버행, 볼더. 볼트 2개"
+"notes": "전면 둘 암장 2번. 바위형태: 오버행, 볼더. 볼트 2개",
+"b": 2
 },
 {
 "n": 8,
@@ -93522,7 +93740,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 3번. 바위형태: 오버행, 볼더. 개척 엄지훈. 볼트 4개"
+"notes": "전면 둘 암장 3번. 바위형태: 오버행, 볼더. 개척 엄지훈. 볼트 4개",
+"b": 4
 },
 {
 "n": 9,
@@ -93560,7 +93779,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "전면 둘 암장 4번. 바위형태: 오버행, 볼더. 개척 안종능. 볼트 2개"
+"notes": "전면 둘 암장 4번. 바위형태: 오버행, 볼더. 개척 안종능. 볼트 2개",
+"b": 2
 },
 {
 "n": 10,
@@ -93572,7 +93792,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 1번. 바위형태: 페이스, 오버행. 개척 엄지훈. 볼트 4개"
+"notes": "후면 하나 암장 1번. 바위형태: 페이스, 오버행. 개척 엄지훈. 볼트 4개",
+"b": 4
 },
 {
 "n": 11,
@@ -93584,7 +93805,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 2번. 바위형태: 페이스, 오버행. 개척 안종능. 볼트 4개"
+"notes": "후면 하나 암장 2번. 바위형태: 페이스, 오버행. 개척 안종능. 볼트 4개",
+"b": 4
 },
 {
 "n": 12,
@@ -93596,7 +93818,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 3번. 바위형태: 오버행. 개척 엄지훈. 볼트 5개"
+"notes": "후면 하나 암장 3번. 바위형태: 오버행. 개척 엄지훈. 볼트 5개",
+"b": 5
 },
 {
 "n": 13,
@@ -93608,7 +93831,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 4번. 바위형태: 오버행. 볼트 4개"
+"notes": "후면 하나 암장 4번. 바위형태: 오버행. 볼트 4개",
+"b": 4
 },
 {
 "n": 14,
@@ -93620,7 +93844,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 하나 암장 5번. 바위형태: 오버행. 개척 안종능. 볼트 2개"
+"notes": "후면 하나 암장 5번. 바위형태: 오버행. 개척 안종능. 볼트 2개",
+"b": 2
 },
 {
 "n": 15,
@@ -93632,7 +93857,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장 1번. 바위형태: 페이스, 오버행. 개척 엄지훈. 볼트 5개"
+"notes": "후면 둘 암장 1번. 바위형태: 페이스, 오버행. 개척 엄지훈. 볼트 5개",
+"b": 5
 },
 {
 "n": 16,
@@ -93644,7 +93870,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장 2번. 바위형태: 페이스 위주. 볼트 4개"
+"notes": "후면 둘 암장 2번. 바위형태: 페이스 위주. 볼트 4개",
+"b": 4
 },
 {
 "n": 17,
@@ -93656,7 +93883,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "후면 둘 암장 3번. 바위형태: 페이스 위주. 개척 안종능. 볼트 5개"
+"notes": "후면 둘 암장 3번. 바위형태: 페이스 위주. 개척 안종능. 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk2-040.webp",
@@ -100481,7 +100709,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 9개"
+"notes": "볼트 9개",
+"b": 9
 },
 {
 "n": 2,
@@ -100528,7 +100757,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 8개"
+"notes": "볼트 8개",
+"b": 8
 },
 {
 "n": 3,
@@ -100579,7 +100809,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 7개"
+"notes": "볼트 7개",
+"b": 7
 },
 {
 "n": 4,
@@ -100630,7 +100861,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 8개"
+"notes": "볼트 8개",
+"b": 8
 },
 {
 "n": 5,
@@ -100685,7 +100917,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 7개"
+"notes": "볼트 7개",
+"b": 7
 },
 {
 "n": 6,
@@ -100732,7 +100965,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 6개"
+"notes": "볼트 6개",
+"b": 6
 },
 {
 "n": 7,
@@ -100775,7 +101009,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 4개"
+"notes": "볼트 4개",
+"b": 4
 },
 {
 "n": 8,
@@ -100822,7 +101057,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 5개"
+"notes": "볼트 5개",
+"b": 5
 },
 {
 "n": 9,
@@ -100865,7 +101101,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 5개"
+"notes": "볼트 5개",
+"b": 5
 },
 {
 "n": 10,
@@ -100908,7 +101145,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 5개"
+"notes": "볼트 5개",
+"b": 5
 },
 {
 "n": 11,
@@ -100951,7 +101189,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 5개"
+"notes": "볼트 5개",
+"b": 5
 },
 {
 "n": 12,
@@ -100994,7 +101233,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "볼트 4개"
+"notes": "볼트 4개",
+"b": 4
 }
 ],
 "img": "topos/bk2-054.webp",
@@ -104198,7 +104438,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.5
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"b": 12
 },
 {
 "n": 29,
@@ -107431,7 +107672,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "36m, 오버행·페이스, 난이도 미등. 개척 문선태. 볼트 7개"
+"notes": "36m, 오버행·페이스, 난이도 미등. 개척 문선태. 볼트 7개",
+"b": 7
 },
 {
 "n": 2,
@@ -107481,7 +107723,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행·페이스. 개척 문선태. 볼트 11개"
+"notes": "오버행·페이스. 개척 문선태. 볼트 11개",
+"b": 11
 },
 {
 "n": 3,
@@ -107531,7 +107774,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "표 난이도 5.12c, 오버행·페이스·크랙. 개척 유재일, 유의선(1980). 볼트 9개"
+"notes": "표 난이도 5.12c, 오버행·페이스·크랙. 개척 유재일, 유의선(1980). 볼트 9개",
+"b": 9
 },
 {
 "n": 4,
@@ -107573,7 +107817,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "책의 표와 그림 난이도가 다름 (표 5.10d, 그림 5.11a). 크랙·오버행. 아래로 내려가는 길. 개척 신상만, 이기열(1990). 볼트 6개"
+"notes": "책의 표와 그림 난이도가 다름 (표 5.10d, 그림 5.11a). 크랙·오버행. 아래로 내려가는 길. 개척 신상만, 이기열(1990). 볼트 6개",
+"b": 6
 },
 {
 "n": 5,
@@ -107615,7 +107860,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 문선태. 볼트 6개"
+"notes": "페이스. 개척 문선태. 볼트 6개",
+"b": 6
 },
 {
 "n": 6,
@@ -107672,7 +107918,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "38m, 페이스. 개척 대전 자일클럽(1972). 볼트 6개"
+"notes": "38m, 페이스. 개척 대전 자일클럽(1972). 볼트 6개",
+"b": 6
 },
 {
 "n": 7,
@@ -107739,7 +107986,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "77m, 5.11b, 페이스·슬랩. 개척 대전 자일클럽(1972). 볼트 5개"
+"notes": "77m, 5.11b, 페이스·슬랩. 개척 대전 자일클럽(1972). 볼트 5개",
+"b": 5
 },
 {
 "n": 8,
@@ -107781,7 +108029,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙·페이스. 기존길 1피치 ××로 끝남. 개척 이기열. 볼트 4개"
+"notes": "크랙·페이스. 기존길 1피치 ××로 끝남. 개척 이기열. 볼트 4개",
+"b": 4
 },
 {
 "n": 9,
@@ -107882,7 +108131,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스·슬랩. 개척 조폐공사산악회(1980). 볼트 5개"
+"notes": "페이스·슬랩. 개척 조폐공사산악회(1980). 볼트 5개",
+"b": 5
 },
 {
 "n": 11,
@@ -107920,7 +108170,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 중단에서 출발. 개척 이기열, 채희석. 볼트 7개"
+"notes": "페이스. 중단에서 출발. 개척 이기열, 채희석. 볼트 7개",
+"b": 7
 },
 {
 "n": 12,
@@ -107970,7 +108221,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스·슬랩. 개척 대전 자일클럽(1972). 볼트 5개"
+"notes": "페이스·슬랩. 개척 대전 자일클럽(1972). 볼트 5개",
+"b": 5
 }
 ],
 "img": "topos/bk2-062.webp",
@@ -108040,7 +108292,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 슬랩. 개척 대전 클라이머스 조재우. 볼트 4개"
+"notes": "크랙, 슬랩. 개척 대전 클라이머스 조재우. 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -108090,7 +108343,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩 위주. 개척 대전 클라이머스 조재우. 볼트 5개"
+"notes": "슬랩 위주. 개척 대전 클라이머스 조재우. 볼트 5개",
+"b": 5
 },
 {
 "n": 3,
@@ -108144,7 +108398,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 충남고OB. 볼트 6개"
+"notes": "슬랩. 개척 충남고OB. 볼트 6개",
+"b": 6
 },
 {
 "n": 4,
@@ -108198,7 +108453,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 충남고OB. 볼트 7개"
+"notes": "슬랩. 개척 충남고OB. 볼트 7개",
+"b": 7
 },
 {
 "n": 5,
@@ -108247,7 +108503,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "슬랩. 전체 32m. 개척 충남고OB. 볼트 7개"
+"notes": "슬랩. 전체 32m. 개척 충남고OB. 볼트 7개",
+"b": 7
 },
 {
 "n": 6,
@@ -108304,7 +108561,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "크랙, 슬랩. 전체 36m. 개척 충남고OB. 볼트 4개"
+"notes": "크랙, 슬랩. 전체 36m. 개척 충남고OB. 볼트 4개",
+"b": 4
 },
 {
 "n": 7,
@@ -108342,7 +108600,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "슬랩. 개척 대전 클라이머스 조재우. 볼트 4개"
+"notes": "슬랩. 개척 대전 클라이머스 조재우. 볼트 4개",
+"b": 4
 },
 {
 "n": 8,
@@ -108376,7 +108635,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 한뜰산악회. 볼트 3개"
+"notes": "개척 한뜰산악회. 볼트 3개",
+"b": 3
 }
 ],
 "img": "topos/bk2-063.webp",
@@ -108442,7 +108702,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 표 난이도 5.8. 개척 대전 클라이머스 김세동. 볼트 6개"
+"notes": "페이스(약 80도). 표 난이도 5.8. 개척 대전 클라이머스 김세동. 볼트 6개",
+"b": 6
 },
 {
 "n": 2,
@@ -108484,7 +108745,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 개척 대전클라이머스 구칠호. 볼트 6개"
+"notes": "페이스(약 80도). 개척 대전클라이머스 구칠호. 볼트 6개",
+"b": 6
 },
 {
 "n": 3,
@@ -108526,7 +108788,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 개척 대전 클라이머스 송영규. 볼트 7개"
+"notes": "페이스(약 80도). 개척 대전 클라이머스 송영규. 볼트 7개",
+"b": 7
 },
 {
 "n": 4,
@@ -108564,7 +108827,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 개척 대전클라이머스 류진선. 볼트 7개"
+"notes": "페이스(약 80도). 개척 대전클라이머스 류진선. 볼트 7개",
+"b": 7
 },
 {
 "n": 5,
@@ -108602,7 +108866,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 개척 대전클라이머스 류진선. 볼트 8개"
+"notes": "페이스(약 80도). 개척 대전클라이머스 류진선. 볼트 8개",
+"b": 8
 },
 {
 "n": 6,
@@ -108644,7 +108909,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 개척 구칠호. 볼트 7개"
+"notes": "페이스(약 80도). 개척 구칠호. 볼트 7개",
+"b": 7
 },
 {
 "n": 7,
@@ -108682,7 +108948,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스(약 80도). 개척 채희석. 볼트 7개"
+"notes": "페이스(약 80도). 개척 채희석. 볼트 7개",
+"b": 7
 },
 {
 "n": 8,
@@ -108723,7 +108990,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "오버행, 페이스. 전체 55m, 2피치. 개척 대전자일클럽. 볼트 9개"
+"notes": "오버행, 페이스. 전체 55m, 2피치. 개척 대전자일클럽. 볼트 9개",
+"b": 9
 },
 {
 "n": 9,
@@ -108768,7 +109036,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "오버행, 페이스. 전체 56m, 2피치. 개척 대전자일클럽. 볼트 9개"
+"notes": "오버행, 페이스. 전체 56m, 2피치. 개척 대전자일클럽. 볼트 9개",
+"b": 9
 },
 {
 "n": 10,
@@ -108810,7 +109079,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 신상만, 이기열. 볼트 8개"
+"notes": "오버행, 페이스. 개척 신상만, 이기열. 볼트 8개",
+"b": 8
 },
 {
 "n": 11,
@@ -108856,7 +109126,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 대전자일클럽. 볼트 6개"
+"notes": "오버행, 페이스. 개척 대전자일클럽. 볼트 6개",
+"b": 6
 },
 {
 "n": 12,
@@ -108910,7 +109181,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 대전자일클럽. 볼트 7개"
+"notes": "오버행, 페이스. 개척 대전자일클럽. 볼트 7개",
+"b": 7
 },
 {
 "n": 13,
@@ -108964,7 +109236,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 천안공전 산악회. 볼트 9개"
+"notes": "오버행, 페이스. 개척 천안공전 산악회. 볼트 9개",
+"b": 9
 },
 {
 "n": 14,
@@ -109014,7 +109287,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 천안공전 산악회. 볼트 10개"
+"notes": "오버행, 페이스. 개척 천안공전 산악회. 볼트 10개",
+"b": 10
 },
 {
 "n": 15,
@@ -109064,7 +109338,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 천안공전 산악회. 볼트 12개"
+"notes": "오버행, 페이스. 개척 천안공전 산악회. 볼트 12개",
+"b": 12
 },
 {
 "n": 16,
@@ -109118,7 +109393,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행, 페이스. 개척 채희석, 조숙현. 볼트 10개"
+"notes": "오버행, 페이스. 개척 채희석, 조숙현. 볼트 10개",
+"b": 10
 },
 {
 "n": 17,
@@ -109160,7 +109436,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 길중권, 이석규. 볼트 8개"
+"notes": "페이스. 개척 길중권, 이석규. 볼트 8개",
+"b": 8
 },
 {
 "n": 18,
@@ -109198,7 +109475,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 신상만, 이기열, 송영규. 볼트 8개"
+"notes": "페이스. 개척 신상만, 이기열, 송영규. 볼트 8개",
+"b": 8
 },
 {
 "n": 19,
@@ -109236,7 +109514,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 신상만, 이기열. 볼트 9개"
+"notes": "페이스. 개척 신상만, 이기열. 볼트 9개",
+"b": 9
 },
 {
 "n": 20,
@@ -109274,7 +109553,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 대전클라이머스 이기열. 볼트 9개"
+"notes": "페이스. 개척 대전클라이머스 이기열. 볼트 9개",
+"b": 9
 },
 {
 "n": 21,
@@ -109316,7 +109596,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 대전클라이머스 김정래. 볼트 9개"
+"notes": "페이스. 개척 대전클라이머스 김정래. 볼트 9개",
+"b": 9
 }
 ],
 "img": "topos/bk2-064.webp",
@@ -109962,7 +110243,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 박인숙. 볼트 6개"
+"notes": "오버행. 개척 박인숙. 볼트 6개",
+"b": 6
 },
 {
 "n": 2,
@@ -110004,7 +110286,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 홍성민. 볼트 6개"
+"notes": "오버행. 개척 홍성민. 볼트 6개",
+"b": 6
 },
 {
 "n": 3,
@@ -110046,7 +110329,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 박보성. 볼트 9개"
+"notes": "오버행. 개척 박보성. 볼트 9개",
+"b": 9
 },
 {
 "n": 4,
@@ -110092,7 +110376,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 고동식. 볼트 8개"
+"notes": "오버행. 개척 고동식. 볼트 8개",
+"b": 8
 },
 {
 "n": 5,
@@ -110138,7 +110423,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 고동식. 볼트 8개"
+"notes": "오버행. 개척 고동식. 볼트 8개",
+"b": 8
 },
 {
 "n": 6,
@@ -110180,7 +110466,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 최종인. 볼트 10개"
+"notes": "오버행. 개척 최종인. 볼트 10개",
+"b": 10
 },
 {
 "n": 7,
@@ -110234,7 +110521,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 퀵드로 10개. 이 암장에서 가장 쉬운 루트로 인기. 홀드가 크고 확실함. 첫 볼트는 걸지 않고 오른쪽으로 2m 트래버스해 두 번째 볼트부터 클립(첫 볼트 위 양호한 홀드 → 1시 방향 큰 모서리 홀드를 오른손으로 잡고 두 번째 볼트에 클립). 개척 전현진. 볼트 10개"
+"notes": "오버행. 퀵드로 10개. 이 암장에서 가장 쉬운 루트로 인기. 홀드가 크고 확실함. 첫 볼트는 걸지 않고 오른쪽으로 2m 트래버스해 두 번째 볼트부터 클립(첫 볼트 위 양호한 홀드 → 1시 방향 큰 모서리 홀드를 오른손으로 잡고 두 번째 볼트에 클립). 개척 전현진. 볼트 10개",
+"b": 10
 },
 {
 "n": 8,
@@ -110287,7 +110575,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "페이스·오버행. 2피치 총 40m. 개척 박보성. 볼트 10개"
+"notes": "페이스·오버행. 2피치 총 40m. 개척 박보성. 볼트 10개",
+"b": 10
 }
 ],
 "img": "topos/bk2-066.webp",
@@ -112799,7 +113088,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 3개"
+"notes": "페이스. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 3개",
+"b": 3
 },
 {
 "n": 2,
@@ -112833,7 +113123,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 길이 약 15m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 3개"
+"notes": "페이스. 길이 약 15m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 3개",
+"b": 3
 },
 {
 "n": 3,
@@ -112871,7 +113162,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개"
+"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개",
+"b": 6
 },
 {
 "n": 4,
@@ -112913,7 +113205,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개"
+"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개",
+"b": 6
 },
 {
 "n": 5,
@@ -112955,7 +113248,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개"
+"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개",
+"b": 6
 },
 {
 "n": 6,
@@ -113005,7 +113299,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 7개"
+"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 7개",
+"b": 7
 },
 {
 "n": 7,
@@ -113047,7 +113342,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개"
+"notes": "페이스, 오버행. 길이 약 20m. 개척 솔암산악회 류판선, 우익명 외(1991). 볼트 6개",
+"b": 6
 }
 ],
 "img": "topos/bk2-071.webp",
@@ -113109,7 +113405,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 3개"
+"notes": "페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 3개",
+"b": 3
 },
 {
 "n": 2,
@@ -113151,7 +113448,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 3개"
+"notes": "페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 3개",
+"b": 3
 },
 {
 "n": 3,
@@ -113193,7 +113491,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 3개"
+"notes": "페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 3개",
+"b": 3
 },
 {
 "n": 4,
@@ -113227,7 +113526,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "우측면 페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 1개"
+"notes": "우측면 페이스. 길이 약 15m. 개척 백암산악회(1980년대 후반). 볼트 1개",
+"b": 1
 }
 ],
 "img": "topos/bk2-072.webp",
@@ -116096,7 +116396,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 130도. 회장 루트 중간에서 출발. 개척 최병환, 박만열(1995). 볼트 3개"
+"notes": "평균 경사 130도. 회장 루트 중간에서 출발. 개척 최병환, 박만열(1995). 볼트 3개",
+"b": 3
 },
 {
 "n": 2,
@@ -116154,7 +116455,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 88도. 개척 (1995). 볼트 2개"
+"notes": "평균 경사 88도. 개척 (1995). 볼트 2개",
+"b": 2
 },
 {
 "n": 3,
@@ -116204,7 +116506,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 88도. 개척 김성원(1995). 볼트 4개"
+"notes": "평균 경사 88도. 개척 김성원(1995). 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -116250,7 +116553,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 80도. 상단 P(피톤). 개척 김성원(1995). 볼트 4개"
+"notes": "평균 경사 80도. 상단 P(피톤). 개척 김성원(1995). 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -116300,7 +116604,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 80도. 책의 표와 그림 난이도가 다름 (그림 5.7, 표 5.8). 볼트 1개"
+"notes": "평균 경사 80도. 책의 표와 그림 난이도가 다름 (그림 5.7, 표 5.8). 볼트 1개",
+"b": 1
 },
 {
 "n": 6,
@@ -116350,7 +116655,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 80도. 상단 P(피톤). 볼트 2개"
+"notes": "평균 경사 80도. 상단 P(피톤). 볼트 2개",
+"b": 2
 },
 {
 "n": 7,
@@ -116392,7 +116698,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 88도. 책의 표와 그림 난이도가 다름 (그림 5.10b, 표 5.10d). 이별하기 싫어요와 같은 꼭대기 지점에서 끝남. 개척 김호근(1995). 볼트 6개"
+"notes": "평균 경사 88도. 책의 표와 그림 난이도가 다름 (그림 5.10b, 표 5.10d). 이별하기 싫어요와 같은 꼭대기 지점에서 끝남. 개척 김호근(1995). 볼트 6개",
+"b": 6
 },
 {
 "n": 8,
@@ -116438,7 +116745,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 88도. 개척 박만열(1995). 볼트 6개"
+"notes": "평균 경사 88도. 개척 박만열(1995). 볼트 6개",
+"b": 6
 },
 {
 "n": 9,
@@ -116492,7 +116800,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "평균 경사 85도. 개척 (1995). 볼트 7개"
+"notes": "평균 경사 85도. 개척 (1995). 볼트 7개",
+"b": 7
 }
 ],
 "img": "topos/bk2-078.webp",
@@ -122129,7 +122438,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 4개"
+"notes": "개척 박은규, 오영민(1995). 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -122167,7 +122477,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 4개"
+"notes": "개척 박은규, 오영민(1995). 볼트 4개",
+"b": 4
 },
 {
 "n": 3,
@@ -122205,7 +122516,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 4개"
+"notes": "개척 박은규, 오영민(1995). 볼트 4개",
+"b": 4
 },
 {
 "n": 4,
@@ -122247,7 +122559,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 4개"
+"notes": "개척 박은규, 오영민(1995). 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -122289,7 +122602,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 5개"
+"notes": "개척 박은규, 오영민(1995). 볼트 5개",
+"b": 5
 },
 {
 "n": 6,
@@ -122331,7 +122645,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아스팔트2와 같은 곳에서 출발. 개척 박은규, 오영민(1995). 볼트 5개"
+"notes": "아스팔트2와 같은 곳에서 출발. 개척 박은규, 오영민(1995). 볼트 5개",
+"b": 5
 },
 {
 "n": 7,
@@ -122377,7 +122692,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "아스팔트1과 같은 곳에서 출발. 개척 박은규, 오영민(1995). 볼트 8개"
+"notes": "아스팔트1과 같은 곳에서 출발. 개척 박은규, 오영민(1995). 볼트 8개",
+"b": 8
 },
 {
 "n": 8,
@@ -122423,7 +122739,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 7개"
+"notes": "개척 박은규, 오영민(1995). 볼트 7개",
+"b": 7
 },
 {
 "n": 9,
@@ -122473,7 +122790,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 7개"
+"notes": "개척 박은규, 오영민(1995). 볼트 7개",
+"b": 7
 },
 {
 "n": 10,
@@ -122485,7 +122803,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 11개"
+"notes": "개척 박은규, 오영민(1995). 볼트 11개",
+"b": 11
 },
 {
 "n": 11,
@@ -122535,7 +122854,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 11개"
+"notes": "개척 박은규, 오영민(1995). 볼트 11개",
+"b": 11
 },
 {
 "n": 12,
@@ -122585,7 +122905,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 11개"
+"notes": "개척 박은규, 오영민(1995). 볼트 11개",
+"b": 11
 },
 {
 "n": 13,
@@ -122635,7 +122956,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 11개"
+"notes": "개척 박은규, 오영민(1995). 볼트 11개",
+"b": 11
 },
 {
 "n": 14,
@@ -122685,7 +123007,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 9개"
+"notes": "개척 박은규, 오영민(1995). 볼트 9개",
+"b": 9
 },
 {
 "n": 15,
@@ -122739,7 +123062,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 11개"
+"notes": "개척 박은규, 오영민(1995). 볼트 11개",
+"b": 11
 },
 {
 "n": 16,
@@ -122797,7 +123121,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 11개"
+"notes": "개척 박은규, 오영민(1995). 볼트 11개",
+"b": 11
 },
 {
 "n": 17,
@@ -122843,7 +123168,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "개척 박은규, 오영민(1995). 볼트 7개"
+"notes": "개척 박은규, 오영민(1995). 볼트 7개",
+"b": 7
 }
 ],
 "img": "topos/bk2-083.webp",
@@ -130621,7 +130947,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 개척 1990년 전후. 볼트 4개"
+"notes": "바위 형태: 페이스. 개척 1990년 전후. 볼트 4개",
+"b": 4
 },
 {
 "n": 2,
@@ -130656,7 +130983,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 개척 바위손산악회 양재영. 볼트 6개"
+"notes": "바위 형태: 페이스. 개척 바위손산악회 양재영. 볼트 6개",
+"b": 6
 },
 {
 "n": 3,
@@ -130695,7 +131023,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 개척 윤성호, 정병희, 오춘택. 볼트 7개"
+"notes": "바위 형태: 페이스. 개척 윤성호, 정병희, 오춘택. 볼트 7개",
+"b": 7
 },
 {
 "n": 4,
@@ -130734,7 +131063,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 개척 김창석, 유길만, 정은상. 볼트 5개"
+"notes": "바위 형태: 페이스. 개척 김창석, 유길만, 정은상. 볼트 5개",
+"b": 5
 },
 {
 "n": 5,
@@ -130773,7 +131103,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스. 볼트 7개"
+"notes": "바위 형태: 페이스. 볼트 7개",
+"b": 7
 },
 {
 "n": 6,
@@ -130816,7 +131147,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 크랙. 볼트 5개"
+"notes": "바위 형태: 크랙. 볼트 5개",
+"b": 5
 },
 {
 "n": 7,
@@ -130867,7 +131199,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 크랙. 크랙A와 같은 곳에서 출발해 중간에서 오른쪽으로 갈라짐. 볼트 7개"
+"notes": "바위 형태: 크랙. 크랙A와 같은 곳에서 출발해 중간에서 오른쪽으로 갈라짐. 볼트 7개",
+"b": 7
 },
 {
 "n": 8,
@@ -130910,7 +131243,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스, 오버행. 볼트 8개"
+"notes": "바위 형태: 페이스, 오버행. 볼트 8개",
+"b": 8
 },
 {
 "n": 9,
@@ -130953,7 +131287,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스, 인공. 볼트 8개"
+"notes": "바위 형태: 페이스, 인공. 볼트 8개",
+"b": 8
 },
 {
 "n": 10,
@@ -130996,7 +131331,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "바위 형태: 페이스, 오버행. 개척 최정길. 볼트 8개"
+"notes": "바위 형태: 페이스, 오버행. 개척 최정길. 볼트 8개",
+"b": 8
 }
 ],
 "img": "topos/bk2-094.webp",
@@ -143076,7 +143412,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "볼트 7개+프렌드. 크랙. 동굴 옆에서 출발. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등"
+"notes": "볼트 7개+프렌드. 크랙. 동굴 옆에서 출발. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등",
+"b": 7
 },
 {
 "n": 2,
@@ -143110,7 +143447,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙, 페이스. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 5개"
+"notes": "크랙, 페이스. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 5개",
+"b": 5
 },
 {
 "n": 3,
@@ -143182,7 +143520,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙 위주. 사선으로 오른 뒤 직상. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 4개"
+"notes": "크랙 위주. 사선으로 오른 뒤 직상. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 4개",
+"b": 4
 },
 {
 "n": 5,
@@ -143244,7 +143583,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "오버행. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 8개"
+"notes": "오버행. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 8개",
+"b": 8
 },
 {
 "n": 6,
@@ -143286,7 +143626,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "크랙 위주. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 5개"
+"notes": "크랙 위주. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 5개",
+"b": 5
 },
 {
 "n": 7,
@@ -143332,7 +143673,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 7개"
+"notes": "페이스, 오버행. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 7개",
+"b": 7
 },
 {
 "n": 8,
@@ -143378,7 +143720,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "페이스, 오버행. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 7개"
+"notes": "페이스, 오버행. 개척 거산산악회 이경민, 김동진, 오한철, 오경훈, 강영효, 오순범, 정상수 씨 등. 볼트 7개",
+"b": 7
 }
 ],
 "img": "topos/bk2-106.webp",
