@@ -1,6 +1,6 @@
 # 바위길 — 한국 야외 암장 개념도
 
-**공개 사이트: https://seoulmilk0303182-ai.github.io/topo/** — main 에 올리면 `.github/workflows/site.yml` 이 다시 만들어 올림 (댓글 없음).
+**공개 사이트: https://rockrock.kro.kr** — main 에 올리면 `.github/workflows/site.yml` 이 다시 만들어 올림 (댓글 없음).
 도메인을 연결하려면: 저장소 Settings → Secrets and variables → Actions → Variables 에 `PAGES_DOMAIN=도메인` 추가, 도메인 DNS 에 A 레코드 185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153 (www 는 CNAME `seoulmilk0303182-ai.github.io`), 그다음 Settings → Pages 에서 Enforce HTTPS.
 
 한국 야외 암장의 루트와 개념도를 **한 가지 보기 쉬운 형식**으로 정리하는 웹앱입니다.

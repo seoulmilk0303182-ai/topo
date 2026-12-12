@@ -1,5 +1,5 @@
 # main 에 올라오면 공개 웹사이트(GitHub Pages, gh-pages 브랜치)를 새로 만든다.
-#   주소: https://<계정>.github.io/<저장소>/  (도메인을 사면 저장소 변수 PAGES_DOMAIN 에 넣으면 CNAME 이 붙음)
+#   주소: https://rockrock.kro.kr (내도메인.한국 무료 도메인, CNAME → seoulmilk0303182-ai.github.io). 바꾸려면 저장소 변수 PAGES_DOMAIN
 # 공개 사이트에는 댓글이 없다 (VITE_COMMENTS=0) — 댓글 저장소는 claude.ai 아티팩트에만 있고,
 # 익명 댓글을 공개로 열려면 신고·차단·필터를 갖춘 서버가 필요.
 name: site
@@ -33,7 +33,7 @@ jobs:
       - name: gh-pages 브랜치에 올리기
         env:
           TOKEN: ${{ github.token }}
-          DOMAIN: ${{ vars.PAGES_DOMAIN }}
+          DOMAIN: ${{ vars.PAGES_DOMAIN || 'rockrock.kro.kr' }}
         run: |
           cd dist
           touch .nojekyll

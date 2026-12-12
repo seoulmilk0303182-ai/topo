@@ -148,9 +148,9 @@ Otherwise just push; the user republishes.
 - Docs for user: `APP.md` (build, store costs, Kakao key steps), `PRIVACY.md`.
 
 ## 7d. Public website (2026-12-12)
-- GitHub Pages from branch `gh-pages` (auto-enabled by first push). URL https://seoulmilk0303182-ai.github.io/topo/
+- GitHub Pages from branch `gh-pages` (auto-enabled by first push). URL https://rockrock.kro.kr (free domain from 내도메인.한국, user set CNAME → seoulmilk0303182-ai.github.io; CNAME file written by site.yml). Old github.io/topo URL redirects.
 - `.github/workflows/site.yml` rebuilds on every push to main with VITE_COMMENTS=0 (no comments on public site), optional repo variables PAGES_DOMAIN (writes CNAME) and KAKAO_JS_KEY.
-- User asked for rockrock.com — it is registered by someone else since 1998 (RDAP). rockrock.kr / rockrock.co.kr / batgil.com had no DNS (probably free, not verified with a registrar). Waiting for the user to buy a domain.
+- User asked for rockrock.com — it is registered by someone else since 1998 (RDAP). rockrock.kr / rockrock.co.kr / batgil.com had no DNS (probably free, not verified with a registrar). User chose free rockrock.kro.kr instead.
 - App (Capacitor) work is on hold per user.
 
 ## 8. Open tasks (do in this order; each = research → data edit → build → check → commit → push)
