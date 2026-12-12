@@ -53,7 +53,7 @@ export default function HomePage() {
         <h1>한국 야외 암장 개념도</h1>
         <p>흩어진 개념도를 한 가지 보기 쉬운 형식으로. 루트를 누르면 바로 위치가 보입니다.</p>
         <p className="stats">
-          암장 <b>{crags.length}</b>곳 · 루트 <b>{totalRoutes}</b>개 · 여러 자료 교차 확인
+          암장 <b>{crags.length}</b>곳 · 루트 <b>{totalRoutes}</b>개
         </p>
         <input
           className="search"

@@ -435,3 +435,5 @@ input[type='checkbox'] { padding: 0; }
 @media (max-width: 559px) { .topbar nav a.nav-wide { display: none; } }
 .cautions-more { background: none; border: 0; padding: 2px 0 0; font: inherit; font-size: 0.86rem; font-weight: 600; color: #92400e; cursor: pointer; }
 .sector-nav.more { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+.sources-list summary { cursor: pointer; font-weight: 600; color: var(--muted); padding: 4px 0; }
+.sources-list[open] summary { color: var(--ink); }

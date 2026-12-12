@@ -1,3 +1,4 @@
+import { cleanName, cleanText } from '../lib/cleanText'
 import type { Crag } from '../types'
 import { withBook } from './book/bookHelpers'
 import { applyBook } from './book/assemble'
@@ -144,7 +145,24 @@ const withClosedNorth = (list: Crag[]): Crag[] =>
     /^북한/.test(c.address ?? '') ? { ...c, cautions: ['북한 지역이라 지금은 갈 수 없습니다 — 책에 실린 등반 기록으로 남겨 둔 것입니다', ...(c.cautions ?? [])] } : c,
   )
 
-export const crags: Crag[] = withClosedNorth(withBelays(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base))))))))))
+/** 화면용 글 다듬기: 자료 정리 과정 설명·블로그 아이디·영어 병기 빼기 (원문은 데이터 파일에 그대로) */
+const withCleanText = (list: Crag[]): Crag[] =>
+  list.map((c) => ({
+    ...c,
+    description: cleanText(c.description) ?? '',
+    sectors: c.sectors.map((s) => ({
+      ...s,
+      description: cleanText(s.description),
+      routes: s.routes.map((r) => ({
+        ...r,
+        name: cleanName(r.name),
+        notes: cleanText(r.notes),
+        pitches: r.pitches?.map((p) => (p.notes ? { ...p, notes: cleanText(p.notes) } : p)),
+      })),
+    })),
+  }))
+
+export const crags: Crag[] = withCleanText(withClosedNorth(withBelays(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

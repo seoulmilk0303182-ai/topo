@@ -12,13 +12,8 @@ import TopoFullscreen from '../components/TopoFullscreen'
 import { GRADE_BANDS, gradeBand, gradeColor } from '../lib/grades'
 import { numLabel } from '../lib/routeHelpers'
 import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
-import type { Crag, FieldInfo, Route, Sector, Source, SourceKind, SourcePermission } from '../types'
+import type { Crag, FieldInfo, Route, Sector, Source, SourceKind } from '../types'
 
-const PERMISSION_LABEL: Record<SourcePermission, string> = {
-  granted: '사용 허락',
-  reference: '정보 참고',
-  original: '직접 확인',
-}
 
 const KIND_LABEL: Record<SourceKind, string> = {
   board: '현장 안내판',
@@ -79,15 +74,6 @@ function useHScroll<T extends HTMLElement>() {
     }
   }, [])
   return [ref, more] as const
-}
-
-function CheckLegend() {
-  return (
-    <p className="check-legend">
-      <span className="chk chk-ok">✓</span> 여러 출처 일치 <span className="chk chk-warn">!</span> 출처마다 다름 (루트를 눌러 확인){' '}
-      <span className="chk chk-single">1</span> 출처 1곳
-    </p>
-  )
 }
 
 const longIntro = (c: { description?: string; approach?: string; parking?: string; rockType?: string }) =>
@@ -345,7 +331,6 @@ function CragView({ crag }: { crag: Crag }) {
           <details className="legend-box">
             <summary>기호 설명</summary>
             <GradeLegend />
-            <CheckLegend />
           </details>
           {viewSectors.map((s, i) => (
             <SectorBlock key={s.id} crag={crag.id} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} collapse={anyTopo} />
@@ -354,14 +339,15 @@ function CragView({ crag }: { crag: Crag }) {
       )}
 
       <section className="sources">
-        <h2>출처</h2>
         {crag.sources.length === 0 ? (
           <p className="muted">등록된 출처가 없습니다.</p>
         ) : (
+          <details className="sources-list">
+            <summary>출처 {crag.sources.length}곳 보기</summary>
           <ul>
             {crag.sources.map((s, i) => (
               <li key={i} id={`src-${i + 1}`}>
-                <span className="src-num">[{i + 1}]</span> <span className={`perm perm-${s.permission}`}>{PERMISSION_LABEL[s.permission]}</span>{' '}
+                <span className="src-num">[{i + 1}]</span>{' '}
                 {s.kind && <span className="kind">{KIND_LABEL[s.kind]}</span>}{' '}
                 {s.url ? (
                   <a href={s.url} target="_blank" rel="noreferrer">
@@ -377,6 +363,7 @@ function CragView({ crag }: { crag: Crag }) {
               </li>
             ))}
           </ul>
+          </details>
         )}
         <p className="muted small">마지막 업데이트: {crag.updatedAt}. 루트 정보는 현장 상황과 다를 수 있습니다. 등반 전 반드시 직접 확인하세요.</p>
       </section>

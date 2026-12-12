@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useState, type ReactNode } from 'react'
 import { conflictNote, numLabel, splitGear, splitPitchNotes } from '../lib/routeHelpers'
-import { routeKey } from '../lib/groups'
 import { useCommentCounts } from '../lib/comments'
 import { COMMENTS_ON } from '../lib/env'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
@@ -108,7 +107,7 @@ function missingInfo(r: Route) {
   return m.join('·') + (m[m.length - 1] === '이름' ? '을' : '를')
 }
 
-export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, expandedId, onSelect, inlineTopo, sources = [], prior, alts }: Props) {
+export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId, expandedId, onSelect, inlineTopo, sources = [], alts }: Props) {
   const counts = useCommentCounts(crag)
   if (routes.length === 0) return <p className="muted">등록된 루트가 없습니다.</p>
   const expanded = expandedId === undefined ? selectedId : expandedId
@@ -123,10 +122,6 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
           r.lengthM ? `${r.lengthM}m` : null,
           r.bolts ? `볼트 ${r.bolts}` : null,
         ].filter(Boolean)
-        const k = routeKey(r.name)
-        const before = k ? prior?.get(k) : undefined
-        const chk = r.check ? CHECK[r.check.status] : null
-        const more = alts?.get(r.id) ?? []
         return (
           <li key={r.id} id={`route-${r.id}`}>
             <button className={'route-row' + (active ? ' active' : '')} onClick={() => onSelect?.(active ? null : r.id)} aria-pressed={active} aria-expanded={active}>
@@ -136,20 +131,11 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
               <span className="body">
                 <strong>
                   {nameUnknown(r.name) ? <span className="name-unknown">이름 모름</span> : r.name}
-                  {chk && (
-                    <span className={`chk chk-${chk.cls}`} title={chk.label}>
-                      {chk.icon}
-                    </span>
-                  )}
                   {COMMENTS_ON && counts[r.id] ? <span className="cmt-count" title="댓글">💬 {counts[r.id]}</span> : null}
                 </strong>
                 <small>
                   {meta.join(' · ')}
                   {drawnIds && !drawnIds.has(r.id) && <span className="dup-tag noline" title="이 개념도에는 이 루트의 선이 없습니다">그림에 선 없음</span>}
-                  {more.length > 0 && <span className="dup-tag more">개념도 +{more.length}</span>}
-                  {before !== undefined && (
-                    <span className="dup-tag">{before !== r.grade && before !== '?' && r.grade !== '?' ? `앞 개념도엔 ${before}` : '앞 개념도에도 있음'}</span>
-                  )}
                 </small>
                 {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (
                   <span className="pitch-strip" aria-label="피치별 난이도">
@@ -195,6 +181,7 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts }: { r: Route;
           e.stopPropagation()
           const el = document.getElementById(`src-${n}`)
           if (!el) return
+          el.closest('details')?.setAttribute('open', '')
           el.scrollIntoView({ behavior: 'smooth', block: 'center' })
           el.classList.remove('flash')
           void el.offsetWidth
