@@ -1,3 +1,4 @@
+import { useTitle } from '../lib/useTitle'
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import CragCard from '../components/CragCard'
@@ -18,6 +19,7 @@ function routeHint(c: Crag, query: string) {
 const CragMap = lazy(() => (KAKAO_KEY ? import('../components/KakaoMap') : import('../components/CragMap')))
 
 export default function HomePage() {
+  useTitle(null)
   const all = useAllCrags()
   const crags = all.filter((c) => !c.demo)
   const userIds = new Set(useUserCrags().map((c) => c.id))
@@ -101,7 +103,7 @@ export default function HomePage() {
           ))}
         </ul>
       )}
-      {all.some((c) => c.demo) && !query && view === 'list' && (
+      {import.meta.env.DEV && all.some((c) => c.demo) && !query && view === 'list' && (
         <p className="muted small demo-link">
           예시 데이터: {all.filter((c) => c.demo).map((c) => (
             <Link key={c.id} to={`/crag/${c.id}`}>

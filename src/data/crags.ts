@@ -138,7 +138,13 @@ function withBelays(list: Crag[]): Crag[] {
   }))
 }
 
-export const crags: Crag[] = withBelays(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))
+/** 북한 지역(금강산 등): 책에 실린 기록으로 남겨 두되, 지금은 갈 수 없다는 것을 맨 앞에 알린다 */
+const withClosedNorth = (list: Crag[]): Crag[] =>
+  list.map((c) =>
+    /^북한/.test(c.address ?? '') ? { ...c, cautions: ['북한 지역이라 지금은 갈 수 없습니다 — 책에 실린 등반 기록으로 남겨 둔 것입니다', ...(c.cautions ?? [])] } : c,
+  )
+
+export const crags: Crag[] = withClosedNorth(withBelays(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base))))))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

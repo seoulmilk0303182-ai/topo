@@ -1,6 +1,8 @@
+import { useTitle } from '../lib/useTitle'
 import { Link } from 'react-router-dom'
 
 export default function AboutPage() {
+  useTitle('데이터 원칙')
   return (
     <div className="page prose">
       <h1>데이터 원칙</h1>

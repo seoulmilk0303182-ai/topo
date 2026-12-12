@@ -430,3 +430,8 @@ input[type='checkbox'] { padding: 0; }
 /* 모바일: 목록에서 고른 루트 설명 바로 위에 개념도를 다시 */
 .inline-topo { margin: 8px 0 4px; }
 .inline-topo .topo { max-width: min(100%, calc(48vh * var(--a, 1))) !important; margin: 0 auto; }
+
+/* 출시 전 다듬기 */
+@media (max-width: 559px) { .topbar nav a.nav-wide { display: none; } }
+.cautions-more { background: none; border: 0; padding: 2px 0 0; font: inherit; font-size: 0.86rem; font-weight: 600; color: #92400e; cursor: pointer; }
+.sector-nav.more { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }

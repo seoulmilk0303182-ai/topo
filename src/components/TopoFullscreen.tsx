@@ -18,6 +18,11 @@ interface Props {
 
 const MAX = 6
 
+// 휴대폰 '뒤로' 로 전체화면만 닫히게 — 열 때 기록을 하나 넣고, 닫을 때 그 기록을 되돌린다.
+// (개발 모드 StrictMode 의 '붙였다 떼었다 다시 붙이기' 에도 기록이 하나만 남도록 되돌리기는 한 박자 늦춘다)
+let backTimer: ReturnType<typeof setTimeout> | null = null
+let onHistory = false
+
 /**
  * 개념도 전체화면: 두 손가락으로 벌려 확대, 끌어서 이동, 두 번 톡 치면 확대/원래대로.
  * 데스크톱은 마우스 휠로 확대. 확대해도 번호·선 굵기는 화면 기준 크기 그대로.
@@ -197,11 +202,48 @@ export default function TopoFullscreen({ title, topo, routes, selectedId, onSele
   }
   const stepRef = useRef(step)
   stepRef.current = step
+  const closeRef = useRef(onClose)
+  closeRef.current = onClose
+  const pendingList = useRef(false)
+  useEffect(() => {
+    if (backTimer) {
+      clearTimeout(backTimer)
+      backTimer = null
+    } else {
+      history.pushState({ ...(history.state ?? {}), topoFs: true }, '')
+      onHistory = true
+    }
+    const pop = () => {
+      if (!onHistory) return
+      onHistory = false
+      closeRef.current(pendingList.current)
+    }
+    window.addEventListener('popstate', pop)
+    return () => {
+      window.removeEventListener('popstate', pop)
+      if (onHistory)
+        backTimer = setTimeout(() => {
+          backTimer = null
+          if (!onHistory) return
+          onHistory = false
+          history.back()
+        }, 0)
+    }
+  }, [])
+  /** 닫기: 넣어 둔 기록을 되돌리고(→ popstate) 거기서 닫는다 */
+  const close = (showInList = false) => {
+    if (onHistory) {
+      pendingList.current = showInList
+      history.back()
+    } else closeRef.current(showInList)
+  }
+  const closeKey = useRef(close)
+  closeKey.current = close
   useEffect(() => {
     const prev = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     const key = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose()
+      if (e.key === 'Escape') closeKey.current()
       else if (e.key === 'ArrowRight') stepRef.current(1)
       else if (e.key === 'ArrowLeft') stepRef.current(-1)
     }
@@ -210,7 +252,7 @@ export default function TopoFullscreen({ title, topo, routes, selectedId, onSele
       document.body.style.overflow = prev
       window.removeEventListener('keydown', key)
     }
-  }, [onClose])
+  }, [])
 
   const sel = routes.find((r) => r.id === selectedId)
   const ox = (box.SW - box.w) / 2
@@ -226,7 +268,7 @@ export default function TopoFullscreen({ title, topo, routes, selectedId, onSele
         <button className="fs-btn" onClick={() => { zoomAt(1, box.SW / 2, box.SH / 2); setSymScale(1) }} aria-label="원래 크기">
           ⤢
         </button>
-        <button className="fs-btn" onClick={() => onClose()} aria-label="닫기">
+        <button className="fs-btn" onClick={() => close()} aria-label="닫기">
           ✕
         </button>
       </div>
@@ -265,7 +307,7 @@ export default function TopoFullscreen({ title, topo, routes, selectedId, onSele
             <b className="fs-grade" style={{ color: gradeColor(sel.grade) }}>
               {sel.grade}
             </b>
-            <button className="fs-list" onClick={() => onClose(true)}>
+            <button className="fs-list" onClick={() => close(true)}>
               설명 보기
             </button>
           </div>

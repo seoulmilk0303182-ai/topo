@@ -1,3 +1,4 @@
+import { useTitle } from '../lib/useTitle'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import * as THREE from 'three'
@@ -306,6 +307,7 @@ const faceAzH = (f: Face3D, u: number, y: number): [number, number] => [f.az + (
 export default function Crag3DPage() {
   const { id = '' } = useParams()
   const { crag, loading } = useCrag(id)
+  useTitle(crag ? `${crag.name} 3D` : null)
   const view = VIEWS_3D[id]
   const placed = useMemo(() => {
     if (!crag || !view) return [] as Placed[]

@@ -1,3 +1,4 @@
+import { useTitle } from '../lib/useTitle'
 import { lazy, Suspense, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import CragCard, { GradeRange, gradeRange } from '../components/CragCard'
@@ -56,6 +57,14 @@ export default function RegionPage() {
   const [view, setView] = useState<'list' | 'map'>('list')
   const shown = crags.filter((c) => style === '전체' || c.styles.includes(style))
   const groups = groupsOf(shown, region)
+  useTitle(region)
+  if (crags.length === 0)
+    return (
+      <div className="page">
+        <p>지역을 찾을 수 없습니다.</p>
+        <Link to="/">← 처음으로</Link>
+      </div>
+    )
 
   return (
     <div className="page">
@@ -122,6 +131,7 @@ export function GroupPage() {
     crags.filter((c) => style === '전체' || c.styles.includes(style)),
     region,
   ).flatMap((g) => g.crags)
+  useTitle(group)
 
   return (
     <div className="page">

@@ -1,3 +1,4 @@
+import { useTitle } from '../lib/useTitle'
 import { has3D, VIEWS_3D } from '../lib/faces3d'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
@@ -28,6 +29,56 @@ const KIND_LABEL: Record<SourceKind, string> = {
   guidebook: '가이드북',
   web: '웹',
   field: '현장 답사',
+}
+
+/** 주의사항: 휴대폰에서는 앞의 2개만 보이고 나머지는 눌러서 — 개념도까지 덜 내려가게 */
+function Cautions({ list }: { list: string[] }) {
+  const narrow = useNarrow()
+  const [open, setOpen] = useState(false)
+  const cut = narrow && !open && list.length > 2
+  return (
+    <ul className="cautions">
+      {(cut ? list.slice(0, 2) : list).map((c) => (
+        <li key={c}>⚠️ {c}</li>
+      ))}
+      {cut && (
+        <li>
+          <button className="cautions-more" onClick={() => setOpen(true)}>
+            주의사항 {list.length - 2}개 더 보기 ▾
+          </button>
+        </li>
+      )}
+    </ul>
+  )
+}
+
+/** 가로로 넘치는 줄: 마우스 휠로도 옆으로 넘기고, 더 있으면 오른쪽 끝을 흐리게 */
+function useHScroll<T extends HTMLElement>() {
+  const ref = useRef<T>(null)
+  const [more, setMore] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const check = () => setMore(el.scrollLeft + el.clientWidth < el.scrollWidth - 4)
+    const wheel = (e: WheelEvent) => {
+      if (el.scrollWidth <= el.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return
+      const max = el.scrollWidth - el.clientWidth
+      if ((e.deltaY < 0 && el.scrollLeft <= 0) || (e.deltaY > 0 && el.scrollLeft >= max)) return
+      e.preventDefault()
+      el.scrollLeft += e.deltaY
+    }
+    check()
+    el.addEventListener('scroll', check, { passive: true })
+    el.addEventListener('wheel', wheel, { passive: false })
+    const ro = new ResizeObserver(check)
+    ro.observe(el)
+    return () => {
+      el.removeEventListener('scroll', check)
+      el.removeEventListener('wheel', wheel)
+      ro.disconnect()
+    }
+  }, [])
+  return [ref, more] as const
 }
 
 function CheckLegend() {
@@ -105,6 +156,7 @@ function FieldInfoBox({ f }: { f: FieldInfo }) {
 export default function CragPage() {
   const { id } = useParams()
   const { crag, loading, failed } = useCrag(id)
+  useTitle(crag?.name ?? (loading ? null : '암장을 찾을 수 없음'))
   if (loading) {
     return (
       <div className="page">
@@ -130,6 +182,7 @@ function CragView({ crag }: { crag: Crag }) {
   const [bands, setBands] = useState<Set<string>>(new Set())
   const [kind, setKind] = useState<'all' | 'single' | 'multi'>('all')
   const [more, setMore] = useState(false)
+  const [navRef, navMore] = useHScroll<HTMLElement>()
   const matches = useMemo(
     () => (r: Route) => {
       if (bands.size && !bands.has(gradeBand(r.grade).key)) return false
@@ -208,13 +261,7 @@ function CragView({ crag }: { crag: Crag }) {
             {more ? '접기 ▴' : '설명 더보기 ▾'}
           </button>
         )}
-        {crag.cautions && crag.cautions.length > 0 && (
-          <ul className="cautions">
-            {crag.cautions.map((c) => (
-              <li key={c}>⚠️ {c}</li>
-            ))}
-          </ul>
-        )}
+        {crag.cautions && crag.cautions.length > 0 && <Cautions list={crag.cautions} />}
         {crag.field && <FieldInfoBox f={crag.field} />}
         {isMine && (
           <div className="row-actions">
@@ -249,7 +296,7 @@ function CragView({ crag }: { crag: Crag }) {
       ) : (
         <>
           {viewSectors.length > 1 && (
-            <nav className="sector-nav" aria-label="섹터 바로가기">
+            <nav ref={navRef} className={'sector-nav' + (navMore ? ' more' : '')} aria-label="섹터 바로가기">
               {viewSectors.map((s) => (
                 <a key={s.id} href={`#sector-${s.id}`} onClick={(e) => {
                   e.preventDefault()

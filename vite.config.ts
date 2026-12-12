@@ -34,6 +34,12 @@ export default defineConfig({
         // 산속에서도 이미 본 지도 타일은 보이도록 캐시
         runtimeCaching: [
           {
+            // 개념도 배경 그림: 한 번 본 암장은 산에서 신호가 없어도 그대로 보이게
+            urlPattern: ({ url }) => url.pathname.includes('/topos/') && url.pathname.endsWith('.webp'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'topo-images', expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 120 } },
+          },
+          {
             urlPattern: /^https:\/\/[abc]\.tile\.openstreetmap\.org\//,
             handler: 'CacheFirst',
             options: { cacheName: 'osm-tiles', expiration: { maxEntries: 500, maxAgeSeconds: 60 * 60 * 24 * 30 } },

@@ -1,3 +1,4 @@
+import { useTitle } from '../lib/useTitle'
 import { useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
@@ -47,6 +48,7 @@ function newCrag(): Crag {
 }
 
 export default function EditorPage() {
+  useTitle('개념도 만들기')
   const [params] = useSearchParams()
   const userCrags = useUserCrags()
   const navigate = useNavigate()
