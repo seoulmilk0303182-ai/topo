@@ -9,7 +9,7 @@ import data from './routeFacts.json'
  *   "<암장 id>": {
  *     "src": { "a": [제목, 주소, 글쓴이, 날짜, 무엇을 참고했나] },
  *     "descent"?: "…", "find"?: "…", "nav"?: { "q": "내비에 넣을 이름/주소", "lat"?, "lng"? }, "csrc"?: ["a"],
- *     "routes": { "루트 이름|다른 이름": { "len"?: 25, "bolts"?: 8, "grade"?: "5.10a",
+ *     "routes": { "루트 이름|다른 이름": { "type"?: "multipitch", "len"?: 25, "bolts"?: 8, "grade"?: "5.10a",
  *                 "pitches"?: [[난이도|null, 길이|null, 볼트|null], …], "descent"?: "…", "start"?: "…", "src": ["a"] } }
  *   }
  * }
@@ -19,7 +19,7 @@ import data from './routeFacts.json'
  */
 type Src = [string, string, (string | null)?, (string | null)?, (string | null)?]
 type PitchFact = [string | null, number | null, number | null]
-type RouteFact = { len?: number; bolts?: number; grade?: string; pitches?: PitchFact[]; descent?: string; start?: string; note?: string; src: string[] }
+type RouteFact = { type?: Route['type']; len?: number; bolts?: number; grade?: string; pitches?: PitchFact[]; descent?: string; start?: string; note?: string; src: string[] }
 type CragFact = { src: Record<string, Src>; descent?: string; find?: string; nav?: Crag['nav']; csrc?: string[]; routes?: Record<string, RouteFact> }
 const FACTS = data as unknown as Record<string, CragFact>
 
@@ -63,6 +63,7 @@ function apply(r: Route, f: RouteFact, ids: string[], label: string): Route {
     }
     if (noGrade(out.grade) && pitches.every((p) => !noGrade(p.grade))) out.grade = f.grade ?? out.grade
   }
+  if (f.type) out.type = f.type
   if (f.note) notes.push(f.note)
   if (f.descent && !r.descent) out.descent = f.descent
   if (f.start && !r.start) out.start = f.start
@@ -103,8 +104,8 @@ export function withRouteFacts(list: Crag[]): Crag[] {
       sectors: c.sectors.map((s) => ({
         ...s,
         routes: s.routes.map((r) => {
-          const k = routeKey(r.name)
-          const f = k ? byKey.get(k) : undefined
+          // 책 이름에 붙은 영문 병기('요반 Yoban')는 떼고도 찾아본다
+          const f = [r.name, r.name.replace(/\s+[A-Za-z][A-Za-z0-9\s'.&-]*$/, '')].map(routeKey).map((k) => (k ? byKey.get(k) : undefined)).find(Boolean)
           return f ? apply(r, f, ids(f.src), srcLabel(f.src)) : r
         }),
       })),
