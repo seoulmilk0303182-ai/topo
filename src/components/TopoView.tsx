@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type MouseEvent } from 'react'
 import { numLabel } from '../lib/routeHelpers'
 import { gradeColor, isAid } from '../lib/grades'
 import type { Point, Route, Topo } from '../types'
+import { DATA_URL } from '../lib/env'
 
 const W = 1000
 
@@ -154,7 +155,23 @@ export default function TopoView({ topo, routes, selectedId, onSelect, dimmedIds
       <div
         className="topo-zoom"
       >
-      {imgSrc ? <img src={imgSrc} alt="" draggable={false} /> : <SchematicBg />}
+      {imgSrc ? (
+        <img
+          src={imgSrc}
+          alt=""
+          draggable={false}
+          // 앱에 없는 새 개념도 그림이면 원격 데이터 주소에서 받는다
+          onError={(e) => {
+            const el = e.currentTarget
+            if (DATA_URL && topo.image && !/^(data:|blob:|https?:)/.test(topo.image) && !el.dataset.remote) {
+              el.dataset.remote = '1'
+              el.src = DATA_URL + topo.image
+            }
+          }}
+        />
+      ) : (
+        <SchematicBg />
+      )}
       <svg viewBox={`0 0 ${W} ${H}`} onClick={handleClick} className={onCanvasClick ? 'editing' : undefined} role="img" aria-label="루트 개념도">
         {(topo.context ?? []).map((pts, k) => (
           <path key={`ctx${k}`} d={smoothPath(pts.map(toPx))} stroke="#b3aa9e" strokeWidth={1.4 * u} fill="none" opacity={0.8} strokeLinecap="round" />

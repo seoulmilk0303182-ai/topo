@@ -1,0 +1,42 @@
+# main 에 올라오면 암장 자료를 다시 계산해 data 브랜치에 올린다.
+# 앱은 이 브랜치(raw.githubusercontent.com/<저장소>/data/)에서 새 자료를 받는다 — 앱 심사 없이 자료만 갱신.
+# (src/lib/remoteData.ts 참고. data 브랜치는 매번 통째로 새로 만들어 크기가 쌓이지 않음)
+name: data
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-branch
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data
+      - name: data 브랜치에 올리기
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out
+          cp -r src/data/gen/. out/
+          cp -r public/topos out/topos
+          cd out
+          git init -q -b data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "data from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data

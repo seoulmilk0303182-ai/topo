@@ -116,7 +116,9 @@ hyedoji71 "인수봉 총 루트정보", 대구 위드 클라이밍(withclimbing5
 
 | 단계 | 내용 |
 |---|---|
-| 1. PWA (완료) | 홈 화면 추가, 오프라인 캐시, 지도 타일 캐시 — 산속에서도 이미 본 개념도 열람 |
-| 2. Capacitor | `npm i @capacitor/core @capacitor/cli @capacitor/ios @capacitor/android` → `npx cap init` → `npx cap add ios/android`. `base: './'` + HashRouter라 그대로 감싸짐 |
-| 3. 백엔드 | `lib/store.ts`를 Supabase/Firebase로 교체 → 사용자 기여, 검토(승인) 흐름, 사진 스토리지 |
-| 4. 앱 기능 | 오프라인 암장 다운로드, GPS 접근로 안내, 등반 기록(틱 리스트), 볼트 상태 제보 |
+| 1. PWA (완료) | 홈 화면 추가, 오프라인 캐시 — 산속에서도 이미 본 개념도 열람 |
+| 2. Capacitor (완료) | `android/`·`ios/` 프로젝트. `npm run build:app` (Node 24 필요) → Android Studio / Xcode. 자세한 순서는 [APP.md](APP.md) |
+| 3. 원격 자료 갱신 (완료) | main 에 올리면 Actions 가 `data` 브랜치를 새로 만들고, 앱이 바뀐 암장만 받아 IndexedDB 에 저장 (`src/lib/remoteData.ts`) — 앱 심사 없이 자료 갱신 |
+| 4. 지도 | 카카오맵 JavaScript 키(`VITE_KAKAO_KEY`)가 있으면 카카오맵, 없으면 내장 지도 |
+| 5. 댓글 (앱에서는 보류) | 익명 댓글은 신고·차단·금칙어 필터·연락처를 갖춘 서버가 있어야 스토어 심사 통과 — 그때 `lib/comments.ts` 교체 |
+| 6. 앱 기능 | 오프라인 암장 다운로드, 등반 기록(틱 리스트), 볼트 상태 제보 (위치 기능은 넣지 않음) |

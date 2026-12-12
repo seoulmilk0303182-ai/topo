@@ -4,6 +4,7 @@ import CragCard from '../components/CragCard'
 import { REGION_ORDER, groupsOf, regionPath, routeCount } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
 import type { Crag } from '../types'
+import { KAKAO_KEY } from '../lib/env'
 
 /** 루트 이름으로 걸린 경우 어떤 루트인지 알려준다 */
 function routeHint(c: Crag, query: string) {
@@ -13,7 +14,8 @@ function routeHint(c: Crag, query: string) {
   return '찾은 루트·벽: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ` 외 ${names.length - 3}` : '')
 }
 
-const CragMap = lazy(() => import('../components/CragMap'))
+// 카카오맵 키가 있으면 카카오맵, 없으면 내장 지도 (src/lib/env.ts)
+const CragMap = lazy(() => (KAKAO_KEY ? import('../components/KakaoMap') : import('../components/CragMap')))
 
 export default function HomePage() {
   const all = useAllCrags()

@@ -3,11 +3,15 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 // 상대 경로(base './')로 빌드해야 GitHub Pages 하위 경로와 Capacitor 앱 모두에서 동작한다.
+// 앱(Capacitor) 빌드에서는 서비스워커를 끈다 — 앱 안에 파일이 다 들어 있고, 자료 갱신은 src/lib/remoteData.ts 가 맡음
+const IS_APP = process.env.VITE_APP === '1'
+
 export default defineConfig({
   base: './',
   plugins: [
     react(),
     VitePWA({
+      disable: IS_APP,
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'topos/*.svg'],
       manifest: {

@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { conflictNote, numLabel, splitPitchNotes } from '../lib/routeHelpers'
 import { routeKey } from '../lib/groups'
 import { useCommentCounts } from '../lib/comments'
+import { COMMENTS_ON } from '../lib/env'
 import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
 import RouteComments from './RouteComments'
 import TopoView from './TopoView'
@@ -164,7 +165,7 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
                       {chk.icon}
                     </span>
                   )}
-                  {counts[r.id] ? <span className="cmt-count" title="댓글">💬 {counts[r.id]}</span> : null}
+                  {COMMENTS_ON && counts[r.id] ? <span className="cmt-count" title="댓글">💬 {counts[r.id]}</span> : null}
                 </strong>
                 <small>
                   {meta.join(' · ')}
@@ -257,8 +258,8 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
                   )}
                   <ShareButton title={`${r.name} ${r.grade}`} />
                 </div>
-                {missingInfo(r) && <p className="ask-info">이 루트의 {missingInfo(r)} 아시면 아래 댓글로 알려 주세요. 확인해서 반영합니다.</p>}
-                <RouteComments crag={crag} route={r.id} placeholder={missingInfo(r) ? `예: ${nameUnknown(r.name) ? '루트 이름, ' : ''}난이도, 볼트 수, 어디서 봤는지` : undefined} />
+                {COMMENTS_ON && missingInfo(r) && <p className="ask-info">이 루트의 {missingInfo(r)} 아시면 아래 댓글로 알려 주세요. 확인해서 반영합니다.</p>}
+                {COMMENTS_ON && <RouteComments crag={crag} route={r.id} placeholder={missingInfo(r) ? `예: ${nameUnknown(r.name) ? '루트 이름, ' : ''}난이도, 볼트 수, 어디서 봤는지` : undefined} />}
               </div>
             )}
           </li>

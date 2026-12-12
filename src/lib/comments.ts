@@ -1,4 +1,5 @@
 import { useEffect, useSyncExternalStore } from 'react'
+import { COMMENTS_ON } from './env'
 
 /**
  * 루트별 댓글 + 댓글 좋아요/싫어요.
@@ -161,7 +162,7 @@ export function useComments(crag: string, route: string) {
 /** 전체 댓글 수 (루트 목록 배지용) */
 export function useCommentCounts(crag: string) {
   useEffect(() => {
-    start()
+    if (COMMENTS_ON) start()
   }, [])
   const s = useSyncExternalStore(subscribe, () => state)
   const counts: Record<string, number> = {}

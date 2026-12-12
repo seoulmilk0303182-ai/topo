@@ -4,16 +4,18 @@ import { useMemo, useState } from 'react'
 import { CircleMarker, GeoJSON, MapContainer, Popup, TileLayer } from 'react-leaflet'
 import { Link } from 'react-router-dom'
 import korea from '../data/koreaMap.json'
+import { IS_APP } from '../lib/env'
 import type { Crag } from '../types'
 
 /**
  * 바탕 지도: 앱에 내장한 시·도 경계(Natural Earth)를 항상 깔고,
  * 온라인 지도 타일은 불러올 수 있을 때만 그 위에 얹는다.
  * (외부 이미지를 막는 환경 — 예: claude.ai 아티팩트 — 에서도 지도가 보이도록)
+ * 앱 빌드에서는 OSM 타일을 쓰지 않는다 (OSM 타일 서버 이용 정책 — 앱 지도는 카카오맵, KakaoMap.tsx).
  */
 export default function CragMap({ crags }: { crags: Crag[] }) {
   const real = crags.filter((c) => !c.demo)
-  const [tilesOk, setTilesOk] = useState(true)
+  const [tilesOk, setTilesOk] = useState(!IS_APP)
   const bounds = useMemo(() => {
     if (real.length === 0) return undefined
     const lats = real.map((c) => c.location.lat)

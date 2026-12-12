@@ -139,6 +139,14 @@ Otherwise just push; the user republishes.
 - Lesson: two blogs carrying the same old magazine/guide text are NOT independent confirmation. Check wording before counting authors.
 - Naver PC search started returning empty pages mid-session (likely rate limit) — mobile search still worked. Keep request rate low (≥1.5 s).
 
+## 7c. App (Capacitor) — 2026-12-12 (in git)
+- User: book permission obtained; app v1 ships WITHOUT comments (anonymous comments need server + report/block/filter/contact); map = Kakao (free quota) when key exists; no location features (none in code); remote data updates.
+- Flags in `src/lib/env.ts`: `VITE_APP=1` (no comments, no SW, remote data), `VITE_COMMENTS=0`, `VITE_DATA_URL`, `VITE_KAKAO_KEY`. Web artifact build is unchanged (no flags).
+- Remote data: `scripts/build-data.mjs` writes `gen/manifest.json` {v,at,index,c:{id:hash}}; `.github/workflows/data.yml` force-pushes gen + public/topos to orphan branch `data`; `src/lib/remoteData.ts` (IndexedDB) + `store.ts` (`initData`, live `setIndex`). Tested with local fake server: live apply, offline cache OK.
+- `src/components/KakaoMap.tsx` (falls back to CragMap). Kakao JS key NOT yet given by user → put `VITE_KAKAO_KEY=` in `.env`.
+- `android/`, `ios/`, `capacitor.config.ts` (appId kr.batgil.app). Capacitor CLI needs Node 24 (`/opt/node24/bin`). Android SDK was installed in /opt/android-sdk of the old container (not in git). `npm run build:app` then `cd android && ./gradlew assembleDebug`.
+- Docs for user: `APP.md` (build, store costs, Kakao key steps), `PRIVACY.md`.
+
 ## 8. Open tasks (do in this order; each = research → data edit → build → check → commit → push)
 1. **Grade miner**: finished for all targets (2026-12-12); nothing new ≥2 authors. For further grades read old guide tables (gulkuna blog series has many 2000s crag tables: search "gulkuna <crag>") and apply (web JSON `p`, book `generated.ts` `p` or `g`, TS crags in their file) with notes "난이도 X는 책에 없어 블로그(author1, author2) 기준". Add rejected ids to `rejected.json`, accepted rows to `accepted.json`.
 2. **Missing crags** (popular, absent from site). Research each with fetch.py; create `src/data/web/<id>.json`; redraw topo if a board/drawn topo photo exists.

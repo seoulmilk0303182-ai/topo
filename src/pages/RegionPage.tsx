@@ -5,8 +5,10 @@ import { ROUTE_TYPE_LABEL } from '../lib/grades'
 import { cragGroup, groupPath, groupPlace, groupsOf, regionPath, shortName } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
 import type { RouteType } from '../types'
+import { KAKAO_KEY } from '../lib/env'
 
-const CragMap = lazy(() => import('../components/CragMap'))
+// 카카오맵 키가 있으면 카카오맵, 없으면 내장 지도 (src/lib/env.ts)
+const CragMap = lazy(() => (KAKAO_KEY ? import('../components/KakaoMap') : import('../components/CragMap')))
 
 function useStyleFilter() {
   const [style, setStyle] = useState<RouteType | '전체'>('전체')
