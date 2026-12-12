@@ -147,6 +147,12 @@ Otherwise just push; the user republishes.
 - `android/`, `ios/`, `capacitor.config.ts` (appId kr.batgil.app). Capacitor CLI needs Node 24 (`/opt/node24/bin`). Android SDK was installed in /opt/android-sdk of the old container (not in git). `npm run build:app` then `cd android && ./gradlew assembleDebug`.
 - Docs for user: `APP.md` (build, store costs, Kakao key steps), `PRIVACY.md`.
 
+## 7d. Public website (2026-12-12)
+- GitHub Pages from branch `gh-pages` (auto-enabled by first push). URL https://seoulmilk0303182-ai.github.io/topo/
+- `.github/workflows/site.yml` rebuilds on every push to main with VITE_COMMENTS=0 (no comments on public site), optional repo variables PAGES_DOMAIN (writes CNAME) and KAKAO_JS_KEY.
+- User asked for rockrock.com — it is registered by someone else since 1998 (RDAP). rockrock.kr / rockrock.co.kr / batgil.com had no DNS (probably free, not verified with a registrar). Waiting for the user to buy a domain.
+- App (Capacitor) work is on hold per user.
+
 ## 8. Open tasks (do in this order; each = research → data edit → build → check → commit → push)
 1. **Grade miner**: finished for all targets (2026-12-12); nothing new ≥2 authors. For further grades read old guide tables (gulkuna blog series has many 2000s crag tables: search "gulkuna <crag>") and apply (web JSON `p`, book `generated.ts` `p` or `g`, TS crags in their file) with notes "난이도 X는 책에 없어 블로그(author1, author2) 기준". Add rejected ids to `rejected.json`, accepted rows to `accepted.json`.
 2. **Missing crags** (popular, absent from site). Research each with fetch.py; create `src/data/web/<id>.json`; redraw topo if a board/drawn topo photo exists.

@@ -1,0 +1,46 @@
+# main 에 올라오면 공개 웹사이트(GitHub Pages, gh-pages 브랜치)를 새로 만든다.
+#   주소: https://<계정>.github.io/<저장소>/  (도메인을 사면 저장소 변수 PAGES_DOMAIN 에 넣으면 CNAME 이 붙음)
+# 공개 사이트에는 댓글이 없다 (VITE_COMMENTS=0) — 댓글 저장소는 claude.ai 아티팩트에만 있고,
+# 익명 댓글을 공개로 열려면 신고·차단·필터를 갖춘 서버가 필요.
+name: site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          VITE_COMMENTS: '0'
+          VITE_KAKAO_KEY: ${{ vars.KAKAO_JS_KEY }}
+      - name: gh-pages 브랜치에 올리기
+        env:
+          TOKEN: ${{ github.token }}
+          DOMAIN: ${{ vars.PAGES_DOMAIN }}
+        run: |
+          cd dist
+          touch .nojekyll
+          if [ -n "$DOMAIN" ]; then echo "$DOMAIN" > CNAME; fi
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "site from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
