@@ -1,5 +1,4 @@
 import { useTitle } from '../lib/useTitle'
-import { Link } from 'react-router-dom'
 
 export default function AboutPage() {
   useTitle('데이터 원칙')
@@ -59,14 +58,6 @@ export default function AboutPage() {
         내 암장은 해당 공원의 등반 규정을 따라야 합니다.
       </p>
 
-      <h2>기여하는 방법</h2>
-      <ol>
-        <li>암장에서 벽 사진을 찍습니다 (정면, 밝은 날, 벽 전체가 나오게).</li>
-        <li>
-          <Link to="/editor">개념도 만들기</Link>에서 사진을 올리고 루트 정보를 입력한 뒤 선을 그립니다.
-        </li>
-        <li>JSON 내보내기로 파일을 받아 관리자에게 보내주세요. 검토 후 공식 데이터에 반영됩니다.</li>
-      </ol>
     </div>
   )
 }

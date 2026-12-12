@@ -29,7 +29,6 @@ export default function Layout() {
           <NavLink to="/" end>
             암장
           </NavLink>
-          <NavLink to="/editor" className="nav-wide">개념도 만들기</NavLink>
           <NavLink to="/about">데이터 원칙</NavLink>
         </nav>
       </header>
