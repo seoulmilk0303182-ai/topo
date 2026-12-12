@@ -6,7 +6,7 @@ Snapshot: 2026-12-12 (updated; first written 2026-12-11), git HEAD = commit "Add
 ## 0. TL;DR
 - Product: Korean outdoor rock-climbing crag topo web app. All UI text Korean. Static SPA (Vite 8 + React 19 + TS 7, react-router HashRouter, leaflet map, three.js 3D page, PWA).
 - Repo: GitHub `seoulmilk0303182-ai/topo`, branch `main`. The user allows commit + push to main without asking.
-- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797022266-5ed1`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
+- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797055330-0c4e`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
 - Current numbers (displayed routes after dedupe, 2026-12-12): 190 crags, 3993 routes, 483 without a drawn line (new crags have no lines yet), 505 without a grade.
 - Your job: keep improving data coverage (routes/lines/grades/practical info/new crags) and UX, using only facts with sources. See §8 for the ordered task list.
 
