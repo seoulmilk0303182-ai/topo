@@ -764,7 +764,9 @@ export const BOOK_ENTRIES: BookEntry[] = [
 12.8
 ]
 ],
-"type": "multipitch"
+"type": "multipitch",
+"g": "5.11-",
+"notes": "같은 길이 이 암장의 '클래식 크랙 루트' 섹터에 비너스길로 있음 — 블로그 기준 7피치: 5.8 / 5.9 / 5.10c / 4P 5.12 또는 A0 / 5P 5.11- / 5.10b / 5.10a (wooltraveler 2026). 책은 6피치로 나눔"
 },
 {
 "n": 19,
@@ -6047,9 +6049,10 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 35,
 "name": "고독",
 "p": [
-"?"
+"5.10a/b"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "같은 길이 이 암장의 다른 섹터에 '고독'(5.10a/b, 블로그 자료)으로 있음 — 난이도는 책이 아닌 그 자료 기준"
 },
 {
 "n": 36,
