@@ -71,27 +71,79 @@ function AltTopos({ alts }: { alts: AltView[] }) {
 }
 
 /** 지금 주소(펼친 루트 ?r= 포함)를 공유하거나 복사 */
-function ShareButton({ title }: { title: string }) {
+/** 이 루트로 바로 열리는 주소 */
+function routeUrl(crag: string, rid: string) {
+  const base = location.href.split('#')[0]
+  return `${base}#/crag/${crag}?r=${encodeURIComponent(rid)}`
+}
+
+/** https 가 아니면 navigator.clipboard 가 없다 — 옛 방식(선택 후 복사)으로 */
+function legacyCopy(text: string) {
+  const ta = document.createElement('textarea')
+  ta.value = text
+  ta.setAttribute('readonly', '')
+  ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px'
+  document.body.appendChild(ta)
+  ta.select()
+  ta.setSelectionRange(0, text.length)
+  let ok = false
+  try {
+    ok = document.execCommand('copy')
+  } catch {
+    ok = false
+  }
+  ta.remove()
+  return ok
+}
+
+/**
+ * 루트 링크: 휴대폰은 공유 창(카톡 등), 아니면 복사. 둘 다 안 되는 환경(http, 막힌 iframe)에서는
+ * 주소를 직접 보여 주어 길게 눌러 복사할 수 있게 한다.
+ */
+function ShareButton({ title, crag, rid }: { title: string; crag: string; rid: string }) {
   const [done, setDone] = useState(false)
+  const [manual, setManual] = useState<string | null>(null)
+  const copied = () => {
+    setDone(true)
+    setTimeout(() => setDone(false), 1500)
+  }
   return (
-    <button
-      className="share-btn"
-      onClick={async () => {
-        const url = location.href
-        try {
-          if (navigator.share && matchMedia('(pointer: coarse)').matches) await navigator.share({ title, url })
-          else {
-            await navigator.clipboard.writeText(url)
-            setDone(true)
-            setTimeout(() => setDone(false), 1500)
+    <>
+      <button
+        className="share-btn"
+        onClick={async () => {
+          const url = routeUrl(crag, rid)
+          if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+            try {
+              await navigator.share({ title, url })
+              return
+            } catch (e) {
+              if ((e as Error)?.name === 'AbortError') return // 사용자가 공유 창을 닫음
+            }
           }
-        } catch {
-          /* 공유 취소 */
-        }
-      }}
-    >
-      {done ? '✓ 링크 복사됨' : '🔗 루트 링크'}
-    </button>
+          try {
+            if (navigator.clipboard?.writeText) {
+              await navigator.clipboard.writeText(url)
+              return copied()
+            }
+          } catch {
+            /* 아래 방식으로 */
+          }
+          if (legacyCopy(url)) return copied()
+          setManual(url)
+        }}
+      >
+        {done ? '✓ 링크 복사됨' : '🔗 루트 링크'}
+      </button>
+      {manual && (
+        <span className="share-manual">
+          <input readOnly value={manual} onFocus={(e) => e.currentTarget.select()} autoFocus aria-label="루트 주소" />
+          <button className="share-x" onClick={() => setManual(null)} aria-label="닫기">
+            ×
+          </button>
+        </span>
+      )}
+    </>
   )
 }
 
@@ -272,7 +324,7 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts }: { r: Route;
             ⛰ 3D에서 보기
           </Link>
         )}
-        <ShareButton title={`${r.name} ${r.grade}`} />
+        <ShareButton title={`${r.name} ${r.grade}`} crag={crag} rid={r.id} />
       </div>
       {COMMENTS_ON && missingInfo(r) && <p className="ask-info">이 루트의 {missingInfo(r)} 아시면 아래 댓글로 알려 주세요. 확인해서 반영합니다.</p>}
       {COMMENTS_ON && <RouteComments crag={crag} route={r.id} placeholder={missingInfo(r) ? `예: ${nameUnknown(r.name) ? '루트 이름, ' : ''}난이도, 볼트 수, 어디서 봤는지` : undefined} />}

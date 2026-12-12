@@ -436,3 +436,6 @@ input[type='checkbox'] { padding: 0; }
 .sector-nav.more { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
 .sources-list summary { cursor: pointer; font-weight: 600; color: var(--muted); padding: 4px 0; }
 .sources-list[open] summary { color: var(--ink); }
+.share-manual { display: flex; gap: 4px; align-items: center; flex: 1 1 100%; }
+.share-manual input { flex: 1; min-width: 0; font-size: 16px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.share-x { background: none; border: 0; font-size: 1.2rem; color: var(--muted); cursor: pointer; padding: 0 6px; }
