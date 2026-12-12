@@ -218,6 +218,17 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
   )
 }
 
+/** 메모에서 출발 위치를 말하는 짧은 문장 하나를 떼어 낸다 (예: '대슬랩 우측 비석 앞 크랙에서 출발') */
+export function pickStart(notes?: string): { start: string; rest: string } | null {
+  if (!notes) return null
+  const parts = notes.split(/(?<=[.])\s+/)
+  const i = parts.findIndex((x) => x.length <= 60 && /(에서|부근|앞|옆|아래|위)\s?출발(해|하는|함)?\.?$|출발점[은는]?\s/.test(x) && !/출발(이|부터)/.test(x))
+  if (i < 0) return null
+  const start = parts[i].replace(/\.$/, '')
+  const rest = parts.filter((_, j) => j !== i).join(' ').trim()
+  return { start, rest }
+}
+
 const ROPES = [40, 50, 60, 70, 80]
 const singlePitch = (r: Route) => (r.pitches?.length ?? 1) <= 1 && r.type !== 'multipitch' && r.type !== 'boulder'
 
@@ -226,7 +237,10 @@ export function routeFacts(r: Route, cragDescent?: string): [string, string][] {
   const out: [string, string][] = []
   if (r.start) out.push(['출발', r.start])
   // 싱글피치는 암장 공통 하강(로워다운 등)이 그대로 해당 — 첫 문장만
-  const common = cragDescent && singlePitch(r) && /로워|완등점|앵커|쌍볼트/.test(cragDescent) ? cragDescent.split(/(?<=[.다])\s/)[0].replace(/\.$/, '') : undefined
+  // 80m 로프로도 내려올 수 없는 긴 루트는 암장의 걸어 내려오기 하강을 보여준다
+  const tooLong = (r.lengthM ?? 0) > 40
+  const first = cragDescent?.split(/(?<=[.다])\s/)[0].replace(/\.$/, '')
+  const common = cragDescent && singlePitch(r) && (/로워|완등점|앵커|쌍볼트/.test(cragDescent) ? !tooLong : tooLong && /걸어|걷|하산로|등산로/.test(cragDescent)) ? first : undefined
   const d = r.descent ?? common
   if (d) out.push(['하강', d])
   if (singlePitch(r) && r.lengthM && r.lengthM >= 8) {
@@ -273,7 +287,10 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts, descent }: { 
   const cNote = r.check?.status === 'conflict' ? conflictNote(r.check.note) : ''
   // 볼트·장비가 피치별로 하나도 없으면 그 칸은 빼고 (전부 '-' 가 되지 않게)
   const pitchGear = showPitches && r.pitches!.some((p, i) => p.bolts ?? pn.bolts[i] ?? p.gear)
-  const facts = routeFacts(r, descent)
+  // 메모 중 '…에서 출발' 같은 짧은 문장은 '출발' 줄로
+  const sp = r.start ? null : pickStart(notes)
+  const facts = routeFacts(sp ? { ...r, start: sp.start } : r, descent)
+  const restNotes = sp ? sp.rest : notes
   return (
     <div className="route-detail">
       {facts.length > 0 && (
@@ -323,11 +340,11 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts, descent }: { 
           <b>장비</b> {gear}
         </p>
       )}
-      {(r.firstAscent || notes) && (
+      {(r.firstAscent || restNotes) && (
         <p>
           {r.firstAscent && <>개척: {r.firstAscent}</>}
-          {r.firstAscent && notes && <br />}
-          {notes}
+          {r.firstAscent && restNotes && <br />}
+          {restNotes}
         </p>
       )}
       {r.check?.status === 'conflict' && (

@@ -1,4 +1,4 @@
-import type { Crag, Route, Source } from '../types'
+import type { Crag, Pitch, Route, Source } from '../types'
 import { routeKey } from '../lib/groups'
 import data from './routeFacts.json'
 
@@ -28,7 +28,12 @@ const noGrade = (g?: string) => !g || g.includes('?')
 function apply(r: Route, f: RouteFact, ids: string[], label: string): Route {
   const out: Route = { ...r }
   const notes: string[] = []
-  const pitches = r.pitches?.map((p) => ({ ...p }))
+  // 피치 정보가 없던 루트에 출처의 피치표(2피치 이상)가 있으면 그대로 피치를 만든다
+  const pitches = r.pitches?.length
+    ? r.pitches.map((p) => ({ ...p }))
+    : f.pitches && f.pitches.length > 1
+      ? f.pitches.map((): Pitch => ({ grade: '?' }))
+      : undefined
   if (f.len) {
     if (!r.lengthM) out.lengthM = f.len
     else if (Math.abs(r.lengthM - f.len) > 2) notes.push(`길이 자료마다 다름: ${r.lengthM}m / ${f.len}m(${label})`)
