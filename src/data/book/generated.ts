@@ -19349,7 +19349,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 1,
 "name": "좌측슬랩",
 "p": [
-"?"
+"5.11"
 ],
 "pts": [
 [
@@ -19374,13 +19374,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 3번 구간"
+"notes": "자일록 3번 구간. 난이도 5.11은 책에 없어 블로그(difranco425 2020 금정산 자료 정리) 기준 — 2피치(30m·25m, 볼트 5개씩), 슬랩·크랙"
 },
 {
 "n": 2,
 "name": "중앙슬랩",
 "p": [
-"?"
+"5.11"
 ],
 "pts": [
 [
@@ -19405,13 +19405,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 3번 구간"
+"notes": "자일록 3번 구간. 난이도 5.11은 책에 없어 블로그(difranco425 2020) 기준 — 2피치(28m·30m), 슬랩·크랙"
 },
 {
 "n": 3,
 "name": "우측슬랩",
 "p": [
-"?"
+"5.10+"
 ],
 "pts": [
 [
@@ -19432,7 +19432,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "multipitch",
-"notes": "자일록 3번 구간"
+"notes": "자일록 3번 구간. 난이도 5.10+는 책에 없어 블로그(difranco425 2020) 기준 — 1피치 슬랩(TCU), 2피치 인공(퀵드로 3개)"
 },
 {
 "n": 4,
@@ -20215,7 +20215,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 8,
 "name": "기존D",
 "p": [
-"?"
+"5.10d"
 ],
 "pts": [
 [
@@ -20256,7 +20256,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "trad",
-"notes": "상단벽"
+"notes": "상단벽. 난이도 5.10d는 책에 없어 블로그(topfree_ 금정산 종주기의 대륙봉 루트 목록) 기준"
 },
 {
 "n": 9,
@@ -106061,7 +106061,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 10,
 "name": "소금",
 "p": [
-"?"
+"5.10c"
 ],
 "pts": [
 [
@@ -106090,7 +106090,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "상단에서 C6 2P 쪽으로 합류"
+"notes": "상단에서 C6 2P 쪽으로 합류. 난이도 5.10c는 책에 없어 블로그 2곳(miro2580 2010 '소금길', hsyrose 2022) 기준"
 },
 {
 "n": 11,
@@ -118462,7 +118462,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 20,
 "name": "조커 (Joker)",
 "p": [
-"?"
+"5.14a/b"
 ],
 "pts": [
 [
@@ -118498,7 +118498,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 43.2
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도는 책에 없음 — 블로그 2곳(id21v 2021, songclimber 2015)은 5.14a, 2곳(marter40 2017, spongebob60)은 5.14b로 적어 다름"
 },
 {
 "n": 21,
@@ -118682,7 +118683,7 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 28,
 "name": "하드코어 (Hard core)",
 "p": [
-"?"
+"5.14a"
 ],
 "pts": [
 [
@@ -118722,7 +118723,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 40.7
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.14a는 책에 없어 블로그 1곳(jjunmh 2016) 기준"
 },
 {
 "n": 29,
@@ -142513,25 +142515,28 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "n": 2,
 "name": "거산길",
 "p": [
-"?"
+"5.11b"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.11b는 책에 없어 외돌개 소개글(alsgh5015) 기준 — 가장 안쪽, 거산산악회 개척, 95도 페이스 15m"
 },
 {
 "n": 3,
 "name": "칠십이",
 "p": [
-"?"
+"5.10d"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.10d는 책에 없어 외돌개 소개글(alsgh5015) 기준 — 페이스 15m"
 },
 {
 "n": 4,
 "name": "못난이",
 "p": [
-"?"
+"5.10c"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.10c는 책에 없어 외돌개 소개글(alsgh5015) 기준 — 페이스 15m"
 },
 {
 "n": 5,
@@ -142565,7 +142570,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 53.6
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "외돌개 소개글(alsgh5015)은 5.11b로 적음 — 책과 다름"
 },
 {
 "n": 6,
@@ -142645,7 +142651,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 50.0
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "외돌개 소개글(alsgh5015)은 '뽕가족' 5.11a로 적음 — 책과 다름"
 },
 {
 "n": 8,
@@ -142679,7 +142686,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 48.5
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "외돌개 소개글(alsgh5015)은 5.10d로 적음 — 책과 다름"
 },
 {
 "n": 10,
@@ -142755,7 +142763,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 "p": [
 "?"
 ],
-"type": "sport"
+"type": "sport",
+"notes": "외돌개 소개글(alsgh5015)의 '삼우길'(5.10c, 중단 테라스에서 시작하는 7m)과 같은 길일 수 있음 — 확인 안 됨"
 },
 {
 "n": 13,
@@ -142802,13 +142811,13 @@ export const BOOK_ENTRIES: BookEntry[] = [
 ]
 ],
 "type": "sport",
-"notes": "윗부분 5.10c"
+"notes": "윗부분 5.10c. 외돌개 소개글(alsgh5015)은 '호랑이길' 5.10c로 적음 — 책과 다름"
 },
 {
 "n": 14,
 "name": "무명크랙A",
 "p": [
-"?"
+"5.8"
 ],
 "pts": [
 [
@@ -142828,7 +142837,8 @@ export const BOOK_ENTRIES: BookEntry[] = [
 57.8
 ]
 ],
-"type": "sport"
+"type": "sport",
+"notes": "난이도 5.8은 책에 없어 외돌개 소개글(alsgh5015 블로그에 실린 잡지 기사) 기준 — '해적' 오른쪽 8m 크랙, 외돌개에서 가장 쉬운 길"
 },
 {
 "n": 15,

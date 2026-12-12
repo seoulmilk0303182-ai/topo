@@ -9,7 +9,7 @@ Do this first, in order:
 2. `npm install && npm run build`. It must pass before you change anything.
 3. Run `npx -y tsx handoff/tools/audit.ts 20` and confirm the totals are about [3788 routes, 298 without line, 560 without grade]. If they differ a lot, the checkout is wrong.
 
-Then work through AI_HANDOFF.md §8 in order, starting with task 1 (finish the grade miner in `handoff/miner`, review its candidates, apply only verified grades). Work in small batches. For each batch: research (blog/cafe sources via `scripts/research/fetch.py`), edit data with a source for every fact, `npm run build`, check the touched crag pages (`npx vite preview --port 4173` + `handoff/tools/txt2.js` / `mob2.js`), then commit with an English message and `git push origin main`. Pushing to main is pre-approved by the owner.
+Then work through AI_HANDOFF.md §8 in order, starting with task 1 (finish the grade miner in `handoff/miner`, review its candidates, apply only verified grades). Work in small batches. For each batch: research (blog/cafe sources via `scripts/research/fetch.py`), edit data with a source for every fact, `npm run build`, check the touched crag pages (`npx vite preview --port 4173` + `handoff/tools/txt2.cjs` / `mob2.cjs`), then commit with an English message and `git push origin main`. Pushing to main is pre-approved by the owner.
 
 Rules you must follow:
 - Facts only, each with a source (url, author, date, what). Never invent grades, names or line positions. If sources conflict, record both.

@@ -85,8 +85,8 @@ Source: 「한국의 암벽」 (2 vols). The original page scans are NOT in the 
 | Naver blog search | `python3 -I scripts/research/fetch.py search "<query>"` (also `cafe` = Daum cafe, `dc` = DCinside) |
 | fetch post text+images | `python3 -I scripts/research/fetch.py post <url> <outdir>` → outdir/text.txt + img*.jpg (keep outdir OUTSIDE repo) |
 | contact sheet of images | `python3 -I handoff/tools/sheet.py <dir> <out.png> [limit]` then view the png |
-| page text check | `node handoff/tools/txt2.js <cragId> <regex words...>` (needs preview on :4173) |
-| mobile screenshots | `node handoff/tools/mob2.js '#/crag/<id>' out.png ['#/crag/<id2>' out2.png ...]` |
+| page text check | `node handoff/tools/txt2.cjs <cragId> <regex words...>` (needs preview on :4173) |
+| mobile screenshots | `node handoff/tools/mob2.cjs '#/crag/<id>' out.png ['#/crag/<id2>' out2.png ...]` |
 | grade miner | `cd handoff/miner && python3 -I mine.py` (resumable; skips crags with out/out_<cid>.json; cache/ holds fetched post text) then `python3 -I review.py` |
 
 ### 4.1 Topo redraw pipeline (making a schematic background from a source photo/board, legally)
@@ -110,7 +110,7 @@ Otherwise just push; the user republishes.
 ## 5. Verification checklist before each commit
 - `npm run build` passes (tsc errors on bad TS edits in data files).
 - audit numbers moved in the expected direction.
-- Preview + `txt2.js`/`mob2.js` on each touched crag: no page errors, lines appear on topo, text readable.
+- Preview + `txt2.cjs`/`mob2.cjs` on each touched crag: no page errors, lines appear on topo, text readable.
 - New web crag: lat/lng plausible (set latlng_confident false if guessed from address), region correct, sources a..n referenced by routes.
 
 ## 6. Pitfalls learned
@@ -142,5 +142,5 @@ Otherwise just push; the user republishes.
 
 ## 9. Files in handoff/
 - `handoff/CONTINUE_PROMPT.md` — prompt the user pastes to start the next AI.
-- `handoff/tools/` audit.ts, txt2.js, mob2.js, sheet.py.
+- `handoff/tools/` audit.ts, nograde.ts, bookpatch.py, txt2.cjs, mob2.cjs, sheet.py.
 - `handoff/miner/` mine.py, review.py, targets.json (388 no-grade routes over 95 crags), accepted.json, rejected.json, out/ (results so far). cache/ not committed (regenerated on run).
