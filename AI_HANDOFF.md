@@ -211,3 +211,4 @@ Otherwise just push; the user republishes.
 - 주소 기준 `SITE_URL`(저장소 변수, 기본 http://rockrock.kro.kr). HTTPS 인증서가 나오면 저장소 변수 SITE_URL=https://rockrock.kro.kr 로 바꾸고 index.html의 canonical·og·JSON-LD 주소도 https로.
 - 구글 서치 콘솔·네이버 서치어드바이저 등록과 소유 확인은 사용자 계정으로 해야 함. 확인용 meta 태그를 받으면 index.html `<head>`에 넣을 것.
 - 검색창: 띄어쓰기·가운뎃점 무시, 암장·산 이름은 초성 검색(ㄱㅎㅇ), 검색어는 `#/?q=`로 남음, 루트 이름으로 찾으면 `?find=`로 그 루트를 펼침(src/lib/search.ts).
+- 등반 형태 모음 페이지 `c/single-pitch/`·`c/multipitch/`·`c/ridge/`(seo.mjs `KINDS`, `kindsOf`: 한 피치 루트 3개 이상=단피치, 2피치 이상·multipitch=멀티피치, 이름에 릿지/리지·type ridge=릿지). 암장 페이지 제목에 등반 형태. 사이트 이름은 "바위길" 그대로, "rockrock"은 JSON-LD alternateName·keywords·하단 글씨로만(사용자 요청).
