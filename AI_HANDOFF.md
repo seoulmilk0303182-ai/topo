@@ -6,7 +6,7 @@ Snapshot: 2026-12-12 (updated; first written 2026-12-11), git HEAD = commit "Add
 ## 0. TL;DR
 - Product: Korean outdoor rock-climbing crag topo web app. All UI text Korean. Static SPA (Vite 8 + React 19 + TS 7, react-router HashRouter, leaflet map, three.js 3D page, PWA).
 - Repo: GitHub `seoulmilk0303182-ai/topo`, branch `main`. The user allows commit + push to main without asking.
-- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797143890-10c5`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
+- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797182502-47a9`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
 - Current numbers (displayed routes after dedupe, 2026-12-12): 190 crags, 3993 routes, 483 without a drawn line (new crags have no lines yet), 505 without a grade.
 - Your job: keep improving data coverage (routes/lines/grades/practical info/new crags) and UX, using only facts with sources. See §8 for the ordered task list.
 
@@ -204,3 +204,10 @@ Otherwise just push; the user republishes.
 - 예술암 = 예솔암 중복 정리: `book/assemble.ts`의 ALIAS `예술암 → wonju-yesolam`, CROSS_REGION, `RETIRED`(빠진 책 항목도 bk 번호 한 칸을 차지해 뒤 번호가 안 밀리게). 옛 주소 `#/crag/bk-91`은 CragPage `MERGED`로 예솔암에 연결. `npm run data`가 옛 `src/data/gen/c/bk-91.json`을 지우지 않으니 남아 있으면 지울 것. groups.ts `SAME_ROUTE`에 책 오탈자 별칭 몇 개(헌길·쉐펠·언정·들꽃·비오는날·몽내·꽁꼉이) 추가.
 - 수치(dedupe 후, gaps.ts): 루트 3950, 길이 1714(시작 때 1339), '?' 503(543), 스포츠 3129 중 길이 1366·볼트 1375, 하강 없는 암장 76(95).
 - 남은 일: 하강 없는 암장 76곳, 이름 있는 '?' 루트 대부분은 출처를 못 찾음(월출산·운악산 신선암·대답바위 등 조사했으나 없음), 스포츠 루트 길이 절반 이상 빈칸. 무명·미상 루트는 채우지 말 것.
+
+## 검색엔진 노출 (2026-12-13)
+- 앱은 HashRouter라 검색엔진이 암장별 주소를 따로 모으지 못함 → `scripts/seo.mjs`가 공개 사이트 빌드(site.yml, `VITE_SITE=1`)에서만 `dist/c/<id>/index.html`(글로 된 암장 소개·루트표·출처, '개념도 보기' 단추 → `#/crag/<id>`), `dist/c/index.html`(지역별 목록), `sitemap.xml`, `robots.txt`를 만든다. 루트 수는 앱과 같은 `routeKey` 기준(node 22.18+ 타입 제거로 groups.ts 직접 import).
+- 서비스워커가 `c/` 주소를 앱 화면으로 바꿔치지 않게 `navigateFallbackDenylist`.
+- 주소 기준 `SITE_URL`(저장소 변수, 기본 http://rockrock.kro.kr). HTTPS 인증서가 나오면 저장소 변수 SITE_URL=https://rockrock.kro.kr 로 바꾸고 index.html의 canonical·og·JSON-LD 주소도 https로.
+- 구글 서치 콘솔·네이버 서치어드바이저 등록과 소유 확인은 사용자 계정으로 해야 함. 확인용 meta 태그를 받으면 index.html `<head>`에 넣을 것.
+- 검색창: 띄어쓰기·가운뎃점 무시, 암장·산 이름은 초성 검색(ㄱㅎㅇ), 검색어는 `#/?q=`로 남음, 루트 이름으로 찾으면 `?find=`로 그 루트를 펼침(src/lib/search.ts).
