@@ -6,7 +6,7 @@ Snapshot: 2026-12-12 (updated; first written 2026-12-11), git HEAD = commit "Add
 ## 0. TL;DR
 - Product: Korean outdoor rock-climbing crag topo web app. All UI text Korean. Static SPA (Vite 8 + React 19 + TS 7, react-router HashRouter, leaflet map, three.js 3D page, PWA).
 - Repo: GitHub `seoulmilk0303182-ai/topo`, branch `main`. The user allows commit + push to main without asking.
-- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797113794-9d63`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
+- Deployed copy: a claude.ai artifact (slug `78524562-5c5d-418f-9f43-dddd5fbe19b8`, last version `1797143890-10c5`). Only Claude sessions with artifact tools can publish there. If you have no such tool: commit + push, and tell the user the site needs a republish of `dist/`.
 - Current numbers (displayed routes after dedupe, 2026-12-12): 190 crags, 3993 routes, 483 without a drawn line (new crags have no lines yet), 505 without a grade.
 - Your job: keep improving data coverage (routes/lines/grades/practical info/new crags) and UX, using only facts with sources. See §8 for the ordered task list.
 
@@ -197,4 +197,10 @@ Otherwise just push; the user republishes.
   CragPage 정보표: `길찾기`(카카오맵·네이버 지도 링크), `루트 찾기`(crag.find).
 - 도구: `npx -y tsx handoff/tools/gaps.ts [N] [cragId]`(dedupe 후 길이·볼트·?·하강 빈칸), `handoff/tools/unknownGrades.ts`(이름 있는 '?' 루트).
 - 채운 곳(출처는 JSON): 조비산·선운산 투구바위 표, 학바위·둥지바위(yyui777 난이도표), 부안 장군바위, 울산바위 옛 개요표, 유달산 아이언팜스월·코끼리바위, 와룡산 상사바위, 수리봉 개척보고, 바드리 볼트 수, 운악산 망설임, 책 원본의 볼트 수 343개(generated.ts `b`).
-- 남은 일: 하강 없는 암장 95곳, 이름 있는 '?' 루트 약 300개(대부분 출처 없음), 스포츠 루트 길이 2/3 빈칸. 무명·미상 루트는 채우지 말 것.
+  2026-12-13 추가: 북한산 약수암, 천태산 시루봉, 광양 가야산(72개 표), 모락산 미래암(마인드클라이밍 표 + 월간 산 기사), 밀양 부엉새, 금정산 부채바위·무명암·대륙봉(gulkuna 표), 구례 용서폭(55개 표·주차), 무척산 탕건바위(월간 산 남도암장기행), 마이산 인동초1. 하강: 미래암·암남공원 거북암·월출산 시루봉·수락산 내원암·통영 쌍사바위, 설악 노적봉·유선대 루트, 북한산 만경대·무릉계곡 병풍암 등.
+  - 난이도 차이 메모는 이미 check.note에 같은 값이 있거나 한쪽이 다른 쪽을 포함하면(5.10d ⊂ 5.10c/d, 5.12a~b = 5.12a/b) 남기지 않음(`sameGrade`).
+  - 메모에 '책에는'·'블로그'·'난이도표' 같은 말을 쓰면 cleanText(META)가 문장을 통째로 지움 → '다른 자료엔 …'처럼 쓸 것.
+  - 광양 가야산 전망대 구역은 책과 연암 표의 이름↔난이도 짝이 거꾸로 맞물린 듯함(10개 '자료마다 다름'). 현장 확인 전엔 손대지 말 것.
+- 예술암 = 예솔암 중복 정리: `book/assemble.ts`의 ALIAS `예술암 → wonju-yesolam`, CROSS_REGION, `RETIRED`(빠진 책 항목도 bk 번호 한 칸을 차지해 뒤 번호가 안 밀리게). 옛 주소 `#/crag/bk-91`은 CragPage `MERGED`로 예솔암에 연결. `npm run data`가 옛 `src/data/gen/c/bk-91.json`을 지우지 않으니 남아 있으면 지울 것. groups.ts `SAME_ROUTE`에 책 오탈자 별칭 몇 개(헌길·쉐펠·언정·들꽃·비오는날·몽내·꽁꼉이) 추가.
+- 수치(dedupe 후, gaps.ts): 루트 3950, 길이 1714(시작 때 1339), '?' 503(543), 스포츠 3129 중 길이 1366·볼트 1375, 하강 없는 암장 76(95).
+- 남은 일: 하강 없는 암장 76곳, 이름 있는 '?' 루트 대부분은 출처를 못 찾음(월출산·운악산 신선암·대답바위 등 조사했으나 없음), 스포츠 루트 길이 절반 이상 빈칸. 무명·미상 루트는 채우지 말 것.
