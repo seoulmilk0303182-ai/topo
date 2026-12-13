@@ -5,7 +5,7 @@
 // sitemap.xml, robots.txt 를 만든다. 내용은 앱과 같은 데이터(src/data/gen)에서 뽑고,
 // 각 페이지의 단추로 앱의 개념도 화면(#/crag/<id>)에 들어간다. 사람·검색엔진 모두 같은 내용을 본다.
 //
-//   SITE_URL=https://rockrock.kro.kr node scripts/seo.mjs   (기본값 http://rockrock.kro.kr)
+//   SITE_URL=https://rockrock.kro.kr node scripts/seo.mjs   (기본값 https://rockrock.kro.kr, 2026-12-13 HTTPS 적용)
 import fs from 'node:fs'
 import path from 'node:path'
 import { routeKey } from '../src/lib/groups.ts'
@@ -13,7 +13,7 @@ import { routeKey } from '../src/lib/groups.ts'
 const ROOT = path.resolve(import.meta.dirname, '..')
 const GEN = path.join(ROOT, 'src/data/gen')
 const OUT = path.join(ROOT, 'dist')
-const SITE = (process.env.SITE_URL || 'http://rockrock.kro.kr').replace(/\/$/, '')
+const SITE = (process.env.SITE_URL || 'https://rockrock.kro.kr').replace(/\/$/, '')
 const REGION_ORDER = ['서울', '경기', '인천', '강원', '충청', '전라', '경상', '제주']
 const TYPE = { sport: '스포츠', trad: '트래드', multipitch: '멀티피치', boulder: '볼더링', aid: '인공등반', ridge: '릿지' }
 

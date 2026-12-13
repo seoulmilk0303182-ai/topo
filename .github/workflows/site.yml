@@ -34,7 +34,7 @@ jobs:
       # 검색엔진용: 암장별 소개 페이지(c/<id>/)·sitemap.xml·robots.txt
       - run: node scripts/seo.mjs
         env:
-          SITE_URL: ${{ vars.SITE_URL || 'http://rockrock.kro.kr' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://rockrock.kro.kr' }}
       - name: gh-pages 브랜치에 올리기
         env:
           TOKEN: ${{ github.token }}

@@ -208,7 +208,7 @@ Otherwise just push; the user republishes.
 ## 검색엔진 노출 (2026-12-13)
 - 앱은 HashRouter라 검색엔진이 암장별 주소를 따로 모으지 못함 → `scripts/seo.mjs`가 공개 사이트 빌드(site.yml, `VITE_SITE=1`)에서만 `dist/c/<id>/index.html`(글로 된 암장 소개·루트표·출처, '개념도 보기' 단추 → `#/crag/<id>`), `dist/c/index.html`(지역별 목록), `sitemap.xml`, `robots.txt`를 만든다. 루트 수는 앱과 같은 `routeKey` 기준(node 22.18+ 타입 제거로 groups.ts 직접 import).
 - 서비스워커가 `c/` 주소를 앱 화면으로 바꿔치지 않게 `navigateFallbackDenylist`.
-- 주소 기준 `SITE_URL`(저장소 변수, 기본 http://rockrock.kro.kr). HTTPS 인증서가 나오면 저장소 변수 SITE_URL=https://rockrock.kro.kr 로 바꾸고 index.html의 canonical·og·JSON-LD 주소도 https로.
+- 주소 기준 `SITE_URL`(저장소 변수, 기본 https://rockrock.kro.kr). 2026-12-13 HTTPS 인증서 발급·Enforce HTTPS 켜짐 → 코드의 주소를 모두 https로 바꿈.
 - 구글 서치 콘솔·네이버 서치어드바이저 등록과 소유 확인은 사용자 계정으로 해야 함. 확인용 meta 태그를 받으면 index.html `<head>`에 넣을 것.
 - 검색창: 띄어쓰기·가운뎃점 무시, 암장·산 이름은 초성 검색(ㄱㅎㅇ), 검색어는 `#/?q=`로 남음, 루트 이름으로 찾으면 `?find=`로 그 루트를 펼침(src/lib/search.ts).
 - 등반 형태 모음 페이지 `c/single-pitch/`·`c/multipitch/`·`c/ridge/`(seo.mjs `KINDS`, `kindsOf`: 한 피치 루트 3개 이상=단피치, 2피치 이상·multipitch=멀티피치, 이름에 릿지/리지·type ridge=릿지). 암장 페이지 제목에 등반 형태. 사이트 이름은 "바위길" 그대로, "rockrock"은 JSON-LD alternateName·keywords·하단 글씨로만(사용자 요청).
