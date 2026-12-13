@@ -212,3 +212,10 @@ Otherwise just push; the user republishes.
 - 구글 서치 콘솔·네이버 서치어드바이저 등록과 소유 확인은 사용자 계정으로 해야 함. 확인용 meta 태그를 받으면 index.html `<head>`에 넣을 것.
 - 검색창: 띄어쓰기·가운뎃점 무시, 암장·산 이름은 초성 검색(ㄱㅎㅇ), 검색어는 `#/?q=`로 남음, 루트 이름으로 찾으면 `?find=`로 그 루트를 펼침(src/lib/search.ts).
 - 등반 형태 모음 페이지 `c/single-pitch/`·`c/multipitch/`·`c/ridge/`(seo.mjs `KINDS`, `kindsOf`: 한 피치 루트 3개 이상=단피치, 2피치 이상·multipitch=멀티피치, 이름에 릿지/리지·type ridge=릿지). 암장 페이지 제목에 등반 형태. 사이트 이름은 "바위길" 그대로, "rockrock"은 JSON-LD alternateName·keywords·하단 글씨로만(사용자 요청).
+
+## 3D 보기 (2026-12-13)
+- 설정 `src/lib/faces3d.ts` (`VIEWS_3D[cragId]`): 지형 JSON + `rocks[]`(바위마다 `at` 위도·경도, `summit`, `footR`, `shape`, `faces`). 면 `foot`(밑동 해발)을 주면 자동 밑동 찾기 대신 그 높이까지를 벽으로 본다 — 정상부가 평평하거나 중간 턱이 있는 바위(백운대·노적봉)에 필요.
+- 지형: 5m = 국토지리정보원 수치지형도 SHP 등고선(`scripts/topo/terrain_contours.py`, 1:1000·1:5000 모두, 동부원점은 `CRS=5187`, 축척 표기 `MAP=1:5000`) + 바위·숲(`terrain_rock.py`, Sentinel-2 + 산림청 임상도) + 빈 곳 30m(`terrain_crop.py`, Copernicus GLO-30). 수치지형도·임상도 원본(SHP)은 사용자가 국토정보플랫폼·산림청에서 받아 올려 줌 — 저장소에 넣지 않음.
+- 있음: 인수봉(5m), 백운대·노적봉(5m, `terrain/baegun.json` 원점 EPSG:5186 198030,561830), 선인봉(30m).
+- 자운봉 일대는 30m로 해 보니 바위가 둥근 덩어리로만 나와서 보류. 도봉산 도엽(1:5000 37705011·012·021·022 또는 그 안의 1:1000)이 오면 선인봉도 5m로 바꾸고 자운봉·만장봉 추가.
+- 설악(비선대 장군봉·적벽·미륵장군봉, 울산바위)은 1:5000 수치지형도 38814029·030·039·040 대기. 위성영상 후보: S2C_52SDH_20250727_0_L2A (구름 0.1%). 30m 보조: Copernicus N38 E128 타일.

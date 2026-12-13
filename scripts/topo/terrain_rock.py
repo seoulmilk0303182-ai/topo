@@ -2,7 +2,7 @@
 
   python3 -I scripts/topo/terrain_rock.py <terrain.json> <정상 X> <정상 Y> <Sentinel-2 L2A COG 폴더 URL> <날짜 표기> [임상도 shp ...]
 
-- 지형 JSON 은 terrain_contours.py 결과 (원점 = 정상, EPSG:5186 의 정상 X·Y 를 같이 준다).
+- 지형 JSON 은 terrain_contours.py 결과 (원점 = 정상, EPSG:5186 의 정상 X·Y 를 같이 준다. 동부원점이면 환경변수 CRS=5187).
 - COG 폴더 예: https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/52/S/CG/2025/7/S2C_52SCG_20250710_0_L2A/
   (Earth Search STAC 에서 구름 적은 여름 장면을 고른다 — 잎이 무성해야 바위와 숲이 잘 갈림)
 - 임상도(산림청 1:5000, SHP, EPSG:5179)를 주면 '제지'(숲이 아닌 땅) 면을 바위 지역 경계로 쓴다.
@@ -11,13 +11,14 @@
 - 결과: 'rock' = {rows, cols, d(격자 m), b64(Uint8, 0 숲 ~ 255 맨바위)} — 지형과 같은 원점·범위.
   임상도가 있으면 지형과 같은 5m 격자, 없으면 10m.
 """
-import base64, json, sys
+import base64, json, os, sys
 import numpy as np
 import rasterio
 from rasterio.enums import Resampling
 from rasterio.transform import from_origin
 from rasterio.vrt import WarpedVRT
 
+CRS = int(os.environ.get('CRS', '5186'))
 path, SX, SY, base, date = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4].rstrip('/') + '/', sys.argv[5]
 t = json.load(open(path))
 shps = sys.argv[6:]
@@ -27,7 +28,7 @@ n = int(round(2 * half / D)) + 1
 tr = from_origin(SX - half - D / 2, SY + half + D / 2, D, D)
 band = {}
 for b in ['B04', 'B08']:
-    with rasterio.open(base + b + '.tif') as src, WarpedVRT(src, crs='EPSG:5186', transform=tr, width=n, height=n, resampling=Resampling.bilinear) as v:
+    with rasterio.open(base + b + '.tif') as src, WarpedVRT(src, crs=f'EPSG:{CRS}', transform=tr, width=n, height=n, resampling=Resampling.bilinear) as v:
         band[b] = v.read(1).astype(np.float32)
 ndvi = (band['B08'] - band['B04']) / np.maximum(band['B08'] + band['B04'], 1)
 # 0.25 이하 맨바위, 0.6 이상 숲
@@ -38,7 +39,7 @@ if shps:
     import shapefile
     from PIL import Image, ImageDraw
     from pyproj import Transformer
-    to = Transformer.from_crs(5179, 5186, always_xy=True)
+    to = Transformer.from_crs(5179, CRS, always_xy=True)
     SC = 4  # 4배로 그려 줄여서 경계를 부드럽게
     jeji = Image.new('L', (n * SC, n * SC), 0)
     cov = Image.new('L', (n * SC, n * SC), 0)

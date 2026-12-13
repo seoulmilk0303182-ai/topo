@@ -1,9 +1,11 @@
-"""국토지리정보원 1:1000 수치지형도(SHP) 등고선·표고점으로 바위 주변 고해상도 지형을 만든다.
+"""국토지리정보원 1:1000·1:5000 수치지형도(SHP) 등고선·표고점으로 바위 주변 고해상도 지형을 만든다.
 
   python3 -I scripts/topo/terrain_contours.py <도엽 폴더들의 상위 폴더> <정상 X> <정상 Y> <out.json> [반폭 m 1000] [격자 m 5] [빈 곳 채울 30m 지형 json]
 
-- 도엽 폴더마다 N1L_F0010000(등고선, '등고수치'), N1P_F0020000(표고점, '수치'), N1L_A0020000(도로·산길) 을 읽는다.
-- 좌표는 EPSG:5186(중부원점). 정상 X·Y 도 같은 좌표로 준다. 원점 = 정상, x 동쪽·z 남쪽 미터.
+- 도엽 폴더마다 N?L_F0010000(등고선, '등고수치'), N?P_F0020000(표고점, '수치'), N?L_A0020000(도로·산길) 을 읽는다
+  (1:1000 은 N1…, 1:5000 은 다른 접두어 — 접두어는 가리지 않는다).
+- 좌표는 기본 EPSG:5186(중부원점). 동쪽(설악 등, 128°E 넘는 곳)은 동부원점이라 환경변수 CRS=5187 로 준다. 정상 X·Y 도 같은 좌표로 준다.
+- 환경변수 MAP 에 축척 표기(예: 1:5000)를 주면 source 글에 쓴다. 원점 = 정상, x 동쪽·z 남쪽 미터.
 - 보간: 이웃한 두 등고선까지의 거리 비율로 높이를 정한다(등고선 사이를 고르게 잇는다).
   등고선 밖(봉우리 꼭대기 등)은 표고점까지 넣은 삼각망 선형 보간.
 - 받은 도엽 밖(빈 곳)은 기존 30m 지형(terrain_crop.py 결과, 원점이 같은 정상)으로 채우고 경계를 부드럽게 섞는다.
@@ -23,21 +25,25 @@ FALLBACK = sys.argv[7] if len(sys.argv) > 7 else None
 
 lines, spots, trails, boxes = [], [], [], []
 for d in sorted(glob.glob(os.path.join(root, '*'))):
-    f = os.path.join(d, 'N1L_F0010000.shp')
-    if os.path.exists(f):
+    def layer(code):
+        g = sorted(glob.glob(os.path.join(d, f'N?{code}.shp')) + glob.glob(os.path.join(d, f'N?{code}.SHP')))
+        return g[0] if g else ''
+
+    f = layer('L_F0010000')
+    if f:
         r = shapefile.Reader(f, encoding='cp949')
         boxes.append(r.bbox)
         k = [x[0] for x in r.fields[1:]].index('등고수치')
         for s, rec in zip(r.shapes(), r.records()):
             for a, b in zip(s.parts, list(s.parts[1:]) + [len(s.points)]):
                 lines.append((float(rec[k]), np.array(s.points[a:b])))
-    f = os.path.join(d, 'N1P_F0020000.shp')
-    if os.path.exists(f):
+    f = layer('P_F0020000')
+    if f:
         r = shapefile.Reader(f, encoding='cp949')
         for s, rec in zip(r.shapes(), r.records()):
             spots.append((s.points[0][0], s.points[0][1], float(rec[0])))
-    f = os.path.join(d, 'N1L_A0020000.shp')
-    if os.path.exists(f):
+    f = layer('L_A0020000')
+    if f:
         r = shapefile.Reader(f, encoding='cp949')
         names = [x[0] for x in r.fields[1:]]
         for s, rec in zip(r.shapes(), r.records()):
@@ -137,7 +143,8 @@ if FALLBACK:
 print('격자', n, 'x', n, '최저', round(float(H.min()), 1), '최고', round(float(H.max()), 1))
 q = np.clip(np.round(H * 10), 0, 65535).astype('<u2')
 
-to_ll = Transformer.from_crs(5186, 4326, always_xy=True)
+CRS = int(os.environ.get('CRS', '5186'))
+to_ll = Transformer.from_crs(CRS, 4326, always_xy=True)
 lng, lat = to_ll.transform(SX, SY)
 tr = []
 for kind, p in trails:
@@ -145,7 +152,7 @@ for kind, p in trails:
         continue
     tr.append({'k': kind, 'p': [[round(x - SX, 1), round(SY - y, 1)] for x, y in p]})
 json.dump({
-    'source': '국토지리정보원 1:1000 수치지형도(2024) 등고선·표고점에서 생성',
+    'source': f"국토지리정보원 {os.environ.get('MAP', '1:1000')} 수치지형도 등고선·표고점에서 생성",
     'summit': [round(lat, 6), round(lng, 6)],
     'rows': n, 'cols': n,
     'x0': -HALF, 'z0': -HALF, 'dx': G, 'dz': G,
