@@ -38,7 +38,10 @@ export default function Layout() {
       </main>
       {IS_SITE && (
         <footer className="site-foot">
-          <a href="./c/">전체 암장 목록</a> · 전국 암벽등반 개념도 · 자연암벽 클라이밍 루트 정보
+          <a href="./c/">전체 암장 목록</a> · <a href="./c/single-pitch/">단피치</a> ·{' '}
+          <a href="./c/multipitch/">멀티피치</a> · <a href="./c/ridge/">릿지</a>
+          <br />
+          바위길 (rockrock.kro.kr) — 전국 암벽등반 개념도 · 자연암벽 클라이밍 루트 정보
         </footer>
       )}
     </div>

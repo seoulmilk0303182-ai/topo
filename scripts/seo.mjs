@@ -46,6 +46,42 @@ function routesOf(c) {
   return out
 }
 
+/** 등반 형태: 단피치(한 피치로 끝나는 루트가 3개 이상)·멀티피치·릿지 */
+const RIDGE = /릿지|리지/
+function kindsOf(c) {
+  const rs = c.sectors.flatMap((s) => s.routes)
+  const multi = rs.some((r) => r.pitches?.length > 1 || r.type === 'multipitch')
+  const ridge = RIDGE.test(c.name) || rs.some((r) => r.type === 'ridge' || RIDGE.test(r.name))
+  const single = rs.filter((r) => !(r.pitches?.length > 1) && r.type !== 'multipitch' && r.type !== 'ridge').length >= 3
+  return KINDS.filter((k) => ({ single, multi, ridge })[k.key])
+}
+const KINDS = [
+  {
+    key: 'single',
+    slug: 'single-pitch',
+    word: '단피치',
+    h1: '단피치 암장 개념도 — 스포츠 클라이밍 자연암벽',
+    title: '단피치 암장 개념도 · 스포츠 클라이밍 자연암벽 루트 | 바위길',
+    intro: '한 피치(로프 한 동 길이)로 끝나는 단피치 루트가 있는 자연암벽 암장입니다. 볼트가 박힌 스포츠 클라이밍 루트가 대부분이라 실내 암장에서 리드 등반을 해 본 사람이 처음 바깥 바위에 나가기 좋습니다. 루트마다 난이도·길이·볼트 수와 하강(로워다운) 방법, 가는 길과 주차 위치를 개념도와 함께 정리했습니다.',
+  },
+  {
+    key: 'multi',
+    slug: 'multipitch',
+    word: '멀티피치',
+    h1: '멀티피치 암벽등반 개념도',
+    title: '멀티피치 암벽등반 개념도 · 피치별 난이도·하강 | 바위길',
+    intro: '여러 피치를 이어 오르는 멀티피치 루트가 있는 암장입니다. 북한산 인수봉·선인봉, 설악산 같은 큰 바위의 루트를 피치별 난이도·길이와 확보 지점, 하강(하강 포인트·로프 길이) 방법까지 개념도로 정리했습니다. 산악부·산악회 등반 계획이나 처음 가는 루트 예습에 쓰세요.',
+  },
+  {
+    key: 'ridge',
+    slug: 'ridge',
+    word: '릿지',
+    h1: '릿지 등반 개념도 — 암릉 코스',
+    title: '릿지 등반 개념도 · 암릉 코스 피치·난이도 | 바위길',
+    intro: '바위 능선(암릉)을 따라 오르는 릿지(리지) 등반 코스입니다. 코스마다 피치 수와 난이도, 길이와 하강 방법을 개념도로 정리했습니다. 산악부·산악회 릿지 산행이나 멀티피치 입문 코스를 고를 때 참고하세요.',
+  },
+]
+
 function range(rs) {
   const g = rs.map((r) => r.grade).filter((x) => x && !x.includes('?') && gv(x) !== null)
   if (!g.length) return ''
@@ -86,7 +122,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <main>
 ${body}
 </main>
-<footer>바위길(rockrock) — 전국 야외 암장(자연암벽) 개념도 모음. 루트 정보는 현장 안내판·개척 기록·등반 후기 등 공개 자료를 모아 정리했으며 출처를 함께 적었습니다. 현장 상황은 바뀔 수 있으니 직접 확인하세요.</footer>
+<footer><a href="${rel}c/">전체 암장</a> · <a href="${rel}c/single-pitch/">단피치</a> · <a href="${rel}c/multipitch/">멀티피치</a> · <a href="${rel}c/ridge/">릿지</a><br>바위길 (rockrock.kro.kr) — 전국 야외 암장(자연암벽) 개념도 모음. 루트 정보는 현장 안내판·개척 기록·등반 후기 등 공개 자료를 모아 정리했으며 출처를 함께 적었습니다. 현장 상황은 바뀔 수 있으니 직접 확인하세요.</footer>
 </body>
 </html>
 `
@@ -97,13 +133,16 @@ function cragPage(c) {
   const where = [c.region, c.group].filter(Boolean).join(' ')
   const rg = range(rs)
   const types = (c.styles ?? []).map((s) => TYPE[s] ?? s).join('·')
-  const title = `${c.name} 암벽등반 개념도 · 루트 ${rs.length}개 — ${where} 암장 | 바위길 rockrock`
-  const desc = `${c.name}(${c.address}) 자연암벽 클라이밍 개념도. ${types ? types + ' ' : ''}루트 ${rs.length}개${rg ? ` (${rg})` : ''}의 위치·난이도·길이·볼트 수, 가는 길·주차·하강 방법을 한눈에.`
+  const kinds = kindsOf(c)
+  const kw = kinds.map((k) => k.word).join('·')
+  const title = `${c.name} 암벽등반 개념도 — ${kw ? kw + ' ' : ''}루트 ${rs.length}개 · ${where} | 바위길`
+  const desc = `${c.name}(${c.address}) 자연암벽 클라이밍 개념도. ${kw ? kw + ' ' : ''}루트 ${rs.length}개${rg ? ` (${rg})` : ''}의 위치·난이도·길이·볼트 수, 가는 길·주차·하강 방법을 한눈에.`
   const url = `${SITE}/c/${encodeURIComponent(c.id)}/`
   const app = `../../#/crag/${encodeURIComponent(c.id)}`
   const info = [
     ['주소', c.address],
     ['종류', types],
+    ['등반 형태', kinds.map((k) => k.word).join(' · ')],
     ['난이도', rg],
     ['가는 길', c.approach],
     ['주차', c.parking],
@@ -128,7 +167,7 @@ function cragPage(c) {
 <p class="muted">${esc(c.address)}</p>
 ${c.description ? `<p>${esc(c.description)}</p>` : ''}
 <a class="go" href="${app}">개념도 보기 — 루트 위치를 그림으로 →</a>
-<dl>${info.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+<dl>${info.map(([k, v]) => `<dt>${k}</dt><dd>${k === '등반 형태' ? kinds.map((x) => `<a href="../${x.slug}/">${x.word}</a>`).join(' · ') : esc(v)}</dd>`).join('')}</dl>
 ${cautions ? `<h2>주의사항</h2><ul class="list">${cautions}</ul>` : ''}
 <h2>${esc(c.name)} 루트 ${rs.length}개</h2>
 ${sectors}
@@ -157,7 +196,8 @@ function listPage() {
   const regions = [...byRegion.keys()].sort((a, b) => ((REGION_ORDER.indexOf(a) + 99) % 99) - ((REGION_ORDER.indexOf(b) + 99) % 99))
   const total = crags.reduce((n, c) => n + routesOf(c).length, 0)
   const body = `<h1>전국 암벽등반 개념도 · 암장 목록</h1>
-<p>서울·경기·강원·충청·전라·경상·제주의 자연암벽 암장 ${crags.length}곳, 루트 ${total}개의 개념도를 한 가지 보기 쉬운 형식으로 정리했습니다. 북한산 인수봉, 선인봉, 설악산, 간현암, 조비산, 선운산 등 스포츠 클라이밍·멀티피치·트래드 루트의 위치와 난이도, 길이, 볼트 수, 가는 길을 확인할 수 있습니다.</p>
+<p>서울·경기·강원·충청·전라·경상·제주의 자연암벽 암장 ${crags.length}곳, 루트 ${total}개의 개념도를 한 가지 보기 쉬운 형식으로 정리했습니다. 북한산 인수봉, 선인봉, 설악산, 간현암, 조비산, 선운산 등 단피치 스포츠 클라이밍부터 멀티피치·릿지·트래드 루트까지 위치와 난이도, 길이, 볼트 수, 가는 길, 하강 방법을 확인할 수 있습니다. 산악부·산악회 등반 계획이나 처음 가는 암장 예습에 쓰세요.</p>
+<p>등반 형태별로 보기: ${KINDS.map((k) => `<a href="${k.slug}/">${k.word} 암장 ${crags.filter((c) => kindsOf(c).includes(k)).length}곳</a>`).join(' · ')}</p>
 <a class="go" href="../">바위길 열기 →</a>
 ${regions
   .map(
@@ -172,7 +212,7 @@ ${regions
   return {
     url,
     html: page({
-      title: '전국 암벽등반 개념도 · 암장 목록 — 클라이밍 루트 정보 | 바위길 rockrock',
+      title: '전국 암벽등반 개념도 · 암장 목록 — 클라이밍 루트 정보 | 바위길',
       desc: `전국 자연암벽 암장 ${crags.length}곳·루트 ${total}개의 개념도. 지역별 암장 목록과 루트 난이도·길이·볼트 수·가는 길.`,
       canonical: url,
       body,
@@ -181,8 +221,52 @@ ${regions
   }
 }
 
+function regionList(list, rel) {
+  const byRegion = new Map()
+  for (const c of list) byRegion.set(c.region, [...(byRegion.get(c.region) ?? []), c])
+  const regions = [...byRegion.keys()].sort((a, b) => ((REGION_ORDER.indexOf(a) + 99) % 99) - ((REGION_ORDER.indexOf(b) + 99) % 99))
+  return regions
+    .map(
+      (r) => `<h2>${esc(r)}</h2>
+<ul class="list">${byRegion
+        .get(r)
+        .map((c) => {
+          const rg = range(routesOf(c))
+          return `<li><a href="${rel}${encodeURIComponent(c.id)}/">${esc(c.name)} 개념도</a> <span class="muted">${esc(c.group ?? '')} · 루트 ${routesOf(c).length}개${rg ? ` · ${esc(rg)}` : ''}</span></li>`
+        })
+        .join('\n')}</ul>`,
+    )
+    .join('\n')
+}
+
+/** 등반 형태별 모음 페이지 (c/single-pitch/ 등) */
+function kindPage(k) {
+  const list = crags.filter((c) => kindsOf(c).includes(k))
+  const others = KINDS.filter((x) => x !== k)
+    .map((x) => `<a href="../${x.slug}/">${x.word}</a>`)
+    .join(' · ')
+  const body = `<p class="crumbs muted"><a href="../">전체 암장</a> › ${k.word}</p>
+<h1>${esc(k.h1)}</h1>
+<p>${esc(k.intro)}</p>
+<p class="muted">${k.word} 루트가 있는 암장 ${list.length}곳 · 다른 형태: ${others}</p>
+<a class="go" href="../../">바위길 열기 →</a>
+${regionList(list, '../')}`
+  const url = `${SITE}/c/${k.slug}/`
+  return {
+    url,
+    slug: k.slug,
+    html: page({ title: k.title, desc: `${k.intro.split('. ')[0]}. 전국 ${list.length}곳의 암벽등반 개념도.`, canonical: url, body, rel: '../../' }),
+  }
+}
+
 if (!fs.existsSync(OUT)) throw new Error('dist 가 없습니다 — 먼저 npm run build')
-const pages = [listPage(), ...crags.map(cragPage)]
+const kindPages = KINDS.map(kindPage)
+for (const k of kindPages) {
+  if (crags.some((c) => c.id === k.slug)) throw new Error(`암장 id 와 겹침: ${k.slug}`)
+  fs.mkdirSync(path.join(OUT, 'c', k.slug), { recursive: true })
+  fs.writeFileSync(path.join(OUT, 'c', k.slug, 'index.html'), k.html)
+}
+const pages = [listPage(), ...kindPages, ...crags.map(cragPage)]
 fs.mkdirSync(path.join(OUT, 'c'), { recursive: true })
 fs.writeFileSync(path.join(OUT, 'c/index.html'), pages[0].html)
 for (const c of crags) {
