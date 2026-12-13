@@ -86,7 +86,7 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script
 <main>
 ${body}
 </main>
-<footer>바위길 — 전국 야외 암장(자연암벽) 개념도 모음. 루트 정보는 현장 안내판·개척 기록·등반 후기 등 공개 자료를 모아 정리했으며 출처를 함께 적었습니다. 현장 상황은 바뀔 수 있으니 직접 확인하세요.</footer>
+<footer>바위길(rockrock) — 전국 야외 암장(자연암벽) 개념도 모음. 루트 정보는 현장 안내판·개척 기록·등반 후기 등 공개 자료를 모아 정리했으며 출처를 함께 적었습니다. 현장 상황은 바뀔 수 있으니 직접 확인하세요.</footer>
 </body>
 </html>
 `
@@ -97,7 +97,7 @@ function cragPage(c) {
   const where = [c.region, c.group].filter(Boolean).join(' ')
   const rg = range(rs)
   const types = (c.styles ?? []).map((s) => TYPE[s] ?? s).join('·')
-  const title = `${c.name} 암벽등반 개념도 · 루트 ${rs.length}개 — ${where} 암장 | 바위길`
+  const title = `${c.name} 암벽등반 개념도 · 루트 ${rs.length}개 — ${where} 암장 | 바위길 rockrock`
   const desc = `${c.name}(${c.address}) 자연암벽 클라이밍 개념도. ${types ? types + ' ' : ''}루트 ${rs.length}개${rg ? ` (${rg})` : ''}의 위치·난이도·길이·볼트 수, 가는 길·주차·하강 방법을 한눈에.`
   const url = `${SITE}/c/${encodeURIComponent(c.id)}/`
   const app = `../../#/crag/${encodeURIComponent(c.id)}`
@@ -172,7 +172,7 @@ ${regions
   return {
     url,
     html: page({
-      title: '전국 암벽등반 개념도 · 암장 목록 — 클라이밍 루트 정보 | 바위길',
+      title: '전국 암벽등반 개념도 · 암장 목록 — 클라이밍 루트 정보 | 바위길 rockrock',
       desc: `전국 자연암벽 암장 ${crags.length}곳·루트 ${total}개의 개념도. 지역별 암장 목록과 루트 난이도·길이·볼트 수·가는 길.`,
       canonical: url,
       body,
