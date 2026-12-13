@@ -31,6 +31,8 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png}'],
+        // 검색엔진용 정적 페이지(c/…, scripts/seo.mjs)는 앱 화면으로 바꿔치지 않는다
+        navigateFallbackDenylist: [/\/c\//, /\.(xml|txt)$/],
         // 산속에서도 이미 본 지도 타일은 보이도록 캐시
         runtimeCaching: [
           {

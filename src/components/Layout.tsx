@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
+import { IS_SITE } from '../lib/env'
 
 /** 링크로 다른 화면에 가면 맨 위부터 (뒤로 가기는 브라우저가 위치 복원) */
 function ScrollTop() {
@@ -35,6 +36,11 @@ export default function Layout() {
       <main>
         <Outlet />
       </main>
+      {IS_SITE && (
+        <footer className="site-foot">
+          <a href="./c/">전체 암장 목록</a> · 전국 암벽등반 개념도 · 자연암벽 클라이밍 루트 정보
+        </footer>
+      )}
     </div>
   )
 }

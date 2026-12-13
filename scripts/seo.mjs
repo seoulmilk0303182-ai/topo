@@ -1,0 +1,202 @@
+// 검색엔진용 정적 페이지 만들기 (공개 사이트 빌드에서만: .github/workflows/site.yml)
+//
+// 앱은 주소가 #/crag/<id> 인 한 페이지짜리라 구글·네이버가 암장별 페이지를 따로 모으지 못한다.
+// 그래서 dist 에 암장마다 글로 된 소개 페이지(c/<id>/index.html)와 전체 목록(c/index.html),
+// sitemap.xml, robots.txt 를 만든다. 내용은 앱과 같은 데이터(src/data/gen)에서 뽑고,
+// 각 페이지의 단추로 앱의 개념도 화면(#/crag/<id>)에 들어간다. 사람·검색엔진 모두 같은 내용을 본다.
+//
+//   SITE_URL=https://rockrock.kro.kr node scripts/seo.mjs   (기본값 http://rockrock.kro.kr)
+import fs from 'node:fs'
+import path from 'node:path'
+import { routeKey } from '../src/lib/groups.ts'
+
+const ROOT = path.resolve(import.meta.dirname, '..')
+const GEN = path.join(ROOT, 'src/data/gen')
+const OUT = path.join(ROOT, 'dist')
+const SITE = (process.env.SITE_URL || 'http://rockrock.kro.kr').replace(/\/$/, '')
+const REGION_ORDER = ['서울', '경기', '인천', '강원', '충청', '전라', '경상', '제주']
+const TYPE = { sport: '스포츠', trad: '트래드', multipitch: '멀티피치', boulder: '볼더링', aid: '인공등반', ridge: '릿지' }
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
+const gv = (g) => {
+  const m = /^5\.(\d+)([a-d])?/.exec(g ?? '')
+  return m ? +m[1] * 4 + (m[2] ? 'abcd'.indexOf(m[2]) : 0) : null
+}
+
+const index = JSON.parse(fs.readFileSync(path.join(GEN, 'index.json'), 'utf8')).filter((c) => !c.demo)
+const crags = index
+  .map((c) => {
+    const f = path.join(GEN, 'c', `${c.id}.json`)
+    return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null
+  })
+  .filter(Boolean)
+
+/** 같은 루트가 여러 개념도에 실린 것은 한 번만 */
+function routesOf(c) {
+  const seen = new Set()
+  const out = []
+  for (const s of c.sectors)
+    for (const r of s.routes) {
+      // 앱의 루트 수(routeCount)와 같은 기준
+      const k = routeKey(r.name)
+      if (k && seen.has(k)) continue
+      if (k) seen.add(k)
+      out.push({ ...r, sector: s.name })
+    }
+  return out
+}
+
+function range(rs) {
+  const g = rs.map((r) => r.grade).filter((x) => x && !x.includes('?') && gv(x) !== null)
+  if (!g.length) return ''
+  g.sort((a, b) => gv(a) - gv(b))
+  return g[0] === g.at(-1) ? g[0] : `${g[0]} ~ ${g.at(-1)}`
+}
+
+const CSS = `body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:#1c1917;background:#fafaf9;line-height:1.6}
+header{background:#292524;padding:12px 16px}header a{color:#fff;font-weight:800;text-decoration:none;font-size:1.15rem}
+main{max-width:860px;margin:0 auto;padding:16px 16px 64px}h1{font-size:1.6rem;margin:12px 0 4px}h2{font-size:1.15rem;margin:28px 0 8px}
+.muted{color:#78716c}.crumbs a{color:#ea580c}.go{display:inline-block;margin:14px 0;padding:12px 18px;border-radius:12px;background:#ea580c;color:#fff;font-weight:800;text-decoration:none}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0}dt{color:#78716c}dd{margin:0}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:#fff}th,td{border-bottom:1px solid #e7e5e4;padding:6px 8px;text-align:left}th{color:#78716c;font-weight:600}
+ul.list{padding-left:18px}ul.list li{margin:2px 0}a{color:#c2410c}footer{max-width:860px;margin:0 auto;padding:0 16px 40px;font-size:.85rem;color:#78716c}`
+
+function page({ title, desc, canonical, body, rel, jsonld }) {
+  return `<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${canonical}">
+<link rel="icon" type="image/svg+xml" href="${rel}favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바위길">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:image" content="${SITE}/og.png">
+<meta name="theme-color" content="#ea580c">
+${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
+<style>${CSS}</style>
+</head>
+<body>
+<header><a href="${rel}">바위길</a></header>
+<main>
+${body}
+</main>
+<footer>바위길 — 전국 야외 암장(자연암벽) 개념도 모음. 루트 정보는 현장 안내판·개척 기록·등반 후기 등 공개 자료를 모아 정리했으며 출처를 함께 적었습니다. 현장 상황은 바뀔 수 있으니 직접 확인하세요.</footer>
+</body>
+</html>
+`
+}
+
+function cragPage(c) {
+  const rs = routesOf(c)
+  const where = [c.region, c.group].filter(Boolean).join(' ')
+  const rg = range(rs)
+  const types = (c.styles ?? []).map((s) => TYPE[s] ?? s).join('·')
+  const title = `${c.name} 암벽등반 개념도 · 루트 ${rs.length}개 — ${where} 암장 | 바위길`
+  const desc = `${c.name}(${c.address}) 자연암벽 클라이밍 개념도. ${types ? types + ' ' : ''}루트 ${rs.length}개${rg ? ` (${rg})` : ''}의 위치·난이도·길이·볼트 수, 가는 길·주차·하강 방법을 한눈에.`
+  const url = `${SITE}/c/${encodeURIComponent(c.id)}/`
+  const app = `../../#/crag/${encodeURIComponent(c.id)}`
+  const info = [
+    ['주소', c.address],
+    ['종류', types],
+    ['난이도', rg],
+    ['가는 길', c.approach],
+    ['주차', c.parking],
+    ['하강', c.field?.descent],
+    ['장비', c.field?.gear],
+  ].filter(([, v]) => v)
+  const rows = rs
+    .map(
+      (r, i) =>
+        `<tr><td>${i + 1}</td><td>${esc(r.name)}</td><td>${esc(r.grade ?? '')}</td><td>${r.lengthM ? r.lengthM + 'm' : ''}</td><td>${r.bolts ?? ''}</td><td>${esc(TYPE[r.type] ?? '')}${r.pitches?.length > 1 ? ` ${r.pitches.length}피치` : ''}</td></tr>`,
+    )
+    .join('\n')
+  const sectors = c.sectors.length > 1 ? `<p class="muted">구역: ${c.sectors.map((s) => esc(s.name)).join(' · ')}</p>` : ''
+  const srcs = (c.sources ?? [])
+    .filter((s) => s.url)
+    .slice(0, 12)
+    .map((s) => `<li><a href="${esc(s.url)}" rel="nofollow noopener">${esc(s.title)}</a>${s.author ? ` <span class="muted">${esc(s.author)}</span>` : ''}</li>`)
+    .join('\n')
+  const cautions = (c.cautions ?? []).map((x) => `<li>${esc(x)}</li>`).join('\n')
+  const body = `<p class="crumbs muted"><a href="../">전체 암장</a> › <a href="../#${encodeURIComponent(c.region)}">${esc(c.region)}</a>${c.group ? ` › ${esc(c.group)}` : ''}</p>
+<h1>${esc(c.name)} 개념도</h1>
+<p class="muted">${esc(c.address)}</p>
+${c.description ? `<p>${esc(c.description)}</p>` : ''}
+<a class="go" href="${app}">개념도 보기 — 루트 위치를 그림으로 →</a>
+<dl>${info.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+${cautions ? `<h2>주의사항</h2><ul class="list">${cautions}</ul>` : ''}
+<h2>${esc(c.name)} 루트 ${rs.length}개</h2>
+${sectors}
+<table><thead><tr><th>#</th><th>루트</th><th>난이도</th><th>길이</th><th>볼트</th><th>종류</th></tr></thead>
+<tbody>
+${rows}
+</tbody></table>
+<a class="go" href="${app}">${esc(c.name)} 개념도 열기 →</a>
+${srcs ? `<h2>자료 출처</h2><ul class="list">${srcs}</ul>` : ''}`
+  const jsonld = {
+    '@context': 'https://schema.org',
+    '@type': 'TouristAttraction',
+    name: c.name,
+    description: desc,
+    url,
+    address: c.address,
+    touristType: '암벽등반',
+    ...(c.location ? { geo: { '@type': 'GeoCoordinates', latitude: c.location.lat, longitude: c.location.lng } } : {}),
+  }
+  return { url, html: page({ title, desc, canonical: url, body, rel: '../../', jsonld }), lastmod: c.updatedAt }
+}
+
+function listPage() {
+  const byRegion = new Map()
+  for (const c of crags) byRegion.set(c.region, [...(byRegion.get(c.region) ?? []), c])
+  const regions = [...byRegion.keys()].sort((a, b) => ((REGION_ORDER.indexOf(a) + 99) % 99) - ((REGION_ORDER.indexOf(b) + 99) % 99))
+  const total = crags.reduce((n, c) => n + routesOf(c).length, 0)
+  const body = `<h1>전국 암벽등반 개념도 · 암장 목록</h1>
+<p>서울·경기·강원·충청·전라·경상·제주의 자연암벽 암장 ${crags.length}곳, 루트 ${total}개의 개념도를 한 가지 보기 쉬운 형식으로 정리했습니다. 북한산 인수봉, 선인봉, 설악산, 간현암, 조비산, 선운산 등 스포츠 클라이밍·멀티피치·트래드 루트의 위치와 난이도, 길이, 볼트 수, 가는 길을 확인할 수 있습니다.</p>
+<a class="go" href="../">바위길 열기 →</a>
+${regions
+  .map(
+    (r) => `<h2 id="${esc(r)}">${esc(r)} 암장</h2>
+<ul class="list">${byRegion
+      .get(r)
+      .map((c) => `<li><a href="${encodeURIComponent(c.id)}/">${esc(c.name)} 개념도</a> <span class="muted">${esc(c.group ?? '')} · 루트 ${routesOf(c).length}개</span></li>`)
+      .join('\n')}</ul>`,
+  )
+  .join('\n')}`
+  const url = `${SITE}/c/`
+  return {
+    url,
+    html: page({
+      title: '전국 암벽등반 개념도 · 암장 목록 — 클라이밍 루트 정보 | 바위길',
+      desc: `전국 자연암벽 암장 ${crags.length}곳·루트 ${total}개의 개념도. 지역별 암장 목록과 루트 난이도·길이·볼트 수·가는 길.`,
+      canonical: url,
+      body,
+      rel: '../',
+    }),
+  }
+}
+
+if (!fs.existsSync(OUT)) throw new Error('dist 가 없습니다 — 먼저 npm run build')
+const pages = [listPage(), ...crags.map(cragPage)]
+fs.mkdirSync(path.join(OUT, 'c'), { recursive: true })
+fs.writeFileSync(path.join(OUT, 'c/index.html'), pages[0].html)
+for (const c of crags) {
+  const p = pages.find((x) => x.url === `${SITE}/c/${encodeURIComponent(c.id)}/`)
+  fs.mkdirSync(path.join(OUT, 'c', c.id), { recursive: true })
+  fs.writeFileSync(path.join(OUT, 'c', c.id, 'index.html'), p.html)
+}
+const today = new Date().toISOString().slice(0, 10)
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>${SITE}/</loc><lastmod>${today}</lastmod></url>
+${pages.map((p) => `<url><loc>${p.url}</loc><lastmod>${p.lastmod && p.lastmod > '2000' ? p.lastmod : today}</lastmod></url>`).join('\n')}
+</urlset>
+`
+fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap)
+fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`)
+console.log(`seo: ${crags.length} crag pages, sitemap ${pages.length + 1} urls → ${SITE}`)

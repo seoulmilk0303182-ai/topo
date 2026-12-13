@@ -1,6 +1,7 @@
 import { useTitle } from '../lib/useTitle'
 import { lazy, Suspense, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
+import { normQ, textMatch } from '../lib/search'
 import CragCard from '../components/CragCard'
 import { REGION_ORDER, groupsOf, regionPath, routeCount } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
@@ -8,11 +9,12 @@ import type { Crag } from '../types'
 import { KAKAO_KEY } from '../lib/env'
 
 /** 루트 이름으로 걸린 경우 어떤 루트인지 알려준다 */
-function routeHint(c: Crag, query: string) {
-  if ([c.name, c.address, c.region, c.group ?? ''].join(' ').toLowerCase().includes(query)) return undefined
-  const names = [...new Set(c.sectors.flatMap((s) => [s.name, ...s.routes.map((r) => r.name)]).filter((n) => n.toLowerCase().includes(query)))]
-  if (!names.length) return undefined
-  return '찾은 루트·벽: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ` 외 ${names.length - 3}` : '')
+function routeHint(c: Crag, query: string): { hint?: string; route?: string } {
+  if ([c.name, c.group ?? ''].some((t) => textMatch(t, query, true)) || [c.address, c.region].some((t) => textMatch(t, query))) return {}
+  const routes = [...new Set(c.sectors.flatMap((s) => s.routes.map((r) => r.name)).filter((n) => textMatch(n, query)))]
+  const names = [...new Set([...c.sectors.map((s) => s.name).filter((n) => textMatch(n, query)), ...routes])]
+  if (!names.length) return {}
+  return { hint: '찾은 루트·벽: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ` 외 ${names.length - 3}` : ''), route: routes[0] }
 }
 
 // 카카오맵 키가 있으면 카카오맵, 없으면 내장 지도 (src/lib/env.ts)
@@ -23,7 +25,18 @@ export default function HomePage() {
   const all = useAllCrags()
   const crags = all.filter((c) => !c.demo)
   const userIds = new Set(useUserCrags().map((c) => c.id))
-  const [q, setQ] = useState('')
+  // 검색어는 주소(?q=)에 남겨, 결과에서 암장을 열었다가 뒤로 와도 그대로
+  const [params, setParams] = useSearchParams()
+  const q = params.get('q') ?? ''
+  const setQ = (v: string) =>
+    setParams(
+      (p) => {
+        if (v) p.set('q', v)
+        else p.delete('q')
+        return p
+      },
+      { replace: true },
+    )
   const [view, setView] = useState<'list' | 'map'>('list')
 
   const regions = useMemo(() => {
@@ -37,13 +50,11 @@ export default function HomePage() {
   }, [crags])
 
   const totalRoutes = crags.reduce((n, c) => n + routeCount(c), 0)
-  const query = q.trim().toLowerCase()
+  const query = normQ(q)
   const hits = query
     ? all.filter((c) =>
-        [c.name, c.address, c.region, c.group ?? '', ...c.sectors.flatMap((s) => [s.name, ...s.routes.map((r) => r.name)])]
-          .join(' ')
-          .toLowerCase()
-          .includes(query),
+        [c.name, c.group ?? ''].some((t) => textMatch(t, query, true)) ||
+        [c.address, c.region, ...c.sectors.flatMap((s) => [s.name, ...s.routes.map((r) => r.name)])].some((t) => textMatch(t, query)),
       )
     : []
 
@@ -62,7 +73,7 @@ export default function HomePage() {
           value={q}
           onChange={(e) => setQ(e.target.value)}
         />
-        {!query && (
+        {!q.trim() && (
           <div className="seg">
             <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>
               지역
@@ -74,12 +85,12 @@ export default function HomePage() {
         )}
       </section>
 
-      {query ? (
+      {q.trim() ? (
         <>
           <h2 className="list-title">검색 결과 {hits.length}곳</h2>
           <ul className="crag-grid">
             {hits.map((c) => (
-              <CragCard key={c.id} c={c} mine={userIds.has(c.id)} showRegion hint={routeHint(c, query)} />
+              <CragCard key={c.id} c={c} mine={userIds.has(c.id)} showRegion {...routeHint(c, query)} />
             ))}
             {hits.length === 0 && <p className="muted">찾는 암장·루트가 없습니다.</p>}
           </ul>

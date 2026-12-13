@@ -13,6 +13,7 @@ import { Prose, Summary } from '../components/Prose'
 import { SUMMARIES } from '../data/summaries'
 import { GRADE_BANDS, gradeBand, gradeColor } from '../lib/grades'
 import { numLabel } from '../lib/routeHelpers'
+import { normQ, textMatch } from '../lib/search'
 import { deleteUserCrag, useCrag, useUserCrags } from '../lib/store'
 import type { Crag, FieldInfo, Route, Sector, Source, SourceKind } from '../types'
 
@@ -193,6 +194,25 @@ function CragView({ crag }: { crag: Crag }) {
   // 여러 개념도에 겹친 루트는 한 번만 (나머지는 '다른 개념도'로)
   const { sectors: viewSectors, dupOf, alts } = dedupeSectors(crag.sectors)
   const anyTopo = viewSectors.some((s) => s.topo?.lines.length)
+
+  // 검색에서 루트 이름으로 들어오면(?find=) 그 루트를 펼친다(?r=)
+  const [qp, setQp] = useSearchParams()
+  const find = qp.get('find')
+  useEffect(() => {
+    if (!find) return
+    const k = normQ(find)
+    const rs = viewSectors.flatMap((s) => s.routes)
+    const hit = rs.find((r) => normQ(r.name) === k) ?? rs.find((r) => textMatch(r.name, k))
+    setQp(
+      (p) => {
+        p.delete('find')
+        if (hit) p.set('r', hit.id)
+        return p
+      },
+      { replace: true },
+    )
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [find])
 
   const sum = isMine ? undefined : SUMMARIES[crag.id]
   const cragDescent = crag.field?.descent ?? crag.approach?.match(/하강\s*:\s*([^\n]+)/)?.[1]

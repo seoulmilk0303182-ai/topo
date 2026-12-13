@@ -320,6 +320,7 @@ input[type='checkbox'] { padding: 0; }
 
 /* 3D 보기 */
 .btn-3d { display: inline-block; margin: 2px 0 8px; padding: 6px 12px; border-radius: 999px; background: #1c1917; color: #fff; font-weight: 700; font-size: 0.9rem; text-decoration: none; }
+.view3d { max-width: 1120px; margin: 0 auto; padding: 0 12px 48px; }
 .view3d-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
 .view3d-head h1 { margin: 0; font-size: 1.4rem; }
 .face-btns { display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; scrollbar-width: none; }
@@ -465,3 +466,4 @@ input[type='checkbox'] { padding: 0; }
 .route-facts dt { color: var(--muted); font-size: 0.84rem; }
 .route-facts dd { margin: 0; }
 .nav-row span { margin-right: 4px; }
+.site-foot { max-width: 1120px; margin: 0 auto; padding: 8px 16px 40px; font-size: 0.85rem; color: var(--muted, #78716c); }

@@ -20,11 +20,11 @@ export function GradeRange({ range }: { range: [string, string] | null }) {
   )
 }
 
-export default function CragCard({ c, mine, showRegion, hint }: { c: Crag; mine?: boolean; showRegion?: boolean; hint?: string }) {
+export default function CragCard({ c, mine, showRegion, hint, route }: { c: Crag; mine?: boolean; showRegion?: boolean; hint?: string; route?: string }) {
   const n = routeCount(c)
   return (
     <li>
-      <Link to={`/crag/${c.id}`} className="crag-card">
+      <Link to={`/crag/${c.id}` + (route ? `?find=${encodeURIComponent(route)}` : '')} className="crag-card">
         <div className="crag-card-top">
           {showRegion && <span className="region">{c.region}</span>}
           {c.demo && <span className="tag demo">예시</span>}

@@ -5,6 +5,7 @@
  *  VITE_COMMENTS=0   웹에서도 댓글 숨김 (GitHub Pages 판 — 공유 댓글 저장소가 없으므로)
  *  VITE_DATA_URL     원격 데이터 주소 (끝에 / 포함). 앱 빌드 기본값 = 저장소의 data 브랜치
  *  VITE_KAKAO_KEY    카카오맵 JavaScript 키 (없으면 내장 지도만)
+ *  VITE_SITE=1       공개 웹사이트 판: 검색엔진용 암장 목록(c/, scripts/seo.mjs)으로 가는 링크를 보인다
  */
 const e = import.meta.env
 
@@ -17,3 +18,6 @@ export const COMMENTS_ON = !IS_APP && e.VITE_COMMENTS !== '0'
 export const DATA_URL: string = e.VITE_DATA_URL ?? (IS_APP ? 'https://raw.githubusercontent.com/seoulmilk0303182-ai/topo/data/' : '')
 
 export const KAKAO_KEY: string = e.VITE_KAKAO_KEY ?? ''
+
+/** 공개 웹사이트(GitHub Pages) 판인가 — c/ 정적 목록이 함께 올라가는 곳 */
+export const IS_SITE = e.VITE_SITE === '1'
