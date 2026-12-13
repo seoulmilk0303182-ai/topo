@@ -5,7 +5,7 @@ import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { useCrag } from '../lib/store'
 import { dedupeSectors } from '../lib/dedupe'
-import { VIEWS_3D, type Face3D, type View3D } from '../lib/faces3d'
+import { VIEWS_3D, type Face3D, type Rock3D } from '../lib/faces3d'
 import { gradeColor } from '../lib/grades'
 import type { Route, Sector } from '../types'
 
@@ -100,17 +100,40 @@ function demAt(t: Terrain, x: number, z: number) {
   return g(i, j) * (1 - fr) * (1 - fc) + g(i + 1, j) * fr * (1 - fc) + g(i, j + 1) * (1 - fr) * fc + g(i + 1, j + 1) * fr * fc
 }
 
-/** 바위 모델: 방위별 기슭 높이(DEM)와 모양 */
-function makeRock(t: Terrain, v: View3D) {
+/** 지형 원점에서 본 위도·경도의 x(동쪽)·z(남쪽) m */
+function localXZ(t: Terrain, lat: number, lng: number): [number, number] {
+  const [lat0, lng0] = t.summit
+  return [(lng - lng0) * 111320 * Math.cos(lat0 * D2R), -(lat - lat0) * 111320]
+}
+
+/** 바위 모델: 방위별 기슭 높이(DEM)와 모양. 바위 정상(ox, oz)을 중심으로 방위를 잰다 */
+function makeRock(terrain: Terrain, v: Rock3D) {
+  const [ox, oz] = v.at ? localXZ(terrain, ...v.at) : [0, 0]
+  // 이 바위 정상을 원점으로 옮긴 지형 읽기
+  const t = { ...terrain, x0: terrain.x0 - ox, z0: terrain.z0 - oz }
   const S = v.summit
   const sh = v.shape
   const shape = (az: number) => 1 + sh.elong * Math.cos(2 * (az - sh.axis) * D2R) + 0.05 * Math.cos((az - 210) * D2R)
   const hires = isHires(t)
   // 30m 격자는 벽 아래를 높게 뭉개므로, 기슭보다 조금 바깥 링에서 읽고 조금 낮춘다.
   // 고해상도 지형은 정상에서 그 방위로 나가며 경사가 32° 아래로 처음 누그러지는 곳을 벽 밑동으로 본다
+  // 면마다 밑동 해발을 준 바위: 방위 사이는 가까운 면일수록 크게 섞고, 그 높이까지 내려가는 곳을 기슭으로
+  const ctl = Object.values(v.faces).flatMap((f) => (f.foot != null ? [[f.az, f.foot] as const] : []))
   const footAt = (az: number): [number, number] => {
     const sx = Math.sin(az * D2R)
     const sz = -Math.cos(az * D2R)
+    if (ctl.length) {
+      let ws = 0
+      let sum = 0
+      for (const [a, e] of ctl) {
+        const w = 1 / (Math.abs(angDiff(az, a)) + 5) ** 2
+        ws += w
+        sum += w * e
+      }
+      const fe = sum / ws
+      for (let r = 5; r < 1500; r += 1) if (demAt(t, r * sx, r * sz) <= fe) return [fe, r]
+      return [fe, v.footR]
+    }
     const d0 = v.footR * shape(az) * 1.1
     if (!hires) return [demAt(t, d0 * sx, d0 * sz) - 15, d0]
     const lim = Math.tan(32 * D2R)
@@ -166,9 +189,9 @@ function makeRock(t: Terrain, v: View3D) {
   const point = (az: number, h: number, liftM = 0) => {
     const r = (hires ? demRadius(az, h) : radius(az, h)) + liftM
     const y = hires ? Math.max(elev(az, h), demAt(t, r * Math.sin(az * D2R), -r * Math.cos(az * D2R))) + liftM * 0.6 : elev(az, h)
-    return new THREE.Vector3((r * Math.sin(az * D2R)) / U, (y - BASE) / U, (-r * Math.cos(az * D2R)) / U)
+    return new THREE.Vector3((ox + r * Math.sin(az * D2R)) / U, (y - BASE) / U, (oz - r * Math.cos(az * D2R)) / U)
   }
-  return { F, Rf, radius, elev, point, hires }
+  return { F, Rf, radius, elev, point, hires, ox, oz, def: v }
 }
 type Rock = ReturnType<typeof makeRock>
 
@@ -207,7 +230,7 @@ function rockGeometry(rock: Rock) {
 }
 
 /** DEM 지형. 바위 자리는 기슭 높이 아래로 눌러 바위가 땅에서 솟게 한다 */
-function terrainGeometry(t: Terrain, rock: Rock) {
+function terrainGeometry(t: Terrain, rocks: Rock[]) {
   const hires = isHires(t)
   const K = hires ? 1 : 3 // 격자 보간 배수
   const R = (t.rows - 1) * K + 1
@@ -219,10 +242,13 @@ function terrainGeometry(t: Terrain, rock: Rock) {
       const x = t.x0 + (j / K) * t.dx
       const z = t.z0 + (i / K) * t.dz
       let e = demAt(t, x, z)
-      const d = Math.hypot(x, z)
-      const az = (Math.atan2(x, -z) / D2R + 360) % 360
-      const rf = rock.Rf(az)
-      if (!hires && d < rf * 1.3) e = Math.min(e, rock.F(az) - 3 + Math.max(0, d - rf) * 0.8)
+      if (!hires)
+        for (const rock of rocks) {
+          const d = Math.hypot(x - rock.ox, z - rock.oz)
+          const az = (Math.atan2(x - rock.ox, -(z - rock.oz)) / D2R + 360) % 360
+          const rf = rock.Rf(az)
+          if (d < rf * 1.3) e = Math.min(e, rock.F(az) - 3 + Math.max(0, d - rf) * 0.8)
+        }
       hs[i * C + j] = e
       pos.set([x / U, (e - BASE) / U, z / U], (i * C + j) * 3)
     }
@@ -300,7 +326,12 @@ interface Placed {
   route: Route
   sector: Sector
   face: Face3D
+  /** 몇 번째 바위 */
+  ri: number
 }
+
+/** 면 단추: 같은 바위의 같은 이름표끼리 묶는다 */
+const faceKey = (ri: number, f: Face3D) => `${ri}:${f.label}`
 
 const faceAzH = (f: Face3D, u: number, y: number): [number, number] => [f.az + (0.5 - u) * f.w, f.h0 + (1 - y) * (f.h1 - f.h0)]
 
@@ -314,15 +345,30 @@ export default function Crag3DPage() {
     const { sectors } = dedupeSectors(crag.sectors)
     const out: Placed[] = []
     for (const s of sectors) {
-      const f = view.faces[s.id]
-      if (!f || !s.topo) continue
-      for (const r of s.routes) if (s.topo.lines.some((l) => l.routeId === r.id)) out.push({ route: r, sector: s, face: f })
+      const ri = view.rocks.findIndex((k) => k.faces[s.id])
+      if (ri < 0 || !s.topo) continue
+      const f = view.rocks[ri].faces[s.id]
+      for (const r of s.routes) if (s.topo.lines.some((l) => l.routeId === r.id)) out.push({ route: r, sector: s, face: f, ri })
     }
     return out
   }, [crag, view])
 
+  /** 면 단추 (같은 바위·같은 이름표는 하나로). 바위가 여럿이면 바위 이름을 붙인다 */
+  const faceBtns = useMemo(() => {
+    if (!view) return []
+    const out: { key: string; ri: number; f: Face3D; label: string }[] = []
+    view.rocks.forEach((r, ri) => {
+      for (const f of Object.values(r.faces)) {
+        const key = faceKey(ri, f)
+        if (out.some((b) => b.key === key)) continue
+        out.push({ key, ri, f, label: view.rocks.length > 1 ? `${r.name} ${f.label}` : f.label })
+      }
+    })
+    return out
+  }, [view])
+
   const box = useRef<HTMLDivElement>(null)
-  const api = useRef<{ look: (az: number) => void; select: (id: string | null) => void } | null>(null)
+  const api = useRef<{ look: (ri: number, az: number) => void; select: (id: string | null) => void } | null>(null)
   const [sel, setSel] = useState<Placed | null>(null)
   const [face, setFace] = useState<string | null>(null)
   const [params] = useSearchParams()
@@ -341,7 +387,8 @@ export default function Crag3DPage() {
   useEffect(() => {
     if (!box.current || !crag || !view || !terrain) return
     const el = box.current
-    const rock = makeRock(terrain, view)
+    const rocks = view.rocks.map((r) => makeRock(terrain, r))
+    const hires = isHires(terrain)
     const scene = new THREE.Scene()
     // 하늘: 위는 짙은 파랑, 지평선 쪽은 옅게 (안개 색과 이어지게)
     const sky = document.createElement('canvas')
@@ -376,20 +423,23 @@ export default function Crag3DPage() {
     sun.shadow.normalBias = 0.02
     scene.add(sun)
 
-    const rockMesh = new THREE.Mesh(
-      rock.hires ? new THREE.BufferGeometry() : rockGeometry(rock),
-      new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 }),
-    )
-    rockMesh.castShadow = true
-    rockMesh.receiveShadow = true
-    if (!rock.hires) scene.add(rockMesh)
-    const ground = new THREE.Mesh(terrainGeometry(terrain, rock), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 }))
+    const rockMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95 })
+    const rockMeshes = hires
+      ? []
+      : rocks.map((rock) => {
+          const m = new THREE.Mesh(rockGeometry(rock), rockMat)
+          m.castShadow = true
+          m.receiveShadow = true
+          scene.add(m)
+          return m
+        })
+    const ground = new THREE.Mesh(terrainGeometry(terrain, rocks), new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 }))
     ground.receiveShadow = true
-    ground.castShadow = rock.hires
+    ground.castShadow = hires
     scene.add(ground)
 
     // 숲에 작은 나무 (위성영상으로 숲인 곳, 정상 둘레 700m 안)
-    if (rock.hires && terrain.rock?.v) {
+    if (hires && terrain.rock?.v) {
       const SP = 10
       const R0 = 700
       const mats: THREE.Matrix4[] = []
@@ -444,22 +494,25 @@ export default function Crag3DPage() {
     }
 
     // 이름표: 면, 주변 봉우리
-    for (const f of Object.values(view.faces)) {
-      const sp = labelSprite(f.label, 0.032)
-      sp.position.copy(rock.point(f.az, 0.16, 70))
-      scene.add(sp)
-    }
-    const [lat0, lng0] = terrain.summit
+    rocks.forEach((rock) => {
+      const seen = new Set<string>()
+      for (const f of Object.values(rock.def.faces)) {
+        if (seen.has(f.label)) continue
+        seen.add(f.label)
+        const sp = labelSprite(f.label, 0.032)
+        sp.position.copy(rock.point(f.az, 0.16, 70))
+        scene.add(sp)
+      }
+      const top = labelSprite(`${view.rocks.length > 1 ? rock.def.name : crag.name} ${rock.def.summit}m`, 0.04)
+      top.position.set(rock.ox / U, (rock.def.summit + 45 - BASE) / U, rock.oz / U)
+      scene.add(top)
+    })
     for (const [name, lat, lng, ele] of view.peaks) {
-      const x = (lng - lng0) * 111320 * Math.cos(lat0 * D2R)
-      const z = -(lat - lat0) * 111320
+      const [x, z] = localXZ(terrain, lat, lng)
       const sp = labelSprite(name, 0.036)
       sp.position.set(x / U, (Math.max(ele, demAt(terrain, x, z)) + 40 - BASE) / U, z / U)
       scene.add(sp)
     }
-    const top = labelSprite(`${crag.name} ${view.summit}m`, 0.04)
-    top.position.set(0, (view.summit + 45 - BASE) / U, 0)
-    scene.add(top)
 
     // 루트 선
     const pickables: THREE.Mesh[] = []
@@ -468,7 +521,7 @@ export default function Crag3DPage() {
     const dotGeo = new THREE.SphereGeometry(0.011, 8, 6)
     const routePts = (p: Placed) => {
       const line = p.sector.topo!.lines.find((l) => l.routeId === p.route.id)!
-      return { line, pts: line.points.map(([u, y]) => rock.point(...faceAzH(p.face, u, y), 1.2)) }
+      return { line, pts: line.points.map(([u, y]) => rocks[p.ri].point(...faceAzH(p.face, u, y), 1.2)) }
     }
     for (const p of placed) {
       const { line, pts } = routePts(p)
@@ -485,28 +538,31 @@ export default function Crag3DPage() {
       pickables.push(pick)
       for (const b of line.belays ?? []) {
         const d = new THREE.Mesh(dotGeo, dots)
-        d.position.copy(rock.point(...faceAzH(p.face, line.points[b][0], line.points[b][1]), 1.5))
+        d.position.copy(rocks[p.ri].point(...faceAzH(p.face, line.points[b][0], line.points[b][1]), 1.5))
         tube.add(d)
       }
     }
 
-    const mid = new THREE.Vector3(0, (rock.elev(90, 0.45) - BASE) / U, 0)
+    // 바위들의 가운데 (바위마다 중간 높이)
+    const mids = rocks.map((r) => new THREE.Vector3(r.ox / U, (r.elev(90, 0.45) - BASE) / U, r.oz / U))
+    const mid = mids.reduce((a, b) => a.add(b), new THREE.Vector3()).divideScalar(mids.length)
+    const spread = Math.max(0, ...mids.map((m) => Math.hypot(m.x - mid.x, m.z - mid.z)))
     const controls = new OrbitControls(cam, renderer.domElement)
     controls.target.copy(mid)
     controls.enableDamping = true
     controls.minDistance = 0.8
     controls.maxDistance = 20
     controls.maxPolarAngle = 86 * D2R
-    const camAt = (az: number, dist: number, up: number) =>
-      new THREE.Vector3(dist * Math.sin(az * D2R), mid.y + up, -dist * Math.cos(az * D2R))
-    cam.position.copy(camAt(100, 6.5, 2.2))
+    const camAt = (c: THREE.Vector3, az: number, dist: number, up: number) =>
+      new THREE.Vector3(c.x + dist * Math.sin(az * D2R), c.y + up, c.z - dist * Math.cos(az * D2R))
+    cam.position.copy(camAt(mid, view.startAz ?? 100, 6.5 + spread * 1.6, 2.2 + spread * 0.5))
     controls.update()
 
     let anim: { from: THREE.Vector3; to: THREE.Vector3; t: number; tf: THREE.Vector3; tt: THREE.Vector3 } | null = null
     const flyTo = (pos: THREE.Vector3, target: THREE.Vector3) => {
       anim = { from: cam.position.clone(), to: pos, t: 0, tf: controls.target.clone(), tt: target }
     }
-    const look = (az: number) => flyTo(camAt(az, 4.2, 2.0), mid.clone())
+    const look = (ri: number, az: number) => flyTo(camAt(mids[ri], az, 4.2, 2.0), mids[ri].clone())
     const select = (rid: string | null) => {
       for (const [k, tb] of visuals) {
         ;(tb.material as THREE.MeshBasicMaterial).opacity = !rid || k === rid ? 1 : 0.28
@@ -518,7 +574,7 @@ export default function Crag3DPage() {
       const line = p.sector.topo!.lines.find((l) => l.routeId === rid)!
       const m = line.points[Math.floor(line.points.length / 2)]
       const [az, h] = faceAzH(p.face, m[0], m[1])
-      const target = rock.point(az, h)
+      const target = rocks[p.ri].point(az, h)
       const out = new THREE.Vector3(Math.sin(az * D2R), 0.3, -Math.cos(az * D2R)).normalize()
       flyTo(target.clone().add(out.multiplyScalar(2.6)), target)
     }
@@ -528,7 +584,7 @@ export default function Crag3DPage() {
     const wanted = want && placed.find((x) => x.route.id === want)
     if (wanted) {
       setSel(wanted)
-      setFace(wanted.sector.id)
+      setFace(faceKey(wanted.ri, wanted.face))
       setTimeout(() => select(want), 300)
     }
 
@@ -540,7 +596,7 @@ export default function Crag3DPage() {
       if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return
       const r = renderer.domElement.getBoundingClientRect()
       ray.setFromCamera(new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), cam)
-      const hit = ray.intersectObjects([rockMesh, ground, ...pickables])[0]
+      const hit = ray.intersectObjects([...rockMeshes, ground, ...pickables])[0]
       const rid = hit && pickables.includes(hit.object as THREE.Mesh) ? (hit.object.userData.id as string) : null
       setSel(placed.find((x) => x.route.id === rid) ?? null)
       select(rid)
@@ -608,9 +664,9 @@ export default function Crag3DPage() {
         <h1>{crag.name} 3D</h1>
       </div>
       <div className="face-btns">
-        {Object.entries(view.faces).map(([sid, f]) => (
-          <button key={sid} className={face === sid ? 'on' : undefined} onClick={() => (api.current?.look(f.az), setFace(face === sid ? null : sid))}>
-            {f.label}
+        {faceBtns.map(({ key, ri, f, label }) => (
+          <button key={key} className={face === key ? 'on' : undefined} onClick={() => (api.current?.look(ri, f.az), setFace(face === key ? null : key))}>
+            {label}
           </button>
         ))}
       </div>
@@ -625,7 +681,7 @@ export default function Crag3DPage() {
       {face && (
         <div className="face-routes">
           {placed
-            .filter((x) => x.sector.id === face)
+            .filter((x) => faceKey(x.ri, x.face) === face)
             .sort((a, b) => a.route.number - b.route.number)
             .map((x) => (
               <button
@@ -661,13 +717,14 @@ export default function Crag3DPage() {
       )}
       {terrain && isHires(terrain) ? (
         <p className="view3d-note muted">
-          지형은 1:1000 수치지형도의 5m 간격 등고선과 표고점으로 만든 {terrain.dx}m 격자입니다. 바위 모양도 이 실측 지형 그대로이지만, 수직벽·오버행은
+          지형은 {view.map ?? '1:1000'} 수치지형도의 등고선과 표고점으로 만든 {terrain.dx}m 격자입니다. 바위 모양도 이 실측 지형 그대로이지만, 수직벽·오버행은
           등고선으로 다 나타나지 않아 실제보다 덜 가파르게 보일 수 있습니다. 흰 선은 지도의 산길·도로입니다. 바위와 숲은 산림청 임상도(1:5000)의 비산림 경계와 위성영상(10m) 식생으로 나눴고, 위에서 찍은 영상에 잘 안 보이는 아주 가파른 벽은 바위로 칠했습니다. 루트 선은 면별 개념도({placed.length}개
           루트)를 벽면에 감싸 붙인 것이라 위치는 대략적입니다.
         </p>
       ) : (
         <p className="view3d-note muted">
-          주변 지형은 실측 공개 DEM(30m 격자)입니다. {crag.name} 바위는 그 격자로는 뭉개져서, 실제 정상 높이({view.summit}m)와 방위별 기슭 높이에
+          주변 지형은 실측 공개 DEM(30m 격자)입니다. {view.rocks.map((r) => r.name).join('·')} 바위는 그 격자로는 뭉개져서, 실제 정상 높이(
+          {view.rocks.map((r) => `${r.summit}m`).join('·')})와 방위별 기슭 높이에
           맞춰 따로 세운 근사 모양입니다. 선은 면별 개념도({placed.length}개 루트)를 감싸 붙인 것이라 위치는 대략적입니다.
         </p>
       )}

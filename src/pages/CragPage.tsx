@@ -1,5 +1,5 @@
 import { useTitle } from '../lib/useTitle'
-import { has3D, VIEWS_3D } from '../lib/faces3d'
+import { has3D, sectorIn3D } from '../lib/faces3d'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
@@ -587,7 +587,7 @@ function SectorBlock({
                     ×
                   </button>
                 </div>
-                <RouteDetail r={topoPick} crag={crag} descent={descent} view3d={!!VIEWS_3D[crag]?.faces[sector.id]} sources={sources} alts={alts} />
+                <RouteDetail r={topoPick} crag={crag} descent={descent} view3d={sectorIn3D(crag, sector.id)} sources={sources} alts={alts} />
               </div>
             )}
             {fs && (
@@ -618,7 +618,7 @@ function SectorBlock({
           <RouteTable
             crag={crag}
             descent={descent}
-            view3d={!!VIEWS_3D[crag]?.faces[sector.id]}
+            view3d={sectorIn3D(crag, sector.id)}
             routes={shown}
             drawnIds={hasTopo ? drawnIds : undefined}
             selectedId={selected}
