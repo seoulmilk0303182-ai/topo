@@ -10,7 +10,7 @@ import { yonghwasan } from './yonghwasan'
 import { jobisan } from './jobisan'
 import { beomgulam } from './beomgulam'
 import { insubong } from './insubong'
-import { bukhanBaegunNojeok } from './bukhanOther'
+import { bukhanBaegun, bukhanNojeok } from './bukhanOther'
 import { seoninbong } from './seoninbong'
 import { dobongJaun } from './dobong'
 import { gangchonYuseondae } from './gangchon'
@@ -102,7 +102,8 @@ const base: Crag[] = [
     ],
   },
   insubong,
-  bukhanBaegunNojeok,
+  bukhanBaegun,
+  bukhanNojeok,
   seoninbong,
   dobongJaun,
   jobisan,

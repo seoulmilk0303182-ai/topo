@@ -14,11 +14,15 @@ const B = (...pages: string[]) => {
 const INFO: Record<string, FieldInfo> = {
   insubong: { descent: '서면 하강지점(정상부 피톤·쌍볼트)에서 로프 하강. 동면은 귀바위·오아시스 쪽 하강지점 이용', src: B('1-94', '1-106', '1-111') },
   seoninbong: { descent: '허리테라스 아래 박쥐날개 크랙 쪽 소나무에서 60m 하강, 1·2피치와 허리테라스에 하강용 피톤', src: B('2-4', '2-5') },
-  'bukhan-baegun-nojeok': {
-    descent: '노적봉은 정상 오른쪽으로 걸어서 하산. 백운대는 일반 등산로 쪽 하강',
-    protection: '노적봉 형제 루트는 확보물 노후',
+  'bukhan-baegun': {
+    descent: '일반 등산로 쪽으로 하강',
     approach: '도선사 주차장 → 인수산장 → 백운산장(약 30분) → 백운대 슬랩(약 5분)',
-    src: B('1-115', '1-116', '1-120'),
+    src: B('1-120'),
+  },
+  'bukhan-nojeok': {
+    descent: '정상 오른쪽으로 걸어서 하산',
+    protection: '형제 루트는 확보물 노후',
+    src: B('1-115', '1-116'),
   },
   ulsanbawi: { descent: '정상부에서 후면으로 하강(문리대·88볼트 위쪽)', protection: '오른쪽 끝 루트들은 확보물이 없거나 낡음', src: B('1-1') },
   'seorak-janggun-jeokbyeok': { descent: '장군봉 정상부 두 곳에서 하강. 장군봉 릿지에 하강용 쌍볼트', src: B('1-5') },

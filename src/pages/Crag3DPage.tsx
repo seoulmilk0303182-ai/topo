@@ -1,6 +1,6 @@
 import { useTitle } from '../lib/useTitle'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { useCrag } from '../lib/store'
@@ -655,8 +655,10 @@ export default function Crag3DPage() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [crag, view, placed, terrain])
 
+  // 3D 보기가 없거나 없앤 암장(선인봉 등)은 개념도로
+  if (!view) return <Navigate to={`/crag/${id}`} replace />
   if (loading) return <p className="muted">불러오는 중…</p>
-  if (!crag || !view) return <p>3D 보기가 없는 암장입니다.</p>
+  if (!crag) return <p>암장을 찾을 수 없습니다.</p>
   return (
     <div className="view3d">
       <div className="view3d-head">

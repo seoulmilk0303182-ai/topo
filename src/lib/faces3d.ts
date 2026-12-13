@@ -87,48 +87,17 @@ export const VIEWS_3D: Record<string, View3D> = {
   },
 }
 
-VIEWS_3D.seoninbong = {
-  // 선인봉: 동쪽을 바라보는 남북으로 긴 큰 벽. 동면 ①~⑦은 남→북, 남면 ①(양지·남측)이 서쪽
-  terrain: 'terrain/seoninbong.json',
-  rocks: [
-    {
-      name: '선인봉',
-      summit: 708,
-      footR: 130,
-      shape: { axis: 5, elong: 0.42, steepAz: 95 },
-      faces: {
-        south1: { az: 208, w: 30, h0: 0.08, h1: 0.92, label: '남면 ①' },
-        south2: { az: 176, w: 28, h0: 0.06, h1: 0.94, label: '남면 ②' },
-        east1: { az: 146, w: 18, h0: 0.05, h1: 0.95, label: '동면 ①' },
-        east2: { az: 128, w: 18, h0: 0.04, h1: 0.97, label: '동면 ②' },
-        east3: { az: 111, w: 16, h0: 0.04, h1: 0.97, label: '동면 ③' },
-        east4: { az: 96, w: 14, h0: 0.05, h1: 0.95, label: '동면 ④' },
-        east5: { az: 77, w: 22, h0: 0.05, h1: 0.95, label: '동면 ⑤' },
-        east6: { az: 58, w: 14, h0: 0.08, h1: 0.92, label: '동면 ⑥' },
-        east7: { az: 41, w: 18, h0: 0.1, h1: 0.9, label: '동면 ⑦' },
-      },
-    },
-  ],
-  peaks: [
-    ['자운봉 740m', 37.69972, 127.015, 740],
-    ['만장봉 718m', 37.69861, 127.015, 718],
-  ],
-  credit:
-    '지형: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공) · 정상 위치: OpenStreetMap · 자운봉·만장봉 위치는 지형에서 읽은 대략값',
-}
-
 export const has3D = (cragId: string) => !!VIEWS_3D[cragId]
 /** 이 섹터(벽 그림)가 3D 보기에 붙어 있나 */
 export const sectorIn3D = (cragId: string, sectorId: string) => !!VIEWS_3D[cragId]?.rocks.some((r) => r.faces[sectorId])
 
-VIEWS_3D['bukhan-baegun-nojeok'] = {
-  // 백운대·노적봉: 인수봉 지형과 같은 1:1000 수치지형도로 두 바위 가운데를 원점으로 새로 만든 5m 지형.
+// 백운대·노적봉: 인수봉 지형과 같은 1:1000 수치지형도로 두 바위 가운데를 원점으로 새로 만든 5m 지형(terrain/baegun.json)을 같이 쓴다.
+VIEWS_3D['bukhan-baegun'] = {
   // 백운대 슬랩 그림(bk1-120)은 일반등산로(위문 쪽)가 왼쪽, 숨은벽이 오른쪽 → 인수봉 쪽 동면.
   // 남서면(신동엽·김개남장군·녹두장군)은 구파발 쪽에서 붙고 위문·백운산장이 오른쪽.
-  // 노적봉 서면 ①(bk1-116)의 왼쪽 끝 광클사랑에서 서면 ②(bk1-115)가 이어지고, 오른쪽 끝 '님은 먼 곳에'가 남서면.
   terrain: 'terrain/baegun.json',
   map: '1:1000',
-  startAz: 230,
+  startAz: 200,
   rocks: [
     {
       name: '백운대',
@@ -145,6 +114,22 @@ VIEWS_3D['bukhan-baegun-nojeok'] = {
         baegun: { az: 214, w: 22, h0: 0.04, h1: 0.97, foot: 565, label: '남서면' },
       },
     },
+  ],
+  peaks: [
+    ['인수봉 811m', 37.660212, 126.980178, 811],
+    ['만경대 799m', 37.6564, 126.9797, 799],
+    ['노적봉 716m', 37.65352, 126.97734, 716],
+  ],
+  credit:
+    '지형: 국토지리정보원 1:1000 수치지형도(2024) 등고선·표고점·산길 · 바위·숲 구분: 산림청 1:5000 임상도, Copernicus Sentinel-2 (2025-07-10) 위성영상 · 도엽 밖 가장자리: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014, © Airbus Defence and Space 2014–2018, Copernicus·ESA 제공)',
+}
+
+VIEWS_3D['bukhan-nojeok'] = {
+  // 서면 ①(bk1-116)의 왼쪽 끝 광클사랑에서 서면 ②(bk1-115)가 이어지고, 오른쪽 끝 '님은 먼 곳에'가 남서면.
+  terrain: 'terrain/baegun.json',
+  map: '1:1000',
+  startAz: 230,
+  rocks: [
     {
       name: '노적봉',
       at: [37.65352, 126.97734],
@@ -160,7 +145,7 @@ VIEWS_3D['bukhan-baegun-nojeok'] = {
     },
   ],
   peaks: [
-    ['인수봉 811m', 37.660212, 126.980178, 811],
+    ['백운대 836m', 37.65866, 126.978, 836],
     ['만경대 799m', 37.6564, 126.9797, 799],
   ],
   credit:

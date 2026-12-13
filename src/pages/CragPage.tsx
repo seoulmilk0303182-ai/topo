@@ -148,10 +148,15 @@ function FieldInfoBox({ f }: { f: FieldInfo }) {
 
 /** 다른 암장에 합친 옛 암장 주소 → 지금 주소 */
 const MERGED: Record<string, string> = { 'bk-91': 'wonju-yesolam' }
+/** 둘로 나눈 암장: 예전 주소는 고른 루트(?r=)를 보고 맞는 쪽으로 */
+const SPLIT: Record<string, (r: string | null) => string> = {
+  'bukhan-baegun-nojeok': (r) => (r && /^(n\d|b1p11[5-7]-)/.test(r) ? 'bukhan-nojeok' : 'bukhan-baegun'),
+}
 
 export default function CragPage() {
   const { id: raw } = useParams()
-  const id = raw && MERGED[raw] ? MERGED[raw] : raw
+  const [sp] = useSearchParams()
+  const id = raw && SPLIT[raw] ? SPLIT[raw](sp.get('r')) : raw && MERGED[raw] ? MERGED[raw] : raw
   const { crag, loading, failed } = useCrag(id)
   useTitle(crag?.name ?? (loading ? null : '암장을 찾을 수 없음'))
   if (loading) {
