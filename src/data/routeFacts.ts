@@ -24,6 +24,17 @@ type CragFact = { src: Record<string, Src>; descent?: string; find?: string; nav
 const FACTS = data as unknown as Record<string, CragFact>
 
 const noGrade = (g?: string) => !g || g.includes('?')
+/** '5.10d' 와 '5.10c/d', '5.12a~b' 와 '5.12a/b' 처럼 한쪽이 다른 쪽을 포함하면 같은 난이도로 본다 */
+function sameGrade(a: string, b: string): boolean {
+  const parse = (g: string) => g.replace(/\s/g, '').replace('~', '/').match(/^5\.(\d+)([a-d](?:[/-][a-d])?)?$/)
+  const x = parse(a), y = parse(b)
+  if (!x || !y) return routeKey(a) === routeKey(b)
+  if (x[1] !== y[1]) return false
+  const ls = (m: RegExpMatchArray) => new Set((m[2] ?? '').replace(/[/-]/g, '').split('').filter(Boolean))
+  const p = ls(x), q = ls(y)
+  if (!p.size || !q.size) return p.size === q.size
+  return [...p].every((c) => q.has(c)) || [...q].every((c) => p.has(c))
+}
 
 function apply(r: Route, f: RouteFact, ids: string[], label: string): Route {
   const out: Route = { ...r }
@@ -47,7 +58,7 @@ function apply(r: Route, f: RouteFact, ids: string[], label: string): Route {
       out.grade = f.grade
       if (pitches?.length === 1) pitches[0].grade = f.grade
       out.check = { status: ids.length > 1 ? 'confirmed' : 'single', note: ids.length > 1 ? '난이도: 자료 둘 이상이 같은 값' : '난이도는 한 자료 기준 — 출처 참고' }
-    } else if (routeKey(r.grade) !== routeKey(f.grade)) notes.push(`난이도 자료마다 다름: ${r.grade} / ${f.grade}(${label})`)
+    } else if (!sameGrade(r.grade, f.grade) && !r.check?.note?.includes(f.grade)) notes.push(`난이도 자료마다 다름: ${r.grade} / ${f.grade}(${label})`)
   }
   if (f.pitches && pitches && pitches.length === f.pitches.length) {
     f.pitches.forEach(([g, len, b], i) => {

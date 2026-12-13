@@ -295,72 +295,63 @@
      "g"
     ],
     "grade": "5.10c",
-    "len": 10,
-    "bolts": 2
+    "len": 10
    },
    "사랑만들기": {
     "src": [
      "g"
     ],
     "grade": "5.10a",
-    "len": 10,
-    "bolts": 3
+    "len": 10
    },
    "TO YOU|To You": {
     "src": [
      "g"
     ],
     "grade": "5.13a",
-    "len": 10,
-    "bolts": 3
+    "len": 10
    },
    "쓰레기": {
     "src": [
      "g"
     ],
     "grade": "5.10a",
-    "len": 12,
-    "bolts": 4
+    "len": 12
    },
    "축제1": {
     "src": [
      "g"
     ],
     "grade": "5.11a",
-    "len": 12,
-    "bolts": 3
+    "len": 12
    },
    "가을의 문턱": {
     "src": [
      "g"
     ],
     "grade": "5.12a",
-    "len": 12,
-    "bolts": 4
+    "len": 12
    },
    "계단|계단길": {
     "src": [
      "g"
     ],
     "grade": "5.10b",
-    "len": 15,
-    "bolts": 6
+    "len": 15
    },
    "숲속의 빈터": {
     "src": [
      "g"
     ],
     "grade": "5.11b",
-    "len": 15,
-    "bolts": 6
+    "len": 15
    },
    "PC 9|PC9": {
     "src": [
      "g"
     ],
     "grade": "5.12a",
-    "len": 15,
-    "bolts": 4
+    "len": 15
    },
    "록댄스": {
     "src": [
@@ -375,8 +366,7 @@
      "g"
     ],
     "grade": "5.10b",
-    "len": 12,
-    "bolts": 6
+    "len": 12
    },
    "푸른 안개|푸른안개": {
     "src": [
@@ -391,8 +381,7 @@
      "g"
     ],
     "grade": "5.12b",
-    "len": 18,
-    "bolts": 7
+    "len": 18
    },
    "기존D": {
     "src": [
@@ -407,16 +396,14 @@
      "g"
     ],
     "grade": "5.10b",
-    "len": 18,
-    "bolts": 8
+    "len": 18
    },
    "기존C": {
     "src": [
      "g"
     ],
     "grade": "5.10c",
-    "len": 20,
-    "bolts": 5
+    "len": 20
    },
    "기존A": {
     "src": [
@@ -431,16 +418,14 @@
      "g"
     ],
     "grade": "5.11b",
-    "len": 12,
-    "bolts": 5
+    "len": 12
    },
    "축제5": {
     "src": [
      "g"
     ],
     "grade": "5.10c",
-    "len": 15,
-    "bolts": 6
+    "len": 15
    }
   }
  },
