@@ -3,11 +3,21 @@ import { useState, type ReactNode } from 'react'
 import { conflictNote, numLabel, splitGear, splitPitchNotes } from '../lib/routeHelpers'
 import { useCommentCounts } from '../lib/comments'
 import { COMMENTS_ON } from '../lib/env'
-import { gradeColor, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
+import { gradeColor, gradeValue, hardestPitch, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
 import RouteComments from './RouteComments'
 import TopoView from './TopoView'
 import type { AltView } from '../lib/dedupe'
 import type { CheckStatus, Route, Source } from '../types'
+
+/** 대표 난이도가 피치표의 가장 어려운 피치보다 높으면 그 피치 난이도 (자료끼리 최고 난이도가 달라 높은 쪽을 대표로 쓴 경우) */
+function pitchMaxBelow(r: Route): string | null {
+  const gs = (r.pitches ?? []).map((p) => p.grade).filter((g) => g !== '?')
+  if (gs.length < 2) return null
+  const top = hardestPitch(gs)
+  const tv = gradeValue(top)
+  const rv = gradeValue(r.grade)
+  return tv !== null && rv !== null && tv < rv ? top : null
+}
 
 interface Props {
   crag: string
@@ -176,6 +186,7 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
           r.lengthM ? `${r.lengthM}m` : null,
           r.bolts ? `볼트 ${r.bolts}` : null,
         ].filter(Boolean)
+        const lower = pitchMaxBelow(r)
         return (
           <li key={r.id} id={`route-${r.id}`}>
             <button className={'route-row' + (active ? ' active' : '')} onClick={() => onSelect?.(active ? null : r.id)} aria-pressed={active} aria-expanded={active}>
@@ -190,6 +201,11 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
                 <small>
                   {meta.join(' · ')}
                   {drawnIds && !drawnIds.has(r.id) && <span className="dup-tag noline" title="이 개념도에는 이 루트의 선이 없습니다">그림에 선 없음</span>}
+                  {lower && (
+                    <span className="dup-tag" title={`대표 난이도 ${r.grade}: 자료 중 높은 값 · 피치표에서 가장 어려운 피치: ${lower}`}>
+                      피치표 최고 {lower}
+                    </span>
+                  )}
                 </small>
                 {np > 1 && !active && r.pitches!.some((p) => p.grade !== '?') && (
                   <span className="pitch-strip" aria-label="피치별 난이도">
@@ -334,6 +350,11 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts, descent }: { 
             })}
           </tbody>
         </table>
+      )}
+      {showPitches && pitchMaxBelow(r) && (
+        <p className="muted pitch-gap">
+          대표 난이도 {r.grade}: 자료 중 높은 값 · 위 피치표에서 가장 어려운 피치: {pitchMaxBelow(r)}
+        </p>
       )}
       {gear && (
         <p className="route-gear">

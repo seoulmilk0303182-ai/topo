@@ -499,7 +499,8 @@ function SectorBlock({
       { replace: true },
     )
   }
-  const [folded, setFolded] = useState(false)
+  // 그림이 없어 번호 순서대로 늘어놓은 배치도는 처음엔 접어 둔다 (큰 빈 그림이 목록을 밀어내지 않게)
+  const [folded, setFolded] = useState(() => !!sector.topo && !sector.topo.image)
   // 링크로 들어오거나 다른 개념도의 '자세한 개념도' 표시를 누르면(?r= 이 바뀜) 그 루트를 펼치고 스크롤
   // 예전 링크가 목록에서 빠진 중복 루트를 가리키면 대표 루트로
   const wanted = params.get('r') && (dupOf.get(params.get('r')!) ?? params.get('r'))
@@ -567,7 +568,7 @@ function SectorBlock({
         {hasTopo && (
           <div className={'sector-topo' + (folded ? ' folded' : '')} ref={topoRef}>
             <button className="fold-btn" onClick={() => setFolded(!folded)} aria-expanded={!folded}>
-              {folded ? '▼ 개념도 펼치기' : '▲ 접기'}
+              {folded ? (schematic ? '▼ 번호 배치도 펼치기 (실제 위치 아님)' : '▼ 개념도 펼치기') : '▲ 접기'}
             </button>
             {!folded && schematic && <p className="schematic-note">개념도 그림이 없어 번호 순서대로 늘어놓은 배치입니다 (실제 위치와 다를 수 있음)</p>}
             {!folded && <TopoView

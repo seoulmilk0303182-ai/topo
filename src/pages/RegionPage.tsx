@@ -110,8 +110,14 @@ export default function RegionPage() {
                           .join(' · ') + (g.crags.length > 5 ? ` 외 ${g.crags.length - 5}곳` : '')}
                   </p>
                   <div className="group-foot">
-                    <span>루트 {g.routes}개</span>
-                    <GradeRange range={gradeRange(g.crags)} />
+                    {g.routes > 0 ? (
+                      <>
+                        <span>루트 {g.routes}개</span>
+                        <GradeRange range={gradeRange(g.crags)} />
+                      </>
+                    ) : (
+                      <span className="muted">루트 준비 중</span>
+                    )}
                   </div>
                 </Link>
               </li>
