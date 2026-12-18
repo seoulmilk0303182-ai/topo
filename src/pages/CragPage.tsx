@@ -37,7 +37,7 @@ function Cautions({ list }: { list: string[] }) {
   return (
     <ul className="cautions">
       {(cut ? list.slice(0, 2) : list).map((c) => (
-        <li key={c}>⚠️ {c}</li>
+        <li key={c}>⚠️ {c.replace(/^\s*⚠\uFE0F?\s*/, '')}</li>
       ))}
       {cut && (
         <li>
@@ -659,24 +659,29 @@ function SectorBlock({
             prior={prior}
             alts={alts}
           />
-          {hidden && hidden.length > 0 && (
-            <p className="muted small hidden-dups">
-              이 그림의 {hidden.map((h) => h.number).sort((a, b) => a - b).join('·')}번은 위에 같은 루트가 따로 정리돼 있어요:{' '}
-              {[...hidden]
-                .sort((a, b) => a.number - b.number)
-                .map((h, i) => {
-                  const rep = repOf?.(h.repId)
-                  return (
-                    <span key={h.repId + h.number}>
-                      {i > 0 && ' · '}
-                      <button className="linklike" onClick={() => setParams((p) => { p.set('r', h.repId); return p }, { replace: true })}>
-                        {rep ? `${numLabel(rep.number)} ${rep.name}` : h.name}
-                      </button>
-                    </span>
-                  )
-                })}
-            </p>
-          )}
+          {hidden && hidden.length > 0 && (() => {
+            // 그림 번호 그대로 '7번 양지길'처럼: 누르면 위에 정리된 같은 루트로 간다
+            const items = [...hidden]
+              .sort((a, b) => a.number - b.number)
+              .map((h, i) => (
+                <span key={h.repId + h.number} className="hidden-dup">
+                  {i > 0 && ' · '}
+                  <button className="linklike" onClick={() => setParams((p) => { p.set('r', h.repId); return p }, { replace: true })}>
+                    {h.number}번 {repOf?.(h.repId)?.name ?? h.name}
+                  </button>
+                </span>
+              ))
+            return hidden.length > 6 ? (
+              <details className="muted small hidden-dups">
+                <summary>이 그림의 루트 {hidden.length}개는 위에 같은 루트가 따로 정리돼 있어요 (보기)</summary>
+                <p>{items}</p>
+              </details>
+            ) : (
+              <p className="muted small hidden-dups">
+                이 그림에서 위에 같은 루트가 따로 정리된 것: {items}
+              </p>
+            )
+          })()}
         </div>
       </div>
     </section>

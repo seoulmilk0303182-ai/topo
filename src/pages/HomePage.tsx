@@ -3,7 +3,7 @@ import { lazy, Suspense, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { normQ, textMatch } from '../lib/search'
 import CragCard from '../components/CragCard'
-import { REGION_ORDER, groupsOf, regionPath, routeCount } from '../lib/groups'
+import { REGION_ORDER, groupsOf, regionPath, routeCount, routeKey } from '../lib/groups'
 import { useAllCrags, useUserCrags } from '../lib/store'
 import type { Crag } from '../types'
 import { KAKAO_KEY } from '../lib/env'
@@ -11,7 +11,13 @@ import { KAKAO_KEY } from '../lib/env'
 /** 루트 이름으로 걸린 경우 어떤 루트인지 알려준다 */
 function routeHint(c: Crag, query: string): { hint?: string; route?: string } {
   if ([c.name, c.group ?? ''].some((t) => textMatch(t, query, true)) || [c.address, c.region].some((t) => textMatch(t, query))) return {}
-  const routes = [...new Set(c.sectors.flatMap((s) => s.routes.map((r) => r.name)).filter((n) => textMatch(n, query)))]
+  // '비너스길'·'비너스' 처럼 같은 루트의 다른 표기는 한 번만
+  const byKey = new Map<string, string>()
+  for (const n of c.sectors.flatMap((s) => s.routes.map((r) => r.name)).filter((n) => textMatch(n, query))) {
+    const k = routeKey(n) ?? n
+    if (!byKey.has(k)) byKey.set(k, n)
+  }
+  const routes = [...byKey.values()]
   const names = [...new Set([...c.sectors.map((s) => s.name).filter((n) => textMatch(n, query)), ...routes])]
   if (!names.length) return {}
   return { hint: '찾은 루트·벽: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ` 외 ${names.length - 3}` : ''), route: routes[0] }

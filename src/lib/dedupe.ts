@@ -21,7 +21,7 @@ export function dedupeSectors(sectors: Sector[]) {
   for (const s of sectors)
     for (const r of s.routes) {
       const k = routeKey(r.name)
-      if (!k || /^\d+$/.test(k) || (k.length < 2 && !/[가-힣]/.test(k))) continue
+      if (!k || /^\d{1,3}$/.test(k) || (k.length < 2 && !/[가-힣]/.test(k))) continue
       occ.set(k, [...(occ.get(k) ?? []), { route: r, sector: s }])
     }
   const dupOf = new Map<string, string>()

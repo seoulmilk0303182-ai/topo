@@ -164,7 +164,35 @@ const withCleanText = (list: Crag[]): Crag[] =>
     })),
   }))
 
-export const crags: Crag[] = withCleanText(withClosedNorth(withBelays(withNoteNumbers(withRouteFacts(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))))))
+/** 용어 맞추기: 화면의 필터가 '단피치'이므로 설명·메모의 '싱글피치'도 '단피치'로 (출처 제목은 원문 그대로) */
+const withTerms = (list: Crag[]): Crag[] =>
+  list.map((c) => {
+    const { sources, ...rest } = c
+    return { ...(JSON.parse(JSON.stringify(rest).replace(/싱글\s?피치/g, '단피치')) as Omit<Crag, 'sources'>), sources }
+  })
+
+/**
+ * 한 암장 안에서 섹터 이름이 같으면 (책의 두 쪽이 모두 '원주 간현암' 같은 경우) 구별되게 이름 뒤에 덧붙인다:
+ * 책 섹터는 '(책 1권 12쪽)', 그 밖은 ②·③.
+ */
+const withDistinctSectorNames = (list: Crag[]): Crag[] =>
+  list.map((c) => {
+    const count = new Map<string, number>()
+    for (const s of c.sectors) count.set(s.name, (count.get(s.name) ?? 0) + 1)
+    if (![...count.values()].some((n) => n > 1)) return c
+    const seen = new Map<string, number>()
+    const sectors = c.sectors.map((s) => {
+      if ((count.get(s.name) ?? 0) < 2) return s
+      const bk = /^book(\d+)-(\d+)/.exec(s.id)
+      if (bk) return { ...s, name: `${s.name} (책 ${bk[1]}권 ${bk[2]}쪽)` }
+      const n = (seen.get(s.name) ?? 0) + 1
+      seen.set(s.name, n)
+      return n === 1 ? s : { ...s, name: `${s.name} ${'①②③④⑤⑥⑦⑧⑨'[n - 1] ?? n}` }
+    })
+    return { ...c, sectors }
+  })
+
+export const crags: Crag[] = withDistinctSectorNames(withTerms(withCleanText(withClosedNorth(withBelays(withNoteNumbers(withRouteFacts(withRouteGear(withFieldInfo(splitCapital(assignGroups(fillFromSiblings(fillFromResearch(applyBook(mergeWebSectors(base)))))))))))))))
 
 export function getCrag(id: string) {
   return crags.find((c) => c.id === id)

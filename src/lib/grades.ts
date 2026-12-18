@@ -61,10 +61,12 @@ export const ROUTE_TYPE_LABEL: Record<string, string> = {
   mixed: '혼합',
 }
 
-/** 루트 종류 표기. 여러 피치인데 종류가 트래드·스포츠 등이면 '멀티피치(트래드)'처럼 함께 적는다 */
+/** 루트 종류 표기. 여러 피치인데 종류가 트래드·스포츠 등이면 '멀티피치(트래드)', 한 피치면 '단피치(스포츠)'처럼 적는다 */
 export function routeTypeLabel(r: { type: string; pitches?: unknown[] }) {
   const t = ROUTE_TYPE_LABEL[r.type]
   if ((r.pitches?.length ?? 0) > 1 && r.type !== 'multipitch' && r.type !== 'ridge') return t ? `멀티피치(${t})` : '멀티피치'
+  // 필터의 '단피치'와 같은 말로: '단피치(스포츠)'·'단피치(트래드)'
+  if (r.type === 'sport' || r.type === 'trad') return `단피치(${t})`
   return t
 }
 

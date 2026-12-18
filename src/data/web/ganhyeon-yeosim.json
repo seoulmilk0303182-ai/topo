@@ -581,11 +581,11 @@
   }
  ],
  "mergeInto": "ganhyeon",
- "sector": "여심바위 (전체 16개)",
+ "sector": "여심바위 · 사진 개념도 (최신)",
  "id": "ganhyeon-yeosim",
  "topos": [
   {
-   "sector": "여심바위 (전체 16개)",
+   "sector": "여심바위 · 사진 개념도 (최신)",
    "img": "topos/web-ganhyeon-yeosim.webp",
    "aspect": 1.5235,
    "crop": [

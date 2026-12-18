@@ -363,7 +363,7 @@ export const ganhyeon: Crag = {
     },
     {
       id: 'yeosim',
-      name: '여심바위',
+      name: '여심바위 · 현장 안내판',
       description: '간현암에서 원재터널 방향으로 떨어진 별도 바위. 5.10a~c 위주로 입문·중급자에게 좋음',
       topo: wall(yeosim, YEOSIM, 'topos/gh-yeosim.webp', 1.3906, [14, 25, 90, 66]),
       routes: yeosim,
