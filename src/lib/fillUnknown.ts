@@ -1,5 +1,5 @@
 import { hardestPitch } from './grades'
-import { routeKey } from './groups'
+import { isUnknownName, routeKey } from './groups'
 import type { Crag, Route } from '../types'
 
 const unknown = (g?: string) => !g || g.includes('?')
@@ -55,7 +55,7 @@ interface FillFile {
   routes: { crag: string; name: string; sector?: string; n?: number; grade?: string; pitches?: string[]; lengthM?: number; bolts?: number; src: string[]; agree?: string; note?: string }[]
 }
 
-const unknownName = (n: string) => !n.trim() || /\?|미상/.test(n)
+const unknownName = isUnknownName
 const fillFiles = import.meta.glob<FillFile>('../data/fills/*.json', { eager: true, import: 'default' })
 
 /** 인터넷 조사로 찾은 값(src/data/fills/*.json)으로 '?'만 채운다. 이미 있는 값은 건드리지 않는다 */

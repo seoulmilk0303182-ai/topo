@@ -3,7 +3,8 @@ import { useState, type ReactNode } from 'react'
 import { conflictNote, numLabel, splitGear, splitPitchNotes } from '../lib/routeHelpers'
 import { useCommentCounts } from '../lib/comments'
 import { COMMENTS_ON } from '../lib/env'
-import { gradeColor, gradeValue, hardestPitch, isAid, ROUTE_TYPE_LABEL } from '../lib/grades'
+import { gradeColor, gradeValue, hardestPitch, isAid, routeTypeLabel } from '../lib/grades'
+import { isUnknownName } from '../lib/groups'
 import RouteComments from './RouteComments'
 import TopoView from './TopoView'
 import type { AltView } from '../lib/dedupe'
@@ -159,7 +160,7 @@ function ShareButton({ title, crag, rid }: { title: string; crag: string; rid: s
   )
 }
 
-const nameUnknown = (n: string) => !n.trim() || /\?|미상/.test(n)
+const nameUnknown = isUnknownName
 
 /** 비어 있는 정보 ("이름·난이도를") — 없으면 '' */
 function missingInfo(r: Route) {
@@ -181,7 +182,7 @@ export default function RouteTable({ crag, view3d, routes, drawnIds, selectedId,
         const active = r.id === selectedId
         const np = r.pitches?.length ?? 0
         const meta = [
-          ROUTE_TYPE_LABEL[r.type],
+          routeTypeLabel(r),
           np > 1 ? `${np}피치` : null,
           r.lengthM ? `${r.lengthM}m` : null,
           r.bolts ? `볼트 ${r.bolts}` : null,
@@ -388,7 +389,11 @@ export function RouteDetail({ r, crag, view3d, sources = [], alts, descent }: { 
       )}
       {more.length > 0 && <AltTopos alts={more} />}
       <div className="detail-foot">
-        {r.sources && r.sources.length > 0 && <span className="muted small">출처 {r.sources.map(ref)}</span>}
+        {r.sources && r.sources.length > 0 && (
+          <span className="muted small" title="번호는 페이지 맨 아래 '출처 보기' 목록의 번호입니다">
+            출처 {r.sources.map(ref)} <span className="src-hint">(맨 아래 출처 목록 번호)</span>
+          </span>
+        )}
         {view3d && (
           <Link className="share-btn alt-3d" to={`/crag/${crag}/3d?r=${r.id}`}>
             ⛰ 3D에서 보기

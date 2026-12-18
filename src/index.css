@@ -467,3 +467,11 @@ input[type='checkbox'] { padding: 0; }
 .route-facts dd { margin: 0; }
 .nav-row span { margin-right: 4px; }
 .site-foot { max-width: 1120px; margin: 0 auto; padding: 8px 16px 40px; font-size: 0.85rem; color: var(--muted, #78716c); }
+
+/* 필터 결과가 없을 때 */
+.filter-empty { margin: 24px 0; padding: 18px; border: 1px dashed #d6d3d1; border-radius: 12px; text-align: center; color: #57534e; }
+.filter-empty p { margin: 0 0 10px; }
+/* 사진 개념도에서 빠진 번호 안내 */
+.hidden-dups { margin: 8px 2px 0; line-height: 1.6; }
+.linklike { background: none; border: 0; padding: 0; color: #c2410c; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.src-hint { font-size: 0.72rem; color: #a8a29e; }

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent as RPointerEvent } from 'react'
 import { createPortal } from 'react-dom'
-import { gradeColor, ROUTE_TYPE_LABEL } from '../lib/grades'
+import { gradeColor, routeTypeLabel } from '../lib/grades'
 import { numLabel } from '../lib/routeHelpers'
 import TopoView from './TopoView'
 import type { Route, Topo } from '../types'
@@ -258,7 +258,7 @@ export default function TopoFullscreen({ title, topo, routes, selectedId, onSele
   const ox = (box.SW - box.w) / 2
   const oy = (box.SH - box.h) / 2
   const meta = sel
-    ? [ROUTE_TYPE_LABEL[sel.type], (sel.pitches?.length ?? 0) > 1 ? `${sel.pitches!.length}피치` : null, sel.lengthM ? `${sel.lengthM}m` : null, sel.bolts ? `볼트 ${sel.bolts}` : null].filter(Boolean).join(' · ')
+    ? [routeTypeLabel(sel), (sel.pitches?.length ?? 0) > 1 ? `${sel.pitches!.length}피치` : null, sel.lengthM ? `${sel.lengthM}m` : null, sel.bolts ? `볼트 ${sel.bolts}` : null].filter(Boolean).join(' · ')
     : ''
 
   return createPortal(

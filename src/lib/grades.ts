@@ -61,6 +61,18 @@ export const ROUTE_TYPE_LABEL: Record<string, string> = {
   mixed: '혼합',
 }
 
+/** 루트 종류 표기. 여러 피치인데 종류가 트래드·스포츠 등이면 '멀티피치(트래드)'처럼 함께 적는다 */
+export function routeTypeLabel(r: { type: string; pitches?: unknown[] }) {
+  const t = ROUTE_TYPE_LABEL[r.type]
+  if ((r.pitches?.length ?? 0) > 1 && r.type !== 'multipitch' && r.type !== 'ridge') return t ? `멀티피치(${t})` : '멀티피치'
+  return t
+}
+
+/** 난이도 범위에 쓰는 자유등반 부분: '5.8/A4' → '5.8', '5.11+/A0' → '5.11+' ('5.11a/b'는 그대로) */
+export function freeGrade(g: string) {
+  return g.replace(/\s*\/\s*a\d.*$/i, '').trim()
+}
+
 /** 인공등반 피치 표기인지 */
 export function isAid(grade: string) {
   return /인공|^a\d/i.test(grade.trim())

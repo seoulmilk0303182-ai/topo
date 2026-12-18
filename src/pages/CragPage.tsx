@@ -3,7 +3,7 @@ import { has3D, sectorIn3D } from '../lib/faces3d'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Crumbs } from './RegionPage'
 import { cragGroup, routeKey } from '../lib/groups'
-import { dedupeSectors, type AltView } from '../lib/dedupe'
+import { dedupeSectors, numberSectors, type AltView, type HiddenDup } from '../lib/dedupe'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import GradeLegend from '../components/GradeLegend'
 import RouteTable, { RouteDetail } from '../components/RouteTable'
@@ -197,7 +197,9 @@ function CragView({ crag }: { crag: Crag }) {
   )
 
   // 여러 개념도에 겹친 루트는 한 번만 (나머지는 '다른 개념도'로)
-  const { sectors: viewSectors, dupOf, alts } = dedupeSectors(crag.sectors)
+  const { sectors: deduped, dupOf, alts } = dedupeSectors(crag.sectors)
+  // 그림 없는 섹터의 번호가 사진 개념도 번호와 겹치지 않게, 사진에서 빠진 번호는 어디로 갔는지
+  const { sectors: viewSectors, hidden } = numberSectors(crag.sectors, deduped, dupOf)
   const anyTopo = viewSectors.some((s) => s.topo?.lines.length)
 
   // 검색에서 루트 이름으로 들어오면(?find=) 그 루트를 펼친다(?r=)
@@ -380,7 +382,7 @@ function CragView({ crag }: { crag: Crag }) {
               })}
             </div>
             <div className="chips" role="group" aria-label="형태 필터">
-              {([['all', '전체'], ['single', '싱글피치'], ['multi', '멀티피치']] as const).map(([k, label]) => (
+              {([['all', '전체'], ['single', '단피치'], ['multi', '멀티피치']] as const).map(([k, label]) => (
                 <button key={k} className={'chip' + (kind === k ? ' on' : '')} onClick={() => setKind(k)}>
                   {label}
                 </button>
@@ -397,8 +399,16 @@ function CragView({ crag }: { crag: Crag }) {
             <GradeLegend />
           </details>
           {viewSectors.map((s, i) => (
-            <SectorBlock key={s.id} crag={crag.id} descent={cragDescent} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} collapse={anyTopo} />
+            <SectorBlock key={s.id} crag={crag.id} descent={cragDescent} sector={s} sources={crag.sources} matches={matches} prior={priorRoutes(viewSectors, i)} alts={alts} dupOf={dupOf} collapse={anyTopo} hidden={hidden.get(s.id)} repOf={(id) => viewSectors.flatMap((x) => x.routes).find((r) => r.id === id)} />
           ))}
+          {!viewSectors.some((s) => s.routes.some(matches)) && (
+            <div className="filter-empty">
+              <p>고른 조건에 맞는 루트가 이 암장에는 없어요.</p>
+              <button className="chip" onClick={() => { setBands(new Set()); setKind('all') }}>
+                필터 해제
+              </button>
+            </div>
+          )}
         </>
       )}
 
@@ -456,8 +466,10 @@ function SectorBlock({
   dupOf,
   collapse,
   descent,
+  hidden,
+  repOf,
 }: {
-  /** 암장 공통 하강 방법 (싱글피치 루트 설명에 한 줄로) */
+  /** 암장 공통 하강 방법 (단피치 루트 설명에 한 줄로) */
   descent?: string
   /** 다른 섹터에 개념도가 있으면, 그림 없이 표만 있는 섹터는 접어 둔다 */
   collapse?: boolean
@@ -468,6 +480,9 @@ function SectorBlock({
   prior: Map<string, string>
   alts: Map<string, AltView[]>
   dupOf: Map<string, string>
+  /** 이 사진 개념도에서 다른 섹터에 같은 루트가 있어 목록에서 빠진 번호 */
+  hidden?: HiddenDup[]
+  repOf?: (id: string) => Route | undefined
 }) {
   // 펼친 루트는 주소(?r=)에 남겨 링크로 공유할 수 있게
   const [params, setParams] = useSearchParams()
@@ -644,6 +659,24 @@ function SectorBlock({
             prior={prior}
             alts={alts}
           />
+          {hidden && hidden.length > 0 && (
+            <p className="muted small hidden-dups">
+              이 그림의 {hidden.map((h) => h.number).sort((a, b) => a - b).join('·')}번은 위에 같은 루트가 따로 정리돼 있어요:{' '}
+              {[...hidden]
+                .sort((a, b) => a.number - b.number)
+                .map((h, i) => {
+                  const rep = repOf?.(h.repId)
+                  return (
+                    <span key={h.repId + h.number}>
+                      {i > 0 && ' · '}
+                      <button className="linklike" onClick={() => setParams((p) => { p.set('r', h.repId); return p }, { replace: true })}>
+                        {rep ? `${numLabel(rep.number)} ${rep.name}` : h.name}
+                      </button>
+                    </span>
+                  )
+                })}
+            </p>
+          )}
         </div>
       </div>
     </section>

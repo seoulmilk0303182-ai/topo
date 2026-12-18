@@ -8,7 +8,8 @@
 //   SITE_URL=https://rockrock.kro.kr node scripts/seo.mjs   (기본값 https://rockrock.kro.kr, 2026-12-13 HTTPS 적용)
 import fs from 'node:fs'
 import path from 'node:path'
-import { routeKey } from '../src/lib/groups.ts'
+import { isUnknownName, routeKey } from '../src/lib/groups.ts'
+import { freeGrade, gradeValue, routeTypeLabel } from '../src/lib/grades.ts'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 const GEN = path.join(ROOT, 'src/data/gen')
@@ -18,10 +19,6 @@ const REGION_ORDER = ['서울', '경기', '인천', '강원', '충청', '전라'
 const TYPE = { sport: '스포츠', trad: '트래드', multipitch: '멀티피치', boulder: '볼더링', aid: '인공등반', ridge: '릿지' }
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
-const gv = (g) => {
-  const m = /^5\.(\d+)([a-d])?/.exec(g ?? '')
-  return m ? +m[1] * 4 + (m[2] ? 'abcd'.indexOf(m[2]) : 0) : null
-}
 
 const index = JSON.parse(fs.readFileSync(path.join(GEN, 'index.json'), 'utf8')).filter((c) => !c.demo)
 const crags = index
@@ -82,11 +79,13 @@ const KINDS = [
   },
 ]
 
-function range(rs) {
-  const g = rs.map((r) => r.grade).filter((x) => x && !x.includes('?') && gv(x) !== null)
+/** 난이도 범위 — 앱의 암장 카드(gradeRange)와 같은 기준: 모든 개념도의 루트, 인공 등급은 떼고 */
+function range(c) {
+  const g = c.sectors.flatMap((s) => s.routes).map((r) => r.grade).filter((x) => x && !x.includes('?') && gradeValue(x) !== null)
   if (!g.length) return ''
-  g.sort((a, b) => gv(a) - gv(b))
-  return g[0] === g.at(-1) ? g[0] : `${g[0]} ~ ${g.at(-1)}`
+  g.sort((a, b) => gradeValue(a) - gradeValue(b))
+  const [lo, hi] = [freeGrade(g[0]), freeGrade(g.at(-1))]
+  return lo === hi ? lo : `${lo} ~ ${hi}`
 }
 
 const CSS = `body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:#1c1917;background:#fafaf9;line-height:1.6}
@@ -131,7 +130,7 @@ ${body}
 function cragPage(c) {
   const rs = routesOf(c)
   const where = [c.region, c.group].filter(Boolean).join(' ')
-  const rg = range(rs)
+  const rg = range(c)
   const types = (c.styles ?? []).map((s) => TYPE[s] ?? s).join('·')
   const kinds = kindsOf(c)
   const kw = kinds.map((k) => k.word).join('·')
@@ -152,7 +151,7 @@ function cragPage(c) {
   const rows = rs
     .map(
       (r, i) =>
-        `<tr><td>${i + 1}</td><td>${esc(r.name)}</td><td>${esc(r.grade ?? '')}</td><td>${r.lengthM ? r.lengthM + 'm' : ''}</td><td>${r.bolts ?? ''}</td><td>${esc(TYPE[r.type] ?? '')}${r.pitches?.length > 1 ? ` ${r.pitches.length}피치` : ''}</td></tr>`,
+        `<tr><td>${i + 1}</td><td>${esc(isUnknownName(r.name) ? '이름 모름' : r.name)}</td><td>${esc(r.grade ?? '')}</td><td>${r.lengthM ? r.lengthM + 'm' : ''}</td><td>${r.bolts ?? ''}</td><td>${esc(routeTypeLabel(r) ?? TYPE[r.type] ?? '')}${r.pitches?.length > 1 ? ` ${r.pitches.length}피치` : ''}</td></tr>`,
     )
     .join('\n')
   const sectors = c.sectors.length > 1 ? `<p class="muted">구역: ${c.sectors.map((s) => esc(s.name)).join(' · ')}</p>` : ''
@@ -231,7 +230,7 @@ function regionList(list, rel) {
 <ul class="list">${byRegion
         .get(r)
         .map((c) => {
-          const rg = range(routesOf(c))
+          const rg = range(c)
           return `<li><a href="${rel}${encodeURIComponent(c.id)}/">${esc(c.name)} 개념도</a> <span class="muted">${esc(c.group ?? '')} · 루트 ${routesOf(c).length}개${rg ? ` · ${esc(rg)}` : ''}</span></li>`
         })
         .join('\n')}</ul>`,

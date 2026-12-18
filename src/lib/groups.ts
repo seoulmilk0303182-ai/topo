@@ -117,10 +117,21 @@ const SAME_ROUTE: Record<string, string> = {
   현길: '헌길', 쉬펠: '쉐펠', 연정: '언정', 돌꽃: '들꽃', 비오는날에: '비오는날', 봄내: '몽내', 곰탱이: '꽁꼉이',
 }
 
+/**
+ * 이름을 모르는 루트인지: 빈 이름, '?'·'(?)', '미상'·'미상? (빨강)'·'미상2'·'이름 미상' 같은 것.
+ * '청춘?케치'·'이유가 뭘까?' 처럼 이름 안에 물음표가 든 진짜 이름은 아니다
+ */
+export function isUnknownName(name: string) {
+  const k = name.replace(/\(.*?\)|[\s·.\-]/g, '')
+  return !k || k.startsWith('?') || k.startsWith('미상') || k.includes('이름미상')
+}
+
 export function routeKey(name: string) {
+  // 이름 모르는 루트끼리는 같은 루트로 보지 않는다 (예전엔 '미상? (빨강)'·'미상? (주황)'이 한 루트로 세어졌음)
+  if (isUnknownName(name)) return null
   // '의대길'·'의대', '고독의 길'·'고독길'·'고독' 처럼 끝의 '길'은 떼고 비교
   const k = name.replace(/\(.*?\)|[\s·.\-]/g, '').replace(/(?<=.)의?길$/, '')
-  return !k || k.startsWith('?') || k === '미상' ? null : (SAME_ROUTE[k] ?? k)
+  return !k ? null : (SAME_ROUTE[k] ?? k)
 }
 
 /** 루트 수. 여러 개념도에 같은 이름으로 나오는 루트는 한 번만 센다 */

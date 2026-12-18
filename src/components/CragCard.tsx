@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { gradeColor, gradeValue, ROUTE_TYPE_LABEL } from '../lib/grades'
+import { freeGrade, gradeColor, gradeValue, ROUTE_TYPE_LABEL } from '../lib/grades'
 import { routeCount } from '../lib/groups'
 import type { Crag } from '../types'
 
@@ -7,7 +7,8 @@ export function gradeRange(crags: Crag[]): [string, string] | null {
   const rs = crags.flatMap((c) => c.sectors.flatMap((s) => s.routes)).filter((r) => !r.grade.includes('?') && gradeValue(r.grade) !== null)
   if (rs.length === 0) return null
   rs.sort((a, b) => gradeValue(a.grade)! - gradeValue(b.grade)!)
-  return [rs[0].grade, rs[rs.length - 1].grade]
+  // '5.8/A4'처럼 인공 등급이 붙은 것은 자유등반 부분만 (A4가 가장 쉬운 쪽에 보이지 않게)
+  return [freeGrade(rs[0].grade), freeGrade(rs[rs.length - 1].grade)]
 }
 
 export function GradeRange({ range }: { range: [string, string] | null }) {
