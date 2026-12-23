@@ -17,6 +17,22 @@ import { fileURLToPath } from 'node:url'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = join(ROOT, 'src/data/gen')
 
+/**
+ * 번호(bk-N)로 이어 붙인 자료가 엉뚱한 암장에 붙지 않았는지 검사한다.
+ * 책에서 옮긴 하강·장비·접근 정보(field.src 의 '○권 ○쪽')는 그 쪽이 실제로 들어 있는 암장에만 있어야 한다.
+ * (책 암장을 합치거나 빼면 뒤 번호가 밀린다 — 2026-12 에 23곳이 옆 암장의 하강 방법을 보여 준 적이 있다)
+ */
+function checkLinks(crags, placeIds) {
+  const ids = new Set(crags.map((c) => c.id))
+  const out = placeIds.filter((id) => !ids.has(id)).map((id) => `places.ts 의 '${id}' 암장이 없음`)
+  for (const c of crags) {
+    const own = new Set(c.sectors.map((s) => /^book(\d+)-(\d+)/.exec(s.id)?.slice(1).join('-')).filter(Boolean))
+    const cited = (c.field?.src ?? []).flatMap((s) => [...s.matchAll(/(\d)권 ([\d·]+)쪽/g)].flatMap((m) => m[2].split('·').map((p) => `${m[1]}-${p}`)))
+    if (cited.length && !cited.some((p) => own.has(p))) out.push(`${c.id} ${c.name}: 현장 정보의 근거(${cited.join(', ')})가 이 암장의 책 쪽(${[...own].join(', ') || '없음'})과 다름`)
+  }
+  return out
+}
+
 const server = await createServer({
   root: ROOT,
   configFile: false,
@@ -26,6 +42,9 @@ const server = await createServer({
 })
 try {
   const { crags } = await server.ssrLoadModule('/src/data/crags.ts')
+  const { placeIds } = await server.ssrLoadModule('/src/data/places.ts')
+  const problems = checkLinks(crags, placeIds)
+  if (problems.length) throw new Error(`암장 자료 연결이 어긋남:\n  ${problems.join('\n  ')}`)
   mkdirSync(join(OUT, 'c'), { recursive: true })
   const keep = new Set()
   const write = (f, s) => {

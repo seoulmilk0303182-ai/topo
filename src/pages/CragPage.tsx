@@ -224,6 +224,7 @@ function CragView({ crag }: { crag: Crag }) {
   const sum = isMine ? undefined : SUMMARIES[crag.id]
   const cragDescent = crag.field?.descent ?? crag.approach?.match(/하강\s*:\s*([^\n]+)/)?.[1]
   const mapUrl = `https://map.naver.com/p/search/${encodeURIComponent(crag.name)}`
+  const pinUrl = `https://map.kakao.com/link/map/${encodeURIComponent(crag.name.replace(/,/g, ' '))},${crag.location.lat},${crag.location.lng}`
   const osmUrl = `https://www.openstreetmap.org/?mlat=${crag.location.lat}&mlon=${crag.location.lng}#map=15/${crag.location.lat}/${crag.location.lng}`
 
   return (
@@ -292,6 +293,10 @@ function CragView({ crag }: { crag: Crag }) {
           )}
           <dt>위치</dt>
           <dd>
+            <a href={pinUrl} target="_blank" rel="noreferrer">
+              카카오맵
+            </a>{' '}
+            ·{' '}
             <a href={mapUrl} target="_blank" rel="noreferrer">
               네이버 지도
             </a>{' '}
@@ -299,7 +304,9 @@ function CragView({ crag }: { crag: Crag }) {
             <a href={osmUrl} target="_blank" rel="noreferrer">
               OSM
             </a>
-            {crag.location.approximate && <small className="muted"> (대략 위치 · 현장 확인 필요)</small>}
+            {crag.location.approximate && (
+              <small className="muted"> ({crag.location.near ? `지도 핀은 ${crag.location.near} 기준` : '대략 위치'} · 현장 확인 필요)</small>
+            )}
           </dd>
         </dl>
         </div>
